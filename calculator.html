@@ -401,6 +401,10 @@ input[type=range]{width:100%;accent-color:var(--green);cursor:pointer}
 .calc-explain ul{margin:6px 0 10px 18px;font-size:14px;color:var(--tx2);line-height:1.8}
 .calc-explain .state-links{font-size:13.5px;color:var(--tx2);line-height:1.9}
 .calc-explain .state-links a{white-space:nowrap}
+.tbl-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:4px 0 10px}
+.tbl-scroll .cmp{min-width:480px;color:var(--tx2)}
+.tbl-scroll .cmp td{white-space:nowrap}
+.tbl-scroll .cmp td:first-child{font-weight:700;color:var(--tx);white-space:nowrap}
 .ce-note{margin-top:18px;padding:13px 16px;border-radius:10px;background:var(--green-tint);border:1px solid #cfe7dc;font-size:13px;color:var(--tx2);line-height:1.65}
 </style>
 </head>
@@ -931,7 +935,7 @@ input[type=range]{width:100%;accent-color:var(--green);cursor:pointer}
   <p>Daily generation = kWp × peak sun hours × 0.78. The 0.78 performance ratio accounts for real-world losses from heat, dust, wiring and the inverter. In practice, 1 kW of panels produces about 4 units a day, or roughly 1,400 units a year, at 5 peak sun hours (see <a href="guides/solar-generation-per-kw.html">solar generation per kW by state</a>). Panel area is estimated as kWp × 100 ÷ panel efficiency (in m²), which works out to roughly 55 sq ft of panels per kW for Mono PERC. Leave extra room for walkways and shade-free spacing. For panel counts by monthly usage and state, see <a href="guides/how-many-solar-panels.html">how many solar panels do I need</a>.</p>
 
   <h3>4. Cost</h3>
-  <p>Installed cost starts from benchmark rates of ₹65,000 per kW for on-grid and ₹52,000 per kW for off-grid (before batteries). These are split into panels (42%), inverter (18% on-grid, 22% off-grid), mounting structure (12%), balance of system such as cables and protection (14%) and installation labour (14%). Panel cost is then adjusted for the technology you choose (TOPCon +22%, bifacial HJT +38%, and so on; see <a href="guides/panel-types.html">solar panel types compared</a> for 2026 market prices), and on-grid systems add ₹8,000 for the net meter. Batteries are priced per kWh of usable storage needed for your days of autonomy. Surplus-space projects use separate per-kW rates, with scale discounts above 25, 50 and 100 kW. Our <a href="guides/solar-panel-cost.html">solar panel cost guide</a> compares these benchmarks with 2026 market quotes for 1–10 kW.</p>
+  <p>Installed cost starts from benchmark rates of ₹65,000 per kW for on-grid and ₹52,000 per kW for off-grid (before batteries). These are split into panels (42%), inverter (18% on-grid, 22% off-grid), mounting structure (12%), balance of system such as cables and protection (14%) and installation labour (14%). Panel cost is then adjusted for the technology you choose (TOPCon +22%, bifacial HJT +38%, and so on; see <a href="guides/panel-types.html">solar panel types compared</a> for 2026 market prices), and on-grid systems add ₹8,000 for the net meter. Batteries are priced per kWh of usable storage needed for your days of autonomy. Surplus-space projects use separate per-kW rates, with scale discounts above 25, 50 and 100 kW. Our <a href="guides/solar-panel-cost.html">solar panel cost guide</a> compares these benchmarks with 2026 market quotes for 1–10 kW, and the <a href="#cost-by-size">cost by system size</a> table below shows the calculator's own results for 1, 2, 3, 5 and 10 kW.</p>
 
   <h3>5. Subsidy (PM Surya Ghar)</h3>
   <p>For residential on-grid systems, the solar subsidy calculator applies the central PM Surya Ghar Muft Bijli Yojana support: <strong>₹30,000 per kW for the first 2 kW, ₹18,000 for the third kW, capped at ₹78,000</strong> for any system of 3 kW or more. In the North-East and hill states (PM Surya Ghar's <a href="subsidy.html#special-category">special category states</a>) the scheme pays 10% more, up to ₹85,800, but the calculator applies the general rates everywhere, so in Assam, Himachal Pradesh and Uttarakhand its subsidy can be up to ₹7,800 low. Off-grid systems and commercial connections receive no residential subsidy. Commercial roofs and ground mounts instead show the year-one tax benefit of 40% accelerated depreciation, assuming a 30% tax rate (our <a href="guides/commercial-rooftop-solar.html">commercial rooftop solar guide</a> covers sizing, ToD tariffs and payback for businesses). See the <a href="subsidy.html">PM Surya Ghar subsidy guide</a> for slab-by-slab examples, a <a href="subsidy.html#quick-subsidy-calculator">quick subsidy calculator</a> (homes and housing societies, general and special category rates) and how to claim it.</p>
@@ -940,6 +944,24 @@ input[type=range]{width:100%;accent-color:var(--green);cursor:pointer}
   <p>On-grid, the calculator assumes you use 65% of what the panels produce, up to your own consumption, and export the rest. Units you use save your full tariff, while exported units earn only your DISCOM's buyback rate. Valuing every export at the buyback rate is cautious, because under <a href="guides/net-metering.html">net metering</a> exports offset within a billing cycle are worth your full tariff. Tariff and buyback rate are both prefilled from <a href="tariffs/index.html">state-wise electricity tariffs</a> and can be edited. Off-grid savings also include an allowance for generator diesel you no longer buy. Payback = net cost after subsidy ÷ first-year benefit. The surplus-space path also projects 25 years of cash flow with 3% annual tariff growth, panel degradation and 1% yearly maintenance.</p>
 
   <div class="ce-note"><strong>What it leaves out:</strong> <a href="subsidy.html#state-top-ups">state top-up subsidies</a> (Delhi, Uttar Pradesh, Gujarat, Maharashtra and Rajasthan pay extra for some homes), loan interest (see the <a href="guides/solar-loan-emi.html">solar loan EMI guide</a>), an inverter replacement during the panels' life and, for home systems, panel degradation (both covered in the <a href="guides/solar-payback-roi.html#25-year-savings">solar payback and ROI guide</a>), roof repairs, and DISCOM fees beyond the meter. Treat the result as a well-informed starting point, compare at least three quotes, and read the <a href="guides/on-grid.html">on-grid solar guide</a> or <a href="guides/off-grid.html">off-grid solar guide</a> before you buy.</div>
+</section>
+
+<section class="calc-explain" id="cost-by-size" aria-labelledby="cost-size-h">
+  <h2 id="cost-size-h">Rooftop solar cost by system size (calculator estimates)</h2>
+  <p>To see what the solar panel cost calculator gives for the common home sizes without entering anything, here are its on-grid results for a Delhi home (₹7/kWh tariff, ₹3.5/kWh buyback, 5.5 peak sun hours, Mono PERC panels), with each system sized to the monthly units it is meant to cover. The subsidy is the central PM Surya Ghar amount only.</p>
+  <div class="tbl-scroll">
+    <table class="cmp">
+      <thead><tr><th>System</th><th>Suits units a month</th><th>Cost before subsidy</th><th>Subsidy</th><th>Cost after subsidy</th><th>Payback</th></tr></thead>
+      <tbody>
+        <tr><td>1 kW</td><td>165</td><td>₹75,184</td><td>₹30,000</td><td>₹45,184</td><td>5.0 yrs</td></tr>
+        <tr><td>2 kW</td><td>330</td><td>₹1,42,368</td><td>₹60,000</td><td>₹82,368</td><td>4.5 yrs</td></tr>
+        <tr><td>3 kW</td><td>495</td><td>₹2,09,552</td><td>₹78,000</td><td>₹1,31,552</td><td>4.8 yrs</td></tr>
+        <tr><td>5 kW</td><td>825</td><td>₹3,43,920</td><td>₹78,000</td><td>₹2,65,920</td><td>5.9 yrs</td></tr>
+        <tr><td>10 kW</td><td>1,650</td><td>₹6,79,840</td><td>₹78,000</td><td>₹6,01,840</td><td>6.7 yrs</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>Each 1 kW makes about 1,570 units a year here (about 131 a month) and needs roughly 55 sq ft of Mono PERC panels, so a 3 kW system covers about 166 sq ft and a 5 kW system about 276 sq ft before walkways. Payback is shortest at 2–3 kW because the subsidy stops growing at 3 kW; above that, every extra kW is paid for in full. In a state with cheaper power or fewer sun hours the cost is the same but payback is longer: a 3 kW system pays back in about 4.5 years in Rajasthan and 9.3 years in Goa (see the <a href="tariffs/index.html#payback-by-state">payback table for all 22 states</a>). Delhi homes can pay less than shown, because Delhi adds its own <a href="subsidy.html#state-top-ups">state top-up</a> that the calculator leaves out. Typical 2026 market quotes for 1–10 kW are compared with these estimates in the <a href="guides/solar-panel-cost.html">solar panel cost guide</a>, and the <a href="guides/solar-payback-roi.html">payback and ROI guide</a> shows how the return changes with your bill.</p>
 </section>
 
 <section class="calc-explain calc-faq" id="faq" aria-labelledby="faq-h">
