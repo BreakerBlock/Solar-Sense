@@ -1,0 +1,297 @@
+[
+ {
+  "id": "70571cabf9",
+  "en": "Each state page lists the domestic tariff, buyback rate, peak sun hours and typical payback, with a link that opens this calculator prefilled for that state.",
+  "t": "ప్రతి రాష్ట్ర పేజీలో గృహ టారిఫ్, బైబ్యాక్ రేట్, పీక్ సన్ అవర్స్, సాధారణ పేబ్యాక్ ఉంటాయి, అలాగే ఆ రాష్ట్రం కోసం ముందే నింపిన ఈ కాలిక్యులేటర్‌ను తెరిచే లింక్ కూడా ఉంటుంది."
+ },
+ {
+  "id": "3a98c614d3",
+  "en": "<a href=\"tariffs/andhra-pradesh.html\">Andhra Pradesh</a> · <a href=\"tariffs/assam.html\">Assam</a> · <a href=\"tariffs/bihar.html\">Bihar</a> · <a href=\"tariffs/chhattisgarh.html\">Chhattisgarh</a> · <a href=\"tariffs/delhi.html\">Delhi</a> · <a href=\"tariffs/goa.html\">Goa</a> · <a href=\"tariffs/gujarat.html\">Gujarat</a> · <a href=\"tariffs/haryana.html\">Haryana</a> · <a href=\"tariffs/himachal-pradesh.html\">Himachal Pradesh</a> · <a href=\"tariffs/jharkhand.html\">Jharkhand</a> · <a href=\"tariffs/karnataka.html\">Karnataka</a> · <a href=\"tariffs/kerala.html\">Kerala</a> · <a href=\"tariffs/madhya-pradesh.html\">Madhya Pradesh</a> · <a href=\"tariffs/maharashtra.html\">Maharashtra</a> · <a href=\"tariffs/odisha.html\">Odisha</a> · <a href=\"tariffs/punjab.html\">Punjab</a> · <a href=\"tariffs/rajasthan.html\">Rajasthan</a> · <a href=\"tariffs/tamil-nadu.html\">Tamil Nadu</a> · <a href=\"tariffs/telangana.html\">Telangana</a> · <a href=\"tariffs/uttar-pradesh.html\">Uttar Pradesh</a> · <a href=\"tariffs/uttarakhand.html\">Uttarakhand</a> · <a href=\"tariffs/west-bengal.html\">West Bengal</a>",
+  "t": "<a href=\"tariffs/andhra-pradesh.html\">ఆంధ్రప్రదేశ్</a> · <a href=\"tariffs/assam.html\">అస్సాం</a> · <a href=\"tariffs/bihar.html\">బీహార్</a> · <a href=\"tariffs/chhattisgarh.html\">ఛత్తీస్‌గఢ్</a> · <a href=\"tariffs/delhi.html\">ఢిల్లీ</a> · <a href=\"tariffs/goa.html\">గోవా</a> · <a href=\"tariffs/gujarat.html\">గుజరాత్</a> · <a href=\"tariffs/haryana.html\">హర్యానా</a> · <a href=\"tariffs/himachal-pradesh.html\">హిమాచల్ ప్రదేశ్</a> · <a href=\"tariffs/jharkhand.html\">జార్ఖండ్</a> · <a href=\"tariffs/karnataka.html\">కర్ణాటక</a> · <a href=\"tariffs/kerala.html\">కేరళ</a> · <a href=\"tariffs/madhya-pradesh.html\">మధ్యప్రదేశ్</a> · <a href=\"tariffs/maharashtra.html\">మహారాష్ట్ర</a> · <a href=\"tariffs/odisha.html\">ఒడిశా</a> · <a href=\"tariffs/punjab.html\">పంజాబ్</a> · <a href=\"tariffs/rajasthan.html\">రాజస్థాన్</a> · <a href=\"tariffs/tamil-nadu.html\">తమిళనాడు</a> · <a href=\"tariffs/telangana.html\">తెలంగాణ</a> · <a href=\"tariffs/uttar-pradesh.html\">ఉత్తర ప్రదేశ్</a> · <a href=\"tariffs/uttarakhand.html\">ఉత్తరాఖండ్</a> · <a href=\"tariffs/west-bengal.html\">పశ్చిమ బెంగాల్</a>"
+ },
+ {
+  "id": "0e203c5cfa",
+  "en": "APEPDCL / APSPDCL",
+  "t": "APEPDCL / APSPDCL"
+ },
+ {
+  "id": "5c02e37925",
+  "en": "NBPDCL / SBPDCL",
+  "t": "NBPDCL / SBPDCL"
+ },
+ {
+  "id": "3857ce99fa",
+  "en": "BSES / Tata Power Delhi",
+  "t": "BSES / Tata Power Delhi"
+ },
+ {
+  "id": "d50c78df8a",
+  "en": "Goa Electricity Dept.",
+  "t": "గోవా విద్యుత్ శాఖ"
+ },
+ {
+  "id": "5ca8e1168a",
+  "en": "DGVCL / MGVCL / PGVCL",
+  "t": "DGVCL / MGVCL / PGVCL"
+ },
+ {
+  "id": "b33b6cc578",
+  "en": "DHBVN / UHBVN",
+  "t": "DHBVN / UHBVN"
+ },
+ {
+  "id": "39d21566fe",
+  "en": "BESCOM / HESCOM",
+  "t": "BESCOM / HESCOM"
+ },
+ {
+  "id": "7ac67a7778",
+  "en": "MPEZ / MPMKVVCL",
+  "t": "MPEZ / MPMKVVCL"
+ },
+ {
+  "id": "ea4c2b942c",
+  "en": "MSEDCL / Adani / Tata",
+  "t": "MSEDCL / Adani / Tata"
+ },
+ {
+  "id": "6395e82f14",
+  "en": "TPCODL / TPNODL",
+  "t": "TPCODL / TPNODL"
+ },
+ {
+  "id": "613b4addc5",
+  "en": "AVVNL / JDVVNL / JVVNL",
+  "t": "AVVNL / JDVVNL / JVVNL"
+ },
+ {
+  "id": "ff8f9789c1",
+  "en": "TSNPDCL / TSSPDCL",
+  "t": "TSNPDCL / TSSPDCL"
+ },
+ {
+  "id": "e5344df8f8",
+  "en": "PVVNL / DVVNL / MVVNL",
+  "t": "PVVNL / DVVNL / MVVNL"
+ },
+ {
+  "id": "7a01da481e",
+  "en": "WBSEDCL / CESC",
+  "t": "WBSEDCL / CESC"
+ },
+ {
+  "id": "f11defce8b",
+  "en": "Very High Solar Zone",
+  "t": "అత్యధిక ఎండ జోన్"
+ },
+ {
+  "id": "3d11a144b3",
+  "en": "India's highest irradiance — best ROI in the country.",
+  "t": "భారతదేశంలో అత్యధిక సూర్యకాంతి — దేశంలోనే ఉత్తమ ROI."
+ },
+ {
+  "id": "360a7cd54a",
+  "en": "Jaipur sits in Rajasthan's prime solar belt.",
+  "t": "జైపూర్ రాజస్థాన్ ప్రధాన సోలార్ బెల్ట్‌లో ఉంది."
+ },
+ {
+  "id": "d0ededcf9b",
+  "en": "High Solar Zone",
+  "t": "ఎక్కువ ఎండ జోన్"
+ },
+ {
+  "id": "bf8ab044e6",
+  "en": "Consistent sunshine year-round.",
+  "t": "ఏడాది పొడవునా స్థిరమైన ఎండ."
+ },
+ {
+  "id": "5414e4e0e4",
+  "en": "Central Gujarat gets strong year-round sunshine.",
+  "t": "మధ్య గుజరాత్‌లో ఏడాది పొడవునా బలమైన ఎండ ఉంటుంది."
+ },
+ {
+  "id": "58bd72962a",
+  "en": "Good Solar Zone",
+  "t": "మంచి ఎండ జోన్"
+ },
+ {
+  "id": "44e75575e3",
+  "en": "Good irradiance with winter haze. Summers peak.",
+  "t": "మంచి సూర్యకాంతి, చలికాలంలో పొగమంచు. వేసవిలో గరిష్ఠం."
+ },
+ {
+  "id": "fc63a73bbb",
+  "en": "Delhi-NCR with the highest domestic tariff in India.",
+  "t": "భారతదేశంలో అత్యధిక గృహ టారిఫ్ ఉన్న ఢిల్లీ-NCR."
+ },
+ {
+  "id": "2b91f78b39",
+  "en": "Delhi-NCR with high tariffs — strong payback.",
+  "t": "ఎక్కువ టారిఫ్‌లు ఉన్న ఢిల్లీ-NCR — మంచి పేబ్యాక్."
+ },
+ {
+  "id": "d5c4590aaa",
+  "en": "NCR region — same irradiance as Delhi.",
+  "t": "NCR ప్రాంతం — ఢిల్లీ లాంటి సూర్యకాంతే."
+ },
+ {
+  "id": "4f84f000e3",
+  "en": "Highest domestic tariff in India — excellent payback.",
+  "t": "భారతదేశంలో అత్యధిక గృహ టారిఫ్ — అద్భుతమైన పేబ్యాక్."
+ },
+ {
+  "id": "c42f8a9c18",
+  "en": "Good sunshine with strong state incentives.",
+  "t": "మంచి ఎండ, బలమైన రాష్ట్ర ప్రోత్సాహకాలు."
+ },
+ {
+  "id": "4d05474c26",
+  "en": "Vidarbha and Marathwada are exceptional.",
+  "t": "విదర్భ, మరాఠ్వాడా అద్భుతంగా ఉంటాయి."
+ },
+ {
+  "id": "f71261d93b",
+  "en": "Good solar but monsoon months dip significantly.",
+  "t": "మంచి సోలార్, కానీ వర్షాకాలం నెలల్లో బాగా తగ్గుతుంది."
+ },
+ {
+  "id": "5acc7ef98e",
+  "en": "Among the best irradiance in Maharashtra.",
+  "t": "మహారాష్ట్రలో అత్యుత్తమ సూర్యకాంతి ఉన్న ప్రాంతాల్లో ఒకటి."
+ },
+ {
+  "id": "66fae88279",
+  "en": "Bangalore and interior Karnataka excel.",
+  "t": "బెంగళూరు, అంతర్గత కర్ణాటక అద్భుతంగా ఉంటాయి."
+ },
+ {
+  "id": "11f9d28625",
+  "en": "One of India's best zones, high buyback rate.",
+  "t": "భారతదేశంలోని ఉత్తమ జోన్‌లలో ఒకటి, ఎక్కువ బైబ్యాక్ రేట్."
+ },
+ {
+  "id": "7173b80a10",
+  "en": "Excellent irradiance year-round.",
+  "t": "ఏడాది పొడవునా అద్భుతమైన సూర్యకాంతి."
+ },
+ {
+  "id": "db4438875b",
+  "en": "Strong sunshine especially in summer.",
+  "t": "ముఖ్యంగా వేసవిలో బలమైన ఎండ."
+ },
+ {
+  "id": "3239a595c9",
+  "en": "Moderate-High Zone",
+  "t": "మధ్యస్థ-ఎక్కువ జోన్"
+ },
+ {
+  "id": "35f9efa802",
+  "en": "Strong solar but monsoon (Oct–Dec) reduces output.",
+  "t": "బలమైన సోలార్, కానీ వర్షాకాలం (అక్టో–డిసె) ఉత్పత్తిని తగ్గిస్తుంది."
+ },
+ {
+  "id": "12a9dde9f2",
+  "en": "Two monsoon seasons reduce annual hours.",
+  "t": "రెండు వర్షాకాలాలు వార్షిక గంటలను తగ్గిస్తాయి."
+ },
+ {
+  "id": "38a3994d5b",
+  "en": "Moderate Solar Zone",
+  "t": "మధ్యస్థ ఎండ జోన్"
+ },
+ {
+  "id": "49ecb5ab84",
+  "en": "Two monsoons. Battery backup recommended.",
+  "t": "రెండు వర్షాకాలాలు. బ్యాటరీ బ్యాకప్ సిఫార్సు."
+ },
+ {
+  "id": "647cf2076d",
+  "en": "Moderate irradiance, significant monsoon losses.",
+  "t": "మధ్యస్థ సూర్యకాంతి, వర్షాకాలంలో గణనీయమైన నష్టాలు."
+ },
+ {
+  "id": "d3e0e2d7b1",
+  "en": "Monsoon significantly reduces output.",
+  "t": "వర్షాకాలం ఉత్పత్తిని గణనీయంగా తగ్గిస్తుంది."
+ },
+ {
+  "id": "468491da52",
+  "en": "Good irradiance, large rooftop market.",
+  "t": "మంచి సూర్యకాంతి, పెద్ద రూఫ్‌టాప్ మార్కెట్."
+ },
+ {
+  "id": "5c5ec58df2",
+  "en": "Central UP sees good solar potential.",
+  "t": "మధ్య UP లో మంచి సోలార్ అవకాశం ఉంది."
+ },
+ {
+  "id": "ffdc65b175",
+  "en": "Average Solar Zone",
+  "t": "సగటు ఎండ జోన్"
+ },
+ {
+  "id": "253e67841d",
+  "en": "India averages 4.5–5.5 peak sun hours.",
+  "t": "భారతదేశ సగటు 4.5–5.5 పీక్ సన్ అవర్స్."
+ },
+ {
+  "id": "19f68ce1c3",
+  "en": "Polycrystalline",
+  "t": "పాలీక్రిస్టలైన్"
+ },
+ {
+  "id": "57d2069ad7",
+  "en": "Blue-tinted budget option. Lowest cost per watt but needs the most space.",
+  "t": "నీలి రంగు బడ్జెట్ ఆప్షన్. వాట్‌కు అత్యంత తక్కువ ఖర్చు, కానీ ఎక్కువ స్థలం కావాలి."
+ },
+ {
+  "id": "efede3cf89",
+  "en": "Cheapest upfront",
+  "t": "మొదట్లో అత్యంత చౌక"
+ },
+ {
+  "id": "3ef92cd69d",
+  "en": "Largest area, lower heat tolerance",
+  "t": "ఎక్కువ స్థలం, వేడిని తక్కువగా తట్టుకుంటుంది"
+ },
+ {
+  "id": "277177dc0c",
+  "en": "Mono PERC",
+  "t": "Mono PERC"
+ },
+ {
+  "id": "7ffac00f85",
+  "en": "Black cells, current industry standard. Best balance of cost and efficiency.",
+  "t": "నల్లని సెల్స్, ప్రస్తుత ఇండస్ట్రీ ప్రమాణం. ఖర్చు, ఎఫిషియెన్సీల మధ్య ఉత్తమ సమతుల్యం."
+ },
+ {
+  "id": "c2511c1932",
+  "en": "Best value, widely available",
+  "t": "ఉత్తమ విలువ, సులభంగా దొరుకుతుంది"
+ },
+ {
+  "id": "1523caa4fe",
+  "en": "Slightly costlier than poly",
+  "t": "పాలీ కంటే కొంచెం ఖరీదు"
+ },
+ {
+  "id": "9596da5368",
+  "en": "TOPCon N-Type",
+  "t": "TOPCon N-టైప్"
+ },
+ {
+  "id": "ae9db3f8e6",
+  "en": "Newer N-type cells. Better low-light and high-temp performance, slower degradation.",
+  "t": "కొత్త N-టైప్ సెల్స్. తక్కువ వెలుతురు, ఎక్కువ వేడిలో మెరుగైన పనితీరు, నెమ్మదిగా డీగ్రేడేషన్."
+ },
+ {
+  "id": "fbe6e1c476",
+  "en": "30-yr warranty, low degradation",
+  "t": "30 ఏళ్ల వారంటీ, తక్కువ డీగ్రేడేషన్"
+ },
+ {
+  "id": "053ed9a8e0",
+  "en": "~20% costlier than mono",
+  "t": "మోనో కంటే ~20% ఖరీదు"
+ }
+]

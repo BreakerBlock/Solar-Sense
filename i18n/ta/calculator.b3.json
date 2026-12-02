@@ -1,0 +1,277 @@
+[
+ {
+  "id": "21fc4dbf3d",
+  "en": "Where larger systems get genuinely cheaper per watt",
+  "t": "பெரிய சிஸ்டங்கள் ஒரு வாட்டுக்கு உண்மையிலேயே மலிவாகும் இடம்"
+ },
+ {
+  "id": "9864447d71",
+  "en": "OPEX / RESCO provider",
+  "t": "OPEX / RESCO நிறுவனம்"
+ },
+ {
+  "id": "aa47aea0ba",
+  "en": "They fund and own the system; you buy the power at a fixed rate below grid tariff. Zero upfront cost.",
+  "t": "அவர்களே சிஸ்டத்துக்குப் பணம் போட்டு அதைச் சொந்தமாக வைத்திருப்பார்கள்; நீங்கள் கிரிட் கட்டணத்தை விடக் குறைந்த நிலையான விலையில் மின்சாரம் வாங்குவீர்கள். ஆரம்பச் செலவு பூஜ்யம்."
+ },
+ {
+  "id": "f43db14de8",
+  "en": "Zero capex",
+  "t": "முதலீடு இல்லை"
+ },
+ {
+  "id": "6d57890207",
+  "en": "RESCO model",
+  "t": "RESCO மாடல்"
+ },
+ {
+  "id": "056518729e",
+  "en": "Compare this: no upfront outlay, but you forgo the asset and the upside",
+  "t": "இதை ஒப்பிடுங்கள்: ஆரம்பச் செலவு இல்லை, ஆனால் சொத்தும் கூடுதல் லாபமும் உங்களுக்குக் கிடைக்காது"
+ },
+ {
+  "id": "210be508cc",
+  "en": "Rooftop solar financing",
+  "t": "ரூஃப்டாப் சோலார் கடன் வசதி"
+ },
+ {
+  "id": "0962058faa",
+  "en": "Many banks offer solar loans linked to home loans at competitive rates over long tenures.",
+  "t": "பல வங்கிகள் வீட்டுக் கடனுடன் இணைந்த சோலார் கடன்களைப் போட்டித்தன்மையான வட்டியில் நீண்ட காலத்துக்கு வழங்குகின்றன."
+ },
+ {
+  "id": "22b32fcf22",
+  "en": "Financing",
+  "t": "கடன் வசதி"
+ },
+ {
+  "id": "88a3332b0c",
+  "en": "Long tenure",
+  "t": "நீண்ட காலம்"
+ },
+ {
+  "id": "3c0366f079",
+  "en": "If the loan rate is below your yield, financing improves return on your own capital",
+  "t": "கடன் வட்டி உங்கள் வருவாய் விகிதத்தை விடக் குறைவாக இருந்தால், கடன் வாங்குவது உங்கள் சொந்த முதலீட்டின் வருமானத்தை அதிகரிக்கும்"
+ },
+ {
+  "id": "b1769143b8",
+  "en": "Is the inverter grid-tied with anti-islanding certification?",
+  "t": "இன்வெர்ட்டர் கிரிட்-டைடு வகையா, ஆன்டி-ஐலண்டிங் சான்றிதழ் உள்ளதா?"
+ },
+ {
+  "id": "a04809f127",
+  "en": "Who files the PM Surya Ghar subsidy application — you or me?",
+  "t": "PM Surya Ghar சப்சிடி விண்ணப்பத்தை யார் தாக்கல் செய்வது — நீங்களா, நானா?"
+ },
+ {
+  "id": "088c30580d",
+  "en": "What is the net metering approval timeline with my DISCOM?",
+  "t": "என் DISCOM-இடம் நெட் மீட்டரிங் அனுமதி பெற எவ்வளவு காலம் ஆகும்?"
+ },
+ {
+  "id": "7ac058ba05",
+  "en": "Is the bi-directional meter cost included?",
+  "t": "பை-டைரக்ஷனல் மீட்டர் செலவு இதில் சேர்ந்ததா?"
+ },
+ {
+  "id": "7bac7ec9e5",
+  "en": "Panel warranty vs performance warranty — what are both?",
+  "t": "பேனல் வாரண்டி, பெர்ஃபார்மன்ஸ் வாரண்டி — இரண்டும் என்னென்ன?"
+ },
+ {
+  "id": "6cde2fdd79",
+  "en": "Is there a written O&amp;M contract for the first 5 years?",
+  "t": "முதல் 5 ஆண்டுகளுக்கு எழுத்துமூல O&amp;M ஒப்பந்தம் உள்ளதா?"
+ },
+ {
+  "id": "a6ddd8b5aa",
+  "en": "What happens to my system during a power cut?",
+  "t": "மின்வெட்டின்போது என் சிஸ்டத்துக்கு என்ன ஆகும்?"
+ },
+ {
+  "id": "7951e418e7",
+  "en": "What is the exact battery chemistry, capacity, and depth-of-discharge?",
+  "t": "பேட்டரியின் சரியான கெமிஸ்ட்ரி, கொள்ளளவு, டெப்த்-ஆஃப்-டிஸ்சார்ஜ் என்ன?"
+ },
+ {
+  "id": "df75256482",
+  "en": "What is the written battery warranty period and replacement cost?",
+  "t": "எழுத்துமூல பேட்டரி வாரண்டிக் காலம் எவ்வளவு, மாற்றுச் செலவு எவ்வளவு?"
+ },
+ {
+  "id": "62d56d426b",
+  "en": "How many days of autonomy is this sized for?",
+  "t": "சூரிய ஒளி இல்லாமல் எத்தனை நாள் தாங்கும்படி இது அளவிடப்பட்டுள்ளது?"
+ },
+ {
+  "id": "453efe8697",
+  "en": "Is the inverter pure sine wave? What is its surge rating?",
+  "t": "இன்வெர்ட்டர் ப்யூர் சைன் வேவ் வகையா? அதன் சர்ஜ் ரேட்டிங் என்ன?"
+ },
+ {
+  "id": "e1d09a8366",
+  "en": "What happens if I have 3 consecutive cloudy days?",
+  "t": "தொடர்ந்து 3 நாள் மேகமூட்டமாக இருந்தால் என்ன ஆகும்?"
+ },
+ {
+  "id": "3dd1ae3579",
+  "en": "Is there a charge controller? MPPT or PWM?",
+  "t": "சார்ஜ் கண்ட்ரோலர் உள்ளதா? MPPT-ஆ அல்லது PWM-ஆ?"
+ },
+ {
+  "id": "7dcffd8d3c",
+  "en": "Total cost of ownership over 15 years including battery replacement?",
+  "t": "பேட்டரி மாற்றம் உட்பட 15 ஆண்டுகளுக்கான மொத்த உரிமைச் செலவு எவ்வளவு?"
+ },
+ {
+  "id": "a0b658e1f6",
+  "en": "What is my sanctioned load, and what system size does my DISCOM permit against it?",
+  "t": "என் அனுமதிக்கப்பட்ட லோடு எவ்வளவு, அதன் அடிப்படையில் என் DISCOM எந்த அளவு சிஸ்டத்தை அனுமதிக்கிறது?"
+ },
+ {
+  "id": "d62a40f151",
+  "en": "Does my DISCOM pay cash for exported units, or only credit them against future bills?",
+  "t": "ஏற்றுமதி செய்த யூனிட்டுகளுக்கு என் DISCOM பணம் தருமா, அல்லது எதிர்கால பில்களில் வரவு மட்டும் வைக்குமா?"
+ },
+ {
+  "id": "1e40c67263",
+  "en": "Do unused export credits expire at year-end? Many DISCOMs zero them out each March.",
+  "t": "பயன்படுத்தாத ஏற்றுமதி கிரெடிட்கள் ஆண்டு இறுதியில் காலாவதியாகுமா? பல DISCOM-கள் ஒவ்வொரு மார்ச்சிலும் அவற்றைப் பூஜ்யமாக்குகின்றன."
+ },
+ {
+  "id": "92da6f6e7a",
+  "en": "Is a connection upgrade needed, and what does it cost?",
+  "t": "இணைப்பை மேம்படுத்த வேண்டுமா, அதற்கு எவ்வளவு செலவாகும்?"
+ },
+ {
+  "id": "02b953bc79",
+  "en": "Will you file the net metering application, or is that on me?",
+  "t": "நெட் மீட்டரிங் விண்ணப்பத்தை நீங்கள் தாக்கல் செய்வீர்களா, அல்லது அது என் பொறுப்பா?"
+ },
+ {
+  "id": "e73df190f8",
+  "en": "For commercial: can I claim 40% accelerated depreciation in year one?",
+  "t": "வணிகத்துக்கு: முதல் ஆண்டில் 40% விரைவுத் தேய்மானம் கோர முடியுமா?"
+ },
+ {
+  "id": "2c838aa987",
+  "en": "What is the guaranteed generation, and is there a performance guarantee clause?",
+  "t": "உத்தரவாதமான உற்பத்தி எவ்வளவு, பெர்ஃபார்மன்ஸ் உத்தரவாதப் பிரிவு உள்ளதா?"
+ },
+ {
+  "id": "70ff51e180",
+  "en": "Is the structure engineered for my roof's load-bearing capacity?",
+  "t": "என் கூரையின் எடை தாங்கும் திறனுக்கு ஏற்ப ஸ்ட்ரக்சர் வடிவமைக்கப்பட்டுள்ளதா?"
+ },
+ {
+  "id": "789aeb9aa2",
+  "en": "Configure your space →",
+  "t": "உங்கள் இடத்தை அமைக்கவும் →"
+ },
+ {
+  "id": "87a843dad4",
+  "en": "Configure your system →",
+  "t": "உங்கள் சிஸ்டத்தை அமைக்கவும் →"
+ },
+ {
+  "id": "b0b5e36ba6",
+  "en": "Configure your surplus space",
+  "t": "உங்கள் கூடுதல் இடத்தை அமைக்கவும்"
+ },
+ {
+  "id": "8b383847b1",
+  "en": "Configure your off-grid system",
+  "t": "உங்கள் ஆஃப்-கிரிட் சிஸ்டத்தை அமைக்கவும்"
+ },
+ {
+  "id": "a06a25d2e7",
+  "en": "Configure your on-grid system",
+  "t": "உங்கள் ஆன்-கிரிட் சிஸ்டத்தை அமைக்கவும்"
+ },
+ {
+  "id": "114ad7b76e",
+  "en": " units/month</strong> → <strong>",
+  "t": " யூனிட்/மாதம்</strong> → <strong>"
+ },
+ {
+  "id": "85cdc10477",
+  "en": " kWh/day</strong> average at ₹",
+  "t": " kWh/நாள்</strong> சராசரி, கட்டணம் ₹"
+ },
+ {
+  "id": "7be90a5645",
+  "en": "Enter your bill or units to estimate daily load.",
+  "t": "தினசரி லோடைக் கணக்கிட உங்கள் பில் தொகை அல்லது யூனிட்டுகளை உள்ளிடவும்."
+ },
+ {
+  "id": "19ed1d4fa4",
+  "en": "Available land (acres)",
+  "t": "கிடைக்கும் நிலம் (ஏக்கர்)"
+ },
+ {
+  "id": "f852f774b9",
+  "en": "Available shadow-free area (sq ft)",
+  "t": "நிழல் இல்லாத, கிடைக்கும் இடம் (sq ft)"
+ },
+ {
+  "id": "63c8a18391",
+  "en": "High",
+  "t": "அதிகம்"
+ },
+ {
+  "id": "4d4f9006f3",
+  "en": ",1)\">+</button></div>\n      <div class=\"ap-fld\"><span class=\"ap-fld-l\">Hrs/day</span><input type=\"number\" class=\"ap-in\" min=\"0\" max=\"24\" step=\"0.5\" value=\"",
+  "t": ",1)\">+</button></div>\n      <div class=\"ap-fld\"><span class=\"ap-fld-l\">மணி/நாள்</span><input type=\"number\" class=\"ap-in\" min=\"0\" max=\"24\" step=\"0.5\" value=\""
+ },
+ {
+  "id": "d8959b3f4d",
+  "en": "].h=parseFloat(this.value)||0;calcAll()\"></div>\n      <div class=\"ap-fld\"><span class=\"ap-fld-l\">Watts ✎</span><input type=\"number\" class=\"ap-in\" min=\"1\" max=\"20000\" value=\"",
+  "t": "].h=parseFloat(this.value)||0;calcAll()\"></div>\n      <div class=\"ap-fld\"><span class=\"ap-fld-l\">வாட் ✎</span><input type=\"number\" class=\"ap-in\" min=\"1\" max=\"20000\" value=\""
+ },
+ {
+  "id": "fa60e06565",
+  "en": "Appliance name:",
+  "t": "சாதனத்தின் பெயர்:"
+ },
+ {
+  "id": "e2a1d48c1f",
+  "en": "Custom appliance",
+  "t": "புதிய சாதனம்"
+ },
+ {
+  "id": "c0f1ac6089",
+  "en": "Wattage (W):",
+  "t": "வாட்டேஜ் (W):"
+ },
+ {
+  "id": "cea8c88208",
+  "en": "Daily usage (hours):",
+  "t": "தினசரி பயன்பாடு (மணிநேரம்):"
+ },
+ {
+  "id": "9648dfe8d7",
+  "en": "Base",
+  "t": "அடிப்படை"
+ },
+ {
+  "id": "419f55e3d2",
+  "en": "y</b></span><span>Degr: <b>",
+  "t": "ஆண்டு</b></span><span>தேய்மானம்: <b>"
+ },
+ {
+  "id": "1f976dbcd1",
+  "en": " peak sun hours/day. ",
+  "t": " உச்ச சூரிய மணிநேரம்/நாள். "
+ },
+ {
+  "id": "7f9e140650",
+  "en": "Electricity tariff (₹/kWh) <span style=\"color:var(--green);font-size:10px\">← auto</span>",
+  "t": "மின் கட்டணம் (₹/kWh) <span style=\"color:var(--green);font-size:10px\">← தானாக</span>"
+ },
+ {
+  "id": "86812fa016",
+  "en": "Export / buyback rate (₹/kWh) <span style=\"color:var(--green);font-size:10px\">← auto</span>",
+  "t": "ஏற்றுமதி / பைபேக் விகிதம் (₹/kWh) <span style=\"color:var(--green);font-size:10px\">← தானாக</span>"
+ }
+]

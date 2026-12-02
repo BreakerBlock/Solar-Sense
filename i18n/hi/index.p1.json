@@ -1,0 +1,287 @@
+[
+ {
+  "id": "4703900a49",
+  "en": "<meta charset=\"UTF-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n<link rel=\"icon\" href=\"/favicon.ico\" sizes=\"16x16 32x32 48x48\">\n<link rel=\"icon\" href=\"/assets/favicon.svg\" type=\"image/svg+xml\">\n<link rel=\"icon\" href=\"/assets/favicon-48.png\" type=\"image/png\" sizes=\"48x48\">\n<link rel=\"apple-touch-icon\" href=\"/assets/apple-touch-icon.png\">\n<link rel=\"manifest\" href=\"/site.webmanifest\">\n<title>SolarSense India — Free Rooftop Solar Calculator, Subsidy & Tariffs</title>\n<meta name=\"description\" content=\"Free rooftop solar calculator for Indian homes. Estimate system size, cost, PM Surya Ghar subsidy, and payback. On-grid, off-grid, surplus space. Live state tariffs.\">\n<link rel=\"canonical\" href=\"https://solarsense.dev/\">\n<meta property=\"og:title\" content=\"SolarSense India — Free Rooftop Solar Calculator\">\n<meta property=\"og:description\" content=\"Estimate solar cost, PM Surya Ghar subsidy, and payback for your Indian home in 3 minutes.\">\n<meta property=\"og:image\" content=\"https://solarsense.dev/assets/og-image.png\">\n<meta property=\"og:image:width\" content=\"1200\">\n<meta property=\"og:image:height\" content=\"630\">\n<meta property=\"og:image:alt\" content=\"SolarSense India: free solar calculator for rooftop solar size, cost, subsidy and payback\">\n<meta property=\"og:type\" content=\"website\">\n<meta property=\"og:url\" content=\"https://solarsense.dev/\">\n<meta property=\"og:site_name\" content=\"SolarSense India\">\n<meta property=\"og:locale\" content=\"en_IN\">\n<meta name=\"twitter:card\" content=\"summary_large_image\">\n<meta name=\"twitter:image\" content=\"https://solarsense.dev/assets/og-image.png\">\n<meta name=\"twitter:title\" content=\"SolarSense India — Free Rooftop Solar Calculator\">\n<meta name=\"twitter:description\" content=\"Estimate solar cost, PM Surya Ghar subsidy, and payback for your Indian home in 3 minutes.\">",
+  "t": "<meta charset=\"UTF-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n<link rel=\"icon\" href=\"/favicon.ico\" sizes=\"16x16 32x32 48x48\">\n<link rel=\"icon\" href=\"/assets/favicon.svg\" type=\"image/svg+xml\">\n<link rel=\"icon\" href=\"/assets/favicon-48.png\" type=\"image/png\" sizes=\"48x48\">\n<link rel=\"apple-touch-icon\" href=\"/assets/apple-touch-icon.png\">\n<link rel=\"manifest\" href=\"/site.webmanifest\">\n<title>SolarSense India — मुफ़्त रूफटॉप सोलर कैलकुलेटर, सब्सिडी और टैरिफ</title>\n<meta name=\"description\" content=\"Free rooftop solar calculator for Indian homes. Estimate system size, cost, PM Surya Ghar subsidy, and payback. On-grid, off-grid, surplus space. Live state tariffs.\">\n<link rel=\"canonical\" href=\"https://solarsense.dev/\">\n<meta property=\"og:title\" content=\"SolarSense India — Free Rooftop Solar Calculator\">\n<meta property=\"og:description\" content=\"Estimate solar cost, PM Surya Ghar subsidy, and payback for your Indian home in 3 minutes.\">\n<meta property=\"og:image\" content=\"https://solarsense.dev/assets/og-image.png\">\n<meta property=\"og:image:width\" content=\"1200\">\n<meta property=\"og:image:height\" content=\"630\">\n<meta property=\"og:image:alt\" content=\"SolarSense India: free solar calculator for rooftop solar size, cost, subsidy and payback\">\n<meta property=\"og:type\" content=\"website\">\n<meta property=\"og:url\" content=\"https://solarsense.dev/\">\n<meta property=\"og:site_name\" content=\"SolarSense India\">\n<meta property=\"og:locale\" content=\"en_IN\">\n<meta name=\"twitter:card\" content=\"summary_large_image\">\n<meta name=\"twitter:image\" content=\"https://solarsense.dev/assets/og-image.png\">\n<meta name=\"twitter:title\" content=\"SolarSense India — Free Rooftop Solar Calculator\">\n<meta name=\"twitter:description\" content=\"Estimate solar cost, PM Surya Ghar subsidy, and payback for your Indian home in 3 minutes.\">"
+ },
+ {
+  "id": "86876f8963",
+  "en": "SolarSense India",
+  "t": "SolarSense India"
+ },
+ {
+  "id": "f05b09739c",
+  "en": "Independent rooftop solar calculator and guides for Indian homeowners and businesses — system sizing, cost, PM Surya Ghar subsidy and state electricity tariffs.",
+  "t": "भारतीय घरों और कारोबारों के लिए स्वतंत्र रूफटॉप सोलर कैलकुलेटर और गाइड — सिस्टम साइज़, लागत, पीएम सूर्य घर सब्सिडी और राज्यों के बिजली टैरिफ।"
+ },
+ {
+  "id": "180859ac47",
+  "en": "India",
+  "t": "India"
+ },
+ {
+  "id": "a54aa58557",
+  "en": "SolarSense",
+  "t": "SolarSense"
+ },
+ {
+  "id": "9407ad93fe",
+  "en": "☀️ Free · No sign-up · India-specific",
+  "t": "☀️ मुफ़्त · साइन-अप की ज़रूरत नहीं · खास भारत के लिए"
+ },
+ {
+  "id": "64e29df346",
+  "en": "Should you go solar?<br>Find out in 3 minutes.",
+  "t": "क्या आपको सोलर लगवाना चाहिए?<br>3 मिनट में जानिए।"
+ },
+ {
+  "id": "dd6f0bebd0",
+  "en": "The only India-specific calculator that shows real subsidy slabs, itemised costs, actual battery replacement costs, and honest payback — not just a pretty estimate to capture your number.",
+  "t": "भारत के लिए बना इकलौता कैलकुलेटर जो सब्सिडी के असली स्लैब, मद-वार लागत, बैटरी बदलने का असली खर्च और ईमानदार पेबैक दिखाता है — सिर्फ़ आपका नंबर लेने के लिए बनाया गया कोई सुंदर अनुमान नहीं।"
+ },
+ {
+  "id": "2e8f7dd139",
+  "en": "<a class=\"hero-cta\" href=\"calculator.html\">Estimate my savings →</a>",
+  "t": "<a class=\"hero-cta\" href=\"calculator.html\">मेरी बचत का अनुमान लगाएँ →</a>"
+ },
+ {
+  "id": "ba2366f204",
+  "en": "<span>PM Surya Ghar subsidy included</span>\n      <span>22 state tariffs live</span>\n      <span>On-grid, off-grid &amp; surplus space</span>",
+  "t": "<span>पीएम सूर्य घर सब्सिडी शामिल</span>\n      <span>22 राज्यों के लाइव टैरिफ</span>\n      <span>ऑन-ग्रिड, ऑफ-ग्रिड और खाली जगह से कमाई</span>"
+ },
+ {
+  "id": "88f7b75c66",
+  "en": "Max residential<br>solar subsidy",
+  "t": "घरों के लिए अधिकतम<br>सोलर सब्सिडी"
+ },
+ {
+  "id": "87557c247d",
+  "en": "3–5 yr",
+  "t": "3–5 साल"
+ },
+ {
+  "id": "51ebb66a2d",
+  "en": "Payback in states like<br>Haryana &amp; Delhi",
+  "t": "हरियाणा और दिल्ली जैसे<br>राज्यों में पेबैक"
+ },
+ {
+  "id": "bc4a4634b7",
+  "en": "States with live<br>DISCOM tariffs",
+  "t": "लाइव DISCOM टैरिफ<br>वाले राज्य"
+ },
+ {
+  "id": "2a08801ad6",
+  "en": "Free forever —<br>no account needed",
+  "t": "हमेशा मुफ़्त —<br>कोई अकाउंट नहीं चाहिए"
+ },
+ {
+  "id": "d93d3e4952",
+  "en": "Start here",
+  "t": "यहाँ से शुरू करें"
+ },
+ {
+  "id": "7a5897f090",
+  "en": "What's your goal?",
+  "t": "आपका लक्ष्य क्या है?"
+ },
+ {
+  "id": "bd3cf22851",
+  "en": "Each path has different economics, different costs, and different constraints. Pick the one that fits your situation.",
+  "t": "हर रास्ते का हिसाब-किताब, लागत और सीमाएँ अलग हैं। जो आपकी स्थिति के हिसाब से सही हो, उसे चुनें।"
+ },
+ {
+  "id": "f7c0a01ff5",
+  "en": "On-Grid Solar",
+  "t": "ऑन-ग्रिड सोलर"
+ },
+ {
+  "id": "48087d7aed",
+  "en": "Stay connected to the grid. Cut your bill, export the surplus, claim the PM Surya Ghar subsidy. No batteries needed.",
+  "t": "ग्रिड से जुड़े रहें। बिल घटाएँ, बची हुई बिजली ग्रिड को भेजें, पीएम सूर्य घर सब्सिडी लें। बैटरी की ज़रूरत नहीं।"
+ },
+ {
+  "id": "fa7c956ed8",
+  "en": "<b>Cost:</b> ₹55–85k / kWp",
+  "t": "<b>लागत:</b> ₹55–85k / kWp"
+ },
+ {
+  "id": "55426605e1",
+  "en": "<b>Subsidy:</b> Up to ₹78,000",
+  "t": "<b>सब्सिडी:</b> ₹78,000 तक"
+ },
+ {
+  "id": "96ad73154f",
+  "en": "<b>Backup:</b> None during outage",
+  "t": "<b>बैकअप:</b> बिजली जाने पर कोई नहीं"
+ },
+ {
+  "id": "430778f8ff",
+  "en": "Off-Grid Solar",
+  "t": "ऑफ-ग्रिड सोलर"
+ },
+ {
+  "id": "ffbb4fc6dd",
+  "en": "Fully independent with battery storage. Works through every blackout. For farmhouses, rural homes, outage-prone areas.",
+  "t": "बैटरी स्टोरेज के साथ पूरी तरह आत्मनिर्भर। हर ब्लैकआउट में चलता रहता है। फ़ार्महाउस, गाँव के घरों और उन इलाकों के लिए जहाँ अक्सर बिजली जाती है।"
+ },
+ {
+  "id": "7a4de53d51",
+  "en": "<b>Cost:</b> ₹85k–1.4 lakh / kWp",
+  "t": "<b>लागत:</b> ₹85k–1.4 लाख / kWp"
+ },
+ {
+  "id": "ef3d2dba5f",
+  "en": "<b>Subsidy:</b> Not eligible",
+  "t": "<b>सब्सिडी:</b> पात्र नहीं"
+ },
+ {
+  "id": "b8e026c1aa",
+  "en": "<b>Backup:</b> Full autonomy",
+  "t": "<b>बैकअप:</b> पूरी आत्मनिर्भरता"
+ },
+ {
+  "id": "4502c8738a",
+  "en": "Earn from Surplus Space",
+  "t": "खाली जगह से कमाई"
+ },
+ {
+  "id": "b2bd373951",
+  "en": "Spare terrace, warehouse roof, or idle plot? Oversize the system and sell everything you don't use back to the grid.",
+  "t": "खाली छत, गोदाम की छत या बेकार पड़ा प्लॉट? बड़ा सिस्टम लगाएँ और जो बिजली आप इस्तेमाल नहीं करते, वह सारी ग्रिड को बेच दें।"
+ },
+ {
+  "id": "2cf4931b0c",
+  "en": "<b>Start from:</b> 500 sq ft",
+  "t": "<b>शुरुआत:</b> 500 sq ft से"
+ },
+ {
+  "id": "494c498522",
+  "en": "<b>Yield:</b> 8–18% a year",
+  "t": "<b>रिटर्न:</b> 8–18% सालाना"
+ },
+ {
+  "id": "e9a8b5947c",
+  "en": "<b>Payback:</b> 5.5–12 years",
+  "t": "<b>पेबैक:</b> 5.5–12 साल"
+ },
+ {
+  "id": "f1c68c70ca",
+  "en": "The process",
+  "t": "प्रक्रिया"
+ },
+ {
+  "id": "31afb2b1c5",
+  "en": "How the calculator works",
+  "t": "कैलकुलेटर कैसे काम करता है"
+ },
+ {
+  "id": "c483200c90",
+  "en": "Four steps. No registration. Your data never leaves your browser.",
+  "t": "चार स्टेप। कोई रजिस्ट्रेशन नहीं। आपका डेटा कभी आपके ब्राउज़र से बाहर नहीं जाता।"
+ },
+ {
+  "id": "57076ba64f",
+  "en": "Enter your usage",
+  "t": "अपनी खपत दर्ज करें"
+ },
+ {
+  "id": "39887aa7e9",
+  "en": "Your appliances (with editable wattages) or just your monthly bill amount.",
+  "t": "अपने उपकरण (जिनके वॉट आप बदल सकते हैं) या सिर्फ़ अपने मासिक बिल की रकम।"
+ },
+ {
+  "id": "6f7d5c064e",
+  "en": "Choose panels",
+  "t": "पैनल चुनें"
+ },
+ {
+  "id": "ee1ed5e69c",
+  "en": "Pick panel technology and see exactly how much roof space each needs.",
+  "t": "पैनल टेक्नोलॉजी चुनें और देखें कि हर एक को ठीक-ठीक कितनी छत की जगह चाहिए।"
+ },
+ {
+  "id": "24c70a4df3",
+  "en": "See the full picture",
+  "t": "पूरी तस्वीर देखें"
+ },
+ {
+  "id": "b21bc1e2a1",
+  "en": "Itemised cost, subsidy, monthly savings, payback, 25-year generation chart, CO₂ offset.",
+  "t": "मद-वार लागत, सब्सिडी, मासिक बचत, पेबैक, 25 साल का उत्पादन चार्ट, CO₂ में कमी।"
+ },
+ {
+  "id": "c93d96bad8",
+  "en": "See your full estimate",
+  "t": "अपना पूरा अनुमान देखें"
+ },
+ {
+  "id": "c2226fd797",
+  "en": "System size, cost breakdown, subsidy, and payback — laid out clearly to share with vendors.",
+  "t": "सिस्टम साइज़, लागत का ब्योरा, सब्सिडी और पेबैक — साफ़-साफ़, ताकि आप वेंडरों के साथ शेयर कर सकें।"
+ },
+ {
+  "id": "4666a97432",
+  "en": "State tariffs",
+  "t": "राज्यों के टैरिफ"
+ },
+ {
+  "id": "4657fa3544",
+  "en": "Where solar pays back fastest",
+  "t": "सोलर का पैसा सबसे जल्दी कहाँ वसूल होता है"
+ },
+ {
+  "id": "f8475f9536",
+  "en": "The higher your electricity tariff, the faster solar pays for itself. Here are India's top states.",
+  "t": "आपका बिजली टैरिफ जितना ज़्यादा, सोलर उतनी जल्दी अपनी लागत वसूल कर लेता है। ये हैं भारत के टॉप राज्य।"
+ },
+ {
+  "id": "eecfe49cf6",
+  "en": "Domestic electricity tariff — top 8 states",
+  "t": "घरेलू बिजली टैरिफ — टॉप 8 राज्य"
+ },
+ {
+  "id": "1035e02ebc",
+  "en": "Tap any bar to see the full state breakdown including buyback rate, DISCOM, and solar estimate.",
+  "t": "किसी भी बार पर टैप करें और राज्य का पूरा ब्योरा देखें, जिसमें बायबैक रेट, DISCOM और सोलर अनुमान शामिल हैं।"
+ },
+ {
+  "id": "a2422aa9c9",
+  "en": "Showing top 8 by domestic tariff. <a href=\"tariffs/index.html\" style=\"color:#0f6e56;font-weight:600\">View all 22 states →</a>\n        <span style=\"float:right\">Updated January 2026</span>",
+  "t": "घरेलू टैरिफ के हिसाब से टॉप 8 दिखाए गए हैं। <a href=\"tariffs/index.html\" style=\"color:#0f6e56;font-weight:600\">सभी 22 राज्य देखें →</a>\n        <span style=\"float:right\">जनवरी 2026 में अपडेट किया गया</span>"
+ },
+ {
+  "id": "cbd25012c9",
+  "en": "PM Surya Ghar Muft Bijli Yojana",
+  "t": "पीएम सूर्य घर मुफ़्त बिजली योजना"
+ },
+ {
+  "id": "38edcdda1a",
+  "en": "Up to ₹78,000 in government subsidy",
+  "t": "₹78,000 तक की सरकारी सब्सिडी"
+ },
+ {
+  "id": "10a8b5ccf3",
+  "en": "India's flagship residential solar scheme. ₹30,000/kW for first 2 kW · ₹18,000 for the 3rd kW · ₹78,000 hard cap for 3 kW+.",
+  "t": "भारत की प्रमुख घरेलू सोलर योजना। पहले 2 kW के लिए ₹30,000/kW · 3वें kW के लिए ₹18,000 · 3 kW या उससे बड़े सिस्टम पर ₹78,000 की पक्की अधिकतम सीमा।"
+ },
+ {
+  "id": "43c111a689",
+  "en": "<a class=\"subsidy-cta\" href=\"subsidy.html\">Full subsidy guide →</a>",
+  "t": "<a class=\"subsidy-cta\" href=\"subsidy.html\">सब्सिडी की पूरी गाइड →</a>"
+ },
+ {
+  "id": "8365cad7e3",
+  "en": "<span class=\"slab-v\">₹30k</span><span class=\"slab-l\">per kW<br>up to 2 kW</span>",
+  "t": "<span class=\"slab-v\">₹30k</span><span class=\"slab-l\">प्रति kW<br>2 kW तक</span>"
+ },
+ {
+  "id": "e15c9e0667",
+  "en": "<span class=\"slab-v\">₹78k</span><span class=\"slab-l\">total for<br>3 kW system</span>",
+  "t": "<span class=\"slab-v\">₹78k</span><span class=\"slab-l\">3 kW सिस्टम<br>पर कुल</span>"
+ },
+ {
+  "id": "2a5a682e9e",
+  "en": "<span class=\"slab-v\">₹78k</span><span class=\"slab-l\">hard cap —<br>3 kW or larger</span>",
+  "t": "<span class=\"slab-v\">₹78k</span><span class=\"slab-l\">अधिकतम सीमा —<br>3 kW या उससे बड़ा</span>"
+ }
+]

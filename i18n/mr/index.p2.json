@@ -1,0 +1,207 @@
+[
+ {
+  "id": "39887aa7e9",
+  "en": "Your appliances (with editable wattages) or just your monthly bill amount.",
+  "t": "तुमची उपकरणे (वॅटेज बदलता येते) किंवा फक्त तुमच्या मासिक बिलाची रक्कम."
+ },
+ {
+  "id": "6f7d5c064e",
+  "en": "Choose panels",
+  "t": "पॅनेल निवडा"
+ },
+ {
+  "id": "ee1ed5e69c",
+  "en": "Pick panel technology and see exactly how much roof space each needs.",
+  "t": "पॅनेलचे तंत्रज्ञान निवडा आणि प्रत्येकाला छतावर नेमकी किती जागा लागते ते पाहा."
+ },
+ {
+  "id": "24c70a4df3",
+  "en": "See the full picture",
+  "t": "संपूर्ण चित्र पाहा"
+ },
+ {
+  "id": "b21bc1e2a1",
+  "en": "Itemised cost, subsidy, monthly savings, payback, 25-year generation chart, CO₂ offset.",
+  "t": "बाबनिहाय खर्च, सबसिडी, मासिक बचत, परतफेड कालावधी, 25 वर्षांच्या वीजनिर्मितीचा तक्ता, CO₂ मध्ये होणारी घट."
+ },
+ {
+  "id": "c93d96bad8",
+  "en": "See your full estimate",
+  "t": "तुमचा संपूर्ण अंदाज पाहा"
+ },
+ {
+  "id": "c2226fd797",
+  "en": "System size, cost breakdown, subsidy, and payback — laid out clearly to share with vendors.",
+  "t": "सिस्टिमचा आकार, खर्चाचा तपशील, सबसिडी आणि परतफेड कालावधी — विक्रेत्यांना दाखवण्यासाठी स्पष्टपणे मांडलेले."
+ },
+ {
+  "id": "4666a97432",
+  "en": "State tariffs",
+  "t": "राज्यांचे वीज दर"
+ },
+ {
+  "id": "4657fa3544",
+  "en": "Where solar pays back fastest",
+  "t": "सोलरचा खर्च सर्वात लवकर कुठे वसूल होतो"
+ },
+ {
+  "id": "f8475f9536",
+  "en": "The higher your electricity tariff, the faster solar pays for itself. Here are India's top states.",
+  "t": "तुमचा वीज दर जितका जास्त, तितक्या लवकर सोलरचा खर्च वसूल होतो. ही आहेत भारतातील आघाडीची राज्ये."
+ },
+ {
+  "id": "eecfe49cf6",
+  "en": "Domestic electricity tariff — top 8 states",
+  "t": "घरगुती वीज दर — आघाडीची 8 राज्ये"
+ },
+ {
+  "id": "1035e02ebc",
+  "en": "Tap any bar to see the full state breakdown including buyback rate, DISCOM, and solar estimate.",
+  "t": "बायबॅक दर, DISCOM आणि सोलर अंदाजासह राज्याचा संपूर्ण तपशील पाहण्यासाठी कोणत्याही बारवर टॅप करा."
+ },
+ {
+  "id": "a2422aa9c9",
+  "en": "Showing top 8 by domestic tariff. <a href=\"tariffs/index.html\" style=\"color:#0f6e56;font-weight:600\">View all 22 states →</a>\n        <span style=\"float:right\">Updated January 2026</span>",
+  "t": "घरगुती वीज दरानुसार आघाडीची 8 राज्ये दाखवली आहेत. <a href=\"tariffs/index.html\" style=\"color:#0f6e56;font-weight:600\">सर्व 22 राज्ये पाहा →</a>\n        <span style=\"float:right\">जानेवारी 2026 मध्ये अद्ययावत</span>"
+ },
+ {
+  "id": "cbd25012c9",
+  "en": "PM Surya Ghar Muft Bijli Yojana",
+  "t": "पीएम सूर्य घर मोफत वीज योजना"
+ },
+ {
+  "id": "38edcdda1a",
+  "en": "Up to ₹78,000 in government subsidy",
+  "t": "₹78,000 पर्यंत सरकारी सबसिडी"
+ },
+ {
+  "id": "10a8b5ccf3",
+  "en": "India's flagship residential solar scheme. ₹30,000/kW for first 2 kW · ₹18,000 for the 3rd kW · ₹78,000 hard cap for 3 kW+.",
+  "t": "भारताची प्रमुख घरगुती सोलर योजना. पहिल्या 2 kW साठी ₹30,000/kW · 3ऱ्या kW साठी ₹18,000 · 3 kW+ साठी ₹78,000 ची कमाल मर्यादा."
+ },
+ {
+  "id": "43c111a689",
+  "en": "<a class=\"subsidy-cta\" href=\"subsidy.html\">Full subsidy guide →</a>",
+  "t": "<a class=\"subsidy-cta\" href=\"subsidy.html\">सबसिडीचे संपूर्ण मार्गदर्शन →</a>"
+ },
+ {
+  "id": "8365cad7e3",
+  "en": "<span class=\"slab-v\">₹30k</span><span class=\"slab-l\">per kW<br>up to 2 kW</span>",
+  "t": "<span class=\"slab-v\">₹30k</span><span class=\"slab-l\">प्रति kW<br>2 kW पर्यंत</span>"
+ },
+ {
+  "id": "e15c9e0667",
+  "en": "<span class=\"slab-v\">₹78k</span><span class=\"slab-l\">total for<br>3 kW system</span>",
+  "t": "<span class=\"slab-v\">₹78k</span><span class=\"slab-l\">3 kW सिस्टिमसाठी<br>एकूण</span>"
+ },
+ {
+  "id": "2a5a682e9e",
+  "en": "<span class=\"slab-v\">₹78k</span><span class=\"slab-l\">hard cap —<br>3 kW or larger</span>",
+  "t": "<span class=\"slab-v\">₹78k</span><span class=\"slab-l\">कमाल मर्यादा —<br>3 kW किंवा जास्त</span>"
+ },
+ {
+  "id": "fd62ba2147",
+  "en": "Why SolarSense",
+  "t": "SolarSense का?"
+ },
+ {
+  "id": "cb2200923b",
+  "en": "Built differently",
+  "t": "वेगळ्या पद्धतीने बनवलेले"
+ },
+ {
+  "id": "d022b217c5",
+  "en": "Most solar calculators are lead-capture forms in disguise. This one isn't.",
+  "t": "बहुतेक सोलर कॅल्क्युलेटर म्हणजे तुमचा संपर्क मिळवण्यासाठीचे छुपे फॉर्म असतात. हा तसा नाही."
+ },
+ {
+  "id": "3aa62e6c1b",
+  "en": "Real India data",
+  "t": "भारताची खरी आकडेवारी"
+ },
+ {
+  "id": "2a57eb273e",
+  "en": "Actual SERC tariffs and exact PM Surya Ghar subsidy slabs — not generic numbers rounded to the nearest thousand.",
+  "t": "प्रत्यक्ष SERC वीज दर आणि पीएम सूर्य घरचे नेमके सबसिडी स्लॅब — जवळच्या हजारापर्यंत पूर्णांक केलेले ढोबळ आकडे नाहीत."
+ },
+ {
+  "id": "f48f5ee378",
+  "en": "Nothing hidden",
+  "t": "काहीही लपवलेले नाही"
+ },
+ {
+  "id": "e42d289a95",
+  "en": "Batteries, their replacement every 5–12 years, meters, labour — every line item you'd normally find out after signing a contract.",
+  "t": "बॅटरी, दर 5–12 वर्षांनी त्या बदलण्याचा खर्च, मीटर, मजुरी — करारावर सही केल्यानंतर सहसा कळणारा प्रत्येक खर्च."
+ },
+ {
+  "id": "a9088289c6",
+  "en": "Clear, shareable numbers",
+  "t": "स्पष्ट, शेअर करता येणारे आकडे"
+ },
+ {
+  "id": "8b9cf95333",
+  "en": "Your full calculation is laid out clearly so you can compare quotes, talk to vendors, or show your family why the numbers work.",
+  "t": "तुमचे संपूर्ण गणित स्पष्टपणे मांडलेले असते, त्यामुळे तुम्ही कोटेशनची तुलना करू शकता, विक्रेत्यांशी बोलू शकता किंवा हे आकडे का फायदेशीर आहेत ते कुटुंबाला दाखवू शकता."
+ },
+ {
+  "id": "cbb615d45c",
+  "en": "Your data stays yours",
+  "t": "तुमची माहिती तुमचीच राहते"
+ },
+ {
+  "id": "d33841605d",
+  "en": "The calculator runs entirely in your browser. We don't ask for your phone number to show you a number.",
+  "t": "कॅल्क्युलेटर पूर्णपणे तुमच्या ब्राउझरमध्ये चालते. एखादा आकडा दाखवण्यासाठी आम्ही तुमचा फोन नंबर मागत नाही."
+ },
+ {
+  "id": "8c2a340dac",
+  "en": "Three paths, one tool",
+  "t": "तीन पर्याय, एक साधन"
+ },
+ {
+  "id": "35d56cce54",
+  "en": "On-grid, off-grid, and surplus-space earning are meaningfully different. Each gets its own calculator, not a one-size-fits-all form.",
+  "t": "ऑन-ग्रिड, ऑफ-ग्रिड आणि अतिरिक्त जागेतून कमाई हे खरोखरच वेगवेगळे आहेत. प्रत्येकासाठी स्वतंत्र कॅल्क्युलेटर आहे, सगळ्यांसाठी एकच फॉर्म नाही."
+ },
+ {
+  "id": "c4b78a083b",
+  "en": "Know what to ask",
+  "t": "काय विचारायचे ते जाणून घ्या"
+ },
+ {
+  "id": "4ecea51f1c",
+  "en": "Step 5 is a curated checklist of questions to put to any installer — so you can compare quotes on equal terms.",
+  "t": "टप्पा 5 मध्ये कोणत्याही इंस्टॉलरला विचारायच्या प्रश्नांची निवडक यादी आहे — त्यामुळे तुम्ही सर्व कोटेशनची समान निकषांवर तुलना करू शकता."
+ },
+ {
+  "id": "e15c3cbe0f",
+  "en": "Free tools",
+  "t": "मोफत साधने"
+ },
+ {
+  "id": "7617e05d10",
+  "en": "Everything in one place",
+  "t": "सर्व काही एकाच ठिकाणी"
+ },
+ {
+  "id": "274f5bf928",
+  "en": "Rooftop Solar Calculator",
+  "t": "रूफटॉप सोलर कॅल्क्युलेटर"
+ },
+ {
+  "id": "31ef7f8a1b",
+  "en": "Enter appliances or bill. Get system size, itemised cost, subsidy, savings, and payback.",
+  "t": "उपकरणे किंवा बिल भरा. सिस्टिमचा आकार, बाबनिहाय खर्च, सबसिडी, बचत आणि परतफेड कालावधी मिळवा."
+ },
+ {
+  "id": "dc8179b7a1",
+  "en": "PM Surya Ghar Subsidy",
+  "t": "पीएम सूर्य घर सबसिडी"
+ },
+ {
+  "id": "eb7ee75cbc",
+  "en": "The exact slabs, a quick subsidy calculator, eligibility rules, and step-by-step application process explained plainly.",
+  "t": "नेमके स्लॅब, झटपट सबसिडी कॅल्क्युलेटर, पात्रतेचे नियम आणि अर्ज करण्याची टप्प्याटप्प्याने प्रक्रिया, सोप्या भाषेत."
+ }
+]

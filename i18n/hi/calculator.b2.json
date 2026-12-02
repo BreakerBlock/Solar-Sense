@@ -1,0 +1,302 @@
+[
+ {
+  "id": "fdb8b561da",
+  "en": "MNRE-empanelled installer",
+  "t": "MNRE-सूचीबद्ध इंस्टॉलर"
+ },
+ {
+  "id": "e69cbb0a79",
+  "en": "MNRE and your state nodal agency publish a list of vendors approved to install subsidised rooftop solar. Only these vendors can process your PM Surya Ghar claim.",
+  "t": "MNRE और आपके राज्य की नोडल एजेंसी उन वेंडरों की सूची जारी करती हैं जिन्हें सब्सिडी वाला रूफटॉप सोलर लगाने की मंज़ूरी है। सिर्फ़ यही वेंडर आपका पीएम सूर्य घर क्लेम प्रोसेस कर सकते हैं।"
+ },
+ {
+  "id": "6bf4c77b44",
+  "en": "Subsidy eligible",
+  "t": "सब्सिडी के योग्य"
+ },
+ {
+  "id": "5f0192ae2f",
+  "en": "State certified",
+  "t": "राज्य से प्रमाणित"
+ },
+ {
+  "id": "ba373878b6",
+  "en": "Start here — subsidy is only payable if your installer is on the approved list",
+  "t": "यहीं से शुरू करें — सब्सिडी तभी मिलती है जब आपका इंस्टॉलर मंज़ूर सूची में हो"
+ },
+ {
+  "id": "5bbb058b5b",
+  "en": "Manufacturer with in-house install",
+  "t": "खुद इंस्टॉल करने वाला निर्माता"
+ },
+ {
+  "id": "ed470fed91",
+  "en": "Panel makers who also install give you a single warranty chain — one party is accountable for both hardware and workmanship.",
+  "t": "जो पैनल निर्माता खुद इंस्टॉल भी करते हैं, उनसे एक ही वारंटी चेन मिलती है — हार्डवेयर और काम, दोनों की ज़िम्मेदारी एक ही पक्ष की होती है।"
+ },
+ {
+  "id": "e73da7cd23",
+  "en": "Single warranty",
+  "t": "एक ही वारंटी"
+ },
+ {
+  "id": "c4af8d43a0",
+  "en": "Fewer finger-pointing disputes if something underperforms",
+  "t": "कुछ कम प्रदर्शन करे तो एक-दूसरे पर दोष डालने वाले विवाद कम"
+ },
+ {
+  "id": "cc29b90461",
+  "en": "National EPC contractor",
+  "t": "राष्ट्रीय EPC कॉन्ट्रैक्टर"
+ },
+ {
+  "id": "275adbab94",
+  "en": "Large turnkey providers who handle design, install, paperwork, and multi-year O&amp;M across states.",
+  "t": "बड़े टर्नकी प्रदाता, जो कई राज्यों में डिज़ाइन, इंस्टॉलेशन, कागज़ी काम और कई साल का O&amp;M संभालते हैं।"
+ },
+ {
+  "id": "32b1c09572",
+  "en": "O&amp;M included",
+  "t": "O&amp;M शामिल"
+ },
+ {
+  "id": "2c71d8fda9",
+  "en": "Costs more, but strongest for warranty support and service reach",
+  "t": "महंगा है, लेकिन वारंटी सपोर्ट और सर्विस की पहुंच में सबसे मज़बूत"
+ },
+ {
+  "id": "8af605bbb3",
+  "en": "Quote-comparison platform",
+  "t": "कोटेशन तुलना प्लेटफ़ॉर्म"
+ },
+ {
+  "id": "b53d8e9021",
+  "en": "Online marketplaces that collect competing bids from several local installers in your area.",
+  "t": "ऑनलाइन मार्केटप्लेस, जो आपके इलाके के कई स्थानीय इंस्टॉलरों से मुकाबले वाले कोटेशन जुटाते हैं।"
+ },
+ {
+  "id": "e0152305ea",
+  "en": "Price discovery",
+  "t": "कीमत का पता"
+ },
+ {
+  "id": "b9d8a7835c",
+  "en": "Multiple bids",
+  "t": "कई कोटेशन"
+ },
+ {
+  "id": "7be4de0580",
+  "en": "Best for fast, transparent price comparison in metros",
+  "t": "मेट्रो शहरों में तेज़ और पारदर्शी कीमत तुलना के लिए सबसे अच्छा"
+ },
+ {
+  "id": "aacbd8abd6",
+  "en": "Local certified installer",
+  "t": "स्थानीय प्रमाणित इंस्टॉलर"
+ },
+ {
+  "id": "0955644fee",
+  "en": "Independent regional installers, often 15–25% cheaper. Verify certification and check completed installations nearby.",
+  "t": "स्वतंत्र क्षेत्रीय इंस्टॉलर, अक्सर 15–25% सस्ते। प्रमाणन जांचें और आसपास उनके पूरे किए गए इंस्टॉलेशन देखें।"
+ },
+ {
+  "id": "4b1cfc7f9b",
+  "en": "Lowest cost",
+  "t": "सबसे कम लागत"
+ },
+ {
+  "id": "fe0b0d9e68",
+  "en": "Local service",
+  "t": "स्थानीय सर्विस"
+ },
+ {
+  "id": "f852ad5681",
+  "en": "Cheapest option — but vet their track record and warranty terms carefully",
+  "t": "सबसे सस्ता विकल्प — लेकिन उनका ट्रैक रिकॉर्ड और वारंटी की शर्तें ध्यान से जांचें"
+ },
+ {
+  "id": "53d6e321ad",
+  "en": "Battery-system specialist",
+  "t": "बैटरी-सिस्टम विशेषज्ञ"
+ },
+ {
+  "id": "3fe36a9422",
+  "en": "Vendors whose core expertise is storage, not just panels. Off-grid lives or dies on correct battery sizing and quality.",
+  "t": "ऐसे वेंडर जिनकी मुख्य विशेषज्ञता स्टोरेज है, सिर्फ़ पैनल नहीं। ऑफ-ग्रिड की सफलता पूरी तरह बैटरी के सही साइज़ और क्वालिटी पर टिकी है।"
+ },
+ {
+  "id": "367bcc7671",
+  "en": "Battery specialist",
+  "t": "बैटरी विशेषज्ञ"
+ },
+ {
+  "id": "811a6b7c36",
+  "en": "Correct sizing",
+  "t": "सही साइज़िंग"
+ },
+ {
+  "id": "258bbaa6e6",
+  "en": "The most important choice off-grid — get the battery bank right",
+  "t": "ऑफ-ग्रिड में सबसे अहम फ़ैसला — बैटरी बैंक सही चुनें"
+ },
+ {
+  "id": "e3fbfc7817",
+  "en": "Battery manufacturer (direct)",
+  "t": "बैटरी निर्माता (सीधे)"
+ },
+ {
+  "id": "e41c47e5a0",
+  "en": "Buying the battery through its maker gives you a direct warranty — critical when the bank fails in year 5.",
+  "t": "बैटरी उसके निर्माता से खरीदने पर सीधी वारंटी मिलती है — जो तब बहुत काम आती है जब 5वें साल में बैंक खराब हो जाए।"
+ },
+ {
+  "id": "9fae3238c6",
+  "en": "Direct warranty",
+  "t": "सीधी वारंटी"
+ },
+ {
+  "id": "81548dec20",
+  "en": "OEM backed",
+  "t": "OEM समर्थित"
+ },
+ {
+  "id": "285d6debb0",
+  "en": "Direct battery warranty matters more than any other single factor",
+  "t": "सीधी बैटरी वारंटी किसी भी दूसरी अकेली बात से ज़्यादा मायने रखती है"
+ },
+ {
+  "id": "51f441a949",
+  "en": "Local installer with service network",
+  "t": "सर्विस नेटवर्क वाला स्थानीय इंस्टॉलर"
+ },
+ {
+  "id": "e553190137",
+  "en": "For remote or rural sites, a vendor who can physically reach you for service beats a distant national brand.",
+  "t": "दूर-दराज़ या ग्रामीण जगहों के लिए, जो वेंडर सर्विस के लिए सचमुच आप तक पहुंच सके, वह दूर के राष्ट्रीय ब्रांड से बेहतर है।"
+ },
+ {
+  "id": "8f913029aa",
+  "en": "Local presence",
+  "t": "स्थानीय मौजूदगी"
+ },
+ {
+  "id": "9decbc2ab5",
+  "en": "Off-grid needs hands-on maintenance — proximity is a real advantage",
+  "t": "ऑफ-ग्रिड को हाथों-हाथ रखरखाव चाहिए — पास होना असली फ़ायदा है"
+ },
+ {
+  "id": "e309c0a1f1",
+  "en": "MNRE channel partner",
+  "t": "MNRE चैनल पार्टनर"
+ },
+ {
+  "id": "95a80d5473",
+  "en": "State-certified installers, often 20–30% cheaper than national brands. Insist on a written battery warranty.",
+  "t": "राज्य-प्रमाणित इंस्टॉलर, अक्सर राष्ट्रीय ब्रांडों से 20–30% सस्ते। बैटरी वारंटी लिखित में लेने पर ज़ोर दें।"
+ },
+ {
+  "id": "1a7edb2564",
+  "en": "Lower cost",
+  "t": "कम लागत"
+ },
+ {
+  "id": "ab3b5fda48",
+  "en": "Cheaper, but get every warranty term in writing",
+  "t": "सस्ता, लेकिन वारंटी की हर शर्त लिखित में लें"
+ },
+ {
+  "id": "fcb4a47331",
+  "en": "Institutional / hybrid specialist",
+  "t": "संस्थागत / हाइब्रिड विशेषज्ञ"
+ },
+ {
+  "id": "70e0257dee",
+  "en": "For farmhouses, schools, or telecom sites, vendors experienced with larger hybrid installations.",
+  "t": "फ़ार्महाउस, स्कूल या टेलीकॉम साइट के लिए, बड़े हाइब्रिड इंस्टॉलेशन का अनुभव रखने वाले वेंडर।"
+ },
+ {
+  "id": "7f459f83f1",
+  "en": "Hybrid ready",
+  "t": "हाइब्रिड के लिए तैयार"
+ },
+ {
+  "id": "3e0eb45bc6",
+  "en": "Suited to bigger or mission-critical off-grid sites",
+  "t": "बड़ी या बेहद ज़रूरी ऑफ-ग्रिड साइटों के लिए उपयुक्त"
+ },
+ {
+  "id": "31d0cfa154",
+  "en": "Your DISCOM — first call",
+  "t": "आपका DISCOM — सबसे पहला कॉल"
+ },
+ {
+  "id": "94719677ae",
+  "en": "Confirm your sanctioned load, the export cap, and whether buyback is paid in cash or credited against future bills.",
+  "t": "अपना स्वीकृत लोड और एक्सपोर्ट की सीमा पक्की करें, और यह भी कि बायबैक नकद मिलता है या आगे के बिलों में क्रेडिट होता है।"
+ },
+ {
+  "id": "e07f6acd29",
+  "en": "Mandatory first step",
+  "t": "ज़रूरी पहला कदम"
+ },
+ {
+  "id": "2bc4f1ca3e",
+  "en": "This determines your maximum legal system size — do it before getting any quotes",
+  "t": "इसी से आपके सिस्टम का अधिकतम कानूनी साइज़ तय होता है — कोई भी कोटेशन लेने से पहले यह करें"
+ },
+ {
+  "id": "89b80a2ee7",
+  "en": "Commercial-capable EPC",
+  "t": "कमर्शियल काम में सक्षम EPC"
+ },
+ {
+  "id": "750b3b281b",
+  "en": "For 20 kWp+, a contractor experienced with commercial rooftop who can be a single accountable party.",
+  "t": "20 kWp+ के लिए, कमर्शियल रूफटॉप का अनुभव रखने वाला कॉन्ट्रैक्टर, जो अकेला ज़िम्मेदार पक्ष बन सके।"
+ },
+ {
+  "id": "1e4b194239",
+  "en": "Commercial scale",
+  "t": "कमर्शियल स्केल"
+ },
+ {
+  "id": "022593ebbd",
+  "en": "Worth it when the array is large enough to need proper engineering",
+  "t": "तब फ़ायदेमंद जब ऐरे इतना बड़ा हो कि सही इंजीनियरिंग की ज़रूरत पड़े"
+ },
+ {
+  "id": "247192daca",
+  "en": "Manufacturer at scale",
+  "t": "बड़े स्तर पर निर्माता"
+ },
+ {
+  "id": "3f40c3920b",
+  "en": "At 25 kWp+, buying closer to the panel maker is where the per-kWp scale discount actually appears.",
+  "t": "25 kWp+ पर, पैनल निर्माता के करीब से खरीदने पर ही प्रति-kWp स्केल डिस्काउंट सच में मिलता है।"
+ },
+ {
+  "id": "09f9130b87",
+  "en": "Scale pricing",
+  "t": "स्केल प्राइसिंग"
+ },
+ {
+  "id": "0ec4ed09b6",
+  "en": "Direct supply",
+  "t": "सीधी सप्लाई"
+ },
+ {
+  "id": "21fc4dbf3d",
+  "en": "Where larger systems get genuinely cheaper per watt",
+  "t": "जहां बड़े सिस्टम प्रति वॉट सच में सस्ते पड़ते हैं"
+ },
+ {
+  "id": "9864447d71",
+  "en": "OPEX / RESCO provider",
+  "t": "OPEX / RESCO प्रदाता"
+ },
+ {
+  "id": "aa47aea0ba",
+  "en": "They fund and own the system; you buy the power at a fixed rate below grid tariff. Zero upfront cost.",
+  "t": "वे सिस्टम में पैसा लगाते हैं और उसके मालिक रहते हैं; आप ग्रिड टैरिफ से कम, तय दर पर बिजली खरीदते हैं। शुरुआती लागत शून्य।"
+ }
+]

@@ -1,0 +1,7 @@
+{
+  "name": "solarsense-i18n",
+  "private": true,
+  "description": "Build tool for the translated pages (see README.md). Not deployed.",
+  "type": "module",
+  "devDependencies": { "acorn": "8.14.0", "acorn-walk": "8.3.4" }
+}

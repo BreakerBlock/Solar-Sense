@@ -1,0 +1,297 @@
+[
+ {
+  "id": "6a3d64af99",
+  "en": "Bifacial HJT",
+  "t": "బైఫేషియల్ HJT"
+ },
+ {
+  "id": "c9ea35e529",
+  "en": "Generates from both faces. Needs elevated mounting or reflective ground to benefit.",
+  "t": "రెండు వైపుల నుండీ ఉత్పత్తి చేస్తుంది. ప్రయోజనం పొందాలంటే ఎత్తైన మౌంటింగ్ లేదా కాంతిని ప్రతిబింబించే నేల కావాలి."
+ },
+ {
+  "id": "f5de5b32ca",
+  "en": "Up to +12% yield on ground mount",
+  "t": "గ్రౌండ్ మౌంట్‌పై +12% వరకు ఎక్కువ ఉత్పత్తి"
+ },
+ {
+  "id": "e1c529f1a7",
+  "en": "Highest cost, needs clearance",
+  "t": "అత్యధిక ఖర్చు, కింద ఖాళీ ఎత్తు కావాలి"
+ },
+ {
+  "id": "69bdde8cd5",
+  "en": "Lead-acid tubular",
+  "t": "లెడ్-యాసిడ్ ట్యూబ్యులర్"
+ },
+ {
+  "id": "ccf62e4aad",
+  "en": "Lithium LFP",
+  "t": "లిథియం LFP"
+ },
+ {
+  "id": "6fa9d70e7d",
+  "en": "Lithium premium",
+  "t": "లిథియం ప్రీమియం"
+ },
+ {
+  "id": "686c7a8068",
+  "en": "Air conditioner (1.5T)",
+  "t": "ఎయిర్ కండిషనర్ (1.5T)"
+ },
+ {
+  "id": "ad7d6df920",
+  "en": "EV charger (home AC, 3.3kW)",
+  "t": "EV ఛార్జర్ (హోమ్ AC, 3.3kW)"
+ },
+ {
+  "id": "c04b97dce3",
+  "en": "Refrigerator",
+  "t": "ఫ్రిజ్"
+ },
+ {
+  "id": "8abb998cbd",
+  "en": "Ceiling fans",
+  "t": "సీలింగ్ ఫ్యాన్లు"
+ },
+ {
+  "id": "ea0054903e",
+  "en": "LED lights",
+  "t": "LED లైట్లు"
+ },
+ {
+  "id": "51a7b3aed9",
+  "en": "Washing machine",
+  "t": "వాషింగ్ మెషీన్"
+ },
+ {
+  "id": "537e2eca5e",
+  "en": "Television",
+  "t": "టీవీ"
+ },
+ {
+  "id": "4001022466",
+  "en": "Geyser / water heater",
+  "t": "గీజర్ / వాటర్ హీటర్"
+ },
+ {
+  "id": "03ea64edbe",
+  "en": "Microwave / OTG",
+  "t": "మైక్రోవేవ్ / OTG"
+ },
+ {
+  "id": "36ca7c18aa",
+  "en": "Laptop / computer",
+  "t": "ల్యాప్‌టాప్ / కంప్యూటర్"
+ },
+ {
+  "id": "8ade36aef3",
+  "en": "Water pump (0.5 HP)",
+  "t": "వాటర్ పంప్ (0.5 HP)"
+ },
+ {
+  "id": "c22a2f7d97",
+  "en": "Induction cooktop",
+  "t": "ఇండక్షన్ స్టవ్"
+ },
+ {
+  "id": "eec4192b45",
+  "en": "Spare rooftop",
+  "t": "ఖాళీ రూఫ్"
+ },
+ {
+  "id": "1c511c55fa",
+  "en": "sq ft",
+  "t": "sq ft"
+ },
+ {
+  "id": "3deb0d8bd8",
+  "en": "Typical Indian terrace: 800–1,500 sq ft usable after water tanks and stairwell.",
+  "t": "సాధారణ భారతీయ టెర్రస్: వాటర్ ట్యాంకులు, మెట్ల గది పోగా 800–1,500 sq ft వాడుకోవచ్చు."
+ },
+ {
+  "id": "c1641097f3",
+  "en": "Residential connection. PM Surya Ghar: max ₹78,000 for any system 3 kWp or larger.",
+  "t": "రెసిడెన్షియల్ కనెక్షన్. పీఎం సూర్య ఘర్: 3 kWp లేదా అంతకంటే పెద్ద ఏ సిస్టమ్‌కైనా గరిష్ఠం ₹78,000."
+ },
+ {
+  "id": "bfa7d5707a",
+  "en": "Commercial roof",
+  "t": "కమర్షియల్ రూఫ్"
+ },
+ {
+  "id": "7e03668b80",
+  "en": "Warehouse or factory shed. Measure only unshaded, load-bearing roof.",
+  "t": "గోడౌన్ లేదా ఫ్యాక్టరీ షెడ్. నీడ లేని, బరువు మోయగల రూఫ్‌ను మాత్రమే కొలవండి."
+ },
+ {
+  "id": "0f8aded461",
+  "en": "Commercial tariff. No residential subsidy, but 40% accelerated depreciation in year 1 if you have business income.",
+  "t": "కమర్షియల్ టారిఫ్. రెసిడెన్షియల్ సబ్సిడీ లేదు, కానీ మీకు వ్యాపార ఆదాయం ఉంటే 1వ సంవత్సరంలో 40% యాక్సిలరేటెడ్ డిప్రిసియేషన్."
+ },
+ {
+  "id": "2b3a7ee68e",
+  "en": "Small ground mount",
+  "t": "చిన్న గ్రౌండ్ మౌంట్"
+ },
+ {
+  "id": "a97f1d0f4b",
+  "en": "1 acre ≈ 43,560 sq ft. Ground mount needs ~1.4× rooftop area due to row spacing.",
+  "t": "1 ఎకరం ≈ 43,560 sq ft. వరుసల మధ్య ఖాళీ వల్ల గ్రౌండ్ మౌంట్‌కు రూఫ్‌టాప్ కంటే ~1.4× స్థలం కావాలి."
+ },
+ {
+  "id": "880e3e101a",
+  "en": "Requires land conversion to non-agricultural use and full DISCOM connectivity application. Budget 4–8 months for approvals.",
+  "t": "భూమిని వ్యవసాయేతర వినియోగానికి మార్చడం, పూర్తి DISCOM కనెక్టివిటీ దరఖాస్తు అవసరం. అనుమతుల కోసం 4–8 నెలలు పడుతుందని ప్లాన్ చేయండి."
+ },
+ {
+  "id": "fdb8b561da",
+  "en": "MNRE-empanelled installer",
+  "t": "MNRE ఎంప్యానెల్డ్ ఇన్‌స్టాలర్"
+ },
+ {
+  "id": "e69cbb0a79",
+  "en": "MNRE and your state nodal agency publish a list of vendors approved to install subsidised rooftop solar. Only these vendors can process your PM Surya Ghar claim.",
+  "t": "సబ్సిడీ ఉన్న రూఫ్‌టాప్ సోలార్ ఇన్‌స్టాల్ చేయడానికి అనుమతి ఉన్న వెండర్ల జాబితాను MNRE, మీ రాష్ట్ర నోడల్ ఏజెన్సీ ప్రచురిస్తాయి. ఈ వెండర్లు మాత్రమే మీ పీఎం సూర్య ఘర్ క్లెయిమ్‌ను ప్రాసెస్ చేయగలరు."
+ },
+ {
+  "id": "6bf4c77b44",
+  "en": "Subsidy eligible",
+  "t": "సబ్సిడీకి అర్హం"
+ },
+ {
+  "id": "5f0192ae2f",
+  "en": "State certified",
+  "t": "రాష్ట్ర సర్టిఫైడ్"
+ },
+ {
+  "id": "ba373878b6",
+  "en": "Start here — subsidy is only payable if your installer is on the approved list",
+  "t": "ఇక్కడి నుండే మొదలుపెట్టండి — మీ ఇన్‌స్టాలర్ ఆమోదిత జాబితాలో ఉంటేనే సబ్సిడీ వస్తుంది"
+ },
+ {
+  "id": "5bbb058b5b",
+  "en": "Manufacturer with in-house install",
+  "t": "సొంతంగా ఇన్‌స్టాల్ చేసే తయారీదారు"
+ },
+ {
+  "id": "ed470fed91",
+  "en": "Panel makers who also install give you a single warranty chain — one party is accountable for both hardware and workmanship.",
+  "t": "ఇన్‌స్టాల్ కూడా చేసే ప్యానెల్ తయారీదారులు ఒకే వారంటీ బాధ్యత ఇస్తారు — హార్డ్‌వేర్, పనితనం రెండింటికీ ఒకే పార్టీ బాధ్యత వహిస్తుంది."
+ },
+ {
+  "id": "e73da7cd23",
+  "en": "Single warranty",
+  "t": "ఒకే వారంటీ"
+ },
+ {
+  "id": "f4eb1d2837",
+  "en": "Accountable",
+  "t": "బాధ్యత వహిస్తారు"
+ },
+ {
+  "id": "c4af8d43a0",
+  "en": "Fewer finger-pointing disputes if something underperforms",
+  "t": "ఏదైనా సరిగా పనిచేయకపోతే ఒకరిపై ఒకరు నెట్టుకునే గొడవలు తక్కువ"
+ },
+ {
+  "id": "cc29b90461",
+  "en": "National EPC contractor",
+  "t": "జాతీయ EPC కాంట్రాక్టర్"
+ },
+ {
+  "id": "275adbab94",
+  "en": "Large turnkey providers who handle design, install, paperwork, and multi-year O&amp;M across states.",
+  "t": "రాష్ట్రాలన్నింటిలో డిజైన్, ఇన్‌స్టాలేషన్, పేపర్‌వర్క్, అనేక సంవత్సరాల O&amp;M చూసుకునే పెద్ద టర్న్‌కీ సంస్థలు."
+ },
+ {
+  "id": "82befe49c1",
+  "en": "Turnkey",
+  "t": "టర్న్‌కీ"
+ },
+ {
+  "id": "32b1c09572",
+  "en": "O&amp;M included",
+  "t": "O&amp;M కలిపి"
+ },
+ {
+  "id": "2c71d8fda9",
+  "en": "Costs more, but strongest for warranty support and service reach",
+  "t": "ఖర్చు ఎక్కువ, కానీ వారంటీ సపోర్ట్, సర్వీస్ అందుబాటులో అత్యంత బలమైనవి"
+ },
+ {
+  "id": "8af605bbb3",
+  "en": "Quote-comparison platform",
+  "t": "కోట్ పోలిక ప్లాట్‌ఫామ్"
+ },
+ {
+  "id": "b53d8e9021",
+  "en": "Online marketplaces that collect competing bids from several local installers in your area.",
+  "t": "మీ ప్రాంతంలోని అనేక స్థానిక ఇన్‌స్టాలర్ల నుండి పోటీ బిడ్‌లను సేకరించే ఆన్‌లైన్ మార్కెట్‌ప్లేస్‌లు."
+ },
+ {
+  "id": "e0152305ea",
+  "en": "Price discovery",
+  "t": "ధర తెలుసుకోవడం"
+ },
+ {
+  "id": "b9d8a7835c",
+  "en": "Multiple bids",
+  "t": "అనేక బిడ్‌లు"
+ },
+ {
+  "id": "7be4de0580",
+  "en": "Best for fast, transparent price comparison in metros",
+  "t": "మెట్రో నగరాల్లో వేగంగా, పారదర్శకంగా ధరలు పోల్చడానికి ఉత్తమం"
+ },
+ {
+  "id": "aacbd8abd6",
+  "en": "Local certified installer",
+  "t": "స్థానిక సర్టిఫైడ్ ఇన్‌స్టాలర్"
+ },
+ {
+  "id": "0955644fee",
+  "en": "Independent regional installers, often 15–25% cheaper. Verify certification and check completed installations nearby.",
+  "t": "స్వతంత్ర ప్రాంతీయ ఇన్‌స్టాలర్లు, తరచుగా 15–25% చౌక. సర్టిఫికేషన్ వెరిఫై చేసి, దగ్గర్లో వారు పూర్తి చేసిన ఇన్‌స్టాలేషన్‌లను చూడండి."
+ },
+ {
+  "id": "4b1cfc7f9b",
+  "en": "Lowest cost",
+  "t": "అత్యంత తక్కువ ఖర్చు"
+ },
+ {
+  "id": "fe0b0d9e68",
+  "en": "Local service",
+  "t": "స్థానిక సర్వీస్"
+ },
+ {
+  "id": "f852ad5681",
+  "en": "Cheapest option — but vet their track record and warranty terms carefully",
+  "t": "అత్యంత చౌకైన ఆప్షన్ — కానీ వారి ట్రాక్ రికార్డ్, వారంటీ నిబంధనలను జాగ్రత్తగా పరిశీలించండి"
+ },
+ {
+  "id": "53d6e321ad",
+  "en": "Battery-system specialist",
+  "t": "బ్యాటరీ సిస్టమ్ నిపుణుడు"
+ },
+ {
+  "id": "3fe36a9422",
+  "en": "Vendors whose core expertise is storage, not just panels. Off-grid lives or dies on correct battery sizing and quality.",
+  "t": "కేవలం ప్యానెల్స్ కాదు, స్టోరేజ్‌లోనే ప్రధాన నైపుణ్యం ఉన్న వెండర్లు. ఆఫ్-గ్రిడ్ విజయం సరైన బ్యాటరీ సైజింగ్, నాణ్యతపైనే ఆధారపడి ఉంటుంది."
+ },
+ {
+  "id": "367bcc7671",
+  "en": "Battery specialist",
+  "t": "బ్యాటరీ నిపుణుడు"
+ },
+ {
+  "id": "811a6b7c36",
+  "en": "Correct sizing",
+  "t": "సరైన సైజింగ్"
+ },
+ {
+  "id": "258bbaa6e6",
+  "en": "The most important choice off-grid — get the battery bank right",
+  "t": "ఆఫ్-గ్రిడ్‌లో అత్యంత ముఖ్యమైన ఎంపిక — బ్యాటరీ బ్యాంక్‌ను సరిగ్గా ఎంచుకోండి"
+ }
+]

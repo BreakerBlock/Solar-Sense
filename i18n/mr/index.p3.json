@@ -1,0 +1,207 @@
+[
+ {
+  "id": "5d2d1368f1",
+  "en": "State Tariff Comparison",
+  "t": "राज्यनिहाय वीज दरांची तुलना"
+ },
+ {
+  "id": "a96d07f63e",
+  "en": "Domestic tariff, net-metering buyback rate, and DISCOM for all 22 states — with visual ranking.",
+  "t": "सर्व 22 राज्यांचे घरगुती वीज दर, नेट मीटरिंग बायबॅक दर आणि DISCOM — क्रमवारीच्या तक्त्यासह."
+ },
+ {
+  "id": "fa63e7a6ae",
+  "en": "Solar guides",
+  "t": "सोलर मार्गदर्शक"
+ },
+ {
+  "id": "3b9c417daa",
+  "en": "Answers to the questions people ask before going solar",
+  "t": "सोलर बसवण्यापूर्वी लोक विचारतात त्या प्रश्नांची उत्तरे"
+ },
+ {
+  "id": "b9c1a3655f",
+  "en": "Most guides work through examples with the calculator&#39;s own tariffs, subsidy slabs and formulas, so you can reproduce them with your own numbers.",
+  "t": "बहुतेक मार्गदर्शकांमध्ये कॅल्क्युलेटरचेच वीज दर, सबसिडी स्लॅब आणि सूत्रे वापरून उदाहरणे सोडवली आहेत, त्यामुळे तुम्ही तुमच्या आकड्यांसह तीच गणिते करून पाहू शकता."
+ },
+ {
+  "id": "f6ce4fe6e4",
+  "en": "What size do I need?",
+  "t": "मला किती आकाराची सिस्टिम हवी?"
+ },
+ {
+  "id": "ed0f9d6f49",
+  "en": "<a href=\"guides/how-many-solar-panels.html\">How many solar panels do I need?</a><span>From your bill or units to kW, panel count and roof space</span>",
+  "t": "<a href=\"guides/how-many-solar-panels.html\">मला किती सोलर पॅनेल लागतील?</a><span>तुमच्या बिलावरून किंवा युनिटवरून kW, पॅनेलची संख्या आणि छतावरील जागा</span>"
+ },
+ {
+  "id": "6583c11cde",
+  "en": "<a href=\"guides/solar-for-units-per-month.html\">Solar for 200, 300 or 500 units a month</a><span>Size, cost after subsidy and payback by usage</span>",
+  "t": "<a href=\"guides/solar-for-units-per-month.html\">महिन्याला 200, 300 किंवा 500 युनिटसाठी सोलर</a><span>वापरानुसार आकार, सबसिडीनंतरचा खर्च आणि परतफेड कालावधी</span>"
+ },
+ {
+  "id": "07438fd708",
+  "en": "<a href=\"guides/solar-for-2bhk-3bhk-home.html\">Solar for a 2 BHK or 3 BHK home</a><span>Typical units, kW and roof space by home size</span>",
+  "t": "<a href=\"guides/solar-for-2bhk-3bhk-home.html\">2 BHK किंवा 3 BHK घरासाठी सोलर</a><span>घराच्या आकारानुसार साधारण युनिट, kW आणि छतावरील जागा</span>"
+ },
+ {
+  "id": "031642288a",
+  "en": "<a href=\"guides/1kw-2kw-solar-system.html\">1 kW and 2 kW solar system</a><span>For small homes and low bills</span>",
+  "t": "<a href=\"guides/1kw-2kw-solar-system.html\">1 kW आणि 2 kW सोलर सिस्टिम</a><span>लहान घरे आणि कमी बिलांसाठी</span>"
+ },
+ {
+  "id": "5e38b62266",
+  "en": "<a href=\"guides/3kw-vs-5kw-solar.html\">3 kW vs 5 kW solar</a><span>Which size pays back better for your usage</span>",
+  "t": "<a href=\"guides/3kw-vs-5kw-solar.html\">3 kW की 5 kW सोलर</a><span>तुमच्या वापरासाठी कोणत्या आकाराचा खर्च लवकर वसूल होतो</span>"
+ },
+ {
+  "id": "4773b77abe",
+  "en": "<a href=\"guides/5kw-solar-system.html\">5 kW solar system</a> and <a href=\"guides/10kw-solar-system.html\">10 kW solar system</a><span>Price, units, subsidy and payback by state</span>",
+  "t": "<a href=\"guides/5kw-solar-system.html\">5 kW सोलर सिस्टिम</a> आणि <a href=\"guides/10kw-solar-system.html\">10 kW सोलर सिस्टिम</a><span>राज्यनिहाय किंमत, युनिट, सबसिडी आणि परतफेड कालावधी</span>"
+ },
+ {
+  "id": "df021084df",
+  "en": "<a href=\"guides/solar-inverter-size.html\">Solar inverter size</a><span>Which inverter kW to pair with your panels</span>",
+  "t": "<a href=\"guides/solar-inverter-size.html\">सोलर इन्व्हर्टरचा आकार</a><span>तुमच्या पॅनेलसोबत किती kW चा इन्व्हर्टर जोडावा</span>"
+ },
+ {
+  "id": "6d00def6a1",
+  "en": "What will it cost and save?",
+  "t": "खर्च किती येईल आणि बचत किती होईल?"
+ },
+ {
+  "id": "555bb42419",
+  "en": "<a href=\"guides/solar-panel-cost.html\">Solar panel cost in India (2026)</a><span>Price per kW and the 1–10 kW price list after subsidy</span>",
+  "t": "<a href=\"guides/solar-panel-cost.html\">भारतातील सोलर पॅनेलची किंमत (2026)</a><span>प्रति kW किंमत आणि सबसिडीनंतरची 1–10 kW किंमत यादी</span>"
+ },
+ {
+  "id": "03374da1af",
+  "en": "<a href=\"guides/solar-payback-roi.html\">Is solar worth it? Payback and ROI</a><span>Payback by units and state, and 25-year savings</span>",
+  "t": "<a href=\"guides/solar-payback-roi.html\">सोलर फायदेशीर आहे का? परतफेड आणि ROI</a><span>युनिट आणि राज्यानुसार परतफेड कालावधी, आणि 25 वर्षांतील बचत</span>"
+ },
+ {
+  "id": "37b4041aee",
+  "en": "<a href=\"guides/solar-panel-maintenance.html\">Solar panel cleaning and maintenance</a><span>How often to clean, and what dust and AMC cost</span>",
+  "t": "<a href=\"guides/solar-panel-maintenance.html\">सोलर पॅनेलची स्वच्छता आणि देखभाल</a><span>किती वेळा स्वच्छ करावे, आणि धूळ व AMC चा खर्च किती</span>"
+ },
+ {
+  "id": "758623b803",
+  "en": "<a href=\"guides/net-metering.html\">Net metering and buyback rates by state</a><span>What your exported units earn, state by state</span>",
+  "t": "<a href=\"guides/net-metering.html\">राज्यनिहाय नेट मीटरिंग आणि बायबॅक दर</a><span>तुम्ही ग्रिडला दिलेल्या युनिटमधून किती कमाई होते, राज्यनिहाय</span>"
+ },
+ {
+  "id": "e3131114b4",
+  "en": "<a href=\"guides/solar-generation-per-kw.html\">Units a 1 kW system generates</a><span>Per day, month and year in each state</span>",
+  "t": "<a href=\"guides/solar-generation-per-kw.html\">1 kW सिस्टिम किती युनिट वीज निर्माण करते</a><span>प्रत्येक राज्यात दररोज, दरमहा आणि दरवर्षी</span>"
+ },
+ {
+  "id": "6896d4e6c4",
+  "en": "<a href=\"guides/solar-loan-emi.html\">Solar loan and EMI</a><span>PM Surya Ghar loan terms and EMI vs monthly savings</span>",
+  "t": "<a href=\"guides/solar-loan-emi.html\">सोलर कर्ज आणि EMI</a><span>पीएम सूर्य घर कर्जाच्या अटी आणि EMI विरुद्ध मासिक बचत</span>"
+ },
+ {
+  "id": "710289656e",
+  "en": "<a href=\"guides/panel-types.html\">Mono PERC vs TOPCon vs bifacial</a><span>Price per watt and what the extra yield is worth</span>",
+  "t": "<a href=\"guides/panel-types.html\">Mono PERC विरुद्ध TOPCon विरुद्ध बायफेशियल</a><span>प्रति वॅट किंमत आणि जास्तीच्या उत्पादनाचे मूल्य</span>"
+ },
+ {
+  "id": "62e0c601b3",
+  "en": "<a href=\"guides/hybrid.html\">Hybrid solar and battery size</a><span>Backup hours and cost when the grid goes down</span>",
+  "t": "<a href=\"guides/hybrid.html\">हायब्रिड सोलर आणि बॅटरीचा आकार</a><span>ग्रिडची वीज गेल्यावर किती तास बॅकअप मिळतो आणि त्याचा खर्च</span>"
+ },
+ {
+  "id": "060086fe8c",
+  "en": "Solar for a specific need",
+  "t": "विशिष्ट गरजेसाठी सोलर"
+ },
+ {
+  "id": "9dd50634b1",
+  "en": "<a href=\"guides/solar-for-ac.html\">Solar to run an AC</a><span>Units per AC and the kW to add</span>",
+  "t": "<a href=\"guides/solar-for-ac.html\">AC चालवण्यासाठी सोलर</a><span>प्रत्येक AC ला लागणारी युनिट आणि किती kW वाढवावे</span>"
+ },
+ {
+  "id": "07b474a907",
+  "en": "<a href=\"guides/solar-for-ev-charging.html\">Solar for EV charging at home</a><span>kW to add for an electric car or scooter</span>",
+  "t": "<a href=\"guides/solar-for-ev-charging.html\">घरी EV चार्जिंगसाठी सोलर</a><span>इलेक्ट्रिक कार किंवा स्कूटरसाठी किती kW वाढवावे</span>"
+ },
+ {
+  "id": "08a58b2029",
+  "en": "<a href=\"guides/housing-society-solar.html\">Solar for housing societies and RWAs</a><span>The ₹18,000/kW common-area subsidy, size and payback</span>",
+  "t": "<a href=\"guides/housing-society-solar.html\">हाउसिंग सोसायटी आणि RWA साठी सोलर</a><span>सामायिक भागासाठी ₹18,000/kW सबसिडी, आकार आणि परतफेड कालावधी</span>"
+ },
+ {
+  "id": "aee86ada84",
+  "en": "<a href=\"guides/commercial-rooftop-solar.html\">Solar for shops, offices and factories</a><span>Sizing, depreciation and payback for businesses</span>",
+  "t": "<a href=\"guides/commercial-rooftop-solar.html\">दुकाने, ऑफिस आणि कारखान्यांसाठी सोलर</a><span>व्यवसायांसाठी आकार, घसारा आणि परतफेड कालावधी</span>"
+ },
+ {
+  "id": "3061479487",
+  "en": "<a href=\"guides/solar-water-pump.html\">Solar water pump (PM-KUSUM)</a><span>Scheme status, pump size by HP and solar vs diesel</span>",
+  "t": "<a href=\"guides/solar-water-pump.html\">सोलर वॉटर पंप (PM-KUSUM)</a><span>योजनेची सद्यस्थिती, HP नुसार पंपाचा आकार आणि सोलर विरुद्ध डिझेल</span>"
+ },
+ {
+  "id": "e83a13f37b",
+  "en": "<a href=\"guides/off-grid.html#farmhouse\">Solar for a farmhouse</a><span>On-grid, hybrid or off-grid by grid and use</span>",
+  "t": "<a href=\"guides/off-grid.html#farmhouse\">फार्महाऊससाठी सोलर</a><span>ग्रिड आणि वापरानुसार ऑन-ग्रिड, हायब्रिड की ऑफ-ग्रिड</span>"
+ },
+ {
+  "id": "53271ac3e5",
+  "en": "Ready to see your numbers?",
+  "t": "तुमचे आकडे पाहायला तयार आहात?"
+ },
+ {
+  "id": "f76c13db12",
+  "en": "Takes 3 minutes. No sign-up. Free forever.",
+  "t": "फक्त 3 मिनिटे लागतात. साइन-अप नाही. कायम मोफत."
+ },
+ {
+  "id": "2d8aad7dcb",
+  "en": "<a class=\"cta-white\" href=\"calculator.html\">Open the solar panel cost calculator →</a>\n    <a class=\"cta-ghost\" href=\"guides/index.html\">Read the guides</a>",
+  "t": "<a class=\"cta-white\" href=\"calculator.html\">सोलर पॅनेल खर्च कॅल्क्युलेटर उघडा →</a>\n    <a class=\"cta-ghost\" href=\"guides/index.html\">मार्गदर्शक वाचा</a>"
+ },
+ {
+  "id": "412302d535",
+  "en": "<span class=\"ni\">ℹ️</span>\n    <span>All figures on SolarSense are indicative estimates based on standard assumptions and public data. Actual costs, generation, and subsidy depend on your site, DISCOM, and vendor. Always get quotes from certified installers before deciding. Not financial or engineering advice.</span>",
+  "t": "<span class=\"ni\">ℹ️</span>\n    <span>SolarSense वरील सर्व आकडे प्रमाणित गृहीतके आणि सार्वजनिक माहितीवर आधारित अंदाजे आकडे आहेत. प्रत्यक्ष खर्च, वीजनिर्मिती आणि सबसिडी तुमची जागा, DISCOM आणि विक्रेत्यावर अवलंबून असते. निर्णय घेण्यापूर्वी नेहमी प्रमाणित इंस्टॉलरकडून कोटेशन घ्या. हा आर्थिक किंवा अभियांत्रिकी सल्ला नाही.</span>"
+ },
+ {
+  "id": "32dcf256e7",
+  "en": "West Bengal",
+  "t": "West Bengal"
+ },
+ {
+  "id": "0b71b11dfc",
+  "en": "Haryana",
+  "t": "Haryana"
+ },
+ {
+  "id": "2ee3a85db3",
+  "en": "Delhi",
+  "t": "Delhi"
+ },
+ {
+  "id": "08db42406c",
+  "en": "Punjab",
+  "t": "Punjab"
+ },
+ {
+  "id": "96db58c2aa",
+  "en": "Maharashtra",
+  "t": "Maharashtra"
+ },
+ {
+  "id": "67a4f5891d",
+  "en": "Rajasthan",
+  "t": "Rajasthan"
+ },
+ {
+  "id": "77f92d2ca6",
+  "en": "Uttar Pradesh",
+  "t": "Uttar Pradesh"
+ },
+ {
+  "id": "eaf4345114",
+  "en": "Karnataka",
+  "t": "Karnataka"
+ }
+]

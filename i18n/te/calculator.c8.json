@@ -1,0 +1,72 @@
+[
+ {
+  "id": "d60782e564",
+  "en": "Off-grid",
+  "t": "ఆఫ్-గ్రిడ్"
+ },
+ {
+  "id": "fe434f5891",
+  "en": "Hybrid",
+  "t": "హైబ్రిడ్"
+ },
+ {
+  "id": "b3589ab478",
+  "en": "On-grid",
+  "t": "ఆన్-గ్రిడ్"
+ },
+ {
+  "id": "0970e42a99",
+  "en": " years",
+  "t": " సంవత్సరాలు"
+ },
+ {
+  "id": "23592548a8",
+  "en": "Off-grid lives or dies on <strong>battery sizing</strong>, not panels. These are the kinds of vendors to shortlist — prioritise a strong local service network, since you'll need them when the bank misbehaves.",
+  "t": "ఆఫ్-గ్రిడ్ విజయం ప్యానెల్స్‌పై కాదు, <strong>బ్యాటరీ సైజింగ్</strong>పైనే ఆధారపడి ఉంటుంది. షార్ట్‌లిస్ట్ చేయాల్సిన వెండర్ రకాలు ఇవి — బలమైన స్థానిక సర్వీస్ నెట్‌వర్క్‌కు ప్రాధాన్యం ఇవ్వండి, ఎందుకంటే బ్యాంక్ సమస్య చేసినప్పుడు మీకు వారే కావాలి."
+ },
+ {
+  "id": "0f2dab9c36",
+  "en": "These are the categories of vendor to shortlist — all should handle PM Surya Ghar paperwork and net-metering registration with <strong>",
+  "t": "షార్ట్‌లిస్ట్ చేయాల్సిన వెండర్ రకాలు ఇవి — అందరూ పీఎం సూర్య ఘర్ పేపర్‌వర్క్, నెట్ మీటరింగ్ రిజిస్ట్రేషన్‌ను <strong>"
+ },
+ {
+  "id": "f5ab7fd558",
+  "en": "your DISCOM",
+  "t": "మీ DISCOM"
+ },
+ {
+  "id": "d5f1a01b18",
+  "en": "</strong>. Specific company names are deliberately left out; use this to know what to look for, then compare local options.",
+  "t": "</strong> తో పూర్తి చేయగలగాలి. నిర్దిష్ట కంపెనీ పేర్లను కావాలనే ఇవ్వలేదు; ఏమి చూడాలో తెలుసుకోవడానికి దీన్ని వాడండి, తర్వాత స్థానిక ఆప్షన్లను పోల్చండి."
+ },
+ {
+  "id": "406402148b",
+  "en": "Please enter your name.",
+  "t": "దయచేసి మీ పేరు నమోదు చేయండి."
+ },
+ {
+  "id": "3d14daa879",
+  "en": "Please enter a valid 10-digit Indian mobile number.",
+  "t": "దయచేసి సరైన 10 అంకెల భారతీయ మొబైల్ నంబర్ నమోదు చేయండి."
+ },
+ {
+  "id": "eea8aa8953",
+  "en": "Please enter a valid 6-digit pincode.",
+  "t": "దయచేసి సరైన 6 అంకెల పిన్‌కోడ్ నమోదు చేయండి."
+ },
+ {
+  "id": "de3fcb8438",
+  "en": "Please tick the consent box so installers can contact you.",
+  "t": "ఇన్‌స్టాలర్లు మిమ్మల్ని సంప్రదించడానికి దయచేసి అంగీకార బాక్స్‌ను టిక్ చేయండి."
+ },
+ {
+  "id": "28415ea7bd",
+  "en": "Submitting…",
+  "t": "సమర్పిస్తున్నాం…"
+ },
+ {
+  "id": "afa41b521f",
+  "en": "bad status",
+  "t": "తప్పు స్టేటస్"
+ }
+]

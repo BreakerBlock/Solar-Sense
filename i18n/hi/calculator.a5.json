@@ -1,0 +1,302 @@
+[
+ {
+  "id": "70f438984d",
+  "en": "Get my free quotes →",
+  "t": "मेरे मुफ़्त कोटेशन पाएँ →"
+ },
+ {
+  "id": "8a24d310a7",
+  "en": "🔒 Your details are only shared with installers you're matched to. No spam, no resale to third parties.",
+  "t": "🔒 आपकी जानकारी सिर्फ उन्हीं इंस्टॉलरों के साथ साझा की जाती है जिनसे आपका मिलान होता है। कोई स्पैम नहीं, किसी तीसरे पक्ष को बिक्री नहीं।"
+ },
+ {
+  "id": "8e7026a7d7",
+  "en": "You're all set!",
+  "t": "सब हो गया!"
+ },
+ {
+  "id": "b71762b4f7",
+  "en": "Verified installers in your area will reach out shortly with free quotes. In the meantime, here's what to look for in a good vendor →",
+  "t": "आपके इलाके के वेरिफ़ाइड इंस्टॉलर जल्द ही मुफ़्त कोटेशन के साथ आपसे संपर्क करेंगे। तब तक, देखिए एक अच्छे वेंडर में क्या देखना चाहिए →"
+ },
+ {
+  "id": "9b7102cfcf",
+  "en": "⬇ Download my report (PDF)",
+  "t": "⬇ मेरी रिपोर्ट डाउनलोड करें (PDF)"
+ },
+ {
+  "id": "b2526454ab",
+  "en": "See vendor guide →",
+  "t": "वेंडर गाइड देखें →"
+ },
+ {
+  "id": "720212898e",
+  "en": "← Back to panels",
+  "t": "← पैनल पर वापस"
+ },
+ {
+  "id": "10e5d71d9e",
+  "en": "Step Five",
+  "t": "पाँचवाँ स्टेप"
+ },
+ {
+  "id": "7d28b9f46c",
+  "en": "What kind of vendor to look for",
+  "t": "किस तरह का वेंडर ढूँढें"
+ },
+ {
+  "id": "4acc54d091",
+  "en": "Your configuration",
+  "t": "आपका कॉन्फ़िगरेशन"
+ },
+ {
+  "id": "417b7de730",
+  "en": "<a id=\"quoteCta\" href=\"#leadCard\" onclick=\"go(3);setTimeout(()=>document.getElementById('leadCard').scrollIntoView({behavior:'smooth'}),60);return false;\" style=\"display:block;text-align:center;background:linear-gradient(135deg,#1d9e75,#0f6e56);color:#fff;font-weight:700;font-size:15px;padding:15px 20px;border-radius:12px;text-decoration:none;margin-bottom:16px;box-shadow:0 4px 14px rgba(29,158,117,.25);cursor:pointer\">\n    ⚡ Get free quotes from verified installers →\n  </a>",
+  "t": "<a id=\"quoteCta\" href=\"#leadCard\" onclick=\"go(3);setTimeout(()=>document.getElementById('leadCard').scrollIntoView({behavior:'smooth'}),60);return false;\" style=\"display:block;text-align:center;background:linear-gradient(135deg,#1d9e75,#0f6e56);color:#fff;font-weight:700;font-size:15px;padding:15px 20px;border-radius:12px;text-decoration:none;margin-bottom:16px;box-shadow:0 4px 14px rgba(29,158,117,.25);cursor:pointer\">\n    ⚡ वेरिफ़ाइड इंस्टॉलरों से मुफ़्त कोटेशन पाएँ →\n  </a>"
+ },
+ {
+  "id": "56b82d1570",
+  "en": "Questions to ask every vendor",
+  "t": "हर वेंडर से पूछे जाने वाले सवाल"
+ },
+ {
+  "id": "66a8dfab5b",
+  "en": "Get quotes from at least 3. Prices vary 15–25% across regions.",
+  "t": "कम से कम 3 से कोटेशन लें। अलग-अलग इलाकों में कीमतें 15–25% तक अलग होती हैं।"
+ },
+ {
+  "id": "80e5cfa9f0",
+  "en": "← Back to results",
+  "t": "← नतीजों पर वापस"
+ },
+ {
+  "id": "cb3d272017",
+  "en": "Start over",
+  "t": "फिर से शुरू करें"
+ },
+ {
+  "id": "94d0d4b5c8",
+  "en": "How this solar calculator works",
+  "t": "यह सोलर कैलकुलेटर कैसे काम करता है"
+ },
+ {
+  "id": "88e5707f83",
+  "en": "Every number above is worked out in your browser from a handful of transparent assumptions. Here is exactly what the rooftop solar calculator does with your inputs, so you can check it against any installer's quote.",
+  "t": "ऊपर का हर आंकड़ा आपके ब्राउज़र में कुछ साफ़-साफ़ मान्यताओं से निकाला जाता है। यहाँ बताया गया है कि रूफटॉप सोलर कैलकुलेटर आपकी जानकारी के साथ ठीक-ठीक क्या करता है, ताकि आप इसे किसी भी इंस्टॉलर के कोटेशन से मिला सकें।"
+ },
+ {
+  "id": "ec5d90e5bd",
+  "en": "1. Your daily electricity use",
+  "t": "1. आपकी रोज़ की बिजली खपत"
+ },
+ {
+  "id": "ee0ac66cb6",
+  "en": "In <strong>bill mode</strong>, monthly units are divided by 30 to get kWh per day. If you enter a rupee amount instead, it is first divided by your tariff (₹/kWh) to estimate units. In <strong>appliance mode</strong>, each appliance's watts × quantity × hours per day are added up and divided by 1,000. Appliances you exclude, or high-draw loads you switch off, are left out. The default AC entry (1,500 W for 8 hours) assumes it runs near full power; for a modern 5-star inverter AC about 1,000 W is closer — see <a href=\"guides/solar-for-ac.html\">how much solar you need for an AC</a>.",
+  "t": "<strong>बिल मोड</strong> में मासिक यूनिट को 30 से भाग देकर रोज़ के kWh निकाले जाते हैं। अगर आप रुपये की रकम डालते हैं, तो यूनिट का अनुमान लगाने के लिए पहले उसे आपके टैरिफ (₹/kWh) से भाग दिया जाता है। <strong>उपकरण मोड</strong> में हर उपकरण के वॉट × संख्या × रोज़ के घंटे जोड़े जाते हैं और 1,000 से भाग दिया जाता है। जिन उपकरणों को आप हटाते हैं, या जिन ज़्यादा बिजली वाले लोड को बंद करते हैं, वे शामिल नहीं होते। AC की डिफ़ॉल्ट एंट्री (8 घंटे के लिए 1,500 W) मानती है कि यह लगभग पूरी पावर पर चलता है; आधुनिक 5-स्टार इन्वर्टर AC के लिए लगभग 1,000 W ज़्यादा सही है — देखें <a href=\"guides/solar-for-ac.html\">AC के लिए कितना सोलर चाहिए</a>।"
+ },
+ {
+  "id": "dd16fb39b3",
+  "en": "2. System size (kWp)",
+  "t": "2. सिस्टम साइज़ (kWp)"
+ },
+ {
+  "id": "2795e8428c",
+  "en": "System size = daily use ÷ peak sun hours for your state, rounded up to the next 0.1 kW (minimum 0.5 kW). Peak sun hours range from about 4.5 (Kerala, West Bengal) to 6.5 (Rajasthan); India averages 4.5–5.5. Off-grid systems are oversized by 35% to cover cloudy days and battery charging losses. For surplus space, size is set by your shadow-free area and panel efficiency instead, and capped by your sanctioned load × the DISCOM's permitted percentage.",
+  "t": "सिस्टम साइज़ = रोज़ की खपत ÷ आपके राज्य के पीक सन आवर्स, जिसे अगले 0.1 kW तक ऊपर राउंड किया जाता है (न्यूनतम 0.5 kW)। पीक सन आवर्स लगभग 4.5 (केरल, पश्चिम बंगाल) से 6.5 (राजस्थान) तक हैं; भारत का औसत 4.5–5.5 है। बादल वाले दिनों और बैटरी चार्जिंग के नुकसान को कवर करने के लिए ऑफ-ग्रिड सिस्टम 35% बड़े रखे जाते हैं। खाली जगह वाले विकल्प में साइज़ आपकी छाया-रहित जगह और पैनल दक्षता से तय होता है, और आपके स्वीकृत लोड × DISCOM की अनुमत प्रतिशत पर सीमित होता है।"
+ },
+ {
+  "id": "2f9045b9b8",
+  "en": "3. Generation",
+  "t": "3. बिजली उत्पादन"
+ },
+ {
+  "id": "83515dffb7",
+  "en": "Daily generation = kWp × peak sun hours × 0.78. The 0.78 performance ratio accounts for real-world losses from heat, dust, wiring and the inverter. In practice, 1 kW of panels produces about 4 units a day, or roughly 1,400 units a year, at 5 peak sun hours (see <a href=\"guides/solar-generation-per-kw.html\">solar generation per kW by state</a>). Panel area is estimated as kWp × 100 ÷ panel efficiency (in m²), which works out to roughly 55 sq ft of panels per kW for Mono PERC. Leave extra room for walkways and shade-free spacing. For panel counts by monthly usage and state, see <a href=\"guides/how-many-solar-panels.html\">how many solar panels do I need</a>.",
+  "t": "रोज़ का उत्पादन = kWp × पीक सन आवर्स × 0.78। 0.78 का परफ़ॉर्मेंस रेशियो गर्मी, धूल, वायरिंग और इन्वर्टर से होने वाले असल नुकसान को ध्यान में रखता है। व्यवहार में, 5 पीक सन आवर्स पर 1 kW पैनल रोज़ लगभग 4 यूनिट, यानी साल में लगभग 1,400 यूनिट बनाते हैं (देखें <a href=\"guides/solar-generation-per-kw.html\">राज्यवार प्रति kW सोलर उत्पादन</a>)। पैनल की जगह का अनुमान kWp × 100 ÷ पैनल दक्षता (m² में) से लगाया जाता है, जो Mono PERC के लिए प्रति kW लगभग 55 sq ft पैनल बैठता है। चलने के रास्ते और छाया-रहित दूरी के लिए अतिरिक्त जगह छोड़ें। मासिक खपत और राज्य के हिसाब से पैनलों की संख्या के लिए देखें <a href=\"guides/how-many-solar-panels.html\">मुझे कितने सोलर पैनल चाहिए</a>।"
+ },
+ {
+  "id": "40a6302eae",
+  "en": "4. Cost",
+  "t": "4. लागत"
+ },
+ {
+  "id": "a015ade26a",
+  "en": "Installed cost starts from benchmark rates of ₹65,000 per kW for on-grid and ₹52,000 per kW for off-grid (before batteries). These are split into panels (42%), inverter (18% on-grid, 22% off-grid), mounting structure (12%), balance of system such as cables and protection (14%) and installation labour (14%). Panel cost is then adjusted for the technology you choose (TOPCon +22%, bifacial HJT +38%, and so on; see <a href=\"guides/panel-types.html\">solar panel types compared</a> for 2026 market prices), and on-grid systems add ₹8,000 for the net meter. Batteries are priced per kWh of usable storage needed for your days of autonomy. Surplus-space projects use separate per-kW rates, with scale discounts above 25, 50 and 100 kW. Our <a href=\"guides/solar-panel-cost.html\">solar panel cost guide</a> compares these benchmarks with 2026 market quotes for 1–10 kW, and the <a href=\"#cost-by-size\">cost by system size</a> table below shows the calculator's own results for 1, 2, 3, 5 and 10 kW.",
+  "t": "लगाने की लागत ऑन-ग्रिड के लिए ₹65,000 प्रति kW और ऑफ-ग्रिड के लिए ₹52,000 प्रति kW (बैटरी से पहले) के बेंचमार्क रेट से शुरू होती है। इन्हें पैनल (42%), इन्वर्टर (ऑन-ग्रिड 18%, ऑफ-ग्रिड 22%), माउंटिंग स्ट्रक्चर (12%), केबल और सुरक्षा उपकरण जैसे बैलेंस ऑफ सिस्टम (14%) और इंस्टॉलेशन मज़दूरी (14%) में बाँटा जाता है। फिर पैनल की लागत आपकी चुनी टेक्नोलॉजी के हिसाब से बदली जाती है (TOPCon +22%, बाइफेशियल HJT +38%, वगैरह; 2026 की बाज़ार कीमतों के लिए देखें <a href=\"guides/panel-types.html\">सोलर पैनल के प्रकारों की तुलना</a>), और ऑन-ग्रिड सिस्टम में नेट मीटर के लिए ₹8,000 जोड़े जाते हैं। बैटरी की कीमत ऑटोनॉमी के दिनों के लिए ज़रूरी इस्तेमाल लायक स्टोरेज के प्रति kWh के हिसाब से लगाई जाती है। खाली जगह वाले प्रोजेक्ट अलग प्रति-kW रेट इस्तेमाल करते हैं, जिनमें 25, 50 और 100 kW से ऊपर बड़े साइज़ की छूट है। हमारी <a href=\"guides/solar-panel-cost.html\">सोलर पैनल कॉस्ट गाइड</a> इन बेंचमार्क की तुलना 1–10 kW के 2026 के बाज़ार कोटेशन से करती है, और नीचे <a href=\"#cost-by-size\">सिस्टम साइज़ के हिसाब से लागत</a> वाली टेबल 1, 2, 3, 5 और 10 kW के लिए कैलकुलेटर के अपने नतीजे दिखाती है।"
+ },
+ {
+  "id": "f75fd51eda",
+  "en": "5. Subsidy (PM Surya Ghar)",
+  "t": "5. सब्सिडी (पीएम सूर्य घर)"
+ },
+ {
+  "id": "4827ddb32a",
+  "en": "For residential on-grid systems, the solar subsidy calculator applies the central PM Surya Ghar Muft Bijli Yojana support: <strong>₹30,000 per kW for the first 2 kW, ₹18,000 for the third kW, capped at ₹78,000</strong> for any system of 3 kW or more. In the North-East and hill states (PM Surya Ghar's <a href=\"subsidy.html#special-category\">special category states</a>) the scheme pays 10% more, up to ₹85,800, but the calculator applies the general rates everywhere, so in Assam, Himachal Pradesh and Uttarakhand its subsidy can be up to ₹7,800 low. Off-grid systems and commercial connections receive no residential subsidy. Commercial roofs and ground mounts instead show the year-one tax benefit of 40% accelerated depreciation, assuming a 30% tax rate (our <a href=\"guides/commercial-rooftop-solar.html\">commercial rooftop solar guide</a> covers sizing, ToD tariffs and payback for businesses). See the <a href=\"subsidy.html\">PM Surya Ghar subsidy guide</a> for slab-by-slab examples, a <a href=\"subsidy.html#quick-subsidy-calculator\">quick subsidy calculator</a> (homes and housing societies, general and special category rates) and how to claim it.",
+  "t": "घरेलू ऑन-ग्रिड सिस्टम के लिए सोलर सब्सिडी कैलकुलेटर केंद्र की पीएम सूर्य घर मुफ़्त बिजली योजना की सहायता लगाता है: <strong>पहले 2 kW के लिए ₹30,000 प्रति kW, तीसरे kW के लिए ₹18,000, अधिकतम ₹78,000</strong>, 3 kW या उससे बड़े किसी भी सिस्टम के लिए। पूर्वोत्तर और पहाड़ी राज्यों (पीएम सूर्य घर के <a href=\"subsidy.html#special-category\">विशेष श्रेणी के राज्य</a>) में योजना 10% ज़्यादा देती है, अधिकतम ₹85,800, लेकिन कैलकुलेटर हर जगह सामान्य दरें लगाता है, इसलिए असम, हिमाचल प्रदेश और उत्तराखंड में इसकी सब्सिडी ₹7,800 तक कम हो सकती है। ऑफ-ग्रिड सिस्टम और कमर्शियल कनेक्शन को कोई घरेलू सब्सिडी नहीं मिलती। कमर्शियल छतें और ग्राउंड माउंट इसके बजाय 30% टैक्स दर मानकर 40% एक्सेलेरेटेड डेप्रिसिएशन का पहले साल का टैक्स फायदा दिखाते हैं (हमारी <a href=\"guides/commercial-rooftop-solar.html\">कमर्शियल रूफटॉप सोलर गाइड</a> व्यवसायों के लिए साइज़, ToD टैरिफ और पेबैक बताती है)। स्लैब-दर-स्लैब उदाहरणों, <a href=\"subsidy.html#quick-subsidy-calculator\">क्विक सब्सिडी कैलकुलेटर</a> (घर और हाउसिंग सोसाइटी, सामान्य और विशेष श्रेणी की दरें) और इसे पाने के तरीके के लिए <a href=\"subsidy.html\">पीएम सूर्य घर सब्सिडी गाइड</a> देखें।"
+ },
+ {
+  "id": "ab8527a924",
+  "en": "6. Savings, export income and payback",
+  "t": "6. बचत, एक्सपोर्ट से कमाई और पेबैक"
+ },
+ {
+  "id": "2908abee69",
+  "en": "On-grid, the calculator assumes you use 65% of what the panels produce, up to your own consumption, and export the rest. Units you use save your full tariff, while exported units earn only your DISCOM's buyback rate. Valuing every export at the buyback rate is cautious, because under <a href=\"guides/net-metering.html\">net metering</a> exports offset within a billing cycle are worth your full tariff. Tariff and buyback rate are both prefilled from <a href=\"tariffs/index.html\">state-wise electricity tariffs</a> and can be edited. Off-grid savings also include an allowance for generator diesel you no longer buy. Payback = net cost after subsidy ÷ first-year benefit. The surplus-space path also projects 25 years of cash flow with 3% annual tariff growth, panel degradation and 1% yearly maintenance.",
+  "t": "ऑन-ग्रिड में कैलकुलेटर मानता है कि आप पैनलों से बनी बिजली का 65% इस्तेमाल करते हैं, आपकी अपनी खपत तक, और बाकी एक्सपोर्ट करते हैं। इस्तेमाल की गई यूनिट पर आपका पूरा टैरिफ बचता है, जबकि एक्सपोर्ट की गई यूनिट पर सिर्फ आपकी DISCOM का बायबैक रेट मिलता है। हर एक्सपोर्ट को बायबैक रेट पर आँकना सावधानी वाला अनुमान है, क्योंकि <a href=\"guides/net-metering.html\">नेट मीटरिंग</a> में एक बिलिंग साइकिल के भीतर समायोजित एक्सपोर्ट की कीमत आपके पूरे टैरिफ के बराबर होती है। टैरिफ और बायबैक रेट दोनों <a href=\"tariffs/index.html\">राज्यवार बिजली टैरिफ</a> से पहले से भरे जाते हैं और बदले जा सकते हैं। ऑफ-ग्रिड बचत में जनरेटर के उस डीज़ल का हिसाब भी शामिल है जो अब आपको नहीं खरीदना पड़ता। पेबैक = सब्सिडी के बाद की कुल लागत ÷ पहले साल का फायदा। खाली जगह वाला विकल्प 3% सालाना टैरिफ बढ़ोतरी, पैनल की क्षमता में गिरावट और 1% सालाना मेंटेनेंस के साथ 25 साल का कैश फ्लो भी दिखाता है।"
+ },
+ {
+  "id": "2baf7e3b7f",
+  "en": "<strong>What it leaves out:</strong> <a href=\"subsidy.html#state-top-ups\">state top-up subsidies</a> (Delhi, Uttar Pradesh, Gujarat, Maharashtra and Rajasthan pay extra for some homes), loan interest (see the <a href=\"guides/solar-loan-emi.html\">solar loan EMI guide</a>), an inverter replacement during the panels' life and, for home systems, panel degradation (both covered in the <a href=\"guides/solar-payback-roi.html#25-year-savings\">solar payback and ROI guide</a>), roof repairs, and DISCOM fees beyond the meter. Treat the result as a well-informed starting point, compare at least three quotes, and read the <a href=\"guides/on-grid.html\">on-grid solar guide</a> or <a href=\"guides/off-grid.html\">off-grid solar guide</a> before you buy.",
+  "t": "<strong>इसमें क्या शामिल नहीं है:</strong> <a href=\"subsidy.html#state-top-ups\">राज्यों की अतिरिक्त (टॉप-अप) सब्सिडी</a> (दिल्ली, उत्तर प्रदेश, गुजरात, महाराष्ट्र और राजस्थान कुछ घरों को अतिरिक्त रकम देते हैं), लोन का ब्याज (देखें <a href=\"guides/solar-loan-emi.html\">सोलर लोन EMI गाइड</a>), पैनलों की उम्र के दौरान इन्वर्टर बदलना और, घरेलू सिस्टम के लिए, पैनल की क्षमता में गिरावट (दोनों <a href=\"guides/solar-payback-roi.html#25-year-savings\">सोलर पेबैक और ROI गाइड</a> में शामिल हैं), छत की मरम्मत, और मीटर के अलावा DISCOM की फीस। नतीजे को सोच-समझकर निकाला गया शुरुआती आंकड़ा मानें, कम से कम तीन कोटेशन की तुलना करें, और खरीदने से पहले <a href=\"guides/on-grid.html\">ऑन-ग्रिड सोलर गाइड</a> या <a href=\"guides/off-grid.html\">ऑफ-ग्रिड सोलर गाइड</a> पढ़ें।"
+ },
+ {
+  "id": "feceafea9d",
+  "en": "Rooftop solar cost by system size (calculator estimates)",
+  "t": "सिस्टम साइज़ के हिसाब से रूफटॉप सोलर की लागत (कैलकुलेटर के अनुमान)"
+ },
+ {
+  "id": "acf1605e23",
+  "en": "To see what the solar panel cost calculator gives for the common home sizes without entering anything, here are its on-grid results for a Delhi home (₹7/kWh tariff, ₹3.5/kWh buyback, 5.5 peak sun hours, Mono PERC panels), with each system sized to the monthly units it is meant to cover. The subsidy is the central PM Surya Ghar amount only.",
+  "t": "बिना कुछ डाले यह देखने के लिए कि सोलर पैनल कॉस्ट कैलकुलेटर आम घरेलू साइज़ के लिए क्या बताता है, यहाँ दिल्ली के एक घर (₹7/kWh टैरिफ, ₹3.5/kWh बायबैक, 5.5 पीक सन आवर्स, Mono PERC पैनल) के लिए इसके ऑन-ग्रिड नतीजे हैं, जिनमें हर सिस्टम उतनी मासिक यूनिट के हिसाब से साइज़ किया गया है जितनी उसे कवर करनी हैं। सब्सिडी सिर्फ केंद्र की पीएम सूर्य घर रकम है।"
+ },
+ {
+  "id": "37ba509b30",
+  "en": "System",
+  "t": "सिस्टम"
+ },
+ {
+  "id": "47e218615f",
+  "en": "Suits units a month",
+  "t": "कितनी मासिक यूनिट के लिए"
+ },
+ {
+  "id": "954ad39813",
+  "en": "Cost before subsidy",
+  "t": "सब्सिडी से पहले लागत"
+ },
+ {
+  "id": "2c07585a43",
+  "en": "Subsidy",
+  "t": "सब्सिडी"
+ },
+ {
+  "id": "98e128e6d5",
+  "en": "Cost after subsidy",
+  "t": "सब्सिडी के बाद लागत"
+ },
+ {
+  "id": "584afda967",
+  "en": "Payback",
+  "t": "पेबैक"
+ },
+ {
+  "id": "af940617d2",
+  "en": "1 kW",
+  "t": "1 kW"
+ },
+ {
+  "id": "bf872ad04a",
+  "en": "5.0 yrs",
+  "t": "5.0 साल"
+ },
+ {
+  "id": "630abe3505",
+  "en": "2 kW",
+  "t": "2 kW"
+ },
+ {
+  "id": "a1aacb2498",
+  "en": "4.5 yrs",
+  "t": "4.5 साल"
+ },
+ {
+  "id": "7fb83f8b8e",
+  "en": "3 kW",
+  "t": "3 kW"
+ },
+ {
+  "id": "08578713be",
+  "en": "4.8 yrs",
+  "t": "4.8 साल"
+ },
+ {
+  "id": "ac41c67525",
+  "en": "5 kW",
+  "t": "5 kW"
+ },
+ {
+  "id": "b11450333c",
+  "en": "5.9 yrs",
+  "t": "5.9 साल"
+ },
+ {
+  "id": "459bfc648a",
+  "en": "10 kW",
+  "t": "10 kW"
+ },
+ {
+  "id": "80ff9e6ed6",
+  "en": "6.7 yrs",
+  "t": "6.7 साल"
+ },
+ {
+  "id": "04be7bb547",
+  "en": "Each 1 kW makes about 1,570 units a year here (about 131 a month) and needs roughly 55 sq ft of Mono PERC panels, so a 3 kW system covers about 166 sq ft and a 5 kW system about 276 sq ft before walkways. Payback is shortest at 2–3 kW because the subsidy stops growing at 3 kW; above that, every extra kW is paid for in full. In a state with cheaper power or fewer sun hours the cost is the same but payback is longer: a 3 kW system pays back in about 4.5 years in Rajasthan and 9.3 years in Goa (see the <a href=\"tariffs/index.html#payback-by-state\">payback table for all 22 states</a>). Delhi homes can pay less than shown, because Delhi adds its own <a href=\"subsidy.html#state-top-ups\">state top-up</a> that the calculator leaves out. Typical 2026 market quotes for 1–10 kW are compared with these estimates in the <a href=\"guides/solar-panel-cost.html\">solar panel cost guide</a>, and the <a href=\"guides/solar-payback-roi.html\">payback and ROI guide</a> shows how the return changes with your bill.",
+  "t": "यहाँ हर 1 kW साल में लगभग 1,570 यूनिट (महीने में लगभग 131) बनाता है और उसे लगभग 55 sq ft Mono PERC पैनल चाहिए, इसलिए चलने के रास्तों से पहले 3 kW सिस्टम लगभग 166 sq ft और 5 kW सिस्टम लगभग 276 sq ft जगह लेता है। पेबैक 2–3 kW पर सबसे कम है क्योंकि सब्सिडी 3 kW पर बढ़ना बंद हो जाती है; उससे ऊपर हर अतिरिक्त kW का पूरा पैसा आपको देना होता है। सस्ती बिजली या कम धूप वाले राज्य में लागत वही रहती है लेकिन पेबैक लंबा होता है: 3 kW सिस्टम का पेबैक राजस्थान में लगभग 4.5 साल और गोवा में 9.3 साल है (देखें <a href=\"tariffs/index.html#payback-by-state\">सभी 22 राज्यों की पेबैक टेबल</a>)। दिल्ली के घर दिखाए गए से कम चुका सकते हैं, क्योंकि दिल्ली अपनी <a href=\"subsidy.html#state-top-ups\">राज्य की अतिरिक्त सब्सिडी</a> देती है जिसे कैलकुलेटर शामिल नहीं करता। 1–10 kW के आम 2026 बाज़ार कोटेशन की तुलना इन अनुमानों से <a href=\"guides/solar-panel-cost.html\">सोलर पैनल कॉस्ट गाइड</a> में की गई है, और <a href=\"guides/solar-payback-roi.html\">पेबैक और ROI गाइड</a> दिखाती है कि आपके बिल के साथ रिटर्न कैसे बदलता है।"
+ },
+ {
+  "id": "a53b9ab985",
+  "en": "Solar calculator FAQ",
+  "t": "सोलर कैलकुलेटर FAQ"
+ },
+ {
+  "id": "57186a1303",
+  "en": "How many kW of solar do I need for a ₹3,000 monthly electricity bill?",
+  "t": "₹3,000 के मासिक बिजली बिल के लिए मुझे कितने kW सोलर की ज़रूरत है?"
+ },
+ {
+  "id": "b815dba45c",
+  "en": "At ₹7 per unit, a ₹3,000 bill is about 430 units a month, or 14.3 kWh a day. Divided by Delhi's 5.5 peak sun hours, that is a <strong>2.6–2.7 kW</strong> system (2.6 kW if you enter the rupee amount, 2.7 kW if you enter 430 units, because the result is rounded up to the next 0.1 kW). In a lower-sunshine state with 4.5 hours, it is closer to 3.2 kW. As a rule of thumb, at 5 peak sun hours the calculator sizes about 1 kW for every 150 units of monthly use. Enter your own bill above for your state's figure.",
+  "t": "₹7 प्रति यूनिट पर ₹3,000 का बिल लगभग 430 यूनिट महीना, यानी 14.3 kWh रोज़ के बराबर है। इसे दिल्ली के 5.5 पीक सन आवर्स से भाग देने पर <strong>2.6–2.7 kW</strong> का सिस्टम बनता है (रुपये की रकम डालने पर 2.6 kW और 430 यूनिट डालने पर 2.7 kW, क्योंकि नतीजे को अगले 0.1 kW तक ऊपर राउंड किया जाता है)। 4.5 घंटे की कम धूप वाले राज्य में यह 3.2 kW के करीब होता है। मोटे तौर पर, 5 पीक सन आवर्स पर कैलकुलेटर हर 150 यूनिट मासिक खपत के लिए लगभग 1 kW का सिस्टम सुझाता है। अपने राज्य का आंकड़ा जानने के लिए ऊपर अपना बिल डालें।"
+ },
+ {
+  "id": "b7e24810c1",
+  "en": "How much does a 3 kW rooftop solar system cost after subsidy?",
+  "t": "सब्सिडी के बाद 3 kW रूफटॉप सोलर सिस्टम की लागत कितनी है?"
+ },
+ {
+  "id": "baed0412cc",
+  "en": "Using the calculator's benchmark rates, a 3 kW on-grid system costs about <strong>₹2.0–2.1 lakh</strong> before subsidy with polycrystalline or Mono PERC panels, including the net meter. After the ₹78,000 PM Surya Ghar subsidy, you pay roughly <strong>₹1.25–1.32 lakh</strong>. Quotes typically vary 15–25% by city and installer, and premium panels cost more.",
+  "t": "कैलकुलेटर के बेंचमार्क रेट से, पॉलीक्रिस्टलाइन या Mono PERC पैनल वाला 3 kW ऑन-ग्रिड सिस्टम सब्सिडी से पहले नेट मीटर समेत लगभग <strong>₹2.0–2.1 लाख</strong> का पड़ता है। ₹78,000 की पीएम सूर्य घर सब्सिडी के बाद आप लगभग <strong>₹1.25–1.32 लाख</strong> चुकाते हैं। कोटेशन आम तौर पर शहर और इंस्टॉलर के हिसाब से 15–25% तक अलग होते हैं, और प्रीमियम पैनल ज़्यादा महंगे होते हैं।"
+ },
+ {
+  "id": "8fb1f36deb",
+  "en": "What is the payback period for rooftop solar in India?",
+  "t": "भारत में रूफटॉप सोलर की पेबैक अवधि कितनी है?"
+ },
+ {
+  "id": "73f5c3b181",
+  "en": "For most homes on grid-connected solar, it is roughly 4–8 years in most states, and up to about 10 years where tariffs are low. For example, the Delhi household above, with a 2.7 kW system costing ₹1.17 lakh after a ₹72,600 subsidy, generates about 4,200 units a year. It saves around ₹24,000 a year in bill savings and export credit, a payback of about <strong>4.8 years</strong>. Higher tariffs, more daytime use and sunnier states all shorten payback. Panels are usually warrantied for 25–30 years, so most of their life is free electricity. The <a href=\"guides/solar-payback-roi.html\">solar payback and ROI guide</a> shows payback and the yearly return by monthly units and by state, and the 25-year savings.",
+  "t": "ग्रिड से जुड़े सोलर वाले ज़्यादातर घरों के लिए, ज़्यादातर राज्यों में यह लगभग 4–8 साल है, और जहाँ टैरिफ कम है वहाँ लगभग 10 साल तक। उदाहरण के लिए, ऊपर वाला दिल्ली का परिवार, जिसका 2.7 kW सिस्टम ₹72,600 की सब्सिडी के बाद ₹1.17 लाख का पड़ता है, साल में लगभग 4,200 यूनिट बनाता है। बिल की बचत और एक्सपोर्ट क्रेडिट मिलाकर यह साल में लगभग ₹24,000 बचाता है, यानी पेबैक लगभग <strong>4.8 साल</strong>। ज़्यादा टैरिफ, दिन में ज़्यादा खपत और ज़्यादा धूप वाले राज्य, ये सब पेबैक को छोटा करते हैं। पैनलों पर आम तौर पर 25–30 साल की वारंटी होती है, इसलिए उनकी ज़्यादातर उम्र में बिजली मुफ़्त मिलती है। <a href=\"guides/solar-payback-roi.html\">सोलर पेबैक और ROI गाइड</a> मासिक यूनिट और राज्य के हिसाब से पेबैक और सालाना रिटर्न, और 25 साल की बचत दिखाती है।"
+ },
+ {
+  "id": "03d2d304b1",
+  "en": "Does the PM Surya Ghar subsidy apply to off-grid or commercial solar?",
+  "t": "क्या पीएम सूर्य घर सब्सिडी ऑफ-ग्रिड या कमर्शियल सोलर पर मिलती है?"
+ },
+ {
+  "id": "dd68ef8856",
+  "en": "No. The PM Surya Ghar subsidy is for grid-connected rooftop systems on residential connections, installed through a vendor registered on the national portal. Off-grid battery systems and commercial or industrial connections are not eligible, so the calculator shows ₹0 subsidy for them. Businesses can instead claim accelerated depreciation.",
+  "t": "नहीं। पीएम सूर्य घर सब्सिडी घरेलू कनेक्शन पर ग्रिड से जुड़े रूफटॉप सिस्टम के लिए है, जो राष्ट्रीय पोर्टल पर रजिस्टर्ड वेंडर से लगवाए गए हों। ऑफ-ग्रिड बैटरी सिस्टम और कमर्शियल या इंडस्ट्रियल कनेक्शन इसके पात्र नहीं हैं, इसलिए कैलकुलेटर उनके लिए ₹0 सब्सिडी दिखाता है। इसके बजाय व्यवसाय एक्सेलेरेटेड डेप्रिसिएशन का फायदा ले सकते हैं।"
+ },
+ {
+  "id": "65c2827ba7",
+  "en": "Can I use this solar calculator for my state?",
+  "t": "क्या मैं यह सोलर कैलकुलेटर अपने राज्य के लिए इस्तेमाल कर सकता हूँ?"
+ },
+ {
+  "id": "bd41271b96",
+  "en": "Yes. Choose your state in step 2 and the calculator fills in that state's domestic tariff and solar buyback rate, and uses its peak sun hours, which run from 4.5 a day in Kerala and West Bengal to 6.5 in Rajasthan. You can overwrite the tariff and buyback rate with the figures on your own bill. The same 300 units a month needs about <strong>1.6 kW</strong> of solar in Rajasthan but <strong>2.3 kW</strong> in Kerala, and a 3 kW system pays back in about 4.5 years in Rajasthan against 9.3 years in Goa, where power is cheapest. Each <a href=\"#more\">state page</a> links to this calculator with the state already selected, and the <a href=\"tariffs/index.html#payback-by-state\">state payback table</a> compares all 22.",
+  "t": "हाँ। स्टेप 2 में अपना राज्य चुनें, कैलकुलेटर उस राज्य का घरेलू टैरिफ और सोलर बायबैक रेट भर देता है और वहाँ के पीक सन आवर्स इस्तेमाल करता है, जो केरल और पश्चिम बंगाल में 4.5 घंटे रोज़ से लेकर राजस्थान में 6.5 तक हैं। आप टैरिफ और बायबैक रेट की जगह अपने बिल के आंकड़े डाल सकते हैं। हर महीने वही 300 यूनिट के लिए राजस्थान में लगभग <strong>1.6 kW</strong> सोलर चाहिए, जबकि केरल में <strong>2.3 kW</strong>, और 3 kW सिस्टम का पेबैक राजस्थान में लगभग 4.5 साल है, जबकि गोवा में, जहाँ बिजली सबसे सस्ती है, 9.3 साल। हर <a href=\"#more\">राज्य का पेज</a> इस कैलकुलेटर से लिंक करता है जिसमें वह राज्य पहले से चुना होता है, और <a href=\"tariffs/index.html#payback-by-state\">राज्यवार पेबैक टेबल</a> सभी 22 राज्यों की तुलना करती है।"
+ }
+]

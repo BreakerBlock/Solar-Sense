@@ -1,0 +1,252 @@
+[
+ {
+  "id": "b584e21c65",
+  "en": "From bill savings",
+  "t": "பில் சேமிப்பிலிருந்து"
+ },
+ {
+  "id": "2e6e5c2dd4",
+  "en": "% of earnings",
+  "t": "% வருமானப் பங்கு"
+ },
+ {
+  "id": "680b9bd079",
+  "en": "From export",
+  "t": "ஏற்றுமதியிலிருந்து"
+ },
+ {
+  "id": "da49cd8a3e",
+  "en": "Blended rate",
+  "t": "சராசரி விகிதம்"
+ },
+ {
+  "id": "35332dc23c",
+  "en": "per kWh generated",
+  "t": "உற்பத்தியாகும் ஒரு kWh-க்கு"
+ },
+ {
+  "id": "c5fa073623",
+  "en": "<strong>The self-consumption gap:</strong> You export ",
+  "t": "<strong>சுய பயன்பாட்டு இடைவெளி:</strong> நீங்கள் "
+ },
+ {
+  "id": "fb49506d62",
+  "en": " kWh at ₹",
+  "t": " kWh-ஐ ₹"
+ },
+ {
+  "id": "f9afe87315",
+  "en": " that would be worth ₹",
+  "t": " விலைக்கு ஏற்றுமதி செய்கிறீர்கள்; அவற்றை நீங்களே பயன்படுத்தினால் மதிப்பு ₹"
+ },
+ {
+  "id": "c31069aab5",
+  "en": " if you used them. That gap costs you <strong>₹",
+  "t": " ஆக இருக்கும். இந்த இடைவெளியால் உங்களுக்கு இழப்பு <strong>₹"
+ },
+ {
+  "id": "b00af93150",
+  "en": "/year</strong>. Every 10 percentage points of self-consumption you can shift adds roughly <strong>₹",
+  "t": "/ஆண்டு</strong>. சுய பயன்பாட்டை ஒவ்வொரு 10 சதவீதப் புள்ளி பகலுக்கு மாற்றும்போதும் சுமார் <strong>₹"
+ },
+ {
+  "id": "1dd6142b4e",
+  "en": "/year</strong>. Practical moves: charge an EV during daylight, run the washing machine and dishwasher at noon, pre-cool the house before evening, heat water electrically instead of with gas.",
+  "t": "/ஆண்டு</strong> கூடுதலாகக் கிடைக்கும். நடைமுறை வழிகள்: பகலில் EV சார்ஜ் செய்யுங்கள், வாஷிங் மெஷின், டிஷ்வாஷரை மதியம் இயக்குங்கள், மாலைக்கு முன் வீட்டை முன்கூட்டியே குளிரூட்டுங்கள், கேஸுக்குப் பதிலாக மின்சாரத்தில் தண்ணீர் சூடாக்குங்கள்."
+ },
+ {
+  "id": "b30b9f28bc",
+  "en": "on ₹",
+  "t": "முதலீடு ₹"
+ },
+ {
+  "id": "89a10961b9",
+  "en": "Payback",
+  "t": "திரும்பும் காலம்"
+ },
+ {
+  "id": "513dc6a99b",
+  "en": "Break-even year",
+  "t": "செலவு ஈடாகும் ஆண்டு"
+ },
+ {
+  "id": "e205532cc1",
+  "en": "Yr ",
+  "t": "ஆண்டு "
+ },
+ {
+  "id": "2b65b5f845",
+  "en": "incl. O&M + escalation",
+  "t": "O&M + விலை உயர்வு உட்பட"
+ },
+ {
+  "id": "aee6e3b09b",
+  "en": "25-yr net",
+  "t": "25 ஆண்டு நிகரம்"
+ },
+ {
+  "id": "0c2f4511b3",
+  "en": "after all costs",
+  "t": "அனைத்துச் செலவுகளுக்கும் பின்"
+ },
+ {
+  "id": "6331c6357b",
+  "en": "<strong>Reading this:</strong> Your ",
+  "t": "<strong>இதைப் புரிந்துகொள்ள:</strong> உங்கள் "
+ },
+ {
+  "id": "4f80fb4f1b",
+  "en": "% annual yield is the return on the ₹",
+  "t": "% ஆண்டு வருவாய் விகிதம் என்பது நீங்கள் உண்மையில் செலவிடும் ₹"
+ },
+ {
+  "id": "417c249f6e",
+  "en": " you actually spend. ",
+  "t": " தொகைக்குக் கிடைக்கும் வருமானம். "
+ },
+ {
+  "id": "2d90ba92c4",
+  "en": "That comfortably beats a fixed deposit and most debt funds, and it is effectively tax-free since avoided electricity bills are not income.",
+  "t": "இது ஃபிக்ஸட் டெபாசிட், பெரும்பாலான டெட் ஃபண்டுகளை விட நன்றாகவே அதிகம்; தவிர்க்கப்பட்ட மின் பில்கள் வருமானம் அல்ல என்பதால் இது நடைமுறையில் வரி இல்லாதது."
+ },
+ {
+  "id": "e49b03cc5b",
+  "en": "That is competitive with debt mutual funds, and it is effectively tax-free since avoided bills are not taxable income.",
+  "t": "இது டெட் மியூச்சுவல் ஃபண்டுகளுக்கு இணையானது; தவிர்க்கப்பட்ட பில்கள் வரிக்குட்பட்ட வருமானம் அல்ல என்பதால் இது நடைமுறையில் வரி இல்லாதது."
+ },
+ {
+  "id": "74639ca56a",
+  "en": "That is modest — check whether your self-consumption assumption is realistic, or whether a smaller system sized closer to your own load would pay back faster.",
+  "t": "இது மிதமானது — உங்கள் சுய பயன்பாட்டு அனுமானம் யதார்த்தமானதா, அல்லது உங்கள் சொந்த லோடுக்கு நெருக்கமான சிறிய சிஸ்டம் விரைவில் முதலீட்டைத் திருப்பித் தருமா எனச் சரிபாருங்கள்."
+ },
+ {
+  "id": "018c404e84",
+  "en": " The yield improves every year as grid tariffs rise ~3% annually while your cost is fixed. ",
+  "t": " கிரிட் கட்டணங்கள் ஆண்டுக்கு ~3% உயரும் நிலையில் உங்கள் செலவு நிலையாக இருப்பதால், வருவாய் விகிதம் ஒவ்வொரு ஆண்டும் மேம்படும். "
+ },
+ {
+  "id": "2d63d40354",
+  "en": "<br><br><strong>Note:</strong> Your system is capped by sanctioned load, not by space. Upgrading your connection could unlock ",
+  "t": "<br><br><strong>குறிப்பு:</strong> உங்கள் சிஸ்டம் இடத்தால் அல்ல, அனுமதிக்கப்பட்ட லோடால் வரம்பிடப்பட்டுள்ளது. இணைப்பை மேம்படுத்தினால் கூடுதலாக "
+ },
+ {
+  "id": "29635998d4",
+  "en": " kWp of additional capacity.",
+  "t": " kWp திறனைப் பெறலாம்."
+ },
+ {
+  "id": "6b43d5be42",
+  "en": "25-yr cumulative",
+  "t": "25 ஆண்டு மொத்தம்"
+ },
+ {
+  "id": "4ce4b2f88b",
+  "en": "net of O&M",
+  "t": "O&M கழித்து"
+ },
+ {
+  "id": "23cff176a7",
+  "en": "Lifetime generation",
+  "t": "வாழ்நாள் உற்பத்தி"
+ },
+ {
+  "id": "bba65b3bf3",
+  "en": "kWh over 25 yrs",
+  "t": "25 ஆண்டுகளில் kWh"
+ },
+ {
+  "id": "769bbfe4ec",
+  "en": "Effective cost",
+  "t": "நடைமுறைச் செலவு"
+ },
+ {
+  "id": "74882c46a8",
+  "en": "₹/kWh over life",
+  "t": "வாழ்நாளில் ₹/kWh"
+ },
+ {
+  "id": "39020c319f",
+  "en": "Space",
+  "t": "இடம்"
+ },
+ {
+  "id": "df1ad7347c",
+  "en": "Before anything else, <strong>call your DISCOM</strong> and confirm your sanctioned load and export cap. That single number determines your maximum legal system size — and it kills more projects than cost does.",
+  "t": "எல்லாவற்றுக்கும் முன், <strong>உங்கள் DISCOM-ஐ அழைத்து</strong> உங்கள் அனுமதிக்கப்பட்ட லோடையும் ஏற்றுமதி வரம்பையும் உறுதிசெய்யுங்கள். அந்த ஒரு எண்ணே நீங்கள் சட்டப்படி பொருத்தக்கூடிய அதிகபட்ச சிஸ்டம் அளவைத் தீர்மானிக்கிறது — செலவை விட இதுவே அதிகத் திட்டங்களை நிறுத்துகிறது."
+ },
+ {
+  "id": "ad5677f07d",
+  "en": "Type",
+  "t": "வகை"
+ },
+ {
+  "id": "d60782e564",
+  "en": "Off-grid",
+  "t": "ஆஃப்-கிரிட்"
+ },
+ {
+  "id": "fe434f5891",
+  "en": "Hybrid",
+  "t": "ஹைப்ரிட்"
+ },
+ {
+  "id": "b3589ab478",
+  "en": "On-grid",
+  "t": "ஆன்-கிரிட்"
+ },
+ {
+  "id": "0970e42a99",
+  "en": " years",
+  "t": " ஆண்டுகள்"
+ },
+ {
+  "id": "23592548a8",
+  "en": "Off-grid lives or dies on <strong>battery sizing</strong>, not panels. These are the kinds of vendors to shortlist — prioritise a strong local service network, since you'll need them when the bank misbehaves.",
+  "t": "ஆஃப்-கிரிட்டின் வெற்றி தோல்வி பேனல்களில் அல்ல, <strong>பேட்டரி அளவில்</strong> தான் உள்ளது. பட்டியலிட வேண்டிய விற்பனையாளர் வகைகள் இவை — வலுவான உள்ளூர் சர்வீஸ் நெட்வொர்க்குக்கு முன்னுரிமை கொடுங்கள், ஏனெனில் பேங்க் பிரச்சனை செய்யும்போது அவர்கள் தேவைப்படுவார்கள்."
+ },
+ {
+  "id": "0f2dab9c36",
+  "en": "These are the categories of vendor to shortlist — all should handle PM Surya Ghar paperwork and net-metering registration with <strong>",
+  "t": "பட்டியலிட வேண்டிய விற்பனையாளர் வகைகள் இவை — அனைவரும் PM Surya Ghar ஆவணப் பணிகளையும் நெட் மீட்டரிங் பதிவையும் <strong>"
+ },
+ {
+  "id": "f5ab7fd558",
+  "en": "your DISCOM",
+  "t": "உங்கள் DISCOM"
+ },
+ {
+  "id": "d5f1a01b18",
+  "en": "</strong>. Specific company names are deliberately left out; use this to know what to look for, then compare local options.",
+  "t": "</strong>-உடன் கையாள வேண்டும். குறிப்பிட்ட நிறுவனப் பெயர்கள் வேண்டுமென்றே தவிர்க்கப்பட்டுள்ளன; எதைத் தேட வேண்டும் என அறிய இதைப் பயன்படுத்தி, பிறகு உள்ளூர் விருப்பங்களை ஒப்பிடுங்கள்."
+ },
+ {
+  "id": "406402148b",
+  "en": "Please enter your name.",
+  "t": "உங்கள் பெயரை உள்ளிடவும்."
+ },
+ {
+  "id": "3d14daa879",
+  "en": "Please enter a valid 10-digit Indian mobile number.",
+  "t": "சரியான 10 இலக்க இந்திய மொபைல் எண்ணை உள்ளிடவும்."
+ },
+ {
+  "id": "eea8aa8953",
+  "en": "Please enter a valid 6-digit pincode.",
+  "t": "சரியான 6 இலக்க பின்கோடை உள்ளிடவும்."
+ },
+ {
+  "id": "de3fcb8438",
+  "en": "Please tick the consent box so installers can contact you.",
+  "t": "இன்ஸ்டாலர்கள் உங்களைத் தொடர்புகொள்ள, ஒப்புதல் பெட்டியில் டிக் செய்யவும்."
+ },
+ {
+  "id": "28415ea7bd",
+  "en": "Submitting…",
+  "t": "சமர்ப்பிக்கிறது…"
+ },
+ {
+  "id": "afa41b521f",
+  "en": "bad status",
+  "t": "தவறான நிலை"
+ }
+]

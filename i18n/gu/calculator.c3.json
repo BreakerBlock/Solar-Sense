@@ -1,0 +1,302 @@
+[
+ {
+  "id": "fc225e2a2f",
+  "en": "✗ No export",
+  "t": "✗ એક્સપોર્ટ નહીં"
+ },
+ {
+  "id": "6d5a3988b6",
+  "en": "✓ Primary income",
+  "t": "✓ મુખ્ય આવક"
+ },
+ {
+  "id": "aba394dfcc",
+  "en": "Typical payback",
+  "t": "સામાન્ય પેબેક"
+ },
+ {
+  "id": "5dd5f012be",
+  "en": "3–5 yrs",
+  "t": "3–5 વર્ષ"
+ },
+ {
+  "id": "013e24d9ff",
+  "en": "6–9 yrs",
+  "t": "6–9 વર્ષ"
+ },
+ {
+  "id": "e07369b41b",
+  "en": "5–7 yrs",
+  "t": "5–7 વર્ષ"
+ },
+ {
+  "id": "0d77b0f858",
+  "en": "Maintenance",
+  "t": "જાળવણી"
+ },
+ {
+  "id": "a63c970d79",
+  "en": "Low",
+  "t": "ઓછી"
+ },
+ {
+  "id": "93f54012b0",
+  "en": "Medium <small>(battery swap yr 6)</small>",
+  "t": "મધ્યમ <small>(6ઠ્ઠા વર્ષે બેટરી બદલવી)</small>"
+ },
+ {
+  "id": "6a148d9baf",
+  "en": "Low–Medium",
+  "t": "ઓછી–મધ્યમ"
+ },
+ {
+  "id": "4d039aa35d",
+  "en": "DISCOM approval",
+  "t": "DISCOMની મંજૂરી"
+ },
+ {
+  "id": "4da5a5601d",
+  "en": "Required",
+  "t": "જરૂરી"
+ },
+ {
+  "id": "ae6d49f902",
+  "en": "Not needed",
+  "t": "જરૂર નથી"
+ },
+ {
+  "id": "d927104f16",
+  "en": "Required + load check",
+  "t": "જરૂરી + લોડની તપાસ"
+ },
+ {
+  "id": "e5e7944846",
+  "en": "Main constraint",
+  "t": "મુખ્ય મર્યાદા"
+ },
+ {
+  "id": "8636123d1a",
+  "en": "Your bill size",
+  "t": "તમારા બિલની રકમ"
+ },
+ {
+  "id": "13e683c43f",
+  "en": "Battery cost",
+  "t": "બેટરીનો ખર્ચ"
+ },
+ {
+  "id": "e937fe174d",
+  "en": "Sanctioned load cap",
+  "t": "સેંક્શન્ડ લોડની મર્યાદા"
+ },
+ {
+  "id": "bb97a1d65e",
+  "en": "Best for",
+  "t": "કોના માટે શ્રેષ્ઠ"
+ },
+ {
+  "id": "ca800ab47f",
+  "en": "Urban homes, stable grid",
+  "t": "શહેરી ઘરો, સ્થિર ગ્રિડ"
+ },
+ {
+  "id": "4df69a44c9",
+  "en": "Rural, outage-prone",
+  "t": "ગ્રામીણ, વારંવાર વીજળી જતી હોય ત્યાં"
+ },
+ {
+  "id": "617b133c60",
+  "en": "Big terraces, sheds, plots",
+  "t": "મોટી અગાસી, શેડ, પ્લોટ"
+ },
+ {
+  "id": "4a0c3d9ef6",
+  "en": "Select a purchase type to continue →",
+  "t": "આગળ વધવા ખરીદીનો પ્રકાર પસંદ કરો →"
+ },
+ {
+  "id": "b01590926c",
+  "en": "Step Two",
+  "t": "પગલું બે"
+ },
+ {
+  "id": "cb622c91df",
+  "en": "Configure your system",
+  "t": "તમારી સિસ્ટમ ગોઠવો"
+ },
+ {
+  "id": "aa55d72d43",
+  "en": "Location &amp; tariff",
+  "t": "સ્થળ અને ટેરિફ"
+ },
+ {
+  "id": "d248ad75f2",
+  "en": "State",
+  "t": "રાજ્ય"
+ },
+ {
+  "id": "1f6547fdd4",
+  "en": "Select state…",
+  "t": "રાજ્ય પસંદ કરો…"
+ },
+ {
+  "id": "563c5f272f",
+  "en": "Electricity tariff (₹/kWh)",
+  "t": "વીજળી ટેરિફ (₹/kWh)"
+ },
+ {
+  "id": "ec1e1d2059",
+  "en": "Export / buyback rate (₹/kWh)",
+  "t": "એક્સપોર્ટ / બાયબેક રેટ (₹/kWh)"
+ },
+ {
+  "id": "72cab59ede",
+  "en": "Sanctioned load (kW) <span style=\"font-weight:400;color:var(--tx3)\">from your bill</span>",
+  "t": "સેંક્શન્ડ લોડ (kW) <span style=\"font-weight:400;color:var(--tx3)\">તમારા બિલ પરથી</span>"
+ },
+ {
+  "id": "94e9302cff",
+  "en": "How would you like to calculate?",
+  "t": "તમે કેવી રીતે ગણતરી કરવા માગો છો?"
+ },
+ {
+  "id": "57b2858788",
+  "en": "⚙️ By Appliances",
+  "t": "⚙️ ઉપકરણો દ્વારા"
+ },
+ {
+  "id": "a63c0d7a0f",
+  "en": "List what you own. Most accurate for sizing.",
+  "t": "તમારી પાસે જે છે તેની યાદી બનાવો. સાઇઝ માટે સૌથી સચોટ."
+ },
+ {
+  "id": "df3c727cda",
+  "en": "₹ By Monthly Bill",
+  "t": "₹ માસિક બિલ દ્વારા"
+ },
+ {
+  "id": "5419fb71d1",
+  "en": "Enter your average bill amount or units.",
+  "t": "તમારા બિલની સરેરાશ રકમ કે યુનિટ દાખલ કરો."
+ },
+ {
+  "id": "a71f7be5be",
+  "en": "Average monthly bill (₹)",
+  "t": "સરેરાશ માસિક બિલ (₹)"
+ },
+ {
+  "id": "6b983d0079",
+  "en": "— or — monthly units (kWh)",
+  "t": "— અથવા — માસિક યુનિટ (kWh)"
+ },
+ {
+  "id": "103783724f",
+  "en": "Enter your bill or units to estimate daily load.",
+  "t": "રોજના લોડનો અંદાજ કાઢવા તમારું બિલ કે યુનિટ દાખલ કરો."
+ },
+ {
+  "id": "ff45b5b1d7",
+  "en": "Your appliances",
+  "t": "તમારાં ઉપકરણો"
+ },
+ {
+  "id": "2ad4dc42e3",
+  "en": "Set quantity, daily hours, and wattage. Click ✕ to skip any item.",
+  "t": "સંખ્યા, રોજના કલાક અને વોટેજ નક્કી કરો. કોઈ વસ્તુ છોડવા ✕ પર ક્લિક કરો."
+ },
+ {
+  "id": "f4a0ec594f",
+  "en": "✎ Watts column is editable",
+  "t": "✎ વોટનું કૉલમ બદલી શકાય છે"
+ },
+ {
+  "id": "94022cc376",
+  "en": "Appliance",
+  "t": "ઉપકરણ"
+ },
+ {
+  "id": "ea7900b9d2",
+  "en": "Qty",
+  "t": "સંખ્યા"
+ },
+ {
+  "id": "c17177b746",
+  "en": "Hrs/day",
+  "t": "કલાક/દિવસ"
+ },
+ {
+  "id": "f806ce7e53",
+  "en": "Watts ✎",
+  "t": "વોટ ✎"
+ },
+ {
+  "id": "57b477d2f4",
+  "en": "Off",
+  "t": "બંધ"
+ },
+ {
+  "id": "a05f5be0e0",
+  "en": "+ Add custom appliance",
+  "t": "+ તમારું પોતાનું ઉપકરણ ઉમેરો"
+ },
+ {
+  "id": "a967d73a4c",
+  "en": "Options",
+  "t": "વિકલ્પો"
+ },
+ {
+  "id": "332119d118",
+  "en": "Exclude high-powered appliances",
+  "t": "વધુ પાવરવાળાં ઉપકરણો બાકાત રાખો"
+ },
+ {
+  "id": "3dc1e1c37f",
+  "en": "ACs, geysers, OTG, EV charger — let the grid handle these",
+  "t": "AC, ગીઝર, OTG, EV ચાર્જર — આ ગ્રિડ પર છોડી દો"
+ },
+ {
+  "id": "30763ba447",
+  "en": "Add battery backup (hybrid)",
+  "t": "બેટરી બેકઅપ ઉમેરો (હાઇબ્રિડ)"
+ },
+ {
+  "id": "c25faaa26c",
+  "en": "Keeps essentials running during outages. Adds ~60% to cost.",
+  "t": "વીજળી જાય ત્યારે જરૂરી ઉપકરણો ચાલુ રાખે છે. ખર્ચમાં ~60% ઉમેરો થાય છે."
+ },
+ {
+  "id": "be119e90a3",
+  "en": "Off-grid battery sizing",
+  "t": "ઓફ-ગ્રિડ બેટરીની સાઇઝ"
+ },
+ {
+  "id": "710296831d",
+  "en": "Days of autonomy",
+  "t": "સ્વતંત્રતાના દિવસો (ઓટોનોમી)"
+ },
+ {
+  "id": "188ad04334",
+  "en": "1 day — minimum, sunny climates",
+  "t": "1 દિવસ — ઓછામાં ઓછું, તડકાવાળી આબોહવા"
+ },
+ {
+  "id": "08ecfbd1fd",
+  "en": "1.5 days — recommended",
+  "t": "1.5 દિવસ — ભલામણ કરેલું"
+ },
+ {
+  "id": "004ce4621c",
+  "en": "2 days — monsoon-safe",
+  "t": "2 દિવસ — ચોમાસામાં સુરક્ષિત"
+ },
+ {
+  "id": "2aa1a3e7e7",
+  "en": "3 days — remote / critical",
+  "t": "3 દિવસ — દૂરનાં / જરૂરી સ્થળો"
+ },
+ {
+  "id": "3a9b87b874",
+  "en": "Battery chemistry",
+  "t": "બેટરીનો પ્રકાર"
+ }
+]

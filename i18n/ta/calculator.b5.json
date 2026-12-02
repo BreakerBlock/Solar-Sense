@@ -1,0 +1,277 @@
+[
+ {
+  "id": "2ee7abebb6",
+  "en": " kWp system needs ",
+  "t": " kWp சிஸ்டத்துக்கு "
+ },
+ {
+  "id": "a30ba34568",
+  "en": " sq ft. You have ",
+  "t": " sq ft தேவை. உங்களிடம் இன்னும் "
+ },
+ {
+  "id": "e4d0236c68",
+  "en": " sq ft to spare.",
+  "t": " sq ft கூடுதலாக உள்ளது."
+ },
+ {
+  "id": "2fcece47e7",
+  "en": " <strong>That's enough for another ",
+  "t": " <strong>இது இன்னும் "
+ },
+ {
+  "id": "5e7cd74a33",
+  "en": " kWp</strong> — consider the <em>Earn from Surplus Space</em> path instead.",
+  "t": " kWp-க்குப் போதுமானது</strong> — அதற்குப் பதிலாக <em>கூடுதல் இடத்திலிருந்து வருமானம்</em> வழியைப் பரிசீலியுங்கள்."
+ },
+ {
+  "id": "b31eb248fe",
+  "en": "<span style=\"color:var(--red)\">Doesn't fit with ",
+  "t": "<span style=\"color:var(--red)\">தேர்ந்தெடுத்த "
+ },
+ {
+  "id": "2c12414466",
+  "en": ".</span> Switching to <strong>",
+  "t": " பேனலுடன் பொருந்தாது.</span> <strong>"
+ },
+ {
+  "id": "fe046c2108",
+  "en": "%) drops the requirement to ",
+  "t": "%)-க்கு மாறினால் தேவை "
+ },
+ {
+  "id": "ee69324c69",
+  "en": " sq ft, which fits. Costs ",
+  "t": " sq ft ஆகக் குறையும், அது பொருந்தும். ஒரு வாட்டுக்கு "
+ },
+ {
+  "id": "aef5d32237",
+  "en": "% more per watt.",
+  "t": "% விலை அதிகம்."
+ },
+ {
+  "id": "4bae4e8c9f",
+  "en": "<span style=\"color:var(--red)\">Doesn't fit even with the highest-efficiency panel.</span> You'll need to reduce load — turn off some appliances in Step 2 — or accept a smaller system that covers part of your consumption.",
+  "t": "<span style=\"color:var(--red)\">மிக அதிக செயல்திறன் கொண்ட பேனலுடனும் பொருந்தாது.</span> லோடைக் குறைக்க வேண்டும் — படி 2-இல் சில சாதனங்களை அணைக்கவும் — அல்லது உங்கள் நுகர்வின் ஒரு பகுதியை மட்டும் ஈடுசெய்யும் சிறிய சிஸ்டத்தை ஏற்றுக்கொள்ளுங்கள்."
+ },
+ {
+  "id": "66f5da4a99",
+  "en": " kWp system needs <strong>",
+  "t": " kWp சிஸ்டத்துக்கு <strong>"
+ },
+ {
+  "id": "8e3a3c2e6a",
+  "en": " sq ft</strong> (",
+  "t": " sq ft</strong> ("
+ },
+ {
+  "id": "e5d5f024ab",
+  "en": " m²) — roughly <strong>",
+  "t": " m²) தேவை — சுமார் <strong>"
+ },
+ {
+  "id": "9bee22beb8",
+  "en": " panels</strong>. Pro: ",
+  "t": " பேனல்கள்</strong>. நன்மை: "
+ },
+ {
+  "id": "d658188550",
+  "en": "Your off-grid system",
+  "t": "உங்கள் ஆஃப்-கிரிட் சிஸ்டம்"
+ },
+ {
+  "id": "8dafbfc3ab",
+  "en": "Your hybrid system",
+  "t": "உங்கள் ஹைப்ரிட் சிஸ்டம்"
+ },
+ {
+  "id": "8c6fc15075",
+  "en": "Your on-grid system",
+  "t": "உங்கள் ஆன்-கிரிட் சிஸ்டம்"
+ },
+ {
+  "id": "dbe1f3e45e",
+  "en": "Battery is the biggest line item. Note the year-",
+  "t": "பேட்டரிதான் மிகப் பெரிய செலவு. ஆண்டு "
+ },
+ {
+  "id": "601a3c3ce6",
+  "en": " replacement.",
+  "t": "-இல் அதை மாற்ற வேண்டியிருக்கும் என்பதைக் கவனியுங்கள்."
+ },
+ {
+  "id": "17488185d5",
+  "en": "Itemised — every component and what it costs.",
+  "t": "விரிவான பட்டியல் — ஒவ்வொரு பாகமும் அதன் விலையும்."
+ },
+ {
+  "id": "a5a50b8cb9",
+  "en": "Daily load",
+  "t": "தினசரி லோடு"
+ },
+ {
+  "id": "b2b833de55",
+  "en": "System size",
+  "t": "சிஸ்டம் அளவு"
+ },
+ {
+  "id": "1294c3ae6d",
+  "en": " (35% oversized)",
+  "t": " (35% கூடுதல் அளவு)"
+ },
+ {
+  "id": "bc8bf1636a",
+  "en": "Area needed",
+  "t": "தேவையான இடம்"
+ },
+ {
+  "id": "1759076765",
+  "en": "Gross cost",
+  "t": "மொத்தச் செலவு"
+ },
+ {
+  "id": "5e6cfcb881",
+  "en": "all hardware",
+  "t": "அனைத்து ஹார்டுவேரும்"
+ },
+ {
+  "id": "066cc347aa",
+  "en": "Subsidy",
+  "t": "சப்சிடி"
+ },
+ {
+  "id": "1e5a11f45a",
+  "en": "not eligible off-grid",
+  "t": "ஆஃப்-கிரிட்டுக்குத் தகுதி இல்லை"
+ },
+ {
+  "id": "3c6ae093ef",
+  "en": "PM Surya Ghar subsidy",
+  "t": "PM Surya Ghar சப்சிடி"
+ },
+ {
+  "id": "dcde140744",
+  "en": "govt. benefit",
+  "t": "அரசு உதவி"
+ },
+ {
+  "id": "5f04d48ea1",
+  "en": "Net cost",
+  "t": "நிகரச் செலவு"
+ },
+ {
+  "id": "4184a5a1fc",
+  "en": "you pay",
+  "t": "நீங்கள் செலுத்துவது"
+ },
+ {
+  "id": "11609c007b",
+  "en": "<div class=\"cb-row\"><div class=\"cb-k\">Solar panels<small>",
+  "t": "<div class=\"cb-row\"><div class=\"cb-k\">சோலார் பேனல்கள்<small>"
+ },
+ {
+  "id": "53a2542bd1",
+  "en": "yr warranty</small></div><div class=\"cb-v\">",
+  "t": "ஆண்டு வாரண்டி</small></div><div class=\"cb-v\">"
+ },
+ {
+  "id": "e365338b7c",
+  "en": "Off-grid inverter with charge controller",
+  "t": "சார்ஜ் கண்ட்ரோலருடன் ஆஃப்-கிரிட் இன்வெர்ட்டர்"
+ },
+ {
+  "id": "4f8d327171",
+  "en": "Grid-tied string inverter, anti-islanding",
+  "t": "கிரிட்-டைடு ஸ்ட்ரிங் இன்வெர்ட்டர், ஆன்டி-ஐலண்டிங்"
+ },
+ {
+  "id": "6d8b71c76a",
+  "en": "<div class=\"cb-row\"><div class=\"cb-k\">Battery bank<small>",
+  "t": "<div class=\"cb-row\"><div class=\"cb-k\">பேட்டரி பேங்க்<small>"
+ },
+ {
+  "id": "07a173a38a",
+  "en": " kWh · ",
+  "t": " kWh · "
+ },
+ {
+  "id": "810077260f",
+  "en": "yr life · ",
+  "t": "ஆண்டு ஆயுள் · "
+ },
+ {
+  "id": "cee7d1a566",
+  "en": "% DoD</small></div><div class=\"cb-v\">",
+  "t": "% DoD</small></div><div class=\"cb-v\">"
+ },
+ {
+  "id": "eeeed30255",
+  "en": "<div class=\"cb-row\"><div class=\"cb-k\">Mounting structure<small>Galvanised steel, wind-rated</small></div><div class=\"cb-v\">",
+  "t": "<div class=\"cb-row\"><div class=\"cb-k\">மவுண்டிங் ஸ்ட்ரக்சர்<small>கால்வனைஸ்டு ஸ்டீல், காற்றைத் தாங்கும் தரம்</small></div><div class=\"cb-v\">"
+ },
+ {
+  "id": "c91ea003c0",
+  "en": "</div></div>\n  <div class=\"cb-row\"><div class=\"cb-k\">Balance of system<small>Cables, DC/AC boxes, earthing, lightning arrestor</small></div><div class=\"cb-v\">",
+  "t": "</div></div>\n  <div class=\"cb-row\"><div class=\"cb-k\">பேலன்ஸ் ஆஃப் சிஸ்டம்<small>கேபிள்கள், DC/AC பெட்டிகள், எர்த்திங், மின்னல் தடுப்பான்</small></div><div class=\"cb-v\">"
+ },
+ {
+  "id": "bd7b04a9eb",
+  "en": "</div></div>\n  <div class=\"cb-row\"><div class=\"cb-k\">Installation &amp; commissioning<small>Labour, testing, handover</small></div><div class=\"cb-v\">",
+  "t": "</div></div>\n  <div class=\"cb-row\"><div class=\"cb-k\">இன்ஸ்டாலேஷன் &amp; கமிஷனிங்<small>கூலி, சோதனை, ஒப்படைப்பு</small></div><div class=\"cb-v\">"
+ },
+ {
+  "id": "d412de7b92",
+  "en": "<div class=\"cb-row\"><div class=\"cb-k\">Bi-directional meter<small>Required for net metering</small></div><div class=\"cb-v\">",
+  "t": "<div class=\"cb-row\"><div class=\"cb-k\">பை-டைரக்ஷனல் மீட்டர்<small>நெட் மீட்டரிங்குக்குத் தேவை</small></div><div class=\"cb-v\">"
+ },
+ {
+  "id": "d856661dd5",
+  "en": "<div class=\"cb-row\" style=\"border-top:1px solid var(--bd);margin-top:4px;padding-top:11px\"><div class=\"cb-k\"><strong>Gross system cost</strong></div><div class=\"cb-v\">",
+  "t": "<div class=\"cb-row\" style=\"border-top:1px solid var(--bd);margin-top:4px;padding-top:11px\"><div class=\"cb-k\"><strong>மொத்த சிஸ்டம் செலவு</strong></div><div class=\"cb-v\">"
+ },
+ {
+  "id": "2f5871bef1",
+  "en": "<div class=\"cb-row sub\"><div class=\"cb-k\">Less: PM Surya Ghar subsidy<small>Credited post-commissioning</small></div><div class=\"cb-v\">− ",
+  "t": "<div class=\"cb-row sub\"><div class=\"cb-k\">கழிவு: PM Surya Ghar சப்சிடி<small>கமிஷனிங்குக்குப் பின் வரவு வைக்கப்படும்</small></div><div class=\"cb-v\">− "
+ },
+ {
+  "id": "716b20309e",
+  "en": "<div class=\"cb-row total\"><div class=\"cb-k\">Net cost to you</div><div class=\"cb-v\">",
+  "t": "<div class=\"cb-row total\"><div class=\"cb-k\">உங்களுக்கான நிகரச் செலவு</div><div class=\"cb-v\">"
+ },
+ {
+  "id": "3b7d12ed7a",
+  "en": "<div class=\"info i-a\" style=\"margin-top:14px\"><strong>Lifetime battery cost:</strong> Your ",
+  "t": "<div class=\"info i-a\" style=\"margin-top:14px\"><strong>வாழ்நாள் பேட்டரி செலவு:</strong> உங்கள் "
+ },
+ {
+  "id": "a7b7c99e2f",
+  "en": " bank lasts ~",
+  "t": " பேங்க் சுமார் ~"
+ },
+ {
+  "id": "229540e37e",
+  "en": " years. Over 25 years you'll replace it <strong>",
+  "t": " ஆண்டுகள் நீடிக்கும். 25 ஆண்டுகளில் அதை <strong>"
+ },
+ {
+  "id": "92a44175ca",
+  "en": " times",
+  "t": " முறை"
+ },
+ {
+  "id": "2c77b1d8c5",
+  "en": " time",
+  "t": " முறை"
+ },
+ {
+  "id": "953c3b8e4b",
+  "en": "</strong>, adding roughly <strong>",
+  "t": "</strong> மாற்ற வேண்டியிருக்கும்; இதனால் இன்றைய பண மதிப்பில் சுமார் <strong>"
+ },
+ {
+  "id": "fb029f9e57",
+  "en": "</strong> in today's money.</div>",
+  "t": "</strong> கூடுதல் செலவாகும்.</div>"
+ }
+]

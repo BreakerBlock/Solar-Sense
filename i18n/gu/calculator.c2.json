@@ -1,0 +1,302 @@
+[
+ {
+  "id": "4b54f80265",
+  "en": "Cheapest per kWp — no battery, which is 40–50% of an off-grid system",
+  "t": "પ્રતિ kWp સૌથી સસ્તું — બેટરી નહીં, જે ઓફ-ગ્રિડ સિસ્ટમના ખર્ચનો 40–50% ભાગ હોય છે"
+ },
+ {
+  "id": "9b07c82d2f",
+  "en": "Only configuration eligible for the <strong>PM Surya Ghar subsidy</strong> (up to ₹78,000)",
+  "t": "<strong>PM સૂર્ય ઘર સબસિડી</strong> (₹78,000 સુધી) માટે પાત્ર એકમાત્ર પ્રકાર"
+ },
+ {
+  "id": "e343833167",
+  "en": "Lowest maintenance — no battery replacement every 5–8 years",
+  "t": "સૌથી ઓછી જાળવણી — દર 5–8 વર્ષે બેટરી બદલવાની જરૂર નહીં"
+ },
+ {
+  "id": "13064ffab7",
+  "en": "Payback typically 3–5 years in high-tariff states",
+  "t": "ઊંચા ટેરિફવાળાં રાજ્યોમાં પેબેક સામાન્ય રીતે 3–5 વર્ષ"
+ },
+ {
+  "id": "46a789a794",
+  "en": "<strong>The catch:</strong> During a grid outage an on-grid inverter <em>shuts down automatically</em> — even in bright sunlight. This is mandatory anti-islanding safety so linemen repairing the grid aren't electrocuted by your exported power. If you have 4+ hour daily outages, that's a real problem.",
+  "t": "<strong>મુશ્કેલી:</strong> ગ્રિડની વીજળી જાય ત્યારે ઓન-ગ્રિડ ઇન્વર્ટર <em>આપોઆપ બંધ થઈ જાય છે</em> — તડકો હોય તો પણ. આ ફરજિયાત એન્ટિ-આઇલેન્ડિંગ સુરક્ષા છે, જેથી ગ્રિડ રિપેર કરતા લાઇનમેનને તમારી એક્સપોર્ટ થતી વીજળીથી કરંટ ન લાગે. જો તમારે ત્યાં રોજ 4+ કલાક વીજળી જતી હોય, તો આ ખરેખર સમસ્યા છે."
+ },
+ {
+  "id": "7877b9e578",
+  "en": "<strong>Best for:</strong> Urban and semi-urban homes with reliable grid supply and high bills. Under 2 hours of daily outage? This is almost always right.",
+  "t": "<strong>કોના માટે શ્રેષ્ઠ:</strong> ભરોસાપાત્ર ગ્રિડ સપ્લાય અને ઊંચા બિલવાળાં શહેરી અને અર્ધ-શહેરી ઘરો. રોજ 2 કલાકથી ઓછો પાવર કટ હોય? તો લગભગ હંમેશાં આ જ યોગ્ય છે."
+ },
+ {
+  "id": "6c481a81d0",
+  "en": "What is an Off-Grid system?",
+  "t": "ઓફ-ગ્રિડ સિસ્ટમ શું છે?"
+ },
+ {
+  "id": "33cacab450",
+  "en": "Full independence · battery storage · no subsidy",
+  "t": "સંપૂર્ણ સ્વતંત્રતા · બેટરી સ્ટોરેજ · સબસિડી નહીં"
+ },
+ {
+  "id": "5bf199959d",
+  "en": "An <strong>off-grid</strong> system is self-contained. Panels charge a battery bank during the day; the battery powers your home at night and through outages. You're either not connected to the DISCOM at all, or you keep the connection purely as backup.",
+  "t": "<strong>ઓફ-ગ્રિડ</strong> સિસ્ટમ પોતાનામાં સંપૂર્ણ હોય છે. દિવસે પેનલ બેટરી બેન્કને ચાર્જ કરે છે; રાત્રે અને વીજળી જાય ત્યારે બેટરી તમારા ઘરને વીજળી આપે છે. તમે DISCOM સાથે બિલકુલ જોડાયેલા નથી હોતા, અથવા કનેક્શન ફક્ત બેકઅપ તરીકે રાખો છો."
+ },
+ {
+  "id": "f82b708f95",
+  "en": "<strong>How the money works:</strong> You're not selling anything. Your return is the electricity bill you avoid entirely, plus the diesel generator you stop running. In areas with 6+ hours of daily load-shedding, DG fuel savings alone often justify the system.",
+  "t": "<strong>પૈસાનો હિસાબ કેવી રીતે થાય છે:</strong> તમે કંઈ વેચતા નથી. તમારું વળતર એટલે વીજળીનું બિલ જે તમારે બિલકુલ ભરવું પડતું નથી, ઉપરાંત ડીઝલ જનરેટર જે તમારે ચલાવવું પડતું નથી. જ્યાં રોજ 6+ કલાકનું લોડ-શેડિંગ હોય ત્યાં ઘણી વાર ફક્ત DGના ઈંધણની બચત જ સિસ્ટમને યોગ્ય ઠેરવે છે."
+ },
+ {
+  "id": "d567d08e57",
+  "en": "Works through blackouts — the single biggest reason people go off-grid",
+  "t": "બ્લેકઆઉટમાં પણ ચાલુ રહે છે — લોકો ઓફ-ગ્રિડ જાય તેનું સૌથી મોટું કારણ"
+ },
+ {
+  "id": "2f1a2f55d4",
+  "en": "No DISCOM paperwork, no net metering application, no approval wait",
+  "t": "DISCOMના કાગળો નહીં, નેટ મીટરિંગની અરજી નહીં, મંજૂરીની રાહ નહીં"
+ },
+ {
+  "id": "f95fc23b7e",
+  "en": "Essential for remote sites: farmhouses, hill stations, telecom towers",
+  "t": "દૂરનાં સ્થળો માટે જરૂરી: ફાર્મહાઉસ, હિલ સ્ટેશન, ટેલિકોમ ટાવર"
+ },
+ {
+  "id": "6680433e2d",
+  "en": "Replaces diesel generators, which now cost roughly ₹24–32 per unit in fuel alone",
+  "t": "ડીઝલ જનરેટરની જગ્યા લે છે, જેનો ખર્ચ હવે ફક્ત ઈંધણમાં જ પ્રતિ યુનિટ આશરે ₹24–32 થાય છે"
+ },
+ {
+  "id": "bafecee944",
+  "en": "<strong>The catch:</strong> Batteries are expensive and they die. Lead-acid lasts 4–6 years; lithium (LFP) lasts 10–15 but costs 2.5× upfront. Budget for a full replacement in year 6 with lead-acid. There is also <strong>no PM Surya Ghar subsidy</strong> for off-grid residential — the scheme requires grid connection and net metering.",
+  "t": "<strong>મુશ્કેલી:</strong> બેટરી મોંઘી છે અને તે ખરાબ થાય છે. લેડ-એસિડ 4–6 વર્ષ ચાલે છે; લિથિયમ (LFP) 10–15 વર્ષ ચાલે છે પણ શરૂઆતમાં 2.5× મોંઘી છે. લેડ-એસિડ સાથે 6ઠ્ઠા વર્ષે આખી બેટરી બદલવાનું બજેટ રાખો. ઉપરાંત, ઘરની ઓફ-ગ્રિડ સિસ્ટમ માટે <strong>PM સૂર્ય ઘર સબસિડી નથી</strong> — યોજનામાં ગ્રિડ કનેક્શન અને નેટ મીટરિંગ જરૂરી છે."
+ },
+ {
+  "id": "234130ab29",
+  "en": "<strong>Sizing is different:</strong> You size for your worst day, not your average. Two consecutive cloudy days with no grid means the battery carries the whole load. Off-grid systems run 30–50% oversized versus on-grid.",
+  "t": "<strong>સાઇઝ અલગ રીતે નક્કી થાય છે:</strong> તમે સરેરાશ દિવસ માટે નહીં, સૌથી ખરાબ દિવસ માટે સાઇઝ નક્કી કરો છો. ગ્રિડ વગર સતત બે વાદળછાયા દિવસ એટલે આખો લોડ બેટરી પર. ઓફ-ગ્રિડ સિસ્ટમ ઓન-ગ્રિડ કરતાં 30–50% મોટી હોય છે."
+ },
+ {
+  "id": "82465d2c64",
+  "en": "<strong>Best for:</strong> Rural homes, farmhouses, 4+ hours of daily outage, or anyone who cannot tolerate a power cut.",
+  "t": "<strong>કોના માટે શ્રેષ્ઠ:</strong> ગામડાંનાં ઘરો, ફાર્મહાઉસ, જ્યાં રોજ 4+ કલાક વીજળી જતી હોય, અથવા જે કોઈ પાવર કટ સહન ન કરી શકે."
+ },
+ {
+  "id": "6b01293022",
+  "en": "What about Hybrid systems?",
+  "t": "હાઇબ્રિડ સિસ્ટમ વિશે શું?"
+ },
+ {
+  "id": "84c63c6930",
+  "en": "Best of both · partial subsidy in some states",
+  "t": "બંનેનો ફાયદો · કેટલાંક રાજ્યોમાં આંશિક સબસિડી"
+ },
+ {
+  "id": "40b8d042ae",
+  "en": "A <strong>hybrid</strong> system is grid-tied <em>with</em> a battery. It exports surplus like on-grid, but keeps a small battery (2–5 kWh) to run essential loads during outages — lights, fans, fridge, router.",
+  "t": "<strong>હાઇબ્રિડ</strong> સિસ્ટમ બેટરી <em>સાથેની</em> ગ્રિડ-ટાઇડ સિસ્ટમ છે. તે ઓન-ગ્રિડની જેમ વધારાની વીજળી એક્સપોર્ટ કરે છે, પણ વીજળી જાય ત્યારે જરૂરી લોડ — લાઇટ, પંખા, ફ્રિજ, રાઉટર — ચલાવવા નાની બેટરી (2–5 kWh) રાખે છે."
+ },
+ {
+  "id": "893948c14c",
+  "en": "The battery is deliberately undersized. You aren't trying to run the AC through a 6-hour cut; you're keeping the fridge cold and the lights on. That keeps cost far below true off-grid.",
+  "t": "બેટરી જાણીજોઈને નાની રાખવામાં આવે છે. તમે 6 કલાકના પાવર કટમાં AC ચલાવવાનો પ્રયાસ નથી કરતા; તમે ફક્ત ફ્રિજ ઠંડું અને લાઇટ ચાલુ રાખો છો. તેથી ખર્ચ સાચી ઓફ-ગ્રિડ સિસ્ટમ કરતાં ઘણો ઓછો રહે છે."
+ },
+ {
+  "id": "e012c7eaeb",
+  "en": "<strong>Subsidy nuance:</strong> Several DISCOMs let the <em>solar portion</em> claim PM Surya Ghar subsidy as long as export capability and a net meter are installed. The battery is never subsidised. Rules vary — confirm before assuming.",
+  "t": "<strong>સબસિડીની બારીકી:</strong> ઘણી DISCOM એક્સપોર્ટની ક્ષમતા અને નેટ મીટર લગાવેલાં હોય તો <em>સોલર ભાગ</em> પર PM સૂર્ય ઘર સબસિડી મેળવવા દે છે. બેટરી પર ક્યારેય સબસિડી મળતી નથી. નિયમો અલગ અલગ છે — માની લેતાં પહેલાં ખાતરી કરો."
+ },
+ {
+  "id": "e3b85b7415",
+  "en": "<strong>Best for:</strong> Urban homes with occasional but disruptive outages, home offices, medical equipment. Costs roughly 1.5–1.7× an equivalent on-grid system.",
+  "t": "<strong>કોના માટે શ્રેષ્ઠ:</strong> ક્યારેક જ પણ મુશ્કેલી ઊભી કરતા પાવર કટવાળાં શહેરી ઘરો, હોમ ઓફિસ, મેડિકલ સાધનો. સમાન ઓન-ગ્રિડ સિસ્ટમ કરતાં ખર્ચ આશરે 1.5–1.7× થાય છે."
+ },
+ {
+  "id": "cda99bb8e9",
+  "en": "Configure this by choosing <strong>On-Grid</strong> and enabling battery backup in Step 2.",
+  "t": "આ માટે <strong>ઓન-ગ્રિડ</strong> પસંદ કરો અને પગલું 2 માં બેટરી બેકઅપ ચાલુ કરો."
+ },
+ {
+  "id": "b44e822c55",
+  "en": "Earning from surplus space",
+  "t": "વધારાની જગ્યામાંથી કમાણી"
+ },
+ {
+  "id": "1e589613e4",
+  "en": "Spare terrace, warehouse roof, or a plot of land",
+  "t": "ખાલી અગાસી, ગોડાઉનની છત કે જમીનનો પ્લોટ"
+ },
+ {
+  "id": "9d1c236642",
+  "en": "This is for people who have <strong>more space than they need power</strong>. A big terrace, a warehouse roof, a shed, half an acre of unused land behind the house. Instead of sizing solar to your own bill, you fill the space and sell the surplus.",
+  "t": "આ એવા લોકો માટે છે જેમની પાસે <strong>વીજળીની જરૂર કરતાં વધુ જગ્યા</strong> છે. મોટી અગાસી, ગોડાઉનની છત, શેડ, ઘર પાછળ પડેલી અડધો એકર ખાલી જમીન. તમારા પોતાના બિલ પ્રમાણે સોલરની સાઇઝ નક્કી કરવાને બદલે, તમે આખી જગ્યા ભરો છો અને વધારાની વીજળી વેચો છો."
+ },
+ {
+  "id": "c112469da8",
+  "en": "<strong>The core idea:</strong> Your own consumption might need 3 kWp. But you have room for 12 kWp. Those extra 9 kWp generate power you'll never use — so it goes to the grid, and the DISCOM pays you for it.",
+  "t": "<strong>મૂળ વિચાર:</strong> તમારા પોતાના વપરાશ માટે કદાચ 3 kWp જોઈએ. પણ તમારી પાસે 12 kWp જેટલી જગ્યા છે. એ વધારાના 9 kWp જે વીજળી બનાવે તે તમે ક્યારેય વાપરવાના નથી — તેથી તે ગ્રિડમાં જાય છે અને DISCOM તમને તેના પૈસા આપે છે."
+ },
+ {
+  "id": "ba614987b2",
+  "en": "<strong>What you actually earn:</strong> Self-consumed units are worth your full tariff (₹5–7.5/kWh) because you avoid buying them. Exported units earn the buyback rate (₹2–3.5/kWh), which is always lower. So the economics are strongest when you use as much as you can and sell the remainder.",
+  "t": "<strong>તમે ખરેખર કેટલું કમાઓ છો:</strong> જાતે વાપરેલા યુનિટની કિંમત તમારા પૂરા ટેરિફ (₹5–7.5/kWh) જેટલી છે, કારણ કે તમારે તે ખરીદવા પડતા નથી. એક્સપોર્ટ કરેલા યુનિટ પર બાયબેક રેટ (₹2–3.5/kWh) મળે છે, જે હંમેશાં ઓછો હોય છે. તેથી તમે શક્ય એટલું વધુ વાપરો અને બાકીનું વેચો ત્યારે અર્થશાસ્ત્ર સૌથી મજબૂત બને છે."
+ },
+ {
+  "id": "ebb7d9ec94",
+  "en": "<strong>Three practical scales:</strong>",
+  "t": "<strong>ત્રણ વ્યવહારુ સ્તર:</strong>"
+ },
+ {
+  "id": "2d1e3ceb46",
+  "en": "<strong>Spare rooftop (500–1,500 sq ft):</strong> 5–15 kWp. Still residential. PM Surya Ghar: max ₹78,000 central subsidy regardless of size. Same installer and paperwork as a standard home system.",
+  "t": "<strong>ખાલી છત (500–1,500 sq ft):</strong> 5–15 kWp. હજી પણ રહેણાંક. PM સૂર્ય ઘર: સાઇઝ ગમે તે હોય, કેન્દ્રની મહત્તમ ₹78,000 સબસિડી. સામાન્ય ઘરની સિસ્ટમ જેવા જ ઇન્સ્ટોલર અને કાગળો."
+ },
+ {
+  "id": "ff2955124e",
+  "en": "<strong>Warehouse / commercial roof (2,000–10,000 sq ft):</strong> 20–100 kWp. Crosses into commercial net metering. No residential subsidy, but accelerated depreciation gives a tax benefit if you have business income. A shop or small office on a 3–10 kW connection can use this mode too: enter your sanctioned load and set the export cap to 100%. <a href=\"guides/commercial-rooftop-solar.html#shops-small-offices\">See 3–10 kW shop sizes, costs and payback</a>.",
+  "t": "<strong>ગોડાઉન / કોમર્શિયલ છત (2,000–10,000 sq ft):</strong> 20–100 kWp. કોમર્શિયલ નેટ મીટરિંગમાં આવે છે. રહેણાંક સબસિડી નહીં, પણ જો તમારી વ્યવસાયિક આવક હોય તો એક્સિલરેટેડ ડેપ્રિસિયેશનથી ટેક્સમાં ફાયદો મળે છે. 3–10 kW કનેક્શનવાળી દુકાન કે નાની ઓફિસ પણ આ મોડ વાપરી શકે છે: તમારો સેંક્શન્ડ લોડ દાખલ કરો અને એક્સપોર્ટ મર્યાદા 100% રાખો. <a href=\"guides/commercial-rooftop-solar.html#shops-small-offices\">3–10 kW દુકાનની સાઇઝ, ખર્ચ અને પેબેક જુઓ</a>."
+ },
+ {
+  "id": "b2903a1513",
+  "en": "<strong>Small ground mount (0.25–2 acres):</strong> 50–400 kWp. Needs land conversion and a proper DISCOM application. This is where it becomes a genuine business rather than a bill-offset.",
+  "t": "<strong>નાની ગ્રાઉન્ડ માઉન્ટ સિસ્ટમ (0.25–2 એકર):</strong> 50–400 kWp. જમીનનો ઉપયોગ બદલાવવો (લેન્ડ કન્વર્ઝન) અને DISCOMમાં યોગ્ય અરજી જરૂરી. અહીં તે બિલ ઘટાડવાને બદલે ખરેખર વ્યવસાય બની જાય છે."
+ },
+ {
+  "id": "0eae9f5b6f",
+  "en": "<strong>The three real constraints:</strong>",
+  "t": "<strong>ત્રણ ખરી મર્યાદાઓ:</strong>"
+ },
+ {
+  "id": "5b2ab922fb",
+  "en": "<strong>Sanctioned load cap.</strong> Under the national rules, net metering is allowed up to your sanctioned load (and at most 500 kW), and most states follow that; a few DISCOMs set their own limits. If your connection is 5 kW, you may not be allowed to install 15 kWp without upgrading the connection. <em>Check this first — it kills more projects than cost does.</em>",
+  "t": "<strong>સેંક્શન્ડ લોડની મર્યાદા.</strong> રાષ્ટ્રીય નિયમો હેઠળ નેટ મીટરિંગ તમારા સેંક્શન્ડ લોડ સુધી (અને વધુમાં વધુ 500 kW) માન્ય છે, અને મોટા ભાગનાં રાજ્યો તેનું પાલન કરે છે; થોડી DISCOM પોતાની મર્યાદા નક્કી કરે છે. જો તમારું કનેક્શન 5 kWનું હોય, તો કનેક્શન અપગ્રેડ કર્યા વગર કદાચ તમને 15 kWp લગાવવાની મંજૂરી ન મળે. <em>આ પહેલાં તપાસો — ખર્ચ કરતાં આ કારણે વધુ પ્રોજેક્ટ અટકે છે.</em>"
+ },
+ {
+  "id": "9e3f60674e",
+  "en": "<strong>Subsidy ceiling.</strong> PM Surya Ghar is capped at ₹78,000 for any system 3 kW or larger — installing a bigger system gives no additional central subsidy.",
+  "t": "<strong>સબસિડીની મહત્તમ મર્યાદા.</strong> 3 kW કે તેથી મોટી કોઈપણ સિસ્ટમ માટે PM સૂર્ય ઘર સબસિડી ₹78,000 પર મર્યાદિત છે — મોટી સિસ્ટમ લગાવવાથી કેન્દ્રની વધારાની સબસિડી મળતી નથી."
+ },
+ {
+  "id": "73d9191da3",
+  "en": "<strong>Buyback isn't cash everywhere.</strong> Some DISCOMs credit units against future bills rather than paying cash. If you export far more than you consume, those credits may expire unused at year-end.",
+  "t": "<strong>બાયબેક દરેક જગ્યાએ રોકડમાં નથી મળતું.</strong> કેટલીક DISCOM રોકડ ચૂકવવાને બદલે યુનિટને ભવિષ્યનાં બિલોમાં ક્રેડિટ કરે છે. જો તમે વપરાશ કરતાં ઘણું વધારે એક્સપોર્ટ કરો, તો એ ક્રેડિટ વર્ષના અંતે વપરાયા વગર રદ થઈ શકે છે."
+ },
+ {
+  "id": "ab083f134f",
+  "en": "<strong>Realistic returns:</strong> A 10 kWp rooftop in Delhi (₹7/kWh) on a home using about 600 units a month self-uses about 47% of its output and, in this calculator, returns about 16% in the first year and pays back in about 6.3 years. Push self-consumption higher (run the AC, charge an EV during the day) and it improves sharply; export most of it and the yield falls towards 10–13%. <a href=\"guides/surplus-space.html\">Worked tables for 5–20 kW and 10 states</a>.",
+  "t": "<strong>વાસ્તવિક વળતર:</strong> દિલ્હીમાં (₹7/kWh) મહિને લગભગ 600 યુનિટ વાપરતા ઘર પર 10 kWp રૂફટોપ સિસ્ટમ તેના ઉત્પાદનનો લગભગ 47% જાતે વાપરે છે અને, આ કેલ્ક્યુલેટરમાં, પહેલા વર્ષે લગભગ 16% વળતર આપે છે અને લગભગ 6.3 વર્ષમાં પેબેક થાય છે. જાતે વપરાશ વધારો (દિવસે AC ચલાવો, EV ચાર્જ કરો) તો તે ઝડપથી સુધરે છે; મોટા ભાગની વીજળી એક્સપોર્ટ કરો તો વળતર 10–13% તરફ ઘટે છે. <a href=\"guides/surplus-space.html\">5–20 kW અને 10 રાજ્યો માટે ગણતરી સાથેનાં કોષ્ટકો</a>."
+ },
+ {
+  "id": "f290ccb296",
+  "en": "<strong>Best for:</strong> Homeowners with large terraces, small businesses with warehouse roofs, or anyone sitting on an idle plot near an existing electricity connection.",
+  "t": "<strong>કોના માટે શ્રેષ્ઠ:</strong> મોટી અગાસીવાળા ઘરમાલિકો, ગોડાઉનની છતવાળા નાના વ્યવસાયો, અથવા હાલના વીજ કનેક્શનની નજીક ખાલી પ્લોટ ધરાવતી કોઈપણ વ્યક્તિ."
+ },
+ {
+  "id": "b3cc369bee",
+  "en": "Side-by-side comparison",
+  "t": "સાથે-સાથે સરખામણી"
+ },
+ {
+  "id": "c8455ac655",
+  "en": "All figures for a typical residential setup, 2025 prices.",
+  "t": "બધા આંકડા સામાન્ય રહેણાંક સેટઅપ માટે, 2025ના ભાવે."
+ },
+ {
+  "id": "14ae0793a8",
+  "en": "Surplus Space",
+  "t": "વધારાની જગ્યા"
+ },
+ {
+  "id": "bacac6d3cc",
+  "en": "Sized to",
+  "t": "સાઇઝ શેના આધારે"
+ },
+ {
+  "id": "7d9fa1359d",
+  "en": "Your consumption",
+  "t": "તમારો વપરાશ"
+ },
+ {
+  "id": "2e885a6729",
+  "en": "Your worst day",
+  "t": "તમારો સૌથી ખરાબ દિવસ"
+ },
+ {
+  "id": "7787299a40",
+  "en": "Your available space",
+  "t": "તમારી ઉપલબ્ધ જગ્યા"
+ },
+ {
+  "id": "eb919c65b3",
+  "en": "Battery required",
+  "t": "બેટરી જરૂરી"
+ },
+ {
+  "id": "1f8441ab64",
+  "en": "No",
+  "t": "ના"
+ },
+ {
+  "id": "ef3ae3d2de",
+  "en": "Yes",
+  "t": "હા"
+ },
+ {
+  "id": "269f007d46",
+  "en": "Cost per kWp",
+  "t": "પ્રતિ kWp ખર્ચ"
+ },
+ {
+  "id": "c4eac6f628",
+  "en": "₹50–65k <small>(scale discount)</small>",
+  "t": "₹50–65k <small>(મોટા પાયાનું ડિસ્કાઉન્ટ)</small>"
+ },
+ {
+  "id": "57cbf97ffc",
+  "en": "PM Surya Ghar subsidy",
+  "t": "PM સૂર્ય ઘર સબસિડી"
+ },
+ {
+  "id": "a04292274e",
+  "en": "✓ Max ₹78,000",
+  "t": "✓ મહત્તમ ₹78,000"
+ },
+ {
+  "id": "39a67ebde8",
+  "en": "✗ Not eligible",
+  "t": "✗ પાત્ર નથી"
+ },
+ {
+  "id": "177a025cae",
+  "en": "✓ Max ₹78,000 (≥3kWp)",
+  "t": "✓ મહત્તમ ₹78,000 (≥3kWp)"
+ },
+ {
+  "id": "7e305f57ca",
+  "en": "Works during blackout",
+  "t": "બ્લેકઆઉટમાં ચાલે"
+ },
+ {
+  "id": "c402c1214d",
+  "en": "✗ Auto shutdown",
+  "t": "✗ આપોઆપ બંધ"
+ },
+ {
+  "id": "8d77e102a4",
+  "en": "✓ Full backup",
+  "t": "✓ પૂરો બેકઅપ"
+ },
+ {
+  "id": "9aa9dfd630",
+  "en": "Sell power back",
+  "t": "વીજળી પાછી વેચો"
+ },
+ {
+  "id": "9f06d44fbc",
+  "en": "✓ Small surplus",
+  "t": "✓ થોડી વધારાની"
+ }
+]

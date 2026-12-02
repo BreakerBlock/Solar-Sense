@@ -1,0 +1,242 @@
+[
+ {
+  "id": "49a795e590",
+  "en": "<strong>Not eligible:</strong> Off-grid systems (see <a href=\"guides/off-grid.html\">off-grid solar cost without a subsidy</a>), commercial/industrial connections (businesses can claim accelerated depreciation instead; see <a href=\"guides/commercial-rooftop-solar.html\">commercial rooftop solar</a>), and the housing society common-area scheme (separate RWA rates apply: ₹18,000 per kW, see <a href=\"guides/housing-society-solar.html\">solar for housing societies</a>), and farm pump connections (solar pumps for irrigation came under PM-KUSUM instead; see <a href=\"guides/solar-water-pump.html\">solar water pump and PM-KUSUM</a>). The subsidy is per household — not per system.",
+  "t": "<strong>ಅರ್ಹವಲ್ಲ:</strong> ಆಫ್-ಗ್ರಿಡ್ ಸಿಸ್ಟಮ್‌ಗಳು (<a href=\"guides/off-grid.html\">ಸಬ್ಸಿಡಿ ಇಲ್ಲದ ಆಫ್-ಗ್ರಿಡ್ ಸೋಲಾರ್ ವೆಚ್ಚ</a> ನೋಡಿ), ವಾಣಿಜ್ಯ/ಕೈಗಾರಿಕಾ ಸಂಪರ್ಕಗಳು (ವ್ಯಾಪಾರಗಳು ಬದಲಿಗೆ ವೇಗವರ್ಧಿತ ಸವಕಳಿ ಪಡೆಯಬಹುದು; <a href=\"guides/commercial-rooftop-solar.html\">ವಾಣಿಜ್ಯ ರೂಫ್‌ಟಾಪ್ ಸೋಲಾರ್</a> ನೋಡಿ), ಹೌಸಿಂಗ್ ಸೊಸೈಟಿಯ ಸಾಮಾನ್ಯ ಪ್ರದೇಶ ಯೋಜನೆ (ಪ್ರತ್ಯೇಕ RWA ದರಗಳು ಅನ್ವಯ: ಪ್ರತಿ kW ಗೆ ₹18,000, <a href=\"guides/housing-society-solar.html\">ಹೌಸಿಂಗ್ ಸೊಸೈಟಿಗಳಿಗೆ ಸೋಲಾರ್</a> ನೋಡಿ), ಮತ್ತು ಹೊಲದ ಪಂಪ್ ಸಂಪರ್ಕಗಳು (ನೀರಾವರಿಗಾಗಿ ಸೋಲಾರ್ ಪಂಪ್‌ಗಳು ಬದಲಿಗೆ PM-KUSUM ಅಡಿ ಬರುತ್ತಿದ್ದವು; <a href=\"guides/solar-water-pump.html\">ಸೋಲಾರ್ ವಾಟರ್ ಪಂಪ್ ಮತ್ತು PM-KUSUM</a> ನೋಡಿ). ಸಬ್ಸಿಡಿ ಪ್ರತಿ ಮನೆಗೆ — ಪ್ರತಿ ಸಿಸ್ಟಮ್‌ಗೆ ಅಲ್ಲ."
+ },
+ {
+  "id": "6fca2e0a36",
+  "en": "How to apply — step by step",
+  "t": "ಅರ್ಜಿ ಸಲ್ಲಿಸುವುದು ಹೇಗೆ — ಹಂತ ಹಂತವಾಗಿ"
+ },
+ {
+  "id": "57b640043f",
+  "en": "<strong>Register on the portal</strong>Go to pmsuryaghar.gov.in. Enter your electricity consumer number and mobile number. Verification is via OTP.",
+  "t": "<strong>ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ನೋಂದಾಯಿಸಿ</strong>pmsuryaghar.gov.in ಗೆ ಹೋಗಿ. ನಿಮ್ಮ ವಿದ್ಯುತ್ ಗ್ರಾಹಕ ಸಂಖ್ಯೆ ಮತ್ತು ಮೊಬೈಲ್ ಸಂಖ್ಯೆ ನಮೂದಿಸಿ. OTP ಮೂಲಕ ಪರಿಶೀಲನೆ ಆಗುತ್ತದೆ."
+ },
+ {
+  "id": "724058c146",
+  "en": "<strong>Apply for feasibility</strong>Submit an application to your DISCOM for rooftop solar feasibility approval. They check grid capacity and technical viability.",
+  "t": "<strong>ಕಾರ್ಯಸಾಧ್ಯತೆಗೆ (ಫೀಸಿಬಿಲಿಟಿ) ಅರ್ಜಿ ಸಲ್ಲಿಸಿ</strong>ರೂಫ್‌ಟಾಪ್ ಸೋಲಾರ್ ಕಾರ್ಯಸಾಧ್ಯತೆ ಅನುಮೋದನೆಗಾಗಿ ನಿಮ್ಮ DISCOM ಗೆ ಅರ್ಜಿ ಸಲ್ಲಿಸಿ. ಅವರು ಗ್ರಿಡ್ ಸಾಮರ್ಥ್ಯ ಮತ್ತು ತಾಂತ್ರಿಕ ಸಾಧ್ಯತೆಯನ್ನು ಪರಿಶೀಲಿಸುತ್ತಾರೆ."
+ },
+ {
+  "id": "60931e111d",
+  "en": "<strong>Get the system installed</strong>Use a DISCOM-empanelled installer. They must use DCR panels on the ALMM list (inverters are not on an ALMM list; see <a href=\"guides/panel-types.html\">panel types</a> for DCR vs non-DCR). The subsidy is worked out on the panel kW, not the inverter kW, so a bigger inverter does not raise it (see <a href=\"guides/solar-inverter-size.html#sanctioned-load\">solar inverter size</a>). Verify empanelment before signing anything.",
+  "t": "<strong>ಸಿಸ್ಟಮ್ ಅಳವಡಿಸಿಕೊಳ್ಳಿ</strong>DISCOM ಪಟ್ಟಿಯಲ್ಲಿರುವ (ಎಂಪ್ಯಾನೆಲ್ಡ್) ಇನ್‌ಸ್ಟಾಲರ್ ಬಳಸಿ. ಅವರು ALMM ಪಟ್ಟಿಯಲ್ಲಿರುವ DCR ಪ್ಯಾನೆಲ್‌ಗಳನ್ನೇ ಬಳಸಬೇಕು (ಇನ್ವರ್ಟರ್‌ಗಳು ALMM ಪಟ್ಟಿಯಲ್ಲಿಲ್ಲ; DCR ಮತ್ತು DCR ಅಲ್ಲದ ಬಗ್ಗೆ <a href=\"guides/panel-types.html\">ಪ್ಯಾನೆಲ್ ಪ್ರಕಾರಗಳು</a> ನೋಡಿ). ಸಬ್ಸಿಡಿಯನ್ನು ಇನ್ವರ್ಟರ್ kW ಮೇಲಲ್ಲ, ಪ್ಯಾನೆಲ್ kW ಮೇಲೆ ಲೆಕ್ಕ ಹಾಕಲಾಗುತ್ತದೆ, ಹಾಗಾಗಿ ದೊಡ್ಡ ಇನ್ವರ್ಟರ್ ಹಾಕಿದರೆ ಅದು ಹೆಚ್ಚಾಗುವುದಿಲ್ಲ (<a href=\"guides/solar-inverter-size.html#sanctioned-load\">ಸೋಲಾರ್ ಇನ್ವರ್ಟರ್ ಗಾತ್ರ</a> ನೋಡಿ). ಯಾವುದಕ್ಕೂ ಸಹಿ ಹಾಕುವ ಮೊದಲು ಎಂಪ್ಯಾನೆಲ್‌ಮೆಂಟ್ ಪರಿಶೀಲಿಸಿ."
+ },
+ {
+  "id": "3da069bae0",
+  "en": "<strong>Apply for net meter</strong>Your installer submits the net metering application. The DISCOM installs a bi-directional meter — typically free of charge.",
+  "t": "<strong>ನೆಟ್ ಮೀಟರ್‌ಗೆ ಅರ್ಜಿ ಸಲ್ಲಿಸಿ</strong>ನಿಮ್ಮ ಇನ್‌ಸ್ಟಾಲರ್ ನೆಟ್ ಮೀಟರಿಂಗ್ ಅರ್ಜಿ ಸಲ್ಲಿಸುತ್ತಾರೆ. DISCOM ದ್ವಿಮುಖ (ಬೈ-ಡೈರೆಕ್ಷನಲ್) ಮೀಟರ್ ಅಳವಡಿಸುತ್ತದೆ — ಸಾಮಾನ್ಯವಾಗಿ ಉಚಿತವಾಗಿ."
+ },
+ {
+  "id": "249674edec",
+  "en": "<strong>Commissioning and inspection</strong>DISCOM inspects and commissions the system. They generate a commissioning certificate.",
+  "t": "<strong>ಕಮಿಷನಿಂಗ್ ಮತ್ತು ಪರಿಶೀಲನೆ</strong>DISCOM ಸಿಸ್ಟಮ್ ಅನ್ನು ಪರಿಶೀಲಿಸಿ ಕಮಿಷನ್ ಮಾಡುತ್ತದೆ. ಅವರು ಕಮಿಷನಿಂಗ್ ಪ್ರಮಾಣಪತ್ರ ನೀಡುತ್ತಾರೆ."
+ },
+ {
+  "id": "e2eb291edd",
+  "en": "<strong>Submit bank details, receive subsidy</strong>Enter your bank account on the portal. The central subsidy is credited via Direct Benefit Transfer — typically within 30–45 days of commissioning.",
+  "t": "<strong>ಬ್ಯಾಂಕ್ ವಿವರ ಸಲ್ಲಿಸಿ, ಸಬ್ಸಿಡಿ ಪಡೆಯಿರಿ</strong>ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ನಿಮ್ಮ ಬ್ಯಾಂಕ್ ಖಾತೆ ನಮೂದಿಸಿ. ಕೇಂದ್ರ ಸಬ್ಸಿಡಿ ನೇರ ನಗದು ವರ್ಗಾವಣೆ (DBT) ಮೂಲಕ ಜಮೆಯಾಗುತ್ತದೆ — ಸಾಮಾನ್ಯವಾಗಿ ಕಮಿಷನಿಂಗ್ ಆದ 30–45 ದಿನಗಳಲ್ಲಿ."
+ },
+ {
+  "id": "c1dbe931da",
+  "en": "<strong>Tip:</strong> A good installer files steps 3–5 on your behalf. Ask any prospective vendor: \"Who files the subsidy application and net-metering paperwork — you or me?\" If they say you, factor in the time cost.",
+  "t": "<strong>ಸಲಹೆ:</strong> ಒಳ್ಳೆಯ ಇನ್‌ಸ್ಟಾಲರ್ ನಿಮ್ಮ ಪರವಾಗಿ ಹಂತ 3–5 ಅನ್ನು ಮಾಡುತ್ತಾರೆ. ಯಾವುದೇ ವೆಂಡರ್‌ಗೆ ಕೇಳಿ: \"ಸಬ್ಸಿಡಿ ಅರ್ಜಿ ಮತ್ತು ನೆಟ್ ಮೀಟರಿಂಗ್ ದಾಖಲೆಗಳನ್ನು ಯಾರು ಸಲ್ಲಿಸುತ್ತಾರೆ — ನೀವೋ ನಾನೋ?\" ಅವರು 'ನೀವೇ' ಎಂದರೆ, ಅದಕ್ಕೆ ಬೇಕಾಗುವ ಸಮಯವನ್ನೂ ಲೆಕ್ಕಕ್ಕೆ ತೆಗೆದುಕೊಳ್ಳಿ."
+ },
+ {
+  "id": "4db2d9e475",
+  "en": "Frequently asked questions",
+  "t": "ಪದೇ ಪದೇ ಕೇಳುವ ಪ್ರಶ್ನೆಗಳು"
+ },
+ {
+  "id": "dfdc4b57ba",
+  "en": "How do I calculate my solar subsidy?",
+  "t": "ನನ್ನ ಸೋಲಾರ್ ಸಬ್ಸಿಡಿಯನ್ನು ಹೇಗೆ ಲೆಕ್ಕ ಹಾಕುವುದು?"
+ },
+ {
+  "id": "39a3744556",
+  "en": "Multiply your system size by ₹30,000 per kW up to 2 kW, add ₹18,000 per kW for the part between 2 and 3 kW, and stop there: the central PM Surya Ghar subsidy is capped at ₹78,000 for 3 kW or more. So 1.5 kW gets ₹45,000, 2.5 kW ₹69,000 and any system of 3 kW or larger ₹78,000. In special category states (the North-East and hill states) each rate is 10% higher, up to ₹85,800, and a housing society or RWA gets ₹18,000 per kW (₹19,800 in special category states) for common facilities, on up to 3 kW per home and 500 kW in all. The <a href=\"#quick-subsidy-calculator\">quick solar subsidy calculator</a> above works it out for any size; state top-ups are paid on top.",
+  "t": "2 kW ವರೆಗೆ ನಿಮ್ಮ ಸಿಸ್ಟಮ್ ಗಾತ್ರವನ್ನು ಪ್ರತಿ kW ಗೆ ₹30,000 ರಿಂದ ಗುಣಿಸಿ, 2 ಮತ್ತು 3 kW ನಡುವಿನ ಭಾಗಕ್ಕೆ ಪ್ರತಿ kW ಗೆ ₹18,000 ಸೇರಿಸಿ, ಅಲ್ಲಿಗೆ ನಿಲ್ಲಿಸಿ: ಕೇಂದ್ರದ ಪಿಎಂ ಸೂರ್ಯ ಘರ್ ಸಬ್ಸಿಡಿಗೆ 3 kW ಅಥವಾ ಹೆಚ್ಚಿನ ಸಿಸ್ಟಮ್‌ಗೆ ₹78,000 ಗರಿಷ್ಠ ಮಿತಿ ಇದೆ. ಹೀಗಾಗಿ 1.5 kW ಗೆ ₹45,000, 2.5 kW ಗೆ ₹69,000 ಮತ್ತು 3 kW ಅಥವಾ ಅದಕ್ಕಿಂತ ದೊಡ್ಡ ಯಾವುದೇ ಸಿಸ್ಟಮ್‌ಗೆ ₹78,000 ಸಿಗುತ್ತದೆ. ವಿಶೇಷ ವರ್ಗದ ರಾಜ್ಯಗಳಲ್ಲಿ (ಈಶಾನ್ಯ ಮತ್ತು ಗುಡ್ಡಗಾಡು ರಾಜ್ಯಗಳು) ಪ್ರತಿ ದರವೂ 10% ಹೆಚ್ಚು, ₹85,800 ವರೆಗೆ; ಹೌಸಿಂಗ್ ಸೊಸೈಟಿ ಅಥವಾ RWA ಗೆ ಸಾಮಾನ್ಯ ಸೌಲಭ್ಯಗಳಿಗಾಗಿ ಪ್ರತಿ kW ಗೆ ₹18,000 (ವಿಶೇಷ ವರ್ಗದ ರಾಜ್ಯಗಳಲ್ಲಿ ₹19,800) ಸಿಗುತ್ತದೆ, ಪ್ರತಿ ಮನೆಗೆ 3 kW ಮತ್ತು ಒಟ್ಟು 500 kW ವರೆಗೆ. ಮೇಲಿನ <a href=\"#quick-subsidy-calculator\">ಸುಲಭ ಸೋಲಾರ್ ಸಬ್ಸಿಡಿ ಕ್ಯಾಲ್ಕುಲೇಟರ್</a> ಯಾವುದೇ ಗಾತ್ರಕ್ಕೆ ಇದನ್ನು ಲೆಕ್ಕ ಹಾಕುತ್ತದೆ; ರಾಜ್ಯದ ಟಾಪ್-ಅಪ್‌ಗಳು ಇದರ ಮೇಲೆ ಹೆಚ್ಚುವರಿಯಾಗಿ ಸಿಗುತ್ತವೆ."
+ },
+ {
+  "id": "c174ef4f04",
+  "en": "Does the subsidy come before or after I pay?",
+  "t": "ಸಬ್ಸಿಡಿ ನಾನು ಹಣ ಪಾವತಿಸುವ ಮೊದಲು ಸಿಗುತ್ತದೆಯೇ ಅಥವಾ ನಂತರವೇ?"
+ },
+ {
+  "id": "defb39dadf",
+  "en": "After. You pay the full system cost upfront (or finance it), and the subsidy lands in your bank account after commissioning and inspection — typically within 30–45 days. Budget for the gross cost and treat the subsidy as a reimbursement.",
+  "t": "ನಂತರ. ನೀವು ಸಿಸ್ಟಮ್‌ನ ಪೂರ್ಣ ವೆಚ್ಚವನ್ನು ಮುಂಗಡವಾಗಿ ಪಾವತಿಸುತ್ತೀರಿ (ಅಥವಾ ಸಾಲ ಪಡೆಯುತ್ತೀರಿ), ಮತ್ತು ಕಮಿಷನಿಂಗ್ ಹಾಗೂ ಪರಿಶೀಲನೆಯ ನಂತರ ಸಬ್ಸಿಡಿ ನಿಮ್ಮ ಬ್ಯಾಂಕ್ ಖಾತೆಗೆ ಬರುತ್ತದೆ — ಸಾಮಾನ್ಯವಾಗಿ 30–45 ದಿನಗಳಲ್ಲಿ. ಪೂರ್ಣ ವೆಚ್ಚಕ್ಕೆ ಬಜೆಟ್ ಮಾಡಿ ಮತ್ತು ಸಬ್ಸಿಡಿಯನ್ನು ಮರುಪಾವತಿ ಎಂದು ಪರಿಗಣಿಸಿ."
+ },
+ {
+  "id": "9d46621fc6",
+  "en": "Why does the calculator show more than ₹78,000?",
+  "t": "ಕ್ಯಾಲ್ಕುಲೇಟರ್ ₹78,000 ಕ್ಕಿಂತ ಹೆಚ್ಚು ಏಕೆ ತೋರಿಸುತ್ತದೆ?"
+ },
+ {
+  "id": "15d8f4523f",
+  "en": "It shouldn't — we've corrected this. The PM Surya Ghar central subsidy is capped at ₹78,000 for any system 3 kW or larger. Some earlier versions of the calculator incorrectly applied an additional ₹9,000/kW above 3 kW — that figure is wrong. The correct answer is ₹78,000 hard cap.",
+  "t": "ಹಾಗೆ ತೋರಿಸಬಾರದು — ನಾವು ಇದನ್ನು ಸರಿಪಡಿಸಿದ್ದೇವೆ. ಪಿಎಂ ಸೂರ್ಯ ಘರ್ ಕೇಂದ್ರ ಸಬ್ಸಿಡಿಗೆ 3 kW ಅಥವಾ ಅದಕ್ಕಿಂತ ದೊಡ್ಡ ಯಾವುದೇ ಸಿಸ್ಟಮ್‌ಗೆ ₹78,000 ಗರಿಷ್ಠ ಮಿತಿ ಇದೆ. ಕ್ಯಾಲ್ಕುಲೇಟರ್‌ನ ಕೆಲವು ಹಳೆಯ ಆವೃತ್ತಿಗಳು 3 kW ಮೇಲ್ಪಟ್ಟು ಹೆಚ್ಚುವರಿ ₹9,000/kW ಅನ್ನು ತಪ್ಪಾಗಿ ಸೇರಿಸುತ್ತಿದ್ದವು — ಆ ಅಂಕಿ ತಪ್ಪು. ಸರಿಯಾದ ಉತ್ತರ: ₹78,000 ಗರಿಷ್ಠ ಮಿತಿ."
+ },
+ {
+  "id": "05cdaf188a",
+  "en": "Can I get the subsidy on a hybrid system?",
+  "t": "ಹೈಬ್ರಿಡ್ ಸಿಸ್ಟಮ್‌ಗೆ ಸಬ್ಸಿಡಿ ಸಿಗುತ್ತದೆಯೇ?"
+ },
+ {
+  "id": "7db858fb2c",
+  "en": "Yes, on the solar portion only — provided the system is grid-connected, has export capability, and a net meter is installed. The battery is never subsidised. Rules vary by DISCOM; confirm before assuming.",
+  "t": "ಹೌದು, ಸೋಲಾರ್ ಭಾಗಕ್ಕೆ ಮಾತ್ರ — ಸಿಸ್ಟಮ್ ಗ್ರಿಡ್‌ಗೆ ಸಂಪರ್ಕ ಹೊಂದಿದ್ದು, ವಿದ್ಯುತ್ ಅನ್ನು ಗ್ರಿಡ್‌ಗೆ ಕಳುಹಿಸುವ ಸಾಮರ್ಥ್ಯ ಹೊಂದಿದ್ದರೆ ಮತ್ತು ನೆಟ್ ಮೀಟರ್ ಅಳವಡಿಸಿದ್ದರೆ. ಬ್ಯಾಟರಿಗೆ ಎಂದಿಗೂ ಸಬ್ಸಿಡಿ ಇಲ್ಲ. ನಿಯಮಗಳು DISCOM ನಿಂದ DISCOM ಗೆ ಬದಲಾಗುತ್ತವೆ; ಊಹಿಸುವ ಮೊದಲು ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ."
+ },
+ {
+  "id": "3ce338b1e1",
+  "en": "Can I get the PM Surya Ghar subsidy for a solar water pump?",
+  "t": "ಸೋಲಾರ್ ವಾಟರ್ ಪಂಪ್‌ಗೆ ಪಿಎಂ ಸೂರ್ಯ ಘರ್ ಸಬ್ಸಿಡಿ ಸಿಗುತ್ತದೆಯೇ?"
+ },
+ {
+  "id": "fdb46cfd5c",
+  "en": "No. PM Surya Ghar covers rooftop solar on residential electricity connections only, so a farm or irrigation pump does not qualify. Solar pumps had their own scheme, PM-KUSUM, whose first phase ended on 31 March 2026; PM-KUSUM 2.0 has been proposed but its subsidy rates still await government approval as of November 2026. A pump that runs off your home's own connection, such as an overhead-tank pump, is simply part of your household use, and rooftop solar sized to that use is covered by PM Surya Ghar in the normal way. See the <a href=\"guides/solar-water-pump.html\">solar water pump guide</a> for pump sizes, 2026 prices and state schemes.",
+  "t": "ಇಲ್ಲ. ಪಿಎಂ ಸೂರ್ಯ ಘರ್ ಗೃಹಬಳಕೆ ವಿದ್ಯುತ್ ಸಂಪರ್ಕಗಳ ರೂಫ್‌ಟಾಪ್ ಸೋಲಾರ್‌ಗೆ ಮಾತ್ರ ಅನ್ವಯಿಸುತ್ತದೆ, ಹಾಗಾಗಿ ಹೊಲದ ಅಥವಾ ನೀರಾವರಿ ಪಂಪ್ ಅರ್ಹವಲ್ಲ. ಸೋಲಾರ್ ಪಂಪ್‌ಗಳಿಗೆ PM-KUSUM ಎಂಬ ಪ್ರತ್ಯೇಕ ಯೋಜನೆ ಇತ್ತು, ಅದರ ಮೊದಲ ಹಂತ 31 ಮಾರ್ಚ್ 2026 ರಂದು ಮುಕ್ತಾಯವಾಯಿತು; PM-KUSUM 2.0 ಅನ್ನು ಪ್ರಸ್ತಾಪಿಸಲಾಗಿದೆ, ಆದರೆ ನವೆಂಬರ್ 2026 ರ ವೇಳೆಗೆ ಅದರ ಸಬ್ಸಿಡಿ ದರಗಳು ಇನ್ನೂ ಸರ್ಕಾರದ ಅನುಮೋದನೆಗೆ ಕಾಯುತ್ತಿವೆ. ಓವರ್‌ಹೆಡ್ ಟ್ಯಾಂಕ್ ಪಂಪ್‌ನಂತೆ ನಿಮ್ಮ ಮನೆಯ ಸ್ವಂತ ಸಂಪರ್ಕದಿಂದಲೇ ನಡೆಯುವ ಪಂಪ್ ನಿಮ್ಮ ಮನೆಯ ಬಳಕೆಯ ಭಾಗವಷ್ಟೇ, ಮತ್ತು ಆ ಬಳಕೆಗೆ ತಕ್ಕ ಗಾತ್ರದ ರೂಫ್‌ಟಾಪ್ ಸೋಲಾರ್‌ಗೆ ಎಂದಿನಂತೆ ಪಿಎಂ ಸೂರ್ಯ ಘರ್ ಅನ್ವಯಿಸುತ್ತದೆ. ಪಂಪ್ ಗಾತ್ರಗಳು, 2026 ರ ಬೆಲೆಗಳು ಮತ್ತು ರಾಜ್ಯ ಯೋಜನೆಗಳಿಗಾಗಿ <a href=\"guides/solar-water-pump.html\">ಸೋಲಾರ್ ವಾಟರ್ ಪಂಪ್ ಮಾರ್ಗದರ್ಶಿ</a> ನೋಡಿ."
+ },
+ {
+  "id": "97235ca03a",
+  "en": "What if my system is larger than 3 kW?",
+  "t": "ನನ್ನ ಸಿಸ್ಟಮ್ 3 kW ಗಿಂತ ದೊಡ್ಡದಾಗಿದ್ದರೆ?"
+ },
+ {
+  "id": "d05916b4b1",
+  "en": "You still get ₹78,000 — the same as a 3 kW system. No additional central subsidy is available above 3 kW. Larger systems fully qualify for net metering and you can <a href=\"guides/surplus-space.html\">sell surplus to the grid</a>, but the extra capacity is self-funded.",
+  "t": "ಆಗಲೂ ನಿಮಗೆ ₹78,000 ಸಿಗುತ್ತದೆ — 3 kW ಸಿಸ್ಟಮ್‌ಗೆ ಸಿಗುವಷ್ಟೇ. 3 kW ಮೇಲ್ಪಟ್ಟು ಯಾವುದೇ ಹೆಚ್ಚುವರಿ ಕೇಂದ್ರ ಸಬ್ಸಿಡಿ ಇಲ್ಲ. ದೊಡ್ಡ ಸಿಸ್ಟಮ್‌ಗಳು ನೆಟ್ ಮೀಟರಿಂಗ್‌ಗೆ ಸಂಪೂರ್ಣ ಅರ್ಹ ಮತ್ತು ನೀವು <a href=\"guides/surplus-space.html\">ಹೆಚ್ಚುವರಿ ವಿದ್ಯುತ್ ಅನ್ನು ಗ್ರಿಡ್‌ಗೆ ಮಾರಾಟ ಮಾಡಬಹುದು</a>, ಆದರೆ ಹೆಚ್ಚುವರಿ ಸಾಮರ್ಥ್ಯದ ವೆಚ್ಚವನ್ನು ನೀವೇ ಭರಿಸಬೇಕು."
+ },
+ {
+  "id": "f917eccd48",
+  "en": "Is the solar subsidy higher in the North-East and hill states?",
+  "t": "ಈಶಾನ್ಯ ಮತ್ತು ಗುಡ್ಡಗಾಡು ರಾಜ್ಯಗಳಲ್ಲಿ ಸೋಲಾರ್ ಸಬ್ಸಿಡಿ ಹೆಚ್ಚಿದೆಯೇ?"
+ },
+ {
+  "id": "cb413da22f",
+  "en": "Yes, by 10%. In PM Surya Ghar's special category states and UTs (Uttarakhand, Himachal Pradesh, Jammu &amp; Kashmir, Ladakh, the North-Eastern states including Sikkim, Andaman &amp; Nicobar and Lakshadweep) the central subsidy is ₹33,000 per kW for the first 2 kW and ₹19,800 for the third kW, up to ₹85,800 for 3 kW or more, against ₹78,000 elsewhere. Housing societies there get ₹19,800 per kW for common facilities. The calculator uses the general rates, so it understates the subsidy by up to ₹7,800 in these states; see <a href=\"#special-category\">special category states</a>.",
+  "t": "ಹೌದು, 10% ಹೆಚ್ಚು. ಪಿಎಂ ಸೂರ್ಯ ಘರ್‌ನ ವಿಶೇಷ ವರ್ಗದ ರಾಜ್ಯಗಳು ಮತ್ತು UT ಗಳಲ್ಲಿ (ಉತ್ತರಾಖಂಡ, ಹಿಮಾಚಲ ಪ್ರದೇಶ, ಜಮ್ಮು &amp; ಕಾಶ್ಮೀರ, ಲಡಾಖ್, ಸಿಕ್ಕಿಂ ಸೇರಿದಂತೆ ಈಶಾನ್ಯ ರಾಜ್ಯಗಳು, ಅಂಡಮಾನ್ &amp; ನಿಕೋಬಾರ್ ಮತ್ತು ಲಕ್ಷದ್ವೀಪ) ಕೇಂದ್ರ ಸಬ್ಸಿಡಿ ಮೊದಲ 2 kW ಗೆ ಪ್ರತಿ kW ಗೆ ₹33,000 ಮತ್ತು ಮೂರನೇ kW ಗೆ ₹19,800, 3 kW ಅಥವಾ ಹೆಚ್ಚಿನದಕ್ಕೆ ₹85,800 ವರೆಗೆ — ಬೇರೆಡೆ ₹78,000. ಅಲ್ಲಿನ ಹೌಸಿಂಗ್ ಸೊಸೈಟಿಗಳಿಗೆ ಸಾಮಾನ್ಯ ಸೌಲಭ್ಯಗಳಿಗಾಗಿ ಪ್ರತಿ kW ಗೆ ₹19,800 ಸಿಗುತ್ತದೆ. ಕ್ಯಾಲ್ಕುಲೇಟರ್ ಸಾಮಾನ್ಯ ದರಗಳನ್ನು ಬಳಸುತ್ತದೆ, ಹಾಗಾಗಿ ಈ ರಾಜ್ಯಗಳಲ್ಲಿ ಅದು ಸಬ್ಸಿಡಿಯನ್ನು ₹7,800 ವರೆಗೆ ಕಡಿಮೆ ತೋರಿಸುತ್ತದೆ; <a href=\"#special-category\">ವಿಶೇಷ ವರ್ಗದ ರಾಜ್ಯಗಳು</a> ನೋಡಿ."
+ },
+ {
+  "id": "6c930a2962",
+  "en": "Are there state top-up subsidies?",
+  "t": "ರಾಜ್ಯಗಳ ಟಾಪ್-ಅಪ್ ಸಬ್ಸಿಡಿಗಳಿವೆಯೇ?"
+ },
+ {
+  "id": "2654837990",
+  "en": "Yes, a few states add their own subsidy on top of the central amount. As of November 2026: Delhi gives up to ₹26,000 per kW (capped at ₹78,000), Uttar Pradesh ₹15,000 per kW (capped at ₹30,000), Gujarat covers the cost above a 10% household share (5% for SC/ST) for systems up to 2.18 kW, Maharashtra's SMART scheme gives ₹10,000–17,500 for 1 kW systems in homes using under 100 units a month, and Rajasthan pays ₹17,000 to households in its 150-unit free electricity scheme. The calculator includes only the central subsidy. See <a href=\"#state-top-ups\">state solar subsidy top-ups</a> for the conditions.",
+  "t": "ಹೌದು, ಕೆಲವು ರಾಜ್ಯಗಳು ಕೇಂದ್ರದ ಮೊತ್ತದ ಮೇಲೆ ತಮ್ಮದೇ ಸಬ್ಸಿಡಿ ಸೇರಿಸುತ್ತವೆ. ನವೆಂಬರ್ 2026 ರಂತೆ: ದೆಹಲಿ ಪ್ರತಿ kW ಗೆ ₹26,000 ವರೆಗೆ ನೀಡುತ್ತದೆ (ಗರಿಷ್ಠ ₹78,000), ಉತ್ತರ ಪ್ರದೇಶ ಪ್ರತಿ kW ಗೆ ₹15,000 (ಗರಿಷ್ಠ ₹30,000), ಗುಜರಾತ್ 2.18 kW ವರೆಗಿನ ಸಿಸ್ಟಮ್‌ಗಳಿಗೆ ಮನೆಯವರ 10% ಪಾಲಿನ (SC/ST ಗೆ 5%) ಮೇಲಿನ ವೆಚ್ಚವನ್ನು ಭರಿಸುತ್ತದೆ, ಮಹಾರಾಷ್ಟ್ರದ SMART ಯೋಜನೆ ತಿಂಗಳಿಗೆ 100 ಯೂನಿಟ್‌ಗಿಂತ ಕಡಿಮೆ ಬಳಸುವ ಮನೆಗಳ 1 kW ಸಿಸ್ಟಮ್‌ಗಳಿಗೆ ₹10,000–17,500 ನೀಡುತ್ತದೆ, ಮತ್ತು ರಾಜಸ್ಥಾನ ತನ್ನ 150 ಯೂನಿಟ್ ಉಚಿತ ವಿದ್ಯುತ್ ಯೋಜನೆಯ ಮನೆಗಳಿಗೆ ₹17,000 ಪಾವತಿಸುತ್ತದೆ. ಕ್ಯಾಲ್ಕುಲೇಟರ್ ಕೇಂದ್ರ ಸಬ್ಸಿಡಿಯನ್ನು ಮಾತ್ರ ಸೇರಿಸುತ್ತದೆ. ಷರತ್ತುಗಳಿಗಾಗಿ <a href=\"#state-top-ups\">ರಾಜ್ಯಗಳ ಸೋಲಾರ್ ಸಬ್ಸಿಡಿ ಟಾಪ್-ಅಪ್‌ಗಳು</a> ನೋಡಿ."
+ },
+ {
+  "id": "80bb2c0abf",
+  "en": "Is rooftop solar free in Delhi?",
+  "t": "ದೆಹಲಿಯಲ್ಲಿ ರೂಫ್‌ಟಾಪ್ ಸೋಲಾರ್ ಉಚಿತವೇ?"
+ },
+ {
+  "id": "e17dbf4315",
+  "en": "For many homes, yes. Under the September 2026 amendment to the Delhi Solar Energy Policy, residential consumers who averaged up to 400 units a month can get a system of up to 3 kW at no cost through the government's utility-led route, with the central and state subsidies and any extra state support covering the price. Homes above 400 units, or those installing through their own vendor, can still get up to ₹78,000 central plus up to ₹78,000 state subsidy for 3 kW. Check your eligibility on the Delhi solar portal or with BSES / Tata Power Delhi.",
+  "t": "ಅನೇಕ ಮನೆಗಳಿಗೆ, ಹೌದು. ದೆಹಲಿ ಸೌರ ಇಂಧನ ನೀತಿಗೆ ಸೆಪ್ಟೆಂಬರ್ 2026 ರ ತಿದ್ದುಪಡಿಯ ಅಡಿಯಲ್ಲಿ, ತಿಂಗಳಿಗೆ ಸರಾಸರಿ 400 ಯೂನಿಟ್ ವರೆಗೆ ಬಳಸಿದ ಗೃಹ ಗ್ರಾಹಕರು ಸರ್ಕಾರದ ಯುಟಿಲಿಟಿ ನೇತೃತ್ವದ ಮಾರ್ಗದ ಮೂಲಕ 3 kW ವರೆಗಿನ ಸಿಸ್ಟಮ್ ಅನ್ನು ಯಾವುದೇ ವೆಚ್ಚವಿಲ್ಲದೆ ಪಡೆಯಬಹುದು; ಕೇಂದ್ರ ಮತ್ತು ರಾಜ್ಯ ಸಬ್ಸಿಡಿಗಳು ಹಾಗೂ ರಾಜ್ಯದ ಯಾವುದೇ ಹೆಚ್ಚುವರಿ ನೆರವು ಬೆಲೆಯನ್ನು ಭರಿಸುತ್ತವೆ. 400 ಯೂನಿಟ್‌ಗಿಂತ ಹೆಚ್ಚು ಬಳಸುವ ಮನೆಗಳು ಅಥವಾ ತಮ್ಮದೇ ವೆಂಡರ್ ಮೂಲಕ ಅಳವಡಿಸುವವರು ಈಗಲೂ 3 kW ಗೆ ₹78,000 ವರೆಗೆ ಕೇಂದ್ರ ಮತ್ತು ₹78,000 ವರೆಗೆ ರಾಜ್ಯ ಸಬ್ಸಿಡಿ ಪಡೆಯಬಹುದು. ನಿಮ್ಮ ಅರ್ಹತೆಯನ್ನು ದೆಹಲಿ ಸೋಲಾರ್ ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ಅಥವಾ BSES / Tata Power Delhi ಬಳಿ ಪರಿಶೀಲಿಸಿ."
+ },
+ {
+  "id": "36e93b5852",
+  "en": "See your exact subsidy",
+  "t": "ನಿಮ್ಮ ನಿಖರ ಸಬ್ಸಿಡಿ ನೋಡಿ"
+ },
+ {
+  "id": "d52d152630",
+  "en": "The calculator applies the correct slab to your system size and shows your net cost after subsidy.",
+  "t": "ಕ್ಯಾಲ್ಕುಲೇಟರ್ ನಿಮ್ಮ ಸಿಸ್ಟಮ್ ಗಾತ್ರಕ್ಕೆ ಸರಿಯಾದ ಸ್ಲ್ಯಾಬ್ ಅನ್ವಯಿಸಿ, ಸಬ್ಸಿಡಿ ನಂತರದ ನಿಮ್ಮ ನಿವ್ವಳ ವೆಚ್ಚವನ್ನು ತೋರಿಸುತ್ತದೆ."
+ },
+ {
+  "id": "754f5c9a04",
+  "en": "<a class=\"btn btn-p btn-lg\" href=\"calculator.html\" style=\"display:inline-block;padding:13px 28px;border-radius:10px;background:#1d9e75;color:#fff;font-weight:700;font-size:15px;text-decoration:none\">Open the calculator →</a>",
+  "t": "<a class=\"btn btn-p btn-lg\" href=\"calculator.html\" style=\"display:inline-block;padding:13px 28px;border-radius:10px;background:#1d9e75;color:#fff;font-weight:700;font-size:15px;text-decoration:none\">ಕ್ಯಾಲ್ಕುಲೇಟರ್ ತೆರೆಯಿರಿ →</a>"
+ },
+ {
+  "id": "f45d7cb561",
+  "en": "<span style=\"flex-shrink:0;font-size:14px\">ℹ️</span>\n    <span>Subsidy amounts are as per PM Surya Ghar Muft Bijli Yojana guidelines (MNRE). Always verify current rates at <strong>pmsuryaghar.gov.in</strong> before deciding. State top-up subsidies vary and change annually. Not financial advice.</span>",
+  "t": "<span style=\"flex-shrink:0;font-size:14px\">ℹ️</span>\n    <span>ಸಬ್ಸಿಡಿ ಮೊತ್ತಗಳು ಪಿಎಂ ಸೂರ್ಯ ಘರ್ ಮುಫ್ತ್ ಬಿಜ್ಲಿ ಯೋಜನೆಯ ಮಾರ್ಗಸೂಚಿಗಳ (MNRE) ಪ್ರಕಾರ. ನಿರ್ಧರಿಸುವ ಮೊದಲು ಯಾವಾಗಲೂ <strong>pmsuryaghar.gov.in</strong> ನಲ್ಲಿ ಪ್ರಸ್ತುತ ದರಗಳನ್ನು ಪರಿಶೀಲಿಸಿ. ರಾಜ್ಯದ ಟಾಪ್-ಅಪ್ ಸಬ್ಸಿಡಿಗಳು ಬದಲಾಗುತ್ತವೆ ಮತ್ತು ಪ್ರತಿ ವರ್ಷ ಬದಲಾವಣೆಯಾಗುತ್ತವೆ. ಇದು ಹಣಕಾಸು ಸಲಹೆಯಲ್ಲ.</span>"
+ },
+ {
+  "id": "ea224fdd70",
+  "en": "Enter a system size to see the subsidy.",
+  "t": "ಸಬ್ಸಿಡಿ ನೋಡಲು ಸಿಸ್ಟಮ್ ಗಾತ್ರ ನಮೂದಿಸಿ."
+ },
+ {
+  "id": "fd9963d653",
+  "en": "Enter the number of homes in the society.",
+  "t": "ಸೊಸೈಟಿಯಲ್ಲಿರುವ ಮನೆಗಳ ಸಂಖ್ಯೆ ನಮೂದಿಸಿ."
+ },
+ {
+  "id": "55a903346c",
+  "en": " per kW for common facilities, on up to 3 kW per home and 500 kW in all (",
+  "t": " ಪ್ರತಿ kW ಗೆ, ಸಾಮಾನ್ಯ ಸೌಲಭ್ಯಗಳಿಗಾಗಿ, ಪ್ರತಿ ಮನೆಗೆ 3 kW ಮತ್ತು ಒಟ್ಟು 500 kW ವರೆಗೆ ("
+ },
+ {
+  "id": "2007dc92ff",
+  "en": " kW for ",
+  "t": " kW, "
+ },
+ {
+  "id": "cbb05a233d",
+  "en": " homes).",
+  "t": " ಮನೆಗಳಿಗೆ)."
+ },
+ {
+  "id": "f84326eb8c",
+  "en": " Only ",
+  "t": " ಕೇವಲ "
+ },
+ {
+  "id": "d6c87be5f8",
+  "en": " kW of your ",
+  "t": " kW ಮಾತ್ರ ಅರ್ಹ, ನಿಮ್ಮ ಒಟ್ಟು "
+ },
+ {
+  "id": "cfa9215126",
+  "en": " kW qualifies.",
+  "t": " kW ಪೈಕಿ."
+ },
+ {
+  "id": "d3e026ffd3",
+  "en": " kW × ",
+  "t": " kW × "
+ },
+ {
+  "id": "46a7210d33",
+  "en": " per kW.",
+  "t": " ಪ್ರತಿ kW ಗೆ."
+ },
+ {
+  "id": "a0c7d51446",
+  "en": " × 2 kW + ",
+  "t": " × 2 kW + "
+ },
+ {
+  "id": "9272c1a856",
+  "en": " for the 3rd kW; the cap is reached at 3 kW",
+  "t": ", 3ನೇ kW ಗೆ; ಮಿತಿ 3 kW ನಲ್ಲಿ ತಲುಪುತ್ತದೆ"
+ },
+ {
+  "id": "7caa217946",
+  "en": ", so the other ",
+  "t": ", ಆದ್ದರಿಂದ ಉಳಿದ "
+ },
+ {
+  "id": "8c8f30c854",
+  "en": " kW get no subsidy",
+  "t": " kW ಗೆ ಸಬ್ಸಿಡಿ ಇಲ್ಲ"
+ },
+ {
+  "id": "dc1c8d49e2",
+  "en": "Central subsidy: <span class=\"big\">",
+  "t": "ಕೇಂದ್ರ ಸಬ್ಸಿಡಿ: <span class=\"big\">"
+ },
+ {
+  "id": "36d5d6539b",
+  "en": " That is about ",
+  "t": " ಅಂದರೆ ಸುಮಾರು "
+ }
+]

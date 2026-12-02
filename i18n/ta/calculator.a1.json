@@ -1,0 +1,307 @@
+[
+ {
+  "id": "c82943493d",
+  "en": "Solar Calculator India: Rooftop Solar Cost, Subsidy &amp; Payback | SolarSense",
+  "t": "சோலார் கால்குலேட்டர் இந்தியா: ரூஃப்டாப் சோலார் விலை, மானியம் &amp; முதலீடு திரும்பும் காலம் | SolarSense"
+ },
+ {
+  "id": "51a636eb3b",
+  "en": "Free solar calculator for India. Estimate rooftop solar system size, panel cost, PM Surya Ghar subsidy (up to ₹78,000), savings and payback for on-grid, off-grid or surplus-space solar using your state's tariff.",
+  "t": "இந்தியாவுக்கான இலவச சோலார் கால்குலேட்டர். உங்கள் மாநிலத்தின் மின் கட்டணத்தைக் கொண்டு ரூஃப்டாப் சோலார் சிஸ்டம் அளவு, பேனல் விலை, PM Surya Ghar மானியம் (₹78,000 வரை), சேமிப்பு மற்றும் ஆன்-கிரிட், ஆஃப்-கிரிட் அல்லது உபரி இட சோலாருக்கான முதலீடு திரும்பும் காலத்தைக் கணக்கிடுங்கள்."
+ },
+ {
+  "id": "53e955f0ee",
+  "en": "Solar Calculator India — Rooftop Solar Cost, Subsidy &amp; Payback",
+  "t": "சோலார் கால்குலேட்டர் இந்தியா — ரூஃப்டாப் சோலார் விலை, மானியம் &amp; முதலீடு திரும்பும் காலம்"
+ },
+ {
+  "id": "26688d7a02",
+  "en": "Size your rooftop solar system, estimate cost after PM Surya Ghar subsidy, and see your payback period with your state's electricity tariff. Free, no sign-up.",
+  "t": "உங்கள் ரூஃப்டாப் சோலார் சிஸ்டத்தின் அளவைக் கண்டறியுங்கள், PM Surya Ghar மானியத்துக்குப் பிறகான விலையைக் கணக்கிடுங்கள், உங்கள் மாநில மின் கட்டணத்தைக் கொண்டு முதலீடு திரும்பும் காலத்தைப் பாருங்கள். இலவசம், பதிவு தேவையில்லை."
+ },
+ {
+  "id": "261f4fb02d",
+  "en": "SolarSense India: free solar calculator for rooftop solar size, cost, subsidy and payback",
+  "t": "SolarSense India: ரூஃப்டாப் சோலார் அளவு, விலை, மானியம் மற்றும் முதலீடு திரும்பும் காலத்துக்கான இலவச சோலார் கால்குலேட்டர்"
+ },
+ {
+  "id": "a803270566",
+  "en": "Size your rooftop solar system, estimate cost after PM Surya Ghar subsidy, and see your payback period. Free, no sign-up.",
+  "t": "உங்கள் ரூஃப்டாப் சோலார் சிஸ்டத்தின் அளவைக் கண்டறியுங்கள், PM Surya Ghar மானியத்துக்குப் பிறகான விலையைக் கணக்கிடுங்கள், முதலீடு திரும்பும் காலத்தைப் பாருங்கள். இலவசம், பதிவு தேவையில்லை."
+ },
+ {
+  "id": "b06ddf1951",
+  "en": "SolarSense Solar Calculator India",
+  "t": "SolarSense சோலார் கால்குலேட்டர் இந்தியா"
+ },
+ {
+  "id": "6f83be42da",
+  "en": "Free rooftop solar calculator for India that estimates system size, installed cost, PM Surya Ghar subsidy, monthly savings and payback period for on-grid, off-grid and surplus-space solar using state electricity tariffs.",
+  "t": "இந்தியாவுக்கான இலவச ரூஃப்டாப் சோலார் கால்குலேட்டர். மாநில மின் கட்டணங்களைக் கொண்டு ஆன்-கிரிட், ஆஃப்-கிரிட் மற்றும் உபரி இட சோலாருக்கான சிஸ்டம் அளவு, நிறுவும் செலவு, PM Surya Ghar மானியம், மாதச் சேமிப்பு மற்றும் முதலீடு திரும்பும் காலத்தைக் கணக்கிடுகிறது."
+ },
+ {
+  "id": "180859ac47",
+  "en": "India",
+  "t": "இந்தியா"
+ },
+ {
+  "id": "5c3a6d22ec",
+  "en": "Home",
+  "t": "முகப்பு"
+ },
+ {
+  "id": "caa6f824d9",
+  "en": "Solar Calculator",
+  "t": "சோலார் கால்குலேட்டர்"
+ },
+ {
+  "id": "0c4930ecf2",
+  "en": "How many kW of solar do I need for a ₹3,000 monthly electricity bill?",
+  "t": "₹3,000 மாத மின் கட்டணத்துக்கு எத்தனை kW சோலார் தேவை?"
+ },
+ {
+  "id": "9b6e046e84",
+  "en": "At ₹7 per unit, a ₹3,000 bill is about 430 units a month, or 14.3 kWh a day. Divided by Delhi's 5.5 peak sun hours, that is a 2.6–2.7 kW system (2.6 kW if you enter the rupee amount, 2.7 kW if you enter 430 units, because the result is rounded up to the next 0.1 kW). In a lower-sunshine state with 4.5 hours, it is closer to 3.2 kW. As a rule of thumb, at 5 peak sun hours the calculator sizes about 1 kW for every 150 units of monthly use. Enter your own bill above for your state's figure.",
+  "t": "யூனிட்டுக்கு ₹7 என்றால், ₹3,000 கட்டணம் என்பது மாதம் சுமார் 430 யூனிட், அதாவது நாளுக்கு 14.3 kWh. இதை டெல்லியின் 5.5 உச்ச சூரிய ஒளி நேரத்தால் வகுத்தால், 2.6–2.7 kW சிஸ்டம் வரும் (ரூபாய்த் தொகையை உள்ளிட்டால் 2.6 kW, 430 யூனிட் என உள்ளிட்டால் 2.7 kW; ஏனெனில் முடிவு அடுத்த 0.1 kW-க்கு மேல்நோக்கி முழுமையாக்கப்படுகிறது). 4.5 மணி நேரம் மட்டுமே வெயில் கிடைக்கும் மாநிலத்தில் இது சுமார் 3.2 kW ஆகும். பொதுவான கணக்காக, 5 உச்ச சூரிய ஒளி நேரத்தில், மாதப் பயன்பாட்டின் ஒவ்வொரு 150 யூனிட்டுக்கும் கால்குலேட்டர் சுமார் 1 kW அளவிடுகிறது. உங்கள் மாநிலத்துக்கான எண்ணிக்கையைப் பெற மேலே உங்கள் சொந்தக் கட்டணத்தை உள்ளிடுங்கள்."
+ },
+ {
+  "id": "c28b607ca0",
+  "en": "How much does a 3 kW rooftop solar system cost after subsidy?",
+  "t": "மானியத்துக்குப் பிறகு 3 kW ரூஃப்டாப் சோலார் சிஸ்டத்தின் விலை என்ன?"
+ },
+ {
+  "id": "3f29911e27",
+  "en": "Using the calculator's benchmark rates, a 3 kW on-grid system costs about ₹2.0–2.1 lakh before subsidy with polycrystalline or Mono PERC panels, including the net meter. After the ₹78,000 PM Surya Ghar subsidy, you pay roughly ₹1.25–1.32 lakh. Quotes typically vary 15–25% by city and installer, and premium panels cost more.",
+  "t": "கால்குலேட்டரின் அளவுகோல் விலைகளின்படி, பாலிகிரிஸ்டலைன் அல்லது Mono PERC பேனல்களுடன், நெட் மீட்டர் உட்பட, 3 kW ஆன்-கிரிட் சிஸ்டம் மானியத்துக்கு முன் சுமார் ₹2.0–2.1 லட்சம் ஆகும். ₹78,000 PM Surya Ghar மானியத்துக்குப் பிறகு, நீங்கள் சுமார் ₹1.25–1.32 லட்சம் செலுத்துவீர்கள். நகரம் மற்றும் நிறுவுநரைப் பொறுத்து விலைப்புள்ளிகள் பொதுவாக 15–25% மாறுபடும்; பிரீமியம் பேனல்களின் விலை அதிகம்."
+ },
+ {
+  "id": "d2335aa210",
+  "en": "What is the payback period for rooftop solar in India?",
+  "t": "இந்தியாவில் ரூஃப்டாப் சோலாருக்கு முதலீடு திரும்பும் காலம் எவ்வளவு?"
+ },
+ {
+  "id": "f02d36a453",
+  "en": "For most homes on grid-connected solar, it is roughly 4–8 years in most states, and up to about 10 years where tariffs are low. For example, the Delhi household above, with a 2.7 kW system costing ₹1.17 lakh after a ₹72,600 subsidy, generates about 4,200 units a year. It saves around ₹24,000 a year in bill savings and export credit, a payback of about 4.8 years. Higher tariffs, more daytime use and sunnier states all shorten payback. Panels are usually warrantied for 25–30 years, so most of their life is free electricity. The solar payback and ROI guide shows payback and the yearly return by monthly units and by state, and the 25-year savings.",
+  "t": "கிரிட்டுடன் இணைந்த சோலார் உள்ள பெரும்பாலான வீடுகளுக்கு, பெரும்பாலான மாநிலங்களில் இது சுமார் 4–8 ஆண்டுகள்; கட்டணம் குறைவான இடங்களில் சுமார் 10 ஆண்டுகள் வரை. உதாரணமாக, மேலே சொன்ன டெல்லி வீடு, ₹72,600 மானியத்துக்குப் பிறகு ₹1.17 லட்சம் செலவான 2.7 kW சிஸ்டத்துடன், ஆண்டுக்கு சுமார் 4,200 யூனிட் உற்பத்தி செய்கிறது. கட்டணச் சேமிப்பு மற்றும் ஏற்றுமதி வரவு மூலம் ஆண்டுக்கு சுமார் ₹24,000 சேமிக்கிறது; முதலீடு சுமார் 4.8 ஆண்டுகளில் திரும்புகிறது. அதிக கட்டணம், பகலில் அதிகப் பயன்பாடு, அதிக வெயில் உள்ள மாநிலங்கள் ஆகிய அனைத்தும் இந்தக் காலத்தைக் குறைக்கின்றன. பேனல்களுக்கு பொதுவாக 25–30 ஆண்டு வாரண்டி உண்டு, எனவே அவற்றின் ஆயுளின் பெரும்பகுதி இலவச மின்சாரம். சோலார் முதலீடு திரும்பும் காலம் மற்றும் ROI வழிகாட்டி, மாத யூனிட் மற்றும் மாநில வாரியாக முதலீடு திரும்பும் காலம், ஆண்டு வருமானம் மற்றும் 25 ஆண்டுச் சேமிப்பைக் காட்டுகிறது."
+ },
+ {
+  "id": "2d560fc78c",
+  "en": "Does the PM Surya Ghar subsidy apply to off-grid or commercial solar?",
+  "t": "PM Surya Ghar மானியம் ஆஃப்-கிரிட் அல்லது வணிக சோலாருக்குப் பொருந்துமா?"
+ },
+ {
+  "id": "adcec1f104",
+  "en": "No. The PM Surya Ghar subsidy is for grid-connected rooftop systems on residential connections, installed through a vendor registered on the national portal. Off-grid battery systems and commercial or industrial connections are not eligible, so the calculator shows ₹0 subsidy for them. Businesses can instead claim accelerated depreciation.",
+  "t": "இல்லை. PM Surya Ghar மானியம், தேசிய போர்ட்டலில் பதிவு செய்த விற்பனையாளர் மூலம் நிறுவப்படும், வீட்டு மின் இணைப்புகளில் உள்ள கிரிட்-இணைப்பு ரூஃப்டாப் சிஸ்டங்களுக்கு மட்டுமே. ஆஃப்-கிரிட் பேட்டரி சிஸ்டங்களும் வணிக அல்லது தொழில்துறை இணைப்புகளும் தகுதி பெறாது; எனவே அவற்றுக்கு கால்குலேட்டர் ₹0 மானியம் காட்டுகிறது. வணிக நிறுவனங்கள் அதற்குப் பதிலாக விரைவுத் தேய்மானம் (accelerated depreciation) கோரலாம்."
+ },
+ {
+  "id": "b29c320bb1",
+  "en": "Can I use this solar calculator for my state?",
+  "t": "இந்த சோலார் கால்குலேட்டரை என் மாநிலத்துக்குப் பயன்படுத்தலாமா?"
+ },
+ {
+  "id": "65d2819cb8",
+  "en": "Yes. Choose your state in step 2 and the calculator fills in that state's domestic tariff and solar buyback rate, and uses its peak sun hours, which run from 4.5 a day in Kerala and West Bengal to 6.5 in Rajasthan. You can overwrite the tariff and buyback rate with the figures on your own bill. The same 300 units a month needs about 1.6 kW of solar in Rajasthan but 2.3 kW in Kerala, and a 3 kW system pays back in about 4.5 years in Rajasthan against 9.3 years in Goa, where power is cheapest. Each state page links to this calculator with the state already selected, and the state payback table compares all 22.",
+  "t": "ஆம். படி 2-இல் உங்கள் மாநிலத்தைத் தேர்ந்தெடுத்தால், கால்குலேட்டர் அந்த மாநிலத்தின் வீட்டு மின் கட்டணம் மற்றும் சோலார் திரும்ப வாங்கும் விலையை நிரப்பி, அதன் உச்ச சூரிய ஒளி நேரத்தைப் பயன்படுத்துகிறது; இது கேரளா மற்றும் மேற்கு வங்கத்தில் நாளுக்கு 4.5 முதல் ராஜஸ்தானில் 6.5 வரை இருக்கும். கட்டணத்தையும் திரும்ப வாங்கும் விலையையும் உங்கள் சொந்த பில்லில் உள்ள எண்களால் மாற்றலாம். மாதம் அதே 300 யூனிட்டுக்கு ராஜஸ்தானில் சுமார் 1.6 kW சோலார் போதும், ஆனால் கேரளாவில் 2.3 kW தேவை; 3 kW சிஸ்டத்தின் முதலீடு ராஜஸ்தானில் சுமார் 4.5 ஆண்டுகளில் திரும்பும், மின்சாரம் மிக மலிவான கோவாவில் 9.3 ஆண்டுகள் ஆகும். ஒவ்வொரு மாநிலப் பக்கமும் அந்த மாநிலம் ஏற்கெனவே தேர்ந்தெடுக்கப்பட்ட நிலையில் இந்தக் கால்குலேட்டருக்கு இணைப்பு தருகிறது; மாநில முதலீடு திரும்பும் கால அட்டவணை 22 மாநிலங்களையும் ஒப்பிடுகிறது."
+ },
+ {
+  "id": "4c1ef98632",
+  "en": "Does the calculator include state solar subsidies?",
+  "t": "கால்குலேட்டர் மாநில சோலார் மானியங்களைச் சேர்க்கிறதா?"
+ },
+ {
+  "id": "82f7faa65f",
+  "en": "No. It applies only the central PM Surya Ghar subsidy: ₹30,000 per kW for the first 2 kW and ₹18,000 for the third, up to ₹78,000 for a home. State top-ups, which Delhi, Uttar Pradesh, Gujarat, Maharashtra and Rajasthan pay to some homes, are not added, so your net cost and payback there can be lower than shown. In special category states such as Assam, Himachal Pradesh and Uttarakhand the central subsidy is 10% higher, up to ₹85,800, but the calculator uses the general rate in every state. The quick solar subsidy calculator works out the central amount for any size and for special category states.",
+  "t": "இல்லை. இது மத்திய PM Surya Ghar மானியத்தை மட்டுமே கணக்கிடுகிறது: முதல் 2 kW-க்கு kW ஒன்றுக்கு ₹30,000, மூன்றாவது kW-க்கு ₹18,000, ஒரு வீட்டுக்கு ₹78,000 வரை. டெல்லி, உத்தரப் பிரதேசம், குஜராத், மகாராஷ்டிரா, ராஜஸ்தான் ஆகியவை சில வீடுகளுக்கு வழங்கும் மாநிலக் கூடுதல் மானியங்கள் சேர்க்கப்படவில்லை; எனவே அங்கு உங்கள் நிகரச் செலவும் முதலீடு திரும்பும் காலமும் காட்டப்பட்டதைவிடக் குறைவாக இருக்கலாம். அசாம், இமாச்சலப் பிரதேசம், உத்தராகண்ட் போன்ற சிறப்புப் பிரிவு மாநிலங்களில் மத்திய மானியம் 10% அதிகம், ₹85,800 வரை; ஆனால் கால்குலேட்டர் எல்லா மாநிலங்களிலும் பொது விகிதத்தையே பயன்படுத்துகிறது. விரைவு சோலார் மானியக் கால்குலேட்டர் எந்த அளவுக்கும், சிறப்புப் பிரிவு மாநிலங்களுக்கும் மத்திய மானியத் தொகையைக் கணக்கிடுகிறது."
+ },
+ {
+  "id": "4b946c9451",
+  "en": "Why is exporting solar power worth less than using it?",
+  "t": "சோலார் மின்சாரத்தைப் பயன்படுத்துவதைவிட ஏற்றுமதி செய்வது ஏன் குறைவான மதிப்புடையது?"
+ },
+ {
+  "id": "c7e65e9612",
+  "en": "Under net metering, your DISCOM credits exported units at a buyback rate that is usually ₹2–3.5 per unit, well below the ₹4–7.5 you pay for grid power. Every unit you use yourself is worth your full tariff. That is why shifting loads such as washing, water heating or EV charging to daytime often improves returns more than adding panels.",
+  "t": "நெட் மீட்டரிங்கின் கீழ், நீங்கள் ஏற்றுமதி செய்யும் யூனிட்களுக்கு உங்கள் DISCOM திரும்ப வாங்கும் விலையில் வரவு வைக்கிறது; இது பொதுவாக யூனிட்டுக்கு ₹2–3.5, கிரிட் மின்சாரத்துக்கு நீங்கள் செலுத்தும் ₹4–7.5-ஐவிட மிகக் குறைவு. நீங்களே பயன்படுத்தும் ஒவ்வொரு யூனிட்டும் உங்கள் முழுக் கட்டணத்துக்குச் சமம். அதனால்தான் துணி துவைத்தல், தண்ணீர் சூடாக்குதல், EV சார்ஜிங் போன்ற பயன்பாடுகளைப் பகலுக்கு மாற்றுவது, பெரும்பாலும் பேனல்களைச் சேர்ப்பதைவிட அதிக லாபம் தருகிறது."
+ },
+ {
+  "id": "b0604ab402",
+  "en": "How much roof space do I need for solar panels?",
+  "t": "சோலார் பேனல்களுக்கு எவ்வளவு கூரை இடம் தேவை?"
+ },
+ {
+  "id": "f9943650c9",
+  "en": "The panels themselves take about 55 sq ft per kW with Mono PERC (about 50 sq ft with TOPCon, 67 sq ft with polycrystalline). Including walkways and spacing to avoid shading, plan for roughly 80–100 sq ft of shadow-free roof per kW. A typical 3 kW home system therefore needs about 240–300 sq ft.",
+  "t": "Mono PERC பேனல்களுக்கு kW ஒன்றுக்கு சுமார் 55 sq ft இடம் தேவை (TOPCon-க்கு சுமார் 50 sq ft, பாலிகிரிஸ்டலைனுக்கு 67 sq ft). நடைபாதைகள் மற்றும் நிழல் விழாமல் இருக்க இடைவெளி சேர்த்து, kW ஒன்றுக்கு சுமார் 80–100 sq ft நிழலற்ற கூரை இடம் திட்டமிடுங்கள். எனவே வழக்கமான 3 kW வீட்டு சிஸ்டத்துக்கு சுமார் 240–300 sq ft தேவை."
+ },
+ {
+  "id": "f23040ebd7",
+  "en": "How accurate is this solar panel cost calculator?",
+  "t": "இந்த சோலார் பேனல் விலைக் கால்குலேட்டர் எவ்வளவு துல்லியமானது?"
+ },
+ {
+  "id": "e0eafaf7d4",
+  "en": "It is designed for a realistic first estimate, not a binding quote. Sizing and generation use state-level sunshine data and a standard loss factor, while costs use national benchmark rates. Your actual quote depends on roof type, cable runs, panel and inverter brand, and local DISCOM charges. Use the estimate to judge whether quotes are in the right range.",
+  "t": "இது ஒரு யதார்த்தமான முதல் மதிப்பீட்டுக்காக வடிவமைக்கப்பட்டது, உறுதியான விலைப்புள்ளி அல்ல. அளவும் உற்பத்தியும் மாநில அளவிலான வெயில் தரவு மற்றும் நிலையான இழப்புக் காரணியைப் பயன்படுத்துகின்றன; விலைகள் தேசிய அளவுகோல் விலைகளைப் பயன்படுத்துகின்றன. உங்கள் உண்மையான விலைப்புள்ளி கூரை வகை, கேபிள் நீளம், பேனல் மற்றும் இன்வர்ட்டர் பிராண்ட், உள்ளூர் DISCOM கட்டணங்களைப் பொறுத்தது. வரும் விலைப்புள்ளிகள் சரியான வரம்பில் உள்ளனவா என்று மதிப்பிட இந்த மதிப்பீட்டைப் பயன்படுத்துங்கள்."
+ },
+ {
+  "id": "67a6dc760e",
+  "en": "SolarSense India",
+  "t": "SolarSense India"
+ },
+ {
+  "id": "3e19e73462",
+  "en": "Solar Calculator India: Rooftop Solar Cost, Subsidy &amp; Payback",
+  "t": "சோலார் கால்குலேட்டர் இந்தியா: ரூஃப்டாப் சோலார் விலை, மானியம் &amp; முதலீடு திரும்பும் காலம்"
+ },
+ {
+  "id": "2210ae2d6e",
+  "en": "Estimate the right system size, installed cost after the <a href=\"subsidy.html\">PM Surya Ghar subsidy</a>, monthly savings and payback period for your home or business. Pick on-grid, off-grid or surplus-space solar below — the calculator uses your <a href=\"tariffs/index.html\">state's electricity tariff and buyback rate</a> and runs entirely in your browser.",
+  "t": "உங்கள் வீடு அல்லது வணிகத்துக்கான சரியான சிஸ்டம் அளவு, <a href=\"subsidy.html\">PM Surya Ghar மானியத்துக்குப்</a> பிறகான நிறுவும் செலவு, மாதச் சேமிப்பு மற்றும் முதலீடு திரும்பும் காலத்தைக் கணக்கிடுங்கள். கீழே ஆன்-கிரிட், ஆஃப்-கிரிட் அல்லது உபரி இட சோலாரைத் தேர்ந்தெடுங்கள் — கால்குலேட்டர் உங்கள் <a href=\"tariffs/index.html\">மாநில மின் கட்டணம் மற்றும் திரும்ப வாங்கும் விலையைப்</a> பயன்படுத்துகிறது, முழுவதும் உங்கள் பிரவுசரிலேயே இயங்குகிறது."
+ },
+ {
+  "id": "a475e6ab59",
+  "en": "<span class=\"nn\">Step 1</span>Purchase type",
+  "t": "<span class=\"nn\">படி 1</span>வாங்கும் வகை"
+ },
+ {
+  "id": "8d3920f7dc",
+  "en": "<span class=\"nn\">Step 2</span>Configure",
+  "t": "<span class=\"nn\">படி 2</span>அமைப்பு"
+ },
+ {
+  "id": "ac6d9e0e8b",
+  "en": "<span class=\"nn\">Step 3</span>Panels",
+  "t": "<span class=\"nn\">படி 3</span>பேனல்கள்"
+ },
+ {
+  "id": "ed67f3e820",
+  "en": "<span class=\"nn\">Step 4</span>Results",
+  "t": "<span class=\"nn\">படி 4</span>முடிவுகள்"
+ },
+ {
+  "id": "f9a980df0b",
+  "en": "<span class=\"nn\">Step 5</span>Vendor guide",
+  "t": "<span class=\"nn\">படி 5</span>விற்பனையாளர் வழிகாட்டி"
+ },
+ {
+  "id": "e528344e26",
+  "en": "Step One",
+  "t": "படி ஒன்று"
+ },
+ {
+  "id": "1d25bc2596",
+  "en": "What kind of solar setup do you want?",
+  "t": "உங்களுக்கு எந்த வகை சோலார் அமைப்பு வேண்டும்?"
+ },
+ {
+  "id": "b98be7f25e",
+  "en": "On-Grid",
+  "t": "ஆன்-கிரிட்"
+ },
+ {
+  "id": "ffb8ad8c62",
+  "en": "Stay connected to the grid. Cover your own bill, export the surplus, claim subsidy.",
+  "t": "கிரிட்டுடன் இணைந்தே இருங்கள். உங்கள் பில்லை ஈடுகட்டுங்கள், உபரியை ஏற்றுமதி செய்யுங்கள், மானியம் பெறுங்கள்."
+ },
+ {
+  "id": "80562372ea",
+  "en": "<b>Cost:</b> ₹55–70k / kWp",
+  "t": "<b>விலை:</b> ₹55–70k / kWp"
+ },
+ {
+  "id": "915eafe150",
+  "en": "<b>Subsidy:</b> ✓ Up to ₹78,000",
+  "t": "<b>மானியம்:</b> ✓ ₹78,000 வரை"
+ },
+ {
+  "id": "eff8a23d09",
+  "en": "<b>Backup:</b> ✗ None during outage",
+  "t": "<b>பேக்கப்:</b> ✗ மின்தடையின்போது இல்லை"
+ },
+ {
+  "id": "530ea7854c",
+  "en": "Off-Grid",
+  "t": "ஆஃப்-கிரிட்"
+ },
+ {
+  "id": "37ad978646",
+  "en": "Fully independent with battery storage. Works through outages, no DISCOM needed.",
+  "t": "பேட்டரி சேமிப்புடன் முழுச் சுதந்திரம். மின்தடையிலும் இயங்கும், DISCOM தேவையில்லை."
+ },
+ {
+  "id": "3a2564afe8",
+  "en": "<b>Cost:</b> ₹95–140k / kWp",
+  "t": "<b>விலை:</b> ₹95–140k / kWp"
+ },
+ {
+  "id": "9746ffb253",
+  "en": "<b>Subsidy:</b> ✗ Not eligible",
+  "t": "<b>மானியம்:</b> ✗ தகுதியில்லை"
+ },
+ {
+  "id": "51526fcd7f",
+  "en": "<b>Backup:</b> ✓ Full autonomy",
+  "t": "<b>பேக்கப்:</b> ✓ முழுத் தன்னிறைவு"
+ },
+ {
+  "id": "4502c8738a",
+  "en": "Earn from Surplus Space",
+  "t": "உபரி இடத்திலிருந்து வருமானம்"
+ },
+ {
+  "id": "c20bc2dd9c",
+  "en": "You have spare rooftop, terrace, or land. Oversize the system and sell what you don't use.",
+  "t": "உங்களிடம் கூடுதல் கூரை, மொட்டை மாடி அல்லது நிலம் உள்ளது. சிஸ்டத்தைப் பெரிதாக அமைத்து, பயன்படுத்தாததை விற்பனை செய்யுங்கள்."
+ },
+ {
+  "id": "4847fa2958",
+  "en": "<b>Cost:</b> ₹50–65k / kWp",
+  "t": "<b>விலை:</b> ₹50–65k / kWp"
+ },
+ {
+  "id": "2cf4931b0c",
+  "en": "<b>Start from:</b> 500 sq ft",
+  "t": "<b>தொடக்கம்:</b> 500 sq ft"
+ },
+ {
+  "id": "020a8cd72c",
+  "en": "<b>Return:</b> 10–16% yield",
+  "t": "<b>வருமானம்:</b> 10–16% ஈட்டம்"
+ },
+ {
+  "id": "57414fd701",
+  "en": "Not sure which? Read these first",
+  "t": "எது என்று உறுதியில்லையா? முதலில் இவற்றைப் படியுங்கள்"
+ },
+ {
+  "id": "dd96e4aae7",
+  "en": "What is an On-Grid system?",
+  "t": "ஆன்-கிரிட் சிஸ்டம் என்றால் என்ன?"
+ },
+ {
+  "id": "39d8a22dc0",
+  "en": "Most common choice for Indian homes · subsidy eligible",
+  "t": "இந்திய வீடுகளில் மிகப் பொதுவான தேர்வு · மானியத்துக்குத் தகுதி"
+ },
+ {
+  "id": "816f8eaeb0",
+  "en": "An <strong>on-grid (grid-tied)</strong> system connects your panels directly to the utility grid through a bi-directional meter. There are no batteries. When your panels produce more than you consume, the excess flows back to the grid and your meter runs backwards.",
+  "t": "<strong>ஆன்-கிரிட் (கிரிட்-இணைப்பு)</strong> சிஸ்டம் உங்கள் பேனல்களை இருதிசை மீட்டர் மூலம் நேரடியாக மின் கிரிட்டுடன் இணைக்கிறது. பேட்டரிகள் இல்லை. உங்கள் பேனல்கள் நீங்கள் பயன்படுத்துவதைவிட அதிகம் உற்பத்தி செய்யும்போது, உபரி கிரிட்டுக்குத் திரும்பிச் செல்கிறது, உங்கள் மீட்டர் பின்னோக்கி ஓடுகிறது."
+ },
+ {
+  "id": "9aa4802eba",
+  "en": "<strong>How the money works:</strong> Under net metering you're billed only on <em>net</em> consumption. Generate 400 units, use 300, and you pay for zero while carrying a 100-unit credit. Some states pay cash for surplus at a buyback rate (₹2–3.5/kWh); others only offset your bill.",
+  "t": "<strong>பணக் கணக்கு எப்படி:</strong> நெட் மீட்டரிங்கின் கீழ் உங்கள் <em>நிகரப்</em> பயன்பாட்டுக்கு மட்டுமே பில் வரும். 400 யூனிட் உற்பத்தி செய்து, 300 பயன்படுத்தினால், நீங்கள் எதுவும் செலுத்த வேண்டாம், 100 யூனிட் வரவும் இருக்கும். சில மாநிலங்கள் உபரிக்கு திரும்ப வாங்கும் விலையில் (₹2–3.5/kWh) பணம் தருகின்றன; மற்றவை பில்லில் மட்டுமே கழிக்கின்றன."
+ },
+ {
+  "id": "96753325c9",
+  "en": "<strong>Where it wins:</strong>",
+  "t": "<strong>இதன் பலம்:</strong>"
+ },
+ {
+  "id": "4b54f80265",
+  "en": "Cheapest per kWp — no battery, which is 40–50% of an off-grid system",
+  "t": "kWp ஒன்றுக்கு மிக மலிவு — பேட்டரி இல்லை; ஆஃப்-கிரிட் சிஸ்டத்தின் விலையில் பேட்டரி 40–50%"
+ }
+]

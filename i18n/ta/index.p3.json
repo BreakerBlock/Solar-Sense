@@ -1,0 +1,207 @@
+[
+ {
+  "id": "5d2d1368f1",
+  "en": "State Tariff Comparison",
+  "t": "மாநில மின் கட்டண ஒப்பீடு"
+ },
+ {
+  "id": "a96d07f63e",
+  "en": "Domestic tariff, net-metering buyback rate, and DISCOM for all 22 states — with visual ranking.",
+  "t": "அனைத்து 22 மாநிலங்களுக்குமான வீட்டு மின் கட்டணம், நெட் மீட்டரிங் பைபேக் விலை, DISCOM — வரைபட வரிசையுடன்."
+ },
+ {
+  "id": "fa63e7a6ae",
+  "en": "Solar guides",
+  "t": "சோலார் வழிகாட்டிகள்"
+ },
+ {
+  "id": "3b9c417daa",
+  "en": "Answers to the questions people ask before going solar",
+  "t": "சோலாருக்கு மாறும் முன் மக்கள் கேட்கும் கேள்விகளுக்கான பதில்கள்"
+ },
+ {
+  "id": "b9c1a3655f",
+  "en": "Most guides work through examples with the calculator&#39;s own tariffs, subsidy slabs and formulas, so you can reproduce them with your own numbers.",
+  "t": "பெரும்பாலான வழிகாட்டிகள் கால்குலேட்டரின் சொந்த மின் கட்டணங்கள், மானிய ஸ்லாப்கள், சூத்திரங்களைக் கொண்டு எடுத்துக்காட்டுகளை விளக்குகின்றன; எனவே உங்கள் சொந்த எண்களைக் கொண்டு அவற்றை நீங்களே கணக்கிட்டுப் பார்க்கலாம்."
+ },
+ {
+  "id": "f6ce4fe6e4",
+  "en": "What size do I need?",
+  "t": "எனக்கு எந்த அளவு தேவை?"
+ },
+ {
+  "id": "ed0f9d6f49",
+  "en": "<a href=\"guides/how-many-solar-panels.html\">How many solar panels do I need?</a><span>From your bill or units to kW, panel count and roof space</span>",
+  "t": "<a href=\"guides/how-many-solar-panels.html\">எனக்கு எத்தனை சோலார் பேனல்கள் தேவை?</a><span>உங்கள் மின் கட்டணம் அல்லது யூனிட்களிலிருந்து kW, பேனல் எண்ணிக்கை, கூரை இடம் வரை</span>"
+ },
+ {
+  "id": "6583c11cde",
+  "en": "<a href=\"guides/solar-for-units-per-month.html\">Solar for 200, 300 or 500 units a month</a><span>Size, cost after subsidy and payback by usage</span>",
+  "t": "<a href=\"guides/solar-for-units-per-month.html\">மாதம் 200, 300 அல்லது 500 யூனிட்களுக்கு சோலார்</a><span>பயன்பாட்டுக்கு ஏற்ப அளவு, மானியத்துக்குப் பிந்தைய செலவு, முதலீடு திரும்பும் காலம்</span>"
+ },
+ {
+  "id": "07438fd708",
+  "en": "<a href=\"guides/solar-for-2bhk-3bhk-home.html\">Solar for a 2 BHK or 3 BHK home</a><span>Typical units, kW and roof space by home size</span>",
+  "t": "<a href=\"guides/solar-for-2bhk-3bhk-home.html\">2 BHK அல்லது 3 BHK வீட்டுக்கு சோலார்</a><span>வீட்டு அளவுக்கு ஏற்ப வழக்கமான யூனிட்கள், kW, கூரை இடம்</span>"
+ },
+ {
+  "id": "031642288a",
+  "en": "<a href=\"guides/1kw-2kw-solar-system.html\">1 kW and 2 kW solar system</a><span>For small homes and low bills</span>",
+  "t": "<a href=\"guides/1kw-2kw-solar-system.html\">1 kW மற்றும் 2 kW சோலார் சிஸ்டம்</a><span>சிறிய வீடுகள் மற்றும் குறைந்த மின் கட்டணத்துக்கு</span>"
+ },
+ {
+  "id": "5e38b62266",
+  "en": "<a href=\"guides/3kw-vs-5kw-solar.html\">3 kW vs 5 kW solar</a><span>Which size pays back better for your usage</span>",
+  "t": "<a href=\"guides/3kw-vs-5kw-solar.html\">3 kW vs 5 kW சோலார்</a><span>உங்கள் பயன்பாட்டுக்கு எந்த அளவில் முதலீடு சிறப்பாகத் திரும்பும்</span>"
+ },
+ {
+  "id": "4773b77abe",
+  "en": "<a href=\"guides/5kw-solar-system.html\">5 kW solar system</a> and <a href=\"guides/10kw-solar-system.html\">10 kW solar system</a><span>Price, units, subsidy and payback by state</span>",
+  "t": "<a href=\"guides/5kw-solar-system.html\">5 kW சோலார் சிஸ்டம்</a> மற்றும் <a href=\"guides/10kw-solar-system.html\">10 kW சோலார் சிஸ்டம்</a><span>மாநில வாரியாக விலை, யூனிட்கள், மானியம், முதலீடு திரும்பும் காலம்</span>"
+ },
+ {
+  "id": "df021084df",
+  "en": "<a href=\"guides/solar-inverter-size.html\">Solar inverter size</a><span>Which inverter kW to pair with your panels</span>",
+  "t": "<a href=\"guides/solar-inverter-size.html\">சோலார் இன்வெர்ட்டர் அளவு</a><span>உங்கள் பேனல்களுடன் எத்தனை kW இன்வெர்ட்டரைப் பொருத்த வேண்டும்</span>"
+ },
+ {
+  "id": "6d00def6a1",
+  "en": "What will it cost and save?",
+  "t": "எவ்வளவு செலவாகும், எவ்வளவு சேமிக்கலாம்?"
+ },
+ {
+  "id": "555bb42419",
+  "en": "<a href=\"guides/solar-panel-cost.html\">Solar panel cost in India (2026)</a><span>Price per kW and the 1–10 kW price list after subsidy</span>",
+  "t": "<a href=\"guides/solar-panel-cost.html\">இந்தியாவில் சோலார் பேனல் விலை (2026)</a><span>ஒரு kW விலை மற்றும் மானியத்துக்குப் பிறகான 1–10 kW விலைப் பட்டியல்</span>"
+ },
+ {
+  "id": "03374da1af",
+  "en": "<a href=\"guides/solar-payback-roi.html\">Is solar worth it? Payback and ROI</a><span>Payback by units and state, and 25-year savings</span>",
+  "t": "<a href=\"guides/solar-payback-roi.html\">சோலார் லாபகரமானதா? முதலீடு திரும்பும் காலம் மற்றும் ROI</a><span>யூனிட்கள் மற்றும் மாநில வாரியாக முதலீடு திரும்பும் காலம், 25 ஆண்டு சேமிப்பு</span>"
+ },
+ {
+  "id": "37b4041aee",
+  "en": "<a href=\"guides/solar-panel-maintenance.html\">Solar panel cleaning and maintenance</a><span>How often to clean, and what dust and AMC cost</span>",
+  "t": "<a href=\"guides/solar-panel-maintenance.html\">சோலார் பேனல் சுத்தம் மற்றும் பராமரிப்பு</a><span>எவ்வளவு அடிக்கடி சுத்தம் செய்ய வேண்டும், தூசி மற்றும் AMC-க்கு என்ன செலவாகும்</span>"
+ },
+ {
+  "id": "758623b803",
+  "en": "<a href=\"guides/net-metering.html\">Net metering and buyback rates by state</a><span>What your exported units earn, state by state</span>",
+  "t": "<a href=\"guides/net-metering.html\">மாநில வாரியாக நெட் மீட்டரிங் மற்றும் பைபேக் விலைகள்</a><span>நீங்கள் கிரிட்டுக்கு அனுப்பும் யூனிட்களுக்கு மாநில வாரியாக என்ன வருமானம் கிடைக்கும்</span>"
+ },
+ {
+  "id": "e3131114b4",
+  "en": "<a href=\"guides/solar-generation-per-kw.html\">Units a 1 kW system generates</a><span>Per day, month and year in each state</span>",
+  "t": "<a href=\"guides/solar-generation-per-kw.html\">1 kW சிஸ்டம் உற்பத்தி செய்யும் யூனிட்கள்</a><span>ஒவ்வொரு மாநிலத்திலும் நாள், மாதம், ஆண்டுக்கு</span>"
+ },
+ {
+  "id": "6896d4e6c4",
+  "en": "<a href=\"guides/solar-loan-emi.html\">Solar loan and EMI</a><span>PM Surya Ghar loan terms and EMI vs monthly savings</span>",
+  "t": "<a href=\"guides/solar-loan-emi.html\">சோலார் கடன் மற்றும் EMI</a><span>PM Surya Ghar கடன் விதிமுறைகள், EMI vs மாதச் சேமிப்பு</span>"
+ },
+ {
+  "id": "710289656e",
+  "en": "<a href=\"guides/panel-types.html\">Mono PERC vs TOPCon vs bifacial</a><span>Price per watt and what the extra yield is worth</span>",
+  "t": "<a href=\"guides/panel-types.html\">Mono PERC vs TOPCon vs பைஃபேஷியல்</a><span>ஒரு வாட் விலை மற்றும் கூடுதல் உற்பத்தியின் மதிப்பு</span>"
+ },
+ {
+  "id": "62e0c601b3",
+  "en": "<a href=\"guides/hybrid.html\">Hybrid solar and battery size</a><span>Backup hours and cost when the grid goes down</span>",
+  "t": "<a href=\"guides/hybrid.html\">ஹைப்ரிட் சோலார் மற்றும் பேட்டரி அளவு</a><span>கிரிட் மின்சாரம் தடைபடும்போது பேக்அப் நேரமும் செலவும்</span>"
+ },
+ {
+  "id": "060086fe8c",
+  "en": "Solar for a specific need",
+  "t": "குறிப்பிட்ட தேவைக்கான சோலார்"
+ },
+ {
+  "id": "9dd50634b1",
+  "en": "<a href=\"guides/solar-for-ac.html\">Solar to run an AC</a><span>Units per AC and the kW to add</span>",
+  "t": "<a href=\"guides/solar-for-ac.html\">AC இயக்க சோலார்</a><span>ஒரு AC-க்கான யூனிட்கள், கூடுதலாகச் சேர்க்க வேண்டிய kW</span>"
+ },
+ {
+  "id": "07b474a907",
+  "en": "<a href=\"guides/solar-for-ev-charging.html\">Solar for EV charging at home</a><span>kW to add for an electric car or scooter</span>",
+  "t": "<a href=\"guides/solar-for-ev-charging.html\">வீட்டில் EV சார்ஜிங்குக்கு சோலார்</a><span>மின்சார கார் அல்லது ஸ்கூட்டருக்குக் கூடுதலாகச் சேர்க்க வேண்டிய kW</span>"
+ },
+ {
+  "id": "08a58b2029",
+  "en": "<a href=\"guides/housing-society-solar.html\">Solar for housing societies and RWAs</a><span>The ₹18,000/kW common-area subsidy, size and payback</span>",
+  "t": "<a href=\"guides/housing-society-solar.html\">அடுக்குமாடி குடியிருப்புச் சங்கங்கள் மற்றும் RWA-களுக்கு சோலார்</a><span>பொதுப் பகுதிகளுக்கான ₹18,000/kW மானியம், அளவு, முதலீடு திரும்பும் காலம்</span>"
+ },
+ {
+  "id": "aee86ada84",
+  "en": "<a href=\"guides/commercial-rooftop-solar.html\">Solar for shops, offices and factories</a><span>Sizing, depreciation and payback for businesses</span>",
+  "t": "<a href=\"guides/commercial-rooftop-solar.html\">கடைகள், அலுவலகங்கள், தொழிற்சாலைகளுக்கு சோலார்</a><span>வணிகங்களுக்கான அளவு, தேய்மானம், முதலீடு திரும்பும் காலம்</span>"
+ },
+ {
+  "id": "3061479487",
+  "en": "<a href=\"guides/solar-water-pump.html\">Solar water pump (PM-KUSUM)</a><span>Scheme status, pump size by HP and solar vs diesel</span>",
+  "t": "<a href=\"guides/solar-water-pump.html\">சோலார் தண்ணீர் பம்ப் (PM-KUSUM)</a><span>திட்டத்தின் நிலை, HP வாரியாக பம்ப் அளவு, சோலார் vs டீசல்</span>"
+ },
+ {
+  "id": "e83a13f37b",
+  "en": "<a href=\"guides/off-grid.html#farmhouse\">Solar for a farmhouse</a><span>On-grid, hybrid or off-grid by grid and use</span>",
+  "t": "<a href=\"guides/off-grid.html#farmhouse\">பண்ணை வீட்டுக்கு சோலார்</a><span>கிரிட் இணைப்பு மற்றும் பயன்பாட்டைப் பொறுத்து ஆன்-கிரிட், ஹைப்ரிட் அல்லது ஆஃப்-கிரிட்</span>"
+ },
+ {
+  "id": "53271ac3e5",
+  "en": "Ready to see your numbers?",
+  "t": "உங்கள் எண்களைப் பார்க்கத் தயாரா?"
+ },
+ {
+  "id": "f76c13db12",
+  "en": "Takes 3 minutes. No sign-up. Free forever.",
+  "t": "3 நிமிடங்கள் போதும். பதிவு தேவையில்லை. என்றும் இலவசம்."
+ },
+ {
+  "id": "2d8aad7dcb",
+  "en": "<a class=\"cta-white\" href=\"calculator.html\">Open the solar panel cost calculator →</a>\n    <a class=\"cta-ghost\" href=\"guides/index.html\">Read the guides</a>",
+  "t": "<a class=\"cta-white\" href=\"calculator.html\">சோலார் பேனல் விலை கால்குலேட்டரைத் திறக்கவும் →</a>\n    <a class=\"cta-ghost\" href=\"guides/index.html\">வழிகாட்டிகளைப் படிக்கவும்</a>"
+ },
+ {
+  "id": "412302d535",
+  "en": "<span class=\"ni\">ℹ️</span>\n    <span>All figures on SolarSense are indicative estimates based on standard assumptions and public data. Actual costs, generation, and subsidy depend on your site, DISCOM, and vendor. Always get quotes from certified installers before deciding. Not financial or engineering advice.</span>",
+  "t": "<span class=\"ni\">ℹ️</span>\n    <span>SolarSense-இல் உள்ள அனைத்து எண்களும் நிலையான அனுமானங்கள் மற்றும் பொதுத் தரவுகளின் அடிப்படையிலான தோராயமான மதிப்பீடுகள் மட்டுமே. உண்மையான செலவு, மின் உற்பத்தி, மானியம் ஆகியவை உங்கள் இடம், DISCOM, விற்பனையாளரைப் பொறுத்தது. முடிவெடுக்கும் முன் எப்போதும் சான்றளிக்கப்பட்ட இன்ஸ்டாலர்களிடம் விலைப்புள்ளி பெறுங்கள். இது நிதி அல்லது பொறியியல் ஆலோசனை அல்ல.</span>"
+ },
+ {
+  "id": "32dcf256e7",
+  "en": "West Bengal",
+  "t": "West Bengal"
+ },
+ {
+  "id": "0b71b11dfc",
+  "en": "Haryana",
+  "t": "Haryana"
+ },
+ {
+  "id": "2ee3a85db3",
+  "en": "Delhi",
+  "t": "Delhi"
+ },
+ {
+  "id": "08db42406c",
+  "en": "Punjab",
+  "t": "Punjab"
+ },
+ {
+  "id": "96db58c2aa",
+  "en": "Maharashtra",
+  "t": "Maharashtra"
+ },
+ {
+  "id": "67a4f5891d",
+  "en": "Rajasthan",
+  "t": "Rajasthan"
+ },
+ {
+  "id": "77f92d2ca6",
+  "en": "Uttar Pradesh",
+  "t": "Uttar Pradesh"
+ },
+ {
+  "id": "eaf4345114",
+  "en": "Karnataka",
+  "t": "Karnataka"
+ }
+]

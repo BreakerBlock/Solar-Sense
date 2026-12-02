@@ -1,0 +1,302 @@
+[
+ {
+  "id": "c86e694f53",
+  "en": "Lead-acid tubular — ₹12k/kWh, 5 yr life",
+  "t": "લેડ-એસિડ ટ્યુબ્યુલર — ₹12k/kWh, 5 વર્ષ આયુષ્ય"
+ },
+ {
+  "id": "d6030814f4",
+  "en": "Lithium LFP — ₹28k/kWh, 12 yr life",
+  "t": "લિથિયમ LFP — ₹28k/kWh, 12 વર્ષ આયુષ્ય"
+ },
+ {
+  "id": "96dabb8a46",
+  "en": "Lithium premium — ₹38k/kWh, 15 yr life",
+  "t": "પ્રીમિયમ લિથિયમ — ₹38k/kWh, 15 વર્ષ આયુષ્ય"
+ },
+ {
+  "id": "4be4e551a7",
+  "en": "<strong>Why autonomy matters:</strong> Off-grid systems must survive consecutive cloudy days with zero grid backup. 1.5 days is the practical minimum for most of India; monsoon-heavy regions like Kerala and coastal Karnataka should use 2–3 days.",
+  "t": "<strong>ઓટોનોમી કેમ મહત્ત્વની છે:</strong> ઓફ-ગ્રિડ સિસ્ટમે ગ્રિડના કોઈ બેકઅપ વગર સતત વાદળછાયા દિવસો પાર કરવા પડે છે. ભારતના મોટા ભાગ માટે 1.5 દિવસ વ્યવહારુ ઓછામાં ઓછું છે; કેરળ અને દરિયાકાંઠાના કર્ણાટક જેવા ભારે ચોમાસાવાળા વિસ્તારોમાં 2–3 દિવસ રાખવા જોઈએ."
+ },
+ {
+  "id": "cea65f5b7b",
+  "en": "What kind of space do you have?",
+  "t": "તમારી પાસે કેવી જગ્યા છે?"
+ },
+ {
+  "id": "80c02b504d",
+  "en": "🏠 Spare rooftop",
+  "t": "🏠 ખાલી છત"
+ },
+ {
+  "id": "da4fba0a15",
+  "en": "500 – 1,500 sq ft · 5–15 kWp",
+  "t": "500 – 1,500 sq ft · 5–15 kWp"
+ },
+ {
+  "id": "69da9691c9",
+  "en": "Large terrace on a home. Residential tariff. PM Surya Ghar subsidy: max ₹78,000.",
+  "t": "ઘર પરની મોટી અગાસી. રહેણાંક ટેરિફ. PM સૂર્ય ઘર સબસિડી: મહત્તમ ₹78,000."
+ },
+ {
+  "id": "3c7bb1cc3f",
+  "en": "🏢 Commercial roof",
+  "t": "🏢 કોમર્શિયલ છત"
+ },
+ {
+  "id": "d4200f2510",
+  "en": "2,000 – 10,000 sq ft · 20–100 kWp",
+  "t": "2,000 – 10,000 sq ft · 20–100 kWp"
+ },
+ {
+  "id": "9a7429860b",
+  "en": "Warehouse, shop, factory shed. No subsidy, but accelerated depreciation.",
+  "t": "ગોડાઉન, દુકાન, ફેક્ટરી શેડ. સબસિડી નહીં, પણ એક્સિલરેટેડ ડેપ્રિસિયેશન."
+ },
+ {
+  "id": "7b1a286c3e",
+  "en": "🌾 Small ground mount",
+  "t": "🌾 નાની ગ્રાઉન્ડ માઉન્ટ સિસ્ટમ"
+ },
+ {
+  "id": "05a456e2d4",
+  "en": "0.25 – 2 acres · 50–400 kWp",
+  "t": "0.25 – 2 એકર · 50–400 kWp"
+ },
+ {
+  "id": "f348cda038",
+  "en": "Idle plot. Needs land conversion + full DISCOM application.",
+  "t": "ખાલી પ્લોટ. લેન્ડ કન્વર્ઝન + DISCOMમાં પૂરી અરજી જરૂરી."
+ },
+ {
+  "id": "35aecc35be",
+  "en": "Your space",
+  "t": "તમારી જગ્યા"
+ },
+ {
+  "id": "eb9dcd67b6",
+  "en": "Available shadow-free area (sq ft)",
+  "t": "છાંયા વગરની ઉપલબ્ધ જગ્યા (sq ft)"
+ },
+ {
+  "id": "aa3b9f8fbc",
+  "en": "Your own daily consumption (kWh)",
+  "t": "તમારો પોતાનો રોજનો વપરાશ (kWh)"
+ },
+ {
+  "id": "f9df96be60",
+  "en": "Monthly bill ÷ tariff ÷ 30. Units you consume are worth more than units you sell.",
+  "t": "માસિક બિલ ÷ ટેરિફ ÷ 30. તમે વાપરો તે યુનિટની કિંમત તમે વેચો તે યુનિટ કરતાં વધુ છે."
+ },
+ {
+  "id": "630eb0a44e",
+  "en": "Grid connection",
+  "t": "ગ્રિડ કનેક્શન"
+ },
+ {
+  "id": "ca75b8c9ea",
+  "en": "Sanctioned load (kW) <span style=\"font-weight:400;color:var(--tx3)\">check your bill</span>",
+  "t": "સેંક્શન્ડ લોડ (kW) <span style=\"font-weight:400;color:var(--tx3)\">તમારું બિલ તપાસો</span>"
+ },
+ {
+  "id": "4f2e418ab6",
+  "en": "State export cap (% of sanctioned load)",
+  "t": "રાજ્યની એક્સપોર્ટ મર્યાદા (સેંક્શન્ડ લોડના %)"
+ },
+ {
+  "id": "ebb90f5530",
+  "en": "100% — conservative (most states)",
+  "t": "100% — સાવચેતીભર્યું (મોટા ભાગનાં રાજ્યો)"
+ },
+ {
+  "id": "0095347d49",
+  "en": "150% — common allowance",
+  "t": "150% — સામાન્ય છૂટ"
+ },
+ {
+  "id": "faa50085c8",
+  "en": "200% — liberal (select DISCOMs)",
+  "t": "200% — ઉદાર (અમુક DISCOM)"
+ },
+ {
+  "id": "f7e2fba2ba",
+  "en": "No cap — ground mount / open access",
+  "t": "કોઈ મર્યાદા નહીં — ગ્રાઉન્ડ માઉન્ટ / ઓપન એક્સેસ"
+ },
+ {
+  "id": "7f2c69a9bc",
+  "en": "Self-consumption",
+  "t": "જાતે વપરાશ"
+ },
+ {
+  "id": "44940a62e6",
+  "en": "How much of your generation will you use yourself? <strong id=\"selfLbl\">—</strong>",
+  "t": "તમારા ઉત્પાદનમાંથી કેટલું તમે જાતે વાપરશો? <strong id=\"selfLbl\">—</strong>"
+ },
+ {
+  "id": "394129dc81",
+  "en": "Continue to panels →",
+  "t": "પેનલ તરફ આગળ વધો →"
+ },
+ {
+  "id": "967c59bc1e",
+  "en": "← Back to purchase type",
+  "t": "← ખરીદીના પ્રકાર પર પાછા જાઓ"
+ },
+ {
+  "id": "1203d7cfa7",
+  "en": "Step Three",
+  "t": "પગલું ત્રણ"
+ },
+ {
+  "id": "f37b083a6e",
+  "en": "Choose your panel technology",
+  "t": "તમારી પેનલની ટેક્નોલોજી પસંદ કરો"
+ },
+ {
+  "id": "f736818885",
+  "en": "Panel type",
+  "t": "પેનલનો પ્રકાર"
+ },
+ {
+  "id": "5afe171c97",
+  "en": "Higher efficiency means less area for the same output — matters most when space is tight.",
+  "t": "વધુ કાર્યક્ષમતા એટલે એટલા જ ઉત્પાદન માટે ઓછી જગ્યા — જગ્યા ઓછી હોય ત્યારે આ સૌથી વધુ મહત્ત્વનું છે."
+ },
+ {
+  "id": "770c671376",
+  "en": "Does it fit your roof?",
+  "t": "શું તે તમારી છત પર સમાશે?"
+ },
+ {
+  "id": "bea65c438c",
+  "en": "See results →",
+  "t": "પરિણામ જુઓ →"
+ },
+ {
+  "id": "428d0d2bfe",
+  "en": "← Back to configure",
+  "t": "← ગોઠવણી પર પાછા જાઓ"
+ },
+ {
+  "id": "03f8c075ba",
+  "en": "Step Four",
+  "t": "પગલું ચાર"
+ },
+ {
+  "id": "744c6ac1b3",
+  "en": "Your system",
+  "t": "તમારી સિસ્ટમ"
+ },
+ {
+  "id": "5b30f7fcb8",
+  "en": "Cost breakdown",
+  "t": "ખર્ચની વિગત"
+ },
+ {
+  "id": "95b4e8b0dc",
+  "en": "Itemised — every component and what it costs.",
+  "t": "પૂરી વિગત — દરેક ભાગ અને તેનો ખર્ચ."
+ },
+ {
+  "id": "b3463ea226",
+  "en": "Savings &amp; payback",
+  "t": "બચત અને પેબેક"
+ },
+ {
+  "id": "51f66f8dcb",
+  "en": "Energy split",
+  "t": "વીજળીનું વિભાજન"
+ },
+ {
+  "id": "8d57296ca4",
+  "en": "Generation pattern",
+  "t": "ઉત્પાદનની પેટર્ન"
+ },
+ {
+  "id": "3d8f5a2015",
+  "en": "Monthly output based on your location's irradiance profile.",
+  "t": "તમારા સ્થળની સૂર્યપ્રકાશ પ્રોફાઇલ પર આધારિત માસિક ઉત્પાદન."
+ },
+ {
+  "id": "8e79470533",
+  "en": "Environmental impact",
+  "t": "પર્યાવરણ પર અસર"
+ },
+ {
+  "id": "b45de92a7b",
+  "en": "CO₂ emissions mitigated (25 yrs)",
+  "t": "ઘટાડેલું CO₂ ઉત્સર્જન (25 વર્ષ)"
+ },
+ {
+  "id": "ed0b22a283",
+  "en": "Trees planted equivalent",
+  "t": "વાવેલાં વૃક્ષો જેટલું"
+ },
+ {
+  "id": "5b7cefbcad",
+  "en": "Where your money comes from",
+  "t": "તમારા પૈસા ક્યાંથી આવે છે"
+ },
+ {
+  "id": "8edfef58c3",
+  "en": "Self-consumed units avoid your tariff. Exported units earn the buyback rate — always lower.",
+  "t": "જાતે વાપરેલા યુનિટ પર તમારો ટેરિફ બચે છે. એક્સપોર્ટ કરેલા યુનિટ પર બાયબેક રેટ મળે છે — જે હંમેશાં ઓછો હોય છે."
+ },
+ {
+  "id": "b91dfcc695",
+  "en": "Returns",
+  "t": "વળતર"
+ },
+ {
+  "id": "690a4e61f2",
+  "en": "25-year cumulative earnings",
+  "t": "25 વર્ષની કુલ કમાણી"
+ },
+ {
+  "id": "b757e2736a",
+  "en": "Assumes panel degradation and 3% annual tariff escalation. Bar height = cumulative net position.",
+  "t": "પેનલના ઘસારા અને ટેરિફમાં વાર્ષિક 3% વધારાની ધારણા છે. બારની ઊંચાઈ = કુલ ચોખ્ખી સ્થિતિ."
+ },
+ {
+  "id": "adc69cce50",
+  "en": "<span>Yr 1</span><span>Yr 13</span><span>Yr 25</span>",
+  "t": "<span>વર્ષ 1</span><span>વર્ષ 13</span><span>વર્ષ 25</span>"
+ },
+ {
+  "id": "dcc1c13da9",
+  "en": "CO₂ mitigated (25 yrs)",
+  "t": "ઘટાડેલું CO₂ (25 વર્ષ)"
+ },
+ {
+  "id": "512fce944b",
+  "en": "The computation is indicative in nature. Generation and financial savings may vary based on actual solar irradiation, panel efficiency, shading, and local grid conditions. Subsidy amounts are as per PM Surya Ghar Muft Bijli Yojana guidelines for residential consumers and are subject to change. Export caps and buyback rates vary by DISCOM. Consult a certified solar advisor for a precise assessment.",
+  "t": "આ ગણતરી ફક્ત અંદાજિત છે. ઉત્પાદન અને નાણાકીય બચત વાસ્તવિક સૂર્યપ્રકાશ, પેનલની કાર્યક્ષમતા, છાંયો અને સ્થાનિક ગ્રિડની સ્થિતિ પ્રમાણે બદલાઈ શકે છે. સબસિડીની રકમ રહેણાંક ગ્રાહકો માટેની PM સૂર્ય ઘર મફત વીજળી યોજનાની માર્ગદર્શિકા મુજબ છે અને તેમાં ફેરફાર થઈ શકે છે. એક્સપોર્ટ મર્યાદા અને બાયબેક રેટ DISCOM પ્રમાણે બદલાય છે. ચોક્કસ મૂલ્યાંકન માટે પ્રમાણિત સોલર સલાહકારની સલાહ લો."
+ },
+ {
+  "id": "cfc3da3b65",
+  "en": "Optional",
+  "t": "વૈકલ્પિક"
+ },
+ {
+  "id": "c92191a841",
+  "en": "Want 3 free quotes from verified installers?",
+  "t": "ચકાસાયેલા ઇન્સ્ટોલરો પાસેથી 3 મફત ક્વોટ જોઈએ છે?"
+ },
+ {
+  "id": "6e4870296e",
+  "en": "We'll share your estimate with MNRE-empanelled installers in your area. They'll contact you with no-obligation quotes. Free, and entirely up to you.",
+  "t": "અમે તમારો અંદાજ તમારા વિસ્તારના MNRE-એમ્પેનલ્ડ ઇન્સ્ટોલરો સાથે શેર કરીશું. તેઓ કોઈ બંધન વગરના ક્વોટ સાથે તમારો સંપર્ક કરશે. મફત, અને સંપૂર્ણપણે તમારી મરજી."
+ },
+ {
+  "id": "bebf99b878",
+  "en": "Your name",
+  "t": "તમારું નામ"
+ },
+ {
+  "id": "ac3a6c9b9c",
+  "en": "Full name",
+  "t": "પૂરું નામ"
+ }
+]

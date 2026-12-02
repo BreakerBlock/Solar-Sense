@@ -1,0 +1,302 @@
+[
+ {
+  "id": "cfc3da3b65",
+  "en": "Optional",
+  "t": "ఐచ్ఛికం"
+ },
+ {
+  "id": "c92191a841",
+  "en": "Want 3 free quotes from verified installers?",
+  "t": "వెరిఫైడ్ ఇన్‌స్టాలర్ల నుండి 3 ఉచిత కోట్‌లు కావాలా?"
+ },
+ {
+  "id": "6e4870296e",
+  "en": "We'll share your estimate with MNRE-empanelled installers in your area. They'll contact you with no-obligation quotes. Free, and entirely up to you.",
+  "t": "మీ ప్రాంతంలోని MNRE ఎంప్యానెల్డ్ ఇన్‌స్టాలర్లతో మీ అంచనాను పంచుకుంటాం. వారు ఎలాంటి బాధ్యత లేని కోట్‌లతో మిమ్మల్ని సంప్రదిస్తారు. ఉచితం, పూర్తిగా మీ ఇష్టం."
+ },
+ {
+  "id": "bebf99b878",
+  "en": "Your name",
+  "t": "మీ పేరు"
+ },
+ {
+  "id": "ac3a6c9b9c",
+  "en": "Full name",
+  "t": "పూర్తి పేరు"
+ },
+ {
+  "id": "e49aa1d883",
+  "en": "Phone (WhatsApp)",
+  "t": "ఫోన్ (WhatsApp)"
+ },
+ {
+  "id": "752ade8aac",
+  "en": "10-digit mobile",
+  "t": "10 అంకెల మొబైల్ నంబర్"
+ },
+ {
+  "id": "8b83f06ba3",
+  "en": "Pincode",
+  "t": "పిన్‌కోడ్"
+ },
+ {
+  "id": "abf6df0bb8",
+  "en": "6-digit pincode",
+  "t": "6 అంకెల పిన్‌కోడ్"
+ },
+ {
+  "id": "420d07db93",
+  "en": "<input type=\"checkbox\" id=\"ldConsent\">\n        <span>I agree to be contacted by solar installers about my estimate. I understand SolarSense will share my details with its installer partners. <a href=\"privacy.html\" target=\"_blank\" style=\"color:var(--green-dk)\">Privacy policy</a>.</span>",
+  "t": "<input type=\"checkbox\" id=\"ldConsent\">\n        <span>నా అంచనా గురించి సోలార్ ఇన్‌స్టాలర్లు నన్ను సంప్రదించడానికి నేను అంగీకరిస్తున్నాను. SolarSense నా వివరాలను తన ఇన్‌స్టాలర్ భాగస్వాములతో పంచుకుంటుందని నేను అర్థం చేసుకున్నాను. <a href=\"privacy.html\" target=\"_blank\" style=\"color:var(--green-dk)\">ప్రైవసీ పాలసీ</a>.</span>"
+ },
+ {
+  "id": "70f438984d",
+  "en": "Get my free quotes →",
+  "t": "నా ఉచిత కోట్‌లు పొందండి →"
+ },
+ {
+  "id": "8a24d310a7",
+  "en": "🔒 Your details are only shared with installers you're matched to. No spam, no resale to third parties.",
+  "t": "🔒 మీ వివరాలు మీకు మ్యాచ్ అయిన ఇన్‌స్టాలర్లతో మాత్రమే పంచుకోబడతాయి. స్పామ్ లేదు, మూడో పక్షాలకు అమ్మకం లేదు."
+ },
+ {
+  "id": "8e7026a7d7",
+  "en": "You're all set!",
+  "t": "అంతా సిద్ధం!"
+ },
+ {
+  "id": "b71762b4f7",
+  "en": "Verified installers in your area will reach out shortly with free quotes. In the meantime, here's what to look for in a good vendor →",
+  "t": "మీ ప్రాంతంలోని వెరిఫైడ్ ఇన్‌స్టాలర్లు త్వరలో ఉచిత కోట్‌లతో మిమ్మల్ని సంప్రదిస్తారు. ఈలోగా, మంచి వెండర్‌లో ఏమి చూడాలో ఇక్కడ చూడండి →"
+ },
+ {
+  "id": "9b7102cfcf",
+  "en": "⬇ Download my report (PDF)",
+  "t": "⬇ నా రిపోర్ట్ డౌన్‌లోడ్ చేయండి (PDF)"
+ },
+ {
+  "id": "b2526454ab",
+  "en": "See vendor guide →",
+  "t": "వెండర్ గైడ్ చూడండి →"
+ },
+ {
+  "id": "720212898e",
+  "en": "← Back to panels",
+  "t": "← ప్యానెల్స్‌కు వెనక్కి"
+ },
+ {
+  "id": "10e5d71d9e",
+  "en": "Step Five",
+  "t": "ఐదో స్టెప్"
+ },
+ {
+  "id": "7d28b9f46c",
+  "en": "What kind of vendor to look for",
+  "t": "ఎలాంటి వెండర్ కోసం చూడాలి"
+ },
+ {
+  "id": "4acc54d091",
+  "en": "Your configuration",
+  "t": "మీ కాన్ఫిగరేషన్"
+ },
+ {
+  "id": "417b7de730",
+  "en": "<a id=\"quoteCta\" href=\"#leadCard\" onclick=\"go(3);setTimeout(()=>document.getElementById('leadCard').scrollIntoView({behavior:'smooth'}),60);return false;\" style=\"display:block;text-align:center;background:linear-gradient(135deg,#1d9e75,#0f6e56);color:#fff;font-weight:700;font-size:15px;padding:15px 20px;border-radius:12px;text-decoration:none;margin-bottom:16px;box-shadow:0 4px 14px rgba(29,158,117,.25);cursor:pointer\">\n    ⚡ Get free quotes from verified installers →\n  </a>",
+  "t": "<a id=\"quoteCta\" href=\"#leadCard\" onclick=\"go(3);setTimeout(()=>document.getElementById('leadCard').scrollIntoView({behavior:'smooth'}),60);return false;\" style=\"display:block;text-align:center;background:linear-gradient(135deg,#1d9e75,#0f6e56);color:#fff;font-weight:700;font-size:15px;padding:15px 20px;border-radius:12px;text-decoration:none;margin-bottom:16px;box-shadow:0 4px 14px rgba(29,158,117,.25);cursor:pointer\">\n    ⚡ వెరిఫైడ్ ఇన్‌స్టాలర్ల నుండి ఉచిత కోట్‌లు పొందండి →\n  </a>"
+ },
+ {
+  "id": "56b82d1570",
+  "en": "Questions to ask every vendor",
+  "t": "ప్రతి వెండర్‌ను అడగాల్సిన ప్రశ్నలు"
+ },
+ {
+  "id": "66a8dfab5b",
+  "en": "Get quotes from at least 3. Prices vary 15–25% across regions.",
+  "t": "కనీసం 3 మంది నుండి కోట్‌లు తీసుకోండి. ప్రాంతాలను బట్టి ధరలు 15–25% మారుతాయి."
+ },
+ {
+  "id": "80e5cfa9f0",
+  "en": "← Back to results",
+  "t": "← ఫలితాలకు వెనక్కి"
+ },
+ {
+  "id": "cb3d272017",
+  "en": "Start over",
+  "t": "మళ్లీ మొదలుపెట్టండి"
+ },
+ {
+  "id": "94d0d4b5c8",
+  "en": "How this solar calculator works",
+  "t": "ఈ సోలార్ కాలిక్యులేటర్ ఎలా పనిచేస్తుంది"
+ },
+ {
+  "id": "88e5707f83",
+  "en": "Every number above is worked out in your browser from a handful of transparent assumptions. Here is exactly what the rooftop solar calculator does with your inputs, so you can check it against any installer's quote.",
+  "t": "పైన ఉన్న ప్రతి సంఖ్యను కొన్ని పారదర్శక అంచనాల ఆధారంగా మీ బ్రౌజర్‌లోనే లెక్కిస్తారు. రూఫ్‌టాప్ సోలార్ కాలిక్యులేటర్ మీ ఇన్‌పుట్‌లతో సరిగ్గా ఏమి చేస్తుందో ఇక్కడ ఉంది, కాబట్టి మీరు దీన్ని ఏ ఇన్‌స్టాలర్ కోట్‌తోనైనా పోల్చి చూడవచ్చు."
+ },
+ {
+  "id": "ec5d90e5bd",
+  "en": "1. Your daily electricity use",
+  "t": "1. మీ రోజువారీ విద్యుత్ వినియోగం"
+ },
+ {
+  "id": "ee0ac66cb6",
+  "en": "In <strong>bill mode</strong>, monthly units are divided by 30 to get kWh per day. If you enter a rupee amount instead, it is first divided by your tariff (₹/kWh) to estimate units. In <strong>appliance mode</strong>, each appliance's watts × quantity × hours per day are added up and divided by 1,000. Appliances you exclude, or high-draw loads you switch off, are left out. The default AC entry (1,500 W for 8 hours) assumes it runs near full power; for a modern 5-star inverter AC about 1,000 W is closer — see <a href=\"guides/solar-for-ac.html\">how much solar you need for an AC</a>.",
+  "t": "<strong>బిల్లు మోడ్‌లో</strong>, రోజుకు kWh కోసం నెలవారీ యూనిట్లను 30తో భాగిస్తారు. మీరు రూపాయల మొత్తం ఇస్తే, యూనిట్లను అంచనా వేయడానికి ముందుగా దాన్ని మీ టారిఫ్‌తో (₹/kWh) భాగిస్తారు. <strong>ఉపకరణాల మోడ్‌లో</strong>, ప్రతి ఉపకరణం యొక్క వాట్స్ × సంఖ్య × రోజుకు గంటలు కూడి, 1,000తో భాగిస్తారు. మీరు మినహాయించిన ఉపకరణాలు, లేదా ఆఫ్ చేసిన ఎక్కువ పవర్ లోడ్‌లు లెక్కలోకి రావు. డిఫాల్ట్ AC ఎంట్రీ (8 గంటలకు 1,500 W) అది దాదాపు పూర్తి పవర్‌తో నడుస్తుందని ఊహిస్తుంది; ఆధునిక 5-స్టార్ ఇన్వర్టర్ AC కి సుమారు 1,000 W దగ్గరగా ఉంటుంది — <a href=\"guides/solar-for-ac.html\">AC కి ఎంత సోలార్ కావాలి</a> చూడండి."
+ },
+ {
+  "id": "dd16fb39b3",
+  "en": "2. System size (kWp)",
+  "t": "2. సిస్టమ్ సైజు (kWp)"
+ },
+ {
+  "id": "2795e8428c",
+  "en": "System size = daily use ÷ peak sun hours for your state, rounded up to the next 0.1 kW (minimum 0.5 kW). Peak sun hours range from about 4.5 (Kerala, West Bengal) to 6.5 (Rajasthan); India averages 4.5–5.5. Off-grid systems are oversized by 35% to cover cloudy days and battery charging losses. For surplus space, size is set by your shadow-free area and panel efficiency instead, and capped by your sanctioned load × the DISCOM's permitted percentage.",
+  "t": "సిస్టమ్ సైజు = రోజువారీ వినియోగం ÷ మీ రాష్ట్రపు పీక్ సన్ అవర్స్, తర్వాతి 0.1 kW కు పైకి రౌండ్ చేసి (కనీసం 0.5 kW). పీక్ సన్ అవర్స్ సుమారు 4.5 (కేరళ, పశ్చిమ బెంగాల్) నుండి 6.5 (రాజస్థాన్) వరకు ఉంటాయి; భారతదేశ సగటు 4.5–5.5. మబ్బు రోజులు, బ్యాటరీ ఛార్జింగ్ నష్టాలను కవర్ చేయడానికి ఆఫ్-గ్రిడ్ సిస్టమ్‌లను 35% పెద్దగా పెడతారు. ఖాళీ స్థలం కోసం, సైజును మీ నీడ లేని స్థలం, ప్యానెల్ ఎఫిషియెన్సీ నిర్ణయిస్తాయి, అది మీ సాంక్షన్డ్ లోడ్ × DISCOM అనుమతించిన శాతానికి పరిమితం అవుతుంది."
+ },
+ {
+  "id": "2f9045b9b8",
+  "en": "3. Generation",
+  "t": "3. ఉత్పత్తి"
+ },
+ {
+  "id": "83515dffb7",
+  "en": "Daily generation = kWp × peak sun hours × 0.78. The 0.78 performance ratio accounts for real-world losses from heat, dust, wiring and the inverter. In practice, 1 kW of panels produces about 4 units a day, or roughly 1,400 units a year, at 5 peak sun hours (see <a href=\"guides/solar-generation-per-kw.html\">solar generation per kW by state</a>). Panel area is estimated as kWp × 100 ÷ panel efficiency (in m²), which works out to roughly 55 sq ft of panels per kW for Mono PERC. Leave extra room for walkways and shade-free spacing. For panel counts by monthly usage and state, see <a href=\"guides/how-many-solar-panels.html\">how many solar panels do I need</a>.",
+  "t": "రోజువారీ ఉత్పత్తి = kWp × పీక్ సన్ అవర్స్ × 0.78. 0.78 పర్ఫార్మెన్స్ రేషియో వేడి, దుమ్ము, వైరింగ్, ఇన్వర్టర్ వల్ల వచ్చే వాస్తవ నష్టాలను లెక్కలోకి తీసుకుంటుంది. ఆచరణలో, 5 పీక్ సన్ అవర్స్ వద్ద 1 kW ప్యానెల్స్ రోజుకు సుమారు 4 యూనిట్లు, అంటే సంవత్సరానికి సుమారు 1,400 యూనిట్లు ఉత్పత్తి చేస్తాయి (<a href=\"guides/solar-generation-per-kw.html\">రాష్ట్రాల వారీగా kW కు సోలార్ ఉత్పత్తి</a> చూడండి). ప్యానెల్ స్థలాన్ని kWp × 100 ÷ ప్యానెల్ ఎఫిషియెన్సీ (m² లో)గా అంచనా వేస్తారు, ఇది Mono PERC కి kW కు సుమారు 55 sq ft ప్యానెల్స్ అవుతుంది. నడిచే దారులు, నీడ లేని ఖాళీ కోసం అదనపు స్థలం వదలండి. నెలవారీ వినియోగం, రాష్ట్రం వారీగా ప్యానెల్స్ సంఖ్య కోసం <a href=\"guides/how-many-solar-panels.html\">నాకు ఎన్ని సోలార్ ప్యానెల్స్ కావాలి</a> చూడండి."
+ },
+ {
+  "id": "40a6302eae",
+  "en": "4. Cost",
+  "t": "4. ఖర్చు"
+ },
+ {
+  "id": "a015ade26a",
+  "en": "Installed cost starts from benchmark rates of ₹65,000 per kW for on-grid and ₹52,000 per kW for off-grid (before batteries). These are split into panels (42%), inverter (18% on-grid, 22% off-grid), mounting structure (12%), balance of system such as cables and protection (14%) and installation labour (14%). Panel cost is then adjusted for the technology you choose (TOPCon +22%, bifacial HJT +38%, and so on; see <a href=\"guides/panel-types.html\">solar panel types compared</a> for 2026 market prices), and on-grid systems add ₹8,000 for the net meter. Batteries are priced per kWh of usable storage needed for your days of autonomy. Surplus-space projects use separate per-kW rates, with scale discounts above 25, 50 and 100 kW. Our <a href=\"guides/solar-panel-cost.html\">solar panel cost guide</a> compares these benchmarks with 2026 market quotes for 1–10 kW, and the <a href=\"#cost-by-size\">cost by system size</a> table below shows the calculator's own results for 1, 2, 3, 5 and 10 kW.",
+  "t": "ఇన్‌స్టాల్ ఖర్చు ఆన్-గ్రిడ్‌కు kW కు ₹65,000, ఆఫ్-గ్రిడ్‌కు kW కు ₹52,000 (బ్యాటరీలు కాకుండా) బెంచ్‌మార్క్ రేట్లతో మొదలవుతుంది. వీటిని ప్యానెల్స్ (42%), ఇన్వర్టర్ (ఆన్-గ్రిడ్ 18%, ఆఫ్-గ్రిడ్ 22%), మౌంటింగ్ స్ట్రక్చర్ (12%), కేబుల్స్, ప్రొటెక్షన్ వంటి బ్యాలెన్స్ ఆఫ్ సిస్టమ్ (14%), ఇన్‌స్టాలేషన్ లేబర్ (14%)గా విభజిస్తారు. తర్వాత మీరు ఎంచుకునే టెక్నాలజీని బట్టి ప్యానెల్ ఖర్చును సర్దుబాటు చేస్తారు (TOPCon +22%, బైఫేషియల్ HJT +38%, ఇలా; 2026 మార్కెట్ ధరల కోసం <a href=\"guides/panel-types.html\">సోలార్ ప్యానెల్ రకాల పోలిక</a> చూడండి), ఆన్-గ్రిడ్ సిస్టమ్‌లకు నెట్ మీటర్ కోసం ₹8,000 కలుపుతారు. బ్యాటరీలకు మీ ఆటానమీ రోజులకు కావలసిన వాడగల స్టోరేజ్ kWh చొప్పున ధర వేస్తారు. ఖాళీ స్థలం ప్రాజెక్టులు వేరే kW రేట్లు వాడతాయి, 25, 50, 100 kW పైన స్కేల్ డిస్కౌంట్లతో. మా <a href=\"guides/solar-panel-cost.html\">సోలార్ ప్యానెల్ ఖర్చు గైడ్</a> ఈ బెంచ్‌మార్క్‌లను 1–10 kW కోసం 2026 మార్కెట్ కోట్‌లతో పోలుస్తుంది, కింద ఉన్న <a href=\"#cost-by-size\">సిస్టమ్ సైజు వారీగా ఖర్చు</a> పట్టిక 1, 2, 3, 5, 10 kW కోసం కాలిక్యులేటర్ సొంత ఫలితాలను చూపిస్తుంది."
+ },
+ {
+  "id": "f75fd51eda",
+  "en": "5. Subsidy (PM Surya Ghar)",
+  "t": "5. సబ్సిడీ (పీఎం సూర్య ఘర్)"
+ },
+ {
+  "id": "4827ddb32a",
+  "en": "For residential on-grid systems, the solar subsidy calculator applies the central PM Surya Ghar Muft Bijli Yojana support: <strong>₹30,000 per kW for the first 2 kW, ₹18,000 for the third kW, capped at ₹78,000</strong> for any system of 3 kW or more. In the North-East and hill states (PM Surya Ghar's <a href=\"subsidy.html#special-category\">special category states</a>) the scheme pays 10% more, up to ₹85,800, but the calculator applies the general rates everywhere, so in Assam, Himachal Pradesh and Uttarakhand its subsidy can be up to ₹7,800 low. Off-grid systems and commercial connections receive no residential subsidy. Commercial roofs and ground mounts instead show the year-one tax benefit of 40% accelerated depreciation, assuming a 30% tax rate (our <a href=\"guides/commercial-rooftop-solar.html\">commercial rooftop solar guide</a> covers sizing, ToD tariffs and payback for businesses). See the <a href=\"subsidy.html\">PM Surya Ghar subsidy guide</a> for slab-by-slab examples, a <a href=\"subsidy.html#quick-subsidy-calculator\">quick subsidy calculator</a> (homes and housing societies, general and special category rates) and how to claim it.",
+  "t": "రెసిడెన్షియల్ ఆన్-గ్రిడ్ సిస్టమ్‌లకు, సోలార్ సబ్సిడీ కాలిక్యులేటర్ కేంద్ర పీఎం సూర్య ఘర్ ముఫ్త్ బిజిలీ యోజన సహాయాన్ని వర్తింపజేస్తుంది: 3 kW లేదా అంతకంటే పెద్ద ఏ సిస్టమ్‌కైనా <strong>మొదటి 2 kW కు kW కు ₹30,000, మూడో kW కు ₹18,000, గరిష్ఠం ₹78,000</strong>. ఈశాన్య, కొండ రాష్ట్రాల్లో (పీఎం సూర్య ఘర్ యొక్క <a href=\"subsidy.html#special-category\">ప్రత్యేక కేటగిరీ రాష్ట్రాలు</a>) పథకం 10% ఎక్కువ, ₹85,800 వరకు చెల్లిస్తుంది, కానీ కాలిక్యులేటర్ అన్నిచోట్లా సాధారణ రేట్లనే వాడుతుంది, కాబట్టి అస్సాం, హిమాచల్ ప్రదేశ్, ఉత్తరాఖండ్‌లో దాని సబ్సిడీ ₹7,800 వరకు తక్కువగా ఉండవచ్చు. ఆఫ్-గ్రిడ్ సిస్టమ్‌లకు, కమర్షియల్ కనెక్షన్లకు రెసిడెన్షియల్ సబ్సిడీ రాదు. కమర్షియల్ రూఫ్‌లు, గ్రౌండ్ మౌంట్‌లకు బదులుగా 30% పన్ను రేటు ఊహతో, 40% యాక్సిలరేటెడ్ డిప్రిసియేషన్ యొక్క మొదటి సంవత్సర పన్ను ప్రయోజనాన్ని చూపిస్తుంది (మా <a href=\"guides/commercial-rooftop-solar.html\">కమర్షియల్ రూఫ్‌టాప్ సోలార్ గైడ్</a> వ్యాపారాల కోసం సైజింగ్, ToD టారిఫ్‌లు, పేబ్యాక్‌ను వివరిస్తుంది). స్లాబ్ వారీ ఉదాహరణలు, <a href=\"subsidy.html#quick-subsidy-calculator\">క్విక్ సబ్సిడీ కాలిక్యులేటర్</a> (ఇళ్లు, హౌసింగ్ సొసైటీలు, సాధారణ మరియు ప్రత్యేక కేటగిరీ రేట్లు), దాన్ని ఎలా క్లెయిమ్ చేయాలో తెలుసుకోవడానికి <a href=\"subsidy.html\">పీఎం సూర్య ఘర్ సబ్సిడీ గైడ్</a> చూడండి."
+ },
+ {
+  "id": "ab8527a924",
+  "en": "6. Savings, export income and payback",
+  "t": "6. పొదుపు, ఎక్స్‌పోర్ట్ ఆదాయం, పేబ్యాక్"
+ },
+ {
+  "id": "2908abee69",
+  "en": "On-grid, the calculator assumes you use 65% of what the panels produce, up to your own consumption, and export the rest. Units you use save your full tariff, while exported units earn only your DISCOM's buyback rate. Valuing every export at the buyback rate is cautious, because under <a href=\"guides/net-metering.html\">net metering</a> exports offset within a billing cycle are worth your full tariff. Tariff and buyback rate are both prefilled from <a href=\"tariffs/index.html\">state-wise electricity tariffs</a> and can be edited. Off-grid savings also include an allowance for generator diesel you no longer buy. Payback = net cost after subsidy ÷ first-year benefit. The surplus-space path also projects 25 years of cash flow with 3% annual tariff growth, panel degradation and 1% yearly maintenance.",
+  "t": "ఆన్-గ్రిడ్‌లో, ప్యానెల్స్ ఉత్పత్తి చేసే దానిలో 65% మీరు వాడతారని (మీ సొంత వినియోగం వరకు), మిగిలినది ఎక్స్‌పోర్ట్ చేస్తారని కాలిక్యులేటర్ ఊహిస్తుంది. మీరు వాడే యూనిట్లు మీ పూర్తి టారిఫ్‌ను ఆదా చేస్తాయి, ఎక్స్‌పోర్ట్ చేసిన యూనిట్లకు మాత్రం మీ DISCOM బైబ్యాక్ రేట్ మాత్రమే వస్తుంది. ప్రతి ఎక్స్‌పోర్ట్‌ను బైబ్యాక్ రేట్‌తో లెక్కించడం జాగ్రత్తైన అంచనా, ఎందుకంటే <a href=\"guides/net-metering.html\">నెట్ మీటరింగ్</a>లో ఒకే బిల్లింగ్ సైకిల్‌లో సర్దుబాటైన ఎక్స్‌పోర్ట్‌లు మీ పూర్తి టారిఫ్ విలువ చేస్తాయి. టారిఫ్, బైబ్యాక్ రేట్ రెండూ <a href=\"tariffs/index.html\">రాష్ట్రాల వారీ విద్యుత్ టారిఫ్‌ల</a> నుండి ముందే నింపబడతాయి, వాటిని మార్చవచ్చు. ఆఫ్-గ్రిడ్ పొదుపులో మీరు ఇక కొనాల్సిన అవసరం లేని జనరేటర్ డీజిల్ కూడా కలుపుతారు. పేబ్యాక్ = సబ్సిడీ తర్వాత నికర ఖర్చు ÷ మొదటి సంవత్సర ప్రయోజనం. ఖాళీ స్థలం మార్గంలో 3% వార్షిక టారిఫ్ పెరుగుదల, ప్యానెల్ డీగ్రేడేషన్, ఏటా 1% మెయింటెనెన్స్‌తో 25 సంవత్సరాల నగదు ప్రవాహాన్ని కూడా అంచనా వేస్తారు."
+ },
+ {
+  "id": "2baf7e3b7f",
+  "en": "<strong>What it leaves out:</strong> <a href=\"subsidy.html#state-top-ups\">state top-up subsidies</a> (Delhi, Uttar Pradesh, Gujarat, Maharashtra and Rajasthan pay extra for some homes), loan interest (see the <a href=\"guides/solar-loan-emi.html\">solar loan EMI guide</a>), an inverter replacement during the panels' life and, for home systems, panel degradation (both covered in the <a href=\"guides/solar-payback-roi.html#25-year-savings\">solar payback and ROI guide</a>), roof repairs, and DISCOM fees beyond the meter. Treat the result as a well-informed starting point, compare at least three quotes, and read the <a href=\"guides/on-grid.html\">on-grid solar guide</a> or <a href=\"guides/off-grid.html\">off-grid solar guide</a> before you buy.",
+  "t": "<strong>ఇందులో లేనివి:</strong> <a href=\"subsidy.html#state-top-ups\">రాష్ట్ర టాప్-అప్ సబ్సిడీలు</a> (ఢిల్లీ, ఉత్తర ప్రదేశ్, గుజరాత్, మహారాష్ట్ర, రాజస్థాన్ కొన్ని ఇళ్లకు అదనంగా చెల్లిస్తాయి), లోన్ వడ్డీ (<a href=\"guides/solar-loan-emi.html\">సోలార్ లోన్ EMI గైడ్</a> చూడండి), ప్యానెల్స్ జీవితకాలంలో ఇన్వర్టర్ మార్పు, ఇంటి సిస్టమ్‌లకు ప్యానెల్ డీగ్రేడేషన్ (ఈ రెండూ <a href=\"guides/solar-payback-roi.html#25-year-savings\">సోలార్ పేబ్యాక్ మరియు ROI గైడ్</a>లో ఉన్నాయి), రూఫ్ రిపేర్లు, మీటర్ కాకుండా ఇతర DISCOM ఫీజులు. ఫలితాన్ని బాగా ఆలోచించిన ప్రారంభ బిందువుగా తీసుకోండి, కనీసం మూడు కోట్‌లు పోల్చండి, కొనే ముందు <a href=\"guides/on-grid.html\">ఆన్-గ్రిడ్ సోలార్ గైడ్</a> లేదా <a href=\"guides/off-grid.html\">ఆఫ్-గ్రిడ్ సోలార్ గైడ్</a> చదవండి."
+ },
+ {
+  "id": "feceafea9d",
+  "en": "Rooftop solar cost by system size (calculator estimates)",
+  "t": "సిస్టమ్ సైజు వారీగా రూఫ్‌టాప్ సోలార్ ఖర్చు (కాలిక్యులేటర్ అంచనాలు)"
+ },
+ {
+  "id": "acf1605e23",
+  "en": "To see what the solar panel cost calculator gives for the common home sizes without entering anything, here are its on-grid results for a Delhi home (₹7/kWh tariff, ₹3.5/kWh buyback, 5.5 peak sun hours, Mono PERC panels), with each system sized to the monthly units it is meant to cover. The subsidy is the central PM Surya Ghar amount only.",
+  "t": "ఏమీ నమోదు చేయకుండానే సాధారణ ఇంటి సైజులకు సోలార్ ప్యానెల్ ఖర్చు కాలిక్యులేటర్ ఏమి చూపిస్తుందో తెలుసుకోవడానికి, ఢిల్లీ ఇంటి కోసం దాని ఆన్-గ్రిడ్ ఫలితాలు ఇక్కడ ఉన్నాయి (₹7/kWh టారిఫ్, ₹3.5/kWh బైబ్యాక్, 5.5 పీక్ సన్ అవర్స్, Mono PERC ప్యానెల్స్); ప్రతి సిస్టమ్‌ను అది కవర్ చేయాల్సిన నెలవారీ యూనిట్లకు తగ్గట్టు సైజు చేశారు. సబ్సిడీ కేవలం కేంద్ర పీఎం సూర్య ఘర్ మొత్తం మాత్రమే."
+ },
+ {
+  "id": "37ba509b30",
+  "en": "System",
+  "t": "సిస్టమ్"
+ },
+ {
+  "id": "47e218615f",
+  "en": "Suits units a month",
+  "t": "నెలకు సరిపోయే యూనిట్లు"
+ },
+ {
+  "id": "954ad39813",
+  "en": "Cost before subsidy",
+  "t": "సబ్సిడీకి ముందు ఖర్చు"
+ },
+ {
+  "id": "2c07585a43",
+  "en": "Subsidy",
+  "t": "సబ్సిడీ"
+ },
+ {
+  "id": "98e128e6d5",
+  "en": "Cost after subsidy",
+  "t": "సబ్సిడీ తర్వాత ఖర్చు"
+ },
+ {
+  "id": "584afda967",
+  "en": "Payback",
+  "t": "పేబ్యాక్"
+ },
+ {
+  "id": "af940617d2",
+  "en": "1 kW",
+  "t": "1 kW"
+ },
+ {
+  "id": "bf872ad04a",
+  "en": "5.0 yrs",
+  "t": "5.0 ఏళ్లు"
+ },
+ {
+  "id": "630abe3505",
+  "en": "2 kW",
+  "t": "2 kW"
+ },
+ {
+  "id": "a1aacb2498",
+  "en": "4.5 yrs",
+  "t": "4.5 ఏళ్లు"
+ },
+ {
+  "id": "7fb83f8b8e",
+  "en": "3 kW",
+  "t": "3 kW"
+ },
+ {
+  "id": "08578713be",
+  "en": "4.8 yrs",
+  "t": "4.8 ఏళ్లు"
+ },
+ {
+  "id": "ac41c67525",
+  "en": "5 kW",
+  "t": "5 kW"
+ },
+ {
+  "id": "b11450333c",
+  "en": "5.9 yrs",
+  "t": "5.9 ఏళ్లు"
+ },
+ {
+  "id": "459bfc648a",
+  "en": "10 kW",
+  "t": "10 kW"
+ },
+ {
+  "id": "80ff9e6ed6",
+  "en": "6.7 yrs",
+  "t": "6.7 ఏళ్లు"
+ },
+ {
+  "id": "04be7bb547",
+  "en": "Each 1 kW makes about 1,570 units a year here (about 131 a month) and needs roughly 55 sq ft of Mono PERC panels, so a 3 kW system covers about 166 sq ft and a 5 kW system about 276 sq ft before walkways. Payback is shortest at 2–3 kW because the subsidy stops growing at 3 kW; above that, every extra kW is paid for in full. In a state with cheaper power or fewer sun hours the cost is the same but payback is longer: a 3 kW system pays back in about 4.5 years in Rajasthan and 9.3 years in Goa (see the <a href=\"tariffs/index.html#payback-by-state\">payback table for all 22 states</a>). Delhi homes can pay less than shown, because Delhi adds its own <a href=\"subsidy.html#state-top-ups\">state top-up</a> that the calculator leaves out. Typical 2026 market quotes for 1–10 kW are compared with these estimates in the <a href=\"guides/solar-panel-cost.html\">solar panel cost guide</a>, and the <a href=\"guides/solar-payback-roi.html\">payback and ROI guide</a> shows how the return changes with your bill.",
+  "t": "ఇక్కడ ప్రతి 1 kW సంవత్సరానికి సుమారు 1,570 యూనిట్లు (నెలకు సుమారు 131) ఉత్పత్తి చేస్తుంది, దానికి సుమారు 55 sq ft Mono PERC ప్యానెల్స్ కావాలి, కాబట్టి నడిచే దారులు కాకుండా 3 kW సిస్టమ్ సుమారు 166 sq ft, 5 kW సిస్టమ్ సుమారు 276 sq ft ఆక్రమిస్తుంది. 3 kW వద్ద సబ్సిడీ పెరగడం ఆగిపోతుంది కాబట్టి 2–3 kW వద్ద పేబ్యాక్ అత్యంత తక్కువ; ఆ పైన ప్రతి అదనపు kW కు పూర్తిగా మీరే చెల్లిస్తారు. చౌక కరెంట్ లేదా తక్కువ ఎండ గంటలు ఉన్న రాష్ట్రంలో ఖర్చు అదే, కానీ పేబ్యాక్ ఎక్కువ: 3 kW సిస్టమ్ రాజస్థాన్‌లో సుమారు 4.5 సంవత్సరాల్లో, గోవాలో 9.3 సంవత్సరాల్లో పేబ్యాక్ అవుతుంది (<a href=\"tariffs/index.html#payback-by-state\">మొత్తం 22 రాష్ట్రాల పేబ్యాక్ పట్టిక</a> చూడండి). ఢిల్లీ ఇళ్లు చూపిన దానికంటే తక్కువ చెల్లించవచ్చు, ఎందుకంటే ఢిల్లీ తన సొంత <a href=\"subsidy.html#state-top-ups\">రాష్ట్ర టాప్-అప్</a> ఇస్తుంది, దాన్ని కాలిక్యులేటర్ కలపదు. 1–10 kW కోసం సాధారణ 2026 మార్కెట్ కోట్‌లను ఈ అంచనాలతో <a href=\"guides/solar-panel-cost.html\">సోలార్ ప్యానెల్ ఖర్చు గైడ్</a>లో పోల్చారు, మీ బిల్లుతో రాబడి ఎలా మారుతుందో <a href=\"guides/solar-payback-roi.html\">పేబ్యాక్ మరియు ROI గైడ్</a> చూపిస్తుంది."
+ },
+ {
+  "id": "a53b9ab985",
+  "en": "Solar calculator FAQ",
+  "t": "సోలార్ కాలిక్యులేటర్ FAQ"
+ }
+]

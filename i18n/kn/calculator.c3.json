@@ -1,0 +1,302 @@
+[
+ {
+  "id": "e1c529f1a7",
+  "en": "Highest cost, needs clearance",
+  "t": "ಅತಿ ಹೆಚ್ಚು ವೆಚ್ಚ, ನೆಲದಿಂದ ಎತ್ತರದ ಅಂತರ ಬೇಕು"
+ },
+ {
+  "id": "69bdde8cd5",
+  "en": "Lead-acid tubular",
+  "t": "ಲೆಡ್-ಆಸಿಡ್ ಟ್ಯುಬ್ಯುಲರ್"
+ },
+ {
+  "id": "ccf62e4aad",
+  "en": "Lithium LFP",
+  "t": "ಲಿಥಿಯಂ LFP"
+ },
+ {
+  "id": "6fa9d70e7d",
+  "en": "Lithium premium",
+  "t": "ಲಿಥಿಯಂ ಪ್ರೀಮಿಯಂ"
+ },
+ {
+  "id": "686c7a8068",
+  "en": "Air conditioner (1.5T)",
+  "t": "ಏರ್ ಕಂಡಿಷನರ್ (1.5 ಟನ್)"
+ },
+ {
+  "id": "ad7d6df920",
+  "en": "EV charger (home AC, 3.3kW)",
+  "t": "EV ಚಾರ್ಜರ್ (ಮನೆಯ AC, 3.3kW)"
+ },
+ {
+  "id": "c04b97dce3",
+  "en": "Refrigerator",
+  "t": "ರೆಫ್ರಿಜರೇಟರ್"
+ },
+ {
+  "id": "8abb998cbd",
+  "en": "Ceiling fans",
+  "t": "ಸೀಲಿಂಗ್ ಫ್ಯಾನ್‌ಗಳು"
+ },
+ {
+  "id": "ea0054903e",
+  "en": "LED lights",
+  "t": "LED ಲೈಟ್‌ಗಳು"
+ },
+ {
+  "id": "51a7b3aed9",
+  "en": "Washing machine",
+  "t": "ವಾಷಿಂಗ್ ಮಷೀನ್"
+ },
+ {
+  "id": "537e2eca5e",
+  "en": "Television",
+  "t": "ಟಿವಿ"
+ },
+ {
+  "id": "4001022466",
+  "en": "Geyser / water heater",
+  "t": "ಗೀಸರ್ / ವಾಟರ್ ಹೀಟರ್"
+ },
+ {
+  "id": "03ea64edbe",
+  "en": "Microwave / OTG",
+  "t": "ಮೈಕ್ರೋವೇವ್ / OTG"
+ },
+ {
+  "id": "36ca7c18aa",
+  "en": "Laptop / computer",
+  "t": "ಲ್ಯಾಪ್‌ಟಾಪ್ / ಕಂಪ್ಯೂಟರ್"
+ },
+ {
+  "id": "8ade36aef3",
+  "en": "Water pump (0.5 HP)",
+  "t": "ನೀರಿನ ಪಂಪ್ (0.5 HP)"
+ },
+ {
+  "id": "c22a2f7d97",
+  "en": "Induction cooktop",
+  "t": "ಇಂಡಕ್ಷನ್ ಸ್ಟೌವ್"
+ },
+ {
+  "id": "eec4192b45",
+  "en": "Spare rooftop",
+  "t": "ಖಾಲಿ ಛಾವಣಿ"
+ },
+ {
+  "id": "1c511c55fa",
+  "en": "sq ft",
+  "t": "sq ft"
+ },
+ {
+  "id": "3deb0d8bd8",
+  "en": "Typical Indian terrace: 800–1,500 sq ft usable after water tanks and stairwell.",
+  "t": "ಸಾಮಾನ್ಯ ಭಾರತೀಯ ಟೆರೇಸ್: ನೀರಿನ ಟ್ಯಾಂಕ್ ಮತ್ತು ಮೆಟ್ಟಿಲು ಕೋಣೆ ಬಿಟ್ಟು 800–1,500 sq ft ಬಳಸಬಹುದು."
+ },
+ {
+  "id": "c1641097f3",
+  "en": "Residential connection. PM Surya Ghar: max ₹78,000 for any system 3 kWp or larger.",
+  "t": "ವಸತಿ ಸಂಪರ್ಕ. PM ಸೂರ್ಯ ಘರ್: 3 kWp ಅಥವಾ ಅದಕ್ಕಿಂತ ದೊಡ್ಡ ಯಾವುದೇ ಸಿಸ್ಟಮ್‌ಗೆ ಗರಿಷ್ಠ ₹78,000."
+ },
+ {
+  "id": "bfa7d5707a",
+  "en": "Commercial roof",
+  "t": "ವಾಣಿಜ್ಯ ಛಾವಣಿ"
+ },
+ {
+  "id": "7e03668b80",
+  "en": "Warehouse or factory shed. Measure only unshaded, load-bearing roof.",
+  "t": "ಗೋದಾಮು ಅಥವಾ ಕಾರ್ಖಾನೆ ಶೆಡ್. ನೆರಳಿಲ್ಲದ, ಭಾರ ಹೊರಬಲ್ಲ ಛಾವಣಿಯನ್ನು ಮಾತ್ರ ಅಳೆಯಿರಿ."
+ },
+ {
+  "id": "0f8aded461",
+  "en": "Commercial tariff. No residential subsidy, but 40% accelerated depreciation in year 1 if you have business income.",
+  "t": "ವಾಣಿಜ್ಯ ವಿದ್ಯುತ್ ದರ. ವಸತಿ ಸಬ್ಸಿಡಿ ಇಲ್ಲ, ಆದರೆ ನಿಮಗೆ ವ್ಯಾಪಾರ ಆದಾಯವಿದ್ದರೆ ವರ್ಷ 1 ರಲ್ಲಿ 40% ವೇಗವರ್ಧಿತ ಸವಕಳಿ."
+ },
+ {
+  "id": "2b3a7ee68e",
+  "en": "Small ground mount",
+  "t": "ಸಣ್ಣ ಗ್ರೌಂಡ್ ಮೌಂಟ್"
+ },
+ {
+  "id": "a97f1d0f4b",
+  "en": "1 acre ≈ 43,560 sq ft. Ground mount needs ~1.4× rooftop area due to row spacing.",
+  "t": "1 ಎಕರೆ ≈ 43,560 sq ft. ಸಾಲುಗಳ ನಡುವಿನ ಅಂತರದಿಂದಾಗಿ ಗ್ರೌಂಡ್ ಮೌಂಟ್‌ಗೆ ರೂಫ್‌ಟಾಪ್‌ಗಿಂತ ~1.4× ಜಾಗ ಬೇಕು."
+ },
+ {
+  "id": "880e3e101a",
+  "en": "Requires land conversion to non-agricultural use and full DISCOM connectivity application. Budget 4–8 months for approvals.",
+  "t": "ಜಮೀನನ್ನು ಕೃಷಿಯೇತರ ಬಳಕೆಗೆ ಪರಿವರ್ತಿಸಬೇಕು ಮತ್ತು ಪೂರ್ಣ DISCOM ಸಂಪರ್ಕ ಅರ್ಜಿ ಸಲ್ಲಿಸಬೇಕು. ಅನುಮೋದನೆಗಳಿಗೆ 4–8 ತಿಂಗಳು ಮೀಸಲಿಡಿ."
+ },
+ {
+  "id": "fdb8b561da",
+  "en": "MNRE-empanelled installer",
+  "t": "MNRE-ಎಂಪ್ಯಾನೆಲ್ಡ್ ಇನ್‌ಸ್ಟಾಲರ್"
+ },
+ {
+  "id": "e69cbb0a79",
+  "en": "MNRE and your state nodal agency publish a list of vendors approved to install subsidised rooftop solar. Only these vendors can process your PM Surya Ghar claim.",
+  "t": "ಸಬ್ಸಿಡಿ ಸಹಿತ ರೂಫ್‌ಟಾಪ್ ಸೋಲಾರ್ ಅಳವಡಿಸಲು ಅನುಮೋದಿತ ವೆಂಡರ್‌ಗಳ ಪಟ್ಟಿಯನ್ನು MNRE ಮತ್ತು ನಿಮ್ಮ ರಾಜ್ಯದ ನೋಡಲ್ ಏಜೆನ್ಸಿ ಪ್ರಕಟಿಸುತ್ತವೆ. ಈ ವೆಂಡರ್‌ಗಳು ಮಾತ್ರ ನಿಮ್ಮ PM ಸೂರ್ಯ ಘರ್ ಕ್ಲೈಮ್ ಪ್ರಕ್ರಿಯೆಗೊಳಿಸಬಹುದು."
+ },
+ {
+  "id": "6bf4c77b44",
+  "en": "Subsidy eligible",
+  "t": "ಸಬ್ಸಿಡಿಗೆ ಅರ್ಹ"
+ },
+ {
+  "id": "5f0192ae2f",
+  "en": "State certified",
+  "t": "ರಾಜ್ಯ ಪ್ರಮಾಣಿತ"
+ },
+ {
+  "id": "ba373878b6",
+  "en": "Start here — subsidy is only payable if your installer is on the approved list",
+  "t": "ಇಲ್ಲಿಂದ ಆರಂಭಿಸಿ — ನಿಮ್ಮ ಇನ್‌ಸ್ಟಾಲರ್ ಅನುಮೋದಿತ ಪಟ್ಟಿಯಲ್ಲಿದ್ದರೆ ಮಾತ್ರ ಸಬ್ಸಿಡಿ ಸಿಗುತ್ತದೆ"
+ },
+ {
+  "id": "5bbb058b5b",
+  "en": "Manufacturer with in-house install",
+  "t": "ಸ್ವಂತ ಅಳವಡಿಕೆ ತಂಡವಿರುವ ತಯಾರಕರು"
+ },
+ {
+  "id": "ed470fed91",
+  "en": "Panel makers who also install give you a single warranty chain — one party is accountable for both hardware and workmanship.",
+  "t": "ಅಳವಡಿಕೆಯನ್ನೂ ಮಾಡುವ ಪ್ಯಾನೆಲ್ ತಯಾರಕರು ಒಂದೇ ವಾರಂಟಿ ಸರಪಳಿ ನೀಡುತ್ತಾರೆ — ಹಾರ್ಡ್‌ವೇರ್ ಮತ್ತು ಕೆಲಸದ ಗುಣಮಟ್ಟ ಎರಡಕ್ಕೂ ಒಬ್ಬರೇ ಹೊಣೆಗಾರರು."
+ },
+ {
+  "id": "e73da7cd23",
+  "en": "Single warranty",
+  "t": "ಒಂದೇ ವಾರಂಟಿ"
+ },
+ {
+  "id": "f4eb1d2837",
+  "en": "Accountable",
+  "t": "ಹೊಣೆಗಾರಿಕೆ"
+ },
+ {
+  "id": "c4af8d43a0",
+  "en": "Fewer finger-pointing disputes if something underperforms",
+  "t": "ಏನಾದರೂ ಕಡಿಮೆ ಕಾರ್ಯನಿರ್ವಹಿಸಿದರೆ ಪರಸ್ಪರ ದೂಷಣೆಯ ವಿವಾದಗಳು ಕಡಿಮೆ"
+ },
+ {
+  "id": "cc29b90461",
+  "en": "National EPC contractor",
+  "t": "ರಾಷ್ಟ್ರೀಯ EPC ಗುತ್ತಿಗೆದಾರ"
+ },
+ {
+  "id": "275adbab94",
+  "en": "Large turnkey providers who handle design, install, paperwork, and multi-year O&amp;M across states.",
+  "t": "ರಾಜ್ಯಗಳಾದ್ಯಂತ ವಿನ್ಯಾಸ, ಅಳವಡಿಕೆ, ದಾಖಲೆಪತ್ರ ಮತ್ತು ಹಲವು ವರ್ಷಗಳ O&amp;M ನೋಡಿಕೊಳ್ಳುವ ದೊಡ್ಡ ಟರ್ನ್‌ಕೀ ಸಂಸ್ಥೆಗಳು."
+ },
+ {
+  "id": "82befe49c1",
+  "en": "Turnkey",
+  "t": "ಟರ್ನ್‌ಕೀ"
+ },
+ {
+  "id": "32b1c09572",
+  "en": "O&amp;M included",
+  "t": "O&amp;M ಸೇರಿದೆ"
+ },
+ {
+  "id": "2c71d8fda9",
+  "en": "Costs more, but strongest for warranty support and service reach",
+  "t": "ವೆಚ್ಚ ಹೆಚ್ಚು, ಆದರೆ ವಾರಂಟಿ ಬೆಂಬಲ ಮತ್ತು ಸರ್ವಿಸ್ ವ್ಯಾಪ್ತಿಯಲ್ಲಿ ಅತ್ಯಂತ ಬಲಿಷ್ಠ"
+ },
+ {
+  "id": "8af605bbb3",
+  "en": "Quote-comparison platform",
+  "t": "ಕೊಟೇಶನ್ ಹೋಲಿಕೆ ಪ್ಲಾಟ್‌ಫಾರ್ಮ್"
+ },
+ {
+  "id": "b53d8e9021",
+  "en": "Online marketplaces that collect competing bids from several local installers in your area.",
+  "t": "ನಿಮ್ಮ ಪ್ರದೇಶದ ಹಲವು ಸ್ಥಳೀಯ ಇನ್‌ಸ್ಟಾಲರ್‌ಗಳಿಂದ ಸ್ಪರ್ಧಾತ್ಮಕ ಬಿಡ್‌ಗಳನ್ನು ಸಂಗ್ರಹಿಸುವ ಆನ್‌ಲೈನ್ ಮಾರುಕಟ್ಟೆಗಳು."
+ },
+ {
+  "id": "e0152305ea",
+  "en": "Price discovery",
+  "t": "ಬೆಲೆ ಅರಿವು"
+ },
+ {
+  "id": "b9d8a7835c",
+  "en": "Multiple bids",
+  "t": "ಹಲವು ಬಿಡ್‌ಗಳು"
+ },
+ {
+  "id": "7be4de0580",
+  "en": "Best for fast, transparent price comparison in metros",
+  "t": "ಮೆಟ್ರೋ ನಗರಗಳಲ್ಲಿ ವೇಗದ, ಪಾರದರ್ಶಕ ಬೆಲೆ ಹೋಲಿಕೆಗೆ ಉತ್ತಮ"
+ },
+ {
+  "id": "aacbd8abd6",
+  "en": "Local certified installer",
+  "t": "ಸ್ಥಳೀಯ ಪ್ರಮಾಣಿತ ಇನ್‌ಸ್ಟಾಲರ್"
+ },
+ {
+  "id": "0955644fee",
+  "en": "Independent regional installers, often 15–25% cheaper. Verify certification and check completed installations nearby.",
+  "t": "ಸ್ವತಂತ್ರ ಪ್ರಾದೇಶಿಕ ಇನ್‌ಸ್ಟಾಲರ್‌ಗಳು, ಸಾಮಾನ್ಯವಾಗಿ 15–25% ಅಗ್ಗ. ಪ್ರಮಾಣೀಕರಣ ಪರಿಶೀಲಿಸಿ ಮತ್ತು ಹತ್ತಿರದಲ್ಲಿ ಅವರು ಪೂರ್ಣಗೊಳಿಸಿದ ಅಳವಡಿಕೆಗಳನ್ನು ನೋಡಿ."
+ },
+ {
+  "id": "4b1cfc7f9b",
+  "en": "Lowest cost",
+  "t": "ಅತಿ ಕಡಿಮೆ ವೆಚ್ಚ"
+ },
+ {
+  "id": "fe0b0d9e68",
+  "en": "Local service",
+  "t": "ಸ್ಥಳೀಯ ಸರ್ವಿಸ್"
+ },
+ {
+  "id": "f852ad5681",
+  "en": "Cheapest option — but vet their track record and warranty terms carefully",
+  "t": "ಅತ್ಯಂತ ಅಗ್ಗದ ಆಯ್ಕೆ — ಆದರೆ ಅವರ ಹಿಂದಿನ ಕೆಲಸ ಮತ್ತು ವಾರಂಟಿ ಷರತ್ತುಗಳನ್ನು ಎಚ್ಚರಿಕೆಯಿಂದ ಪರಿಶೀಲಿಸಿ"
+ },
+ {
+  "id": "53d6e321ad",
+  "en": "Battery-system specialist",
+  "t": "ಬ್ಯಾಟರಿ-ಸಿಸ್ಟಮ್ ತಜ್ಞರು"
+ },
+ {
+  "id": "3fe36a9422",
+  "en": "Vendors whose core expertise is storage, not just panels. Off-grid lives or dies on correct battery sizing and quality.",
+  "t": "ಕೇವಲ ಪ್ಯಾನೆಲ್ ಅಲ್ಲ, ಸ್ಟೋರೇಜ್ ಅಥವಾ ಸಂಗ್ರಹಣೆಯೇ ಮುಖ್ಯ ಪರಿಣತಿಯಾಗಿರುವ ವೆಂಡರ್‌ಗಳು. ಆಫ್-ಗ್ರಿಡ್‌ನ ಯಶಸ್ಸು ಸರಿಯಾದ ಬ್ಯಾಟರಿ ಗಾತ್ರ ಮತ್ತು ಗುಣಮಟ್ಟದ ಮೇಲೆಯೇ ನಿಂತಿದೆ."
+ },
+ {
+  "id": "367bcc7671",
+  "en": "Battery specialist",
+  "t": "ಬ್ಯಾಟರಿ ತಜ್ಞ"
+ },
+ {
+  "id": "811a6b7c36",
+  "en": "Correct sizing",
+  "t": "ಸರಿಯಾದ ಗಾತ್ರ"
+ },
+ {
+  "id": "258bbaa6e6",
+  "en": "The most important choice off-grid — get the battery bank right",
+  "t": "ಆಫ್-ಗ್ರಿಡ್‌ನಲ್ಲಿ ಅತ್ಯಂತ ಮುಖ್ಯ ಆಯ್ಕೆ — ಬ್ಯಾಟರಿ ಬ್ಯಾಂಕ್ ಸರಿಯಾಗಿರಲಿ"
+ },
+ {
+  "id": "e3fbfc7817",
+  "en": "Battery manufacturer (direct)",
+  "t": "ಬ್ಯಾಟರಿ ತಯಾರಕರು (ನೇರ)"
+ },
+ {
+  "id": "e41c47e5a0",
+  "en": "Buying the battery through its maker gives you a direct warranty — critical when the bank fails in year 5.",
+  "t": "ಬ್ಯಾಟರಿಯನ್ನು ಅದರ ತಯಾರಕರ ಮೂಲಕ ಖರೀದಿಸಿದರೆ ನೇರ ವಾರಂಟಿ ಸಿಗುತ್ತದೆ — 5 ನೇ ವರ್ಷದಲ್ಲಿ ಬ್ಯಾಂಕ್ ಕೆಟ್ಟಾಗ ಇದು ನಿರ್ಣಾಯಕ."
+ },
+ {
+  "id": "9fae3238c6",
+  "en": "Direct warranty",
+  "t": "ನೇರ ವಾರಂಟಿ"
+ },
+ {
+  "id": "81548dec20",
+  "en": "OEM backed",
+  "t": "OEM ಬೆಂಬಲಿತ"
+ }
+]

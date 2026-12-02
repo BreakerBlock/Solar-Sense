@@ -1,0 +1,302 @@
+[
+ {
+  "id": "4ef1671fa0",
+  "en": "after battery swaps",
+  "t": "બેટરી બદલવાના ખર્ચ પછી"
+ },
+ {
+  "id": "260b46d038",
+  "en": "\n    <div style=\"display:flex;justify-content:space-between;font-size:11.5px;color:var(--tx3);margin-bottom:4px\"><span>Grid bill avoided</span><span style=\"font-weight:700;color:var(--green-dk)\">₹",
+  "t": "\n    <div style=\"display:flex;justify-content:space-between;font-size:11.5px;color:var(--tx3);margin-bottom:4px\"><span>ગ્રિડના બિલની બચત</span><span style=\"font-weight:700;color:var(--green-dk)\">₹"
+ },
+ {
+  "id": "24123d787c",
+  "en": "%;background:var(--green)\"></div></div>\n    <div style=\"display:flex;justify-content:space-between;font-size:11.5px;color:var(--tx3);margin:7px 0 4px\"><span>Diesel generator fuel avoided</span><span style=\"font-weight:700;color:var(--amber)\">₹",
+  "t": "%;background:var(--green)\"></div></div>\n    <div style=\"display:flex;justify-content:space-between;font-size:11.5px;color:var(--tx3);margin:7px 0 4px\"><span>ડીઝલ જનરેટરના ઈંધણની બચત</span><span style=\"font-weight:700;color:var(--amber)\">₹"
+ },
+ {
+  "id": "bb8fbc08c5",
+  "en": "\n    <div style=\"display:flex;justify-content:space-between;font-size:11.5px;color:var(--tx3);margin-bottom:4px\"><span>Self-consumed (",
+  "t": "\n    <div style=\"display:flex;justify-content:space-between;font-size:11.5px;color:var(--tx3);margin-bottom:4px\"><span>જાતે વાપર્યું ("
+ },
+ {
+  "id": "6a714b7e48",
+  "en": " kWh</span><span style=\"font-weight:700;color:var(--green-dk)\">₹",
+  "t": " kWh</span><span style=\"font-weight:700;color:var(--green-dk)\">₹"
+ },
+ {
+  "id": "8215bedec7",
+  "en": "%;background:var(--green)\"></div></div>\n    <div style=\"display:flex;justify-content:space-between;font-size:11.5px;color:var(--tx3);margin:7px 0 4px\"><span>Exported (",
+  "t": "%;background:var(--green)\"></div></div>\n    <div style=\"display:flex;justify-content:space-between;font-size:11.5px;color:var(--tx3);margin:7px 0 4px\"><span>એક્સપોર્ટ કર્યું ("
+ },
+ {
+  "id": "354db82fc2",
+  "en": " kWh</span><span style=\"font-weight:700;color:var(--amber)\">₹",
+  "t": " kWh</span><span style=\"font-weight:700;color:var(--amber)\">₹"
+ },
+ {
+  "id": "88096db26a",
+  "en": "/yr @ ₹",
+  "t": "/વર્ષ @ ₹"
+ },
+ {
+  "id": "a1ebeb871c",
+  "en": "<strong>Off-grid economics:</strong> Payback of ",
+  "t": "<strong>ઓફ-ગ્રિડનું અર્થશાસ્ત્ર:</strong> "
+ },
+ {
+  "id": "bb9f715aed",
+  "en": " years assumes you were running a diesel generator for ~30% of your load at ₹18/unit. Without DG displacement, payback stretches to about ",
+  "t": " વર્ષનું પેબેક એ ધારણા પર છે કે તમે તમારા લોડના ~30% માટે ₹18/યુનિટના ખર્ચે ડીઝલ જનરેટર ચલાવતા હતા. DGની બચત ન ગણો તો પેબેક લગભગ "
+ },
+ {
+  "id": "f0d0418dda",
+  "en": " years. The real value is <em>uninterrupted power</em>, which is hard to price.",
+  "t": " વર્ષ સુધી લંબાય છે. ખરું મૂલ્ય <em>સતત મળતી વીજળી</em> છે, જેની કિંમત આંકવી મુશ્કેલ છે."
+ },
+ {
+  "id": "9d04cc64eb",
+  "en": "<strong>How this works:</strong> You consume ",
+  "t": "<strong>આ કેવી રીતે કામ કરે છે:</strong> તમે ઉત્પાદનનો "
+ },
+ {
+  "id": "0b5d7d4959",
+  "en": "% of generation directly, offsetting ₹",
+  "t": "% ભાગ સીધો વાપરો છો, જે ₹"
+ },
+ {
+  "id": "4633f40af8",
+  "en": "/unit. The surplus ",
+  "t": "/યુનિટના દરે બચત કરે છે. વધારાના "
+ },
+ {
+  "id": "0c34f6876f",
+  "en": " kWh earns ₹",
+  "t": " kWh પર ₹"
+ },
+ {
+  "id": "9e1c01e4e5",
+  "en": "/unit. Self-consumption is always worth more — run heavy loads during daylight.",
+  "t": "/યુનિટ મળે છે. જાતે વપરાશ હંમેશાં વધુ ફાયદાકારક છે — ભારે લોડ દિવસના અજવાળામાં ચલાવો."
+ },
+ {
+  "id": "5c7a3fdcd4",
+  "en": "Daily generation",
+  "t": "રોજનું ઉત્પાદન"
+ },
+ {
+  "id": "23c88b3f92",
+  "en": "kWh/day avg",
+  "t": "kWh/દિવસ સરેરાશ"
+ },
+ {
+  "id": "5b3e004e2e",
+  "en": "Annual generation",
+  "t": "વાર્ષિક ઉત્પાદન"
+ },
+ {
+  "id": "6e8768cc52",
+  "en": "Solar covers",
+  "t": "સોલરથી પૂરું થાય"
+ },
+ {
+  "id": "2afc53d5c7",
+  "en": "of your consumption",
+  "t": "તમારા વપરાશનો"
+ },
+ {
+  "id": "31a38a1c2d",
+  "en": "Earning from your ",
+  "t": "કમાણી: તમારી "
+ },
+ {
+  "id": "aed83b74d8",
+  "en": " kWp",
+  "t": " kWp"
+ },
+ {
+  "id": "21dda28c14",
+  "en": " · load-capped",
+  "t": " · લોડથી મર્યાદિત"
+ },
+ {
+  "id": "cd90df913f",
+  "en": "after subsidy/depreciation",
+  "t": "સબસિડી/ડેપ્રિસિયેશન પછી"
+ },
+ {
+  "id": "c3a4c2c187",
+  "en": "Annual earnings",
+  "t": "વાર્ષિક કમાણી"
+ },
+ {
+  "id": "d2f67dc7a3",
+  "en": "saved + sold",
+  "t": "બચત + વેચાણ"
+ },
+ {
+  "id": "c086424e85",
+  "en": "Simple payback",
+  "t": "સાદું પેબેક"
+ },
+ {
+  "id": "21483b37a6",
+  "en": "Annual yield",
+  "t": "વાર્ષિક વળતર"
+ },
+ {
+  "id": "9dbf6c7926",
+  "en": "on net cost",
+  "t": "ચોખ્ખા ખર્ચ પર"
+ },
+ {
+  "id": "7a1dfac641",
+  "en": " panels</small></div><div class=\"cb-v\">",
+  "t": " પેનલ</small></div><div class=\"cb-v\">"
+ },
+ {
+  "id": "537b90f42e",
+  "en": "Three-phase string inverter",
+  "t": "થ્રી-ફેઝ સ્ટ્રિંગ ઇન્વર્ટર"
+ },
+ {
+  "id": "c4db7dfda0",
+  "en": "Single-phase grid-tied inverter",
+  "t": "સિંગલ-ફેઝ ગ્રિડ-ટાઇડ ઇન્વર્ટર"
+ },
+ {
+  "id": "aa3d2b8075",
+  "en": "</div></div>\n  <div class=\"cb-row\"><div class=\"cb-k\">Mounting structure<small>",
+  "t": "</div></div>\n  <div class=\"cb-row\"><div class=\"cb-k\">માઉન્ટિંગ સ્ટ્રક્ચર<small>"
+ },
+ {
+  "id": "6391b99c37",
+  "en": "Ground-mount galvanised frames, concrete footings",
+  "t": "ગ્રાઉન્ડ-માઉન્ટ ગેલ્વેનાઇઝ્ડ ફ્રેમ, કોંક્રિટ ફૂટિંગ"
+ },
+ {
+  "id": "9ec431a0ef",
+  "en": "Elevated roof structure, wind-rated",
+  "t": "ઊંચું છત સ્ટ્રક્ચર, પવન સામે મજબૂત"
+ },
+ {
+  "id": "ffb6a616d8",
+  "en": "</div></div>\n  <div class=\"cb-row\"><div class=\"cb-k\">Balance of system<small>Cabling, DC/AC boxes, earthing, protection</small></div><div class=\"cb-v\">",
+  "t": "</div></div>\n  <div class=\"cb-row\"><div class=\"cb-k\">બેલેન્સ ઓફ સિસ્ટમ<small>કેબલિંગ, DC/AC બોક્સ, અર્થિંગ, પ્રોટેક્શન</small></div><div class=\"cb-v\">"
+ },
+ {
+  "id": "35e9ae085e",
+  "en": "<div class=\"cb-row\"><div class=\"cb-k\">Civil works<small>Levelling, fencing, foundations, access</small></div><div class=\"cb-v\">",
+  "t": "<div class=\"cb-row\"><div class=\"cb-k\">સિવિલ કામ<small>સમતળ કરવું, વાડ, પાયા, આવવા-જવાનો રસ્તો</small></div><div class=\"cb-v\">"
+ },
+ {
+  "id": "7fc999158b",
+  "en": "<div class=\"cb-row\"><div class=\"cb-k\">Installation &amp; commissioning<small>Labour, testing, DISCOM liaison</small></div><div class=\"cb-v\">",
+  "t": "<div class=\"cb-row\"><div class=\"cb-k\">ઇન્સ્ટોલેશન &amp; કમિશનિંગ<small>મજૂરી, ટેસ્ટિંગ, DISCOM સાથે સંકલન</small></div><div class=\"cb-v\">"
+ },
+ {
+  "id": "2585884394",
+  "en": "</div></div>\n  <div class=\"cb-row\"><div class=\"cb-k\">Net meter<small>",
+  "t": "</div></div>\n  <div class=\"cb-row\"><div class=\"cb-k\">નેટ મીટર<small>"
+ },
+ {
+  "id": "0107d17e93",
+  "en": "Three-phase bi-directional",
+  "t": "થ્રી-ફેઝ બાય-ડાયરેક્શનલ"
+ },
+ {
+  "id": "e651c0cd30",
+  "en": "Single-phase bi-directional",
+  "t": "સિંગલ-ફેઝ બાય-ડાયરેક્શનલ"
+ },
+ {
+  "id": "a572ca73eb",
+  "en": "</div></div>\n  <div class=\"cb-row\" style=\"border-top:1px solid var(--bd);margin-top:4px;padding-top:11px\"><div class=\"cb-k\"><strong>Gross cost</strong><small>₹",
+  "t": "</div></div>\n  <div class=\"cb-row\" style=\"border-top:1px solid var(--bd);margin-top:4px;padding-top:11px\"><div class=\"cb-k\"><strong>કુલ ખર્ચ</strong><small>₹"
+ },
+ {
+  "id": "e5ff923cfa",
+  "en": " — includes scale discount",
+  "t": " — મોટા પાયાના ડિસ્કાઉન્ટ સહિત"
+ },
+ {
+  "id": "3bdc2870a3",
+  "en": "<div class=\"cb-row sub\"><div class=\"cb-k\">Less: PM Surya Ghar subsidy<small>Hard cap ₹78,000 — same for any system 3 kWp+</small></div><div class=\"cb-v\">− ",
+  "t": "<div class=\"cb-row sub\"><div class=\"cb-k\">બાદ: PM સૂર્ય ઘર સબસિડી<small>મહત્તમ મર્યાદા ₹78,000 — 3 kWp+ની કોઈપણ સિસ્ટમ માટે સરખી</small></div><div class=\"cb-v\">− "
+ },
+ {
+  "id": "d56f50daf5",
+  "en": "<div class=\"cb-row sub\"><div class=\"cb-k\">Less: Accelerated depreciation<small>40% of asset written off in year 1 @ 30% tax — only if you have business income</small></div><div class=\"cb-v\">− ",
+  "t": "<div class=\"cb-row sub\"><div class=\"cb-k\">બાદ: એક્સિલરેટેડ ડેપ્રિસિયેશન<small>વર્ષ 1 માં સંપત્તિના 40% રાઇટ-ઓફ @ 30% ટેક્સ — ફક્ત જો તમારી વ્યવસાયિક આવક હોય તો</small></div><div class=\"cb-v\">− "
+ },
+ {
+  "id": "79d8e324b9",
+  "en": "<div class=\"info i-a\" style=\"margin-top:14px\">No subsidy applies at this scale or connection type.</div>",
+  "t": "<div class=\"info i-a\" style=\"margin-top:14px\">આ સ્તરે કે આ પ્રકારના કનેક્શન પર કોઈ સબસિડી લાગુ પડતી નથી.</div>"
+ },
+ {
+  "id": "b0c818b741",
+  "en": "\n  <div style=\"display:flex;justify-content:space-between;font-size:11.5px;color:var(--tx3);margin-bottom:4px\">\n    <span>Self-consumed (",
+  "t": "\n  <div style=\"display:flex;justify-content:space-between;font-size:11.5px;color:var(--tx3);margin-bottom:4px\">\n    <span>જાતે વાપર્યું ("
+ },
+ {
+  "id": "6e7069d151",
+  "en": " kWh @ ₹",
+  "t": " kWh @ ₹"
+ },
+ {
+  "id": "2ed777e60a",
+  "en": "%;background:var(--green)\"></div></div>\n  <div style=\"display:flex;justify-content:space-between;font-size:11.5px;color:var(--tx3);margin:7px 0 4px\">\n    <span>Exported (",
+  "t": "%;background:var(--green)\"></div></div>\n  <div style=\"display:flex;justify-content:space-between;font-size:11.5px;color:var(--tx3);margin:7px 0 4px\">\n    <span>એક્સપોર્ટ કર્યું ("
+ },
+ {
+  "id": "b584e21c65",
+  "en": "From bill savings",
+  "t": "બિલની બચતમાંથી"
+ },
+ {
+  "id": "2e6e5c2dd4",
+  "en": "% of earnings",
+  "t": "% કમાણી"
+ },
+ {
+  "id": "680b9bd079",
+  "en": "From export",
+  "t": "એક્સપોર્ટમાંથી"
+ },
+ {
+  "id": "da49cd8a3e",
+  "en": "Blended rate",
+  "t": "સરેરાશ દર"
+ },
+ {
+  "id": "35332dc23c",
+  "en": "per kWh generated",
+  "t": "ઉત્પન્ન થયેલા પ્રતિ kWh"
+ },
+ {
+  "id": "c5fa073623",
+  "en": "<strong>The self-consumption gap:</strong> You export ",
+  "t": "<strong>જાતે વપરાશનો તફાવત:</strong> તમે "
+ },
+ {
+  "id": "fb49506d62",
+  "en": " kWh at ₹",
+  "t": " kWh ₹"
+ },
+ {
+  "id": "f9afe87315",
+  "en": " that would be worth ₹",
+  "t": " ના દરે એક્સપોર્ટ કરો છો, જે તમે જાતે વાપર્યા હોત તો તેની કિંમત ₹"
+ },
+ {
+  "id": "c31069aab5",
+  "en": " if you used them. That gap costs you <strong>₹",
+  "t": " હોત. આ તફાવતથી તમને <strong>₹"
+ },
+ {
+  "id": "b00af93150",
+  "en": "/year</strong>. Every 10 percentage points of self-consumption you can shift adds roughly <strong>₹",
+  "t": "/વર્ષ</strong>નું નુકસાન થાય છે. જાતે વપરાશમાં તમે દર 10 ટકા પોઇન્ટ જેટલો વધારો કરો, તેટલી વખત આશરે <strong>₹"
+ }
+]

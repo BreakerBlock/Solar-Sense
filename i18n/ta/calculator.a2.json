@@ -1,0 +1,302 @@
+[
+ {
+  "id": "9b07c82d2f",
+  "en": "Only configuration eligible for the <strong>PM Surya Ghar subsidy</strong> (up to ₹78,000)",
+  "t": "<strong>PM Surya Ghar மானியத்துக்குத்</strong> (₹78,000 வரை) தகுதியான ஒரே அமைப்பு"
+ },
+ {
+  "id": "e343833167",
+  "en": "Lowest maintenance — no battery replacement every 5–8 years",
+  "t": "குறைந்த பராமரிப்பு — 5–8 ஆண்டுக்கு ஒருமுறை பேட்டரி மாற்ற வேண்டியதில்லை"
+ },
+ {
+  "id": "13064ffab7",
+  "en": "Payback typically 3–5 years in high-tariff states",
+  "t": "அதிக கட்டண மாநிலங்களில் பொதுவாக 3–5 ஆண்டுகளில் முதலீடு திரும்பும்"
+ },
+ {
+  "id": "46a789a794",
+  "en": "<strong>The catch:</strong> During a grid outage an on-grid inverter <em>shuts down automatically</em> — even in bright sunlight. This is mandatory anti-islanding safety so linemen repairing the grid aren't electrocuted by your exported power. If you have 4+ hour daily outages, that's a real problem.",
+  "t": "<strong>குறை:</strong> கிரிட் மின்தடையின்போது ஆன்-கிரிட் இன்வர்ட்டர் <em>தானாகவே அணைந்துவிடும்</em> — நல்ல வெயில் இருந்தாலும் கூட. கிரிட்டைப் பழுதுபார்க்கும் லைன்மேன்கள் உங்கள் ஏற்றுமதி மின்சாரத்தால் மின்சாரம் தாக்கப்படாமல் இருக்க இது கட்டாய ஆன்டி-ஐலண்டிங் பாதுகாப்பு. தினமும் 4+ மணி நேர மின்தடை இருந்தால், இது உண்மையான பிரச்சினை."
+ },
+ {
+  "id": "7877b9e578",
+  "en": "<strong>Best for:</strong> Urban and semi-urban homes with reliable grid supply and high bills. Under 2 hours of daily outage? This is almost always right.",
+  "t": "<strong>யாருக்கு ஏற்றது:</strong> நம்பகமான கிரிட் சப்ளையும் அதிக பில்லும் உள்ள நகர்ப்புற மற்றும் புறநகர் வீடுகள். தினசரி மின்தடை 2 மணி நேரத்துக்குக் குறைவா? அப்படியென்றால் இதுவே கிட்டத்தட்ட எப்போதும் சரியான தேர்வு."
+ },
+ {
+  "id": "6c481a81d0",
+  "en": "What is an Off-Grid system?",
+  "t": "ஆஃப்-கிரிட் சிஸ்டம் என்றால் என்ன?"
+ },
+ {
+  "id": "33cacab450",
+  "en": "Full independence · battery storage · no subsidy",
+  "t": "முழுச் சுதந்திரம் · பேட்டரி சேமிப்பு · மானியம் இல்லை"
+ },
+ {
+  "id": "5bf199959d",
+  "en": "An <strong>off-grid</strong> system is self-contained. Panels charge a battery bank during the day; the battery powers your home at night and through outages. You're either not connected to the DISCOM at all, or you keep the connection purely as backup.",
+  "t": "<strong>ஆஃப்-கிரிட்</strong> சிஸ்டம் தன்னிறைவானது. பகலில் பேனல்கள் பேட்டரி தொகுப்பைச் சார்ஜ் செய்கின்றன; இரவிலும் மின்தடையின்போதும் பேட்டரி உங்கள் வீட்டுக்கு மின்சாரம் தருகிறது. நீங்கள் DISCOM-உடன் இணைப்பே இல்லாமல் இருக்கலாம், அல்லது இணைப்பை வெறும் பேக்கப்பாக மட்டும் வைத்திருக்கலாம்."
+ },
+ {
+  "id": "f82b708f95",
+  "en": "<strong>How the money works:</strong> You're not selling anything. Your return is the electricity bill you avoid entirely, plus the diesel generator you stop running. In areas with 6+ hours of daily load-shedding, DG fuel savings alone often justify the system.",
+  "t": "<strong>பணக் கணக்கு எப்படி:</strong> நீங்கள் எதையும் விற்பதில்லை. நீங்கள் முழுவதுமாகத் தவிர்க்கும் மின் கட்டணமும், ஓட்டுவதை நிறுத்தும் டீசல் ஜெனரேட்டரும்தான் உங்கள் வருமானம். தினமும் 6+ மணி நேர மின்வெட்டு உள்ள பகுதிகளில், DG எரிபொருள் சேமிப்பு மட்டுமே பெரும்பாலும் சிஸ்டத்தின் செலவை நியாயப்படுத்திவிடும்."
+ },
+ {
+  "id": "d567d08e57",
+  "en": "Works through blackouts — the single biggest reason people go off-grid",
+  "t": "மின்தடையிலும் இயங்கும் — மக்கள் ஆஃப்-கிரிட் செல்வதற்கான மிகப் பெரிய காரணம்"
+ },
+ {
+  "id": "2f1a2f55d4",
+  "en": "No DISCOM paperwork, no net metering application, no approval wait",
+  "t": "DISCOM ஆவணங்கள் இல்லை, நெட் மீட்டரிங் விண்ணப்பம் இல்லை, ஒப்புதலுக்குக் காத்திருப்பு இல்லை"
+ },
+ {
+  "id": "f95fc23b7e",
+  "en": "Essential for remote sites: farmhouses, hill stations, telecom towers",
+  "t": "தொலைதூர இடங்களுக்கு அவசியம்: பண்ணை வீடுகள், மலைப் பிரதேசங்கள், டெலிகாம் டவர்கள்"
+ },
+ {
+  "id": "6680433e2d",
+  "en": "Replaces diesel generators, which now cost roughly ₹24–32 per unit in fuel alone",
+  "t": "டீசல் ஜெனரேட்டர்களுக்கு மாற்று; இப்போது அவற்றுக்கு எரிபொருளுக்கு மட்டுமே யூனிட்டுக்கு சுமார் ₹24–32 ஆகிறது"
+ },
+ {
+  "id": "bafecee944",
+  "en": "<strong>The catch:</strong> Batteries are expensive and they die. Lead-acid lasts 4–6 years; lithium (LFP) lasts 10–15 but costs 2.5× upfront. Budget for a full replacement in year 6 with lead-acid. There is also <strong>no PM Surya Ghar subsidy</strong> for off-grid residential — the scheme requires grid connection and net metering.",
+  "t": "<strong>குறை:</strong> பேட்டரிகள் விலை அதிகம், அவை பழுதாகிவிடும். லெட்-ஆசிட் 4–6 ஆண்டுகள் நீடிக்கும்; லித்தியம் (LFP) 10–15 ஆண்டுகள் நீடிக்கும், ஆனால் தொடக்கத்தில் 2.5× விலை. லெட்-ஆசிட் என்றால் 6-ஆம் ஆண்டில் முழு மாற்றத்துக்குப் பட்ஜெட் வையுங்கள். மேலும் ஆஃப்-கிரிட் வீடுகளுக்கு <strong>PM Surya Ghar மானியம் இல்லை</strong> — இத்திட்டத்துக்கு கிரிட் இணைப்பும் நெட் மீட்டரிங்கும் அவசியம்."
+ },
+ {
+  "id": "234130ab29",
+  "en": "<strong>Sizing is different:</strong> You size for your worst day, not your average. Two consecutive cloudy days with no grid means the battery carries the whole load. Off-grid systems run 30–50% oversized versus on-grid.",
+  "t": "<strong>அளவிடுதல் வேறுபட்டது:</strong> சராசரி நாளுக்கு அல்ல, மிக மோசமான நாளுக்கு அளவிடுகிறீர்கள். கிரிட் இல்லாமல் தொடர்ந்து இரண்டு மேகமூட்டமான நாட்கள் என்றால் முழுச் சுமையையும் பேட்டரியே தாங்க வேண்டும். ஆஃப்-கிரிட் சிஸ்டங்கள் ஆன்-கிரிட்டைவிட 30–50% பெரியதாக அமைக்கப்படுகின்றன."
+ },
+ {
+  "id": "82465d2c64",
+  "en": "<strong>Best for:</strong> Rural homes, farmhouses, 4+ hours of daily outage, or anyone who cannot tolerate a power cut.",
+  "t": "<strong>யாருக்கு ஏற்றது:</strong> கிராமப்புற வீடுகள், பண்ணை வீடுகள், தினமும் 4+ மணி நேர மின்தடை உள்ள இடங்கள், அல்லது மின்வெட்டைத் தாங்க முடியாத எவரும்."
+ },
+ {
+  "id": "6b01293022",
+  "en": "What about Hybrid systems?",
+  "t": "ஹைப்ரிட் சிஸ்டங்கள் பற்றி என்ன?"
+ },
+ {
+  "id": "84c63c6930",
+  "en": "Best of both · partial subsidy in some states",
+  "t": "இரண்டின் சிறப்பும் · சில மாநிலங்களில் பகுதி மானியம்"
+ },
+ {
+  "id": "40b8d042ae",
+  "en": "A <strong>hybrid</strong> system is grid-tied <em>with</em> a battery. It exports surplus like on-grid, but keeps a small battery (2–5 kWh) to run essential loads during outages — lights, fans, fridge, router.",
+  "t": "<strong>ஹைப்ரிட்</strong> சிஸ்டம் என்பது பேட்டரி<em>யுடன்</em> கூடிய கிரிட்-இணைப்பு சிஸ்டம். ஆன்-கிரிட் போல உபரியை ஏற்றுமதி செய்கிறது, ஆனால் மின்தடையின்போது அத்தியாவசியப் பயன்பாடுகளை — விளக்குகள், ஃபேன்கள், ஃப்ரிட்ஜ், ரூட்டர் — இயக்க ஒரு சிறிய பேட்டரியை (2–5 kWh) வைத்திருக்கிறது."
+ },
+ {
+  "id": "893948c14c",
+  "en": "The battery is deliberately undersized. You aren't trying to run the AC through a 6-hour cut; you're keeping the fridge cold and the lights on. That keeps cost far below true off-grid.",
+  "t": "பேட்டரி வேண்டுமென்றே சிறியதாக வைக்கப்படுகிறது. 6 மணி நேர மின்வெட்டில் AC-ஐ ஓட்டுவது நோக்கம் அல்ல; ஃப்ரிட்ஜைக் குளிர்ச்சியாகவும் விளக்குகளை எரியவும் வைப்பதே நோக்கம். இதனால் செலவு முழு ஆஃப்-கிரிட்டைவிட மிகவும் குறைவாக இருக்கும்."
+ },
+ {
+  "id": "e012c7eaeb",
+  "en": "<strong>Subsidy nuance:</strong> Several DISCOMs let the <em>solar portion</em> claim PM Surya Ghar subsidy as long as export capability and a net meter are installed. The battery is never subsidised. Rules vary — confirm before assuming.",
+  "t": "<strong>மானிய நுணுக்கம்:</strong> ஏற்றுமதி வசதியும் நெட் மீட்டரும் நிறுவப்பட்டிருந்தால், <em>சோலார் பகுதிக்கு</em> PM Surya Ghar மானியம் கோர பல DISCOM-கள் அனுமதிக்கின்றன. பேட்டரிக்கு ஒருபோதும் மானியம் கிடையாது. விதிகள் மாறுபடும் — முடிவு செய்வதற்கு முன் உறுதிப்படுத்துங்கள்."
+ },
+ {
+  "id": "e3b85b7415",
+  "en": "<strong>Best for:</strong> Urban homes with occasional but disruptive outages, home offices, medical equipment. Costs roughly 1.5–1.7× an equivalent on-grid system.",
+  "t": "<strong>யாருக்கு ஏற்றது:</strong> எப்போதாவது, ஆனால் இடையூறு தரும் மின்தடை உள்ள நகர்ப்புற வீடுகள், வீட்டு அலுவலகங்கள், மருத்துவ உபகரணங்கள். இதற்கு இணையான ஆன்-கிரிட் சிஸ்டத்தைவிட சுமார் 1.5–1.7× செலவாகும்."
+ },
+ {
+  "id": "cda99bb8e9",
+  "en": "Configure this by choosing <strong>On-Grid</strong> and enabling battery backup in Step 2.",
+  "t": "<strong>ஆன்-கிரிட்</strong> தேர்ந்தெடுத்து, படி 2-இல் பேட்டரி பேக்கப்பை இயக்குவதன் மூலம் இதை அமைக்கலாம்."
+ },
+ {
+  "id": "b44e822c55",
+  "en": "Earning from surplus space",
+  "t": "உபரி இடத்திலிருந்து வருமானம்"
+ },
+ {
+  "id": "1e589613e4",
+  "en": "Spare terrace, warehouse roof, or a plot of land",
+  "t": "கூடுதல் மொட்டை மாடி, கிடங்குக் கூரை அல்லது ஒரு நிலம்"
+ },
+ {
+  "id": "9d1c236642",
+  "en": "This is for people who have <strong>more space than they need power</strong>. A big terrace, a warehouse roof, a shed, half an acre of unused land behind the house. Instead of sizing solar to your own bill, you fill the space and sell the surplus.",
+  "t": "இது <strong>தேவைப்படும் மின்சாரத்தைவிட அதிக இடம் உள்ளவர்களுக்கானது</strong>. பெரிய மொட்டை மாடி, கிடங்குக் கூரை, ஒரு ஷெட், வீட்டுக்குப் பின்னால் பயன்படுத்தாத அரை ஏக்கர் நிலம். உங்கள் சொந்த பில்லுக்கு ஏற்ப சோலாரை அளவிடுவதற்குப் பதிலாக, இடம் முழுவதையும் நிரப்பி, உபரியை விற்கிறீர்கள்."
+ },
+ {
+  "id": "c112469da8",
+  "en": "<strong>The core idea:</strong> Your own consumption might need 3 kWp. But you have room for 12 kWp. Those extra 9 kWp generate power you'll never use — so it goes to the grid, and the DISCOM pays you for it.",
+  "t": "<strong>அடிப்படை யோசனை:</strong> உங்கள் சொந்தப் பயன்பாட்டுக்கு 3 kWp போதுமானதாக இருக்கலாம். ஆனால் உங்களிடம் 12 kWp-க்கு இடம் உள்ளது. கூடுதலான அந்த 9 kWp நீங்கள் ஒருபோதும் பயன்படுத்தாத மின்சாரத்தை உற்பத்தி செய்கின்றன — அது கிரிட்டுக்குச் செல்கிறது, அதற்கு DISCOM உங்களுக்குப் பணம் தருகிறது."
+ },
+ {
+  "id": "ba614987b2",
+  "en": "<strong>What you actually earn:</strong> Self-consumed units are worth your full tariff (₹5–7.5/kWh) because you avoid buying them. Exported units earn the buyback rate (₹2–3.5/kWh), which is always lower. So the economics are strongest when you use as much as you can and sell the remainder.",
+  "t": "<strong>உண்மையில் எவ்வளவு சம்பாதிக்கலாம்:</strong> நீங்களே பயன்படுத்தும் யூனிட்கள் உங்கள் முழுக் கட்டணத்துக்குச் (₹5–7.5/kWh) சமம், ஏனெனில் அவற்றை வாங்குவதைத் தவிர்க்கிறீர்கள். ஏற்றுமதி யூனிட்களுக்கு திரும்ப வாங்கும் விலை (₹2–3.5/kWh) கிடைக்கும்; இது எப்போதும் குறைவு. எனவே முடிந்தவரை அதிகம் பயன்படுத்தி, மீதியை விற்கும்போதுதான் லாபம் அதிகம்."
+ },
+ {
+  "id": "ebb7d9ec94",
+  "en": "<strong>Three practical scales:</strong>",
+  "t": "<strong>மூன்று நடைமுறை அளவுகள்:</strong>"
+ },
+ {
+  "id": "2d1e3ceb46",
+  "en": "<strong>Spare rooftop (500–1,500 sq ft):</strong> 5–15 kWp. Still residential. PM Surya Ghar: max ₹78,000 central subsidy regardless of size. Same installer and paperwork as a standard home system.",
+  "t": "<strong>கூடுதல் கூரை (500–1,500 sq ft):</strong> 5–15 kWp. இன்னும் வீட்டு இணைப்புதான். PM Surya Ghar: அளவு எதுவாக இருந்தாலும் அதிகபட்சம் ₹78,000 மத்திய மானியம். சாதாரண வீட்டு சிஸ்டத்தின் அதே நிறுவுநர், அதே ஆவணங்கள்."
+ },
+ {
+  "id": "ff2955124e",
+  "en": "<strong>Warehouse / commercial roof (2,000–10,000 sq ft):</strong> 20–100 kWp. Crosses into commercial net metering. No residential subsidy, but accelerated depreciation gives a tax benefit if you have business income. A shop or small office on a 3–10 kW connection can use this mode too: enter your sanctioned load and set the export cap to 100%. <a href=\"guides/commercial-rooftop-solar.html#shops-small-offices\">See 3–10 kW shop sizes, costs and payback</a>.",
+  "t": "<strong>கிடங்கு / வணிகக் கூரை (2,000–10,000 sq ft):</strong> 20–100 kWp. வணிக நெட் மீட்டரிங்குக்குள் வருகிறது. வீட்டு மானியம் இல்லை, ஆனால் உங்களுக்கு வணிக வருமானம் இருந்தால் விரைவுத் தேய்மானம் வரிச் சலுகை தருகிறது. 3–10 kW இணைப்பில் உள்ள கடை அல்லது சிறிய அலுவலகமும் இந்த முறையைப் பயன்படுத்தலாம்: உங்கள் அனுமதிக்கப்பட்ட சுமையை உள்ளிட்டு, ஏற்றுமதி வரம்பை 100% ஆக அமையுங்கள். <a href=\"guides/commercial-rooftop-solar.html#shops-small-offices\">3–10 kW கடை அளவுகள், செலவு மற்றும் முதலீடு திரும்பும் காலத்தைப் பாருங்கள்</a>."
+ },
+ {
+  "id": "b2903a1513",
+  "en": "<strong>Small ground mount (0.25–2 acres):</strong> 50–400 kWp. Needs land conversion and a proper DISCOM application. This is where it becomes a genuine business rather than a bill-offset.",
+  "t": "<strong>சிறிய தரை அமைப்பு (0.25–2 ஏக்கர்):</strong> 50–400 kWp. நில மாற்றமும் முறையான DISCOM விண்ணப்பமும் தேவை. இங்கே இது பில் குறைப்பு அல்ல, உண்மையான வணிகமாக மாறுகிறது."
+ },
+ {
+  "id": "0eae9f5b6f",
+  "en": "<strong>The three real constraints:</strong>",
+  "t": "<strong>மூன்று உண்மையான கட்டுப்பாடுகள்:</strong>"
+ },
+ {
+  "id": "5b2ab922fb",
+  "en": "<strong>Sanctioned load cap.</strong> Under the national rules, net metering is allowed up to your sanctioned load (and at most 500 kW), and most states follow that; a few DISCOMs set their own limits. If your connection is 5 kW, you may not be allowed to install 15 kWp without upgrading the connection. <em>Check this first — it kills more projects than cost does.</em>",
+  "t": "<strong>அனுமதிக்கப்பட்ட சுமை வரம்பு.</strong> தேசிய விதிகளின்படி, நெட் மீட்டரிங் உங்கள் அனுமதிக்கப்பட்ட சுமை வரை (அதிகபட்சம் 500 kW) அனுமதிக்கப்படுகிறது, பெரும்பாலான மாநிலங்கள் இதைப் பின்பற்றுகின்றன; சில DISCOM-கள் சொந்த வரம்புகளை வைக்கின்றன. உங்கள் இணைப்பு 5 kW என்றால், இணைப்பை உயர்த்தாமல் 15 kWp நிறுவ அனுமதி கிடைக்காமல் போகலாம். <em>இதை முதலில் சரிபாருங்கள் — செலவைவிட இதுதான் அதிகத் திட்டங்களை நிறுத்துகிறது.</em>"
+ },
+ {
+  "id": "9e3f60674e",
+  "en": "<strong>Subsidy ceiling.</strong> PM Surya Ghar is capped at ₹78,000 for any system 3 kW or larger — installing a bigger system gives no additional central subsidy.",
+  "t": "<strong>மானிய உச்சவரம்பு.</strong> 3 kW அல்லது அதற்கு மேற்பட்ட எந்த சிஸ்டத்துக்கும் PM Surya Ghar அதிகபட்சம் ₹78,000 — பெரிய சிஸ்டம் நிறுவினாலும் கூடுதல் மத்திய மானியம் கிடைக்காது."
+ },
+ {
+  "id": "73d9191da3",
+  "en": "<strong>Buyback isn't cash everywhere.</strong> Some DISCOMs credit units against future bills rather than paying cash. If you export far more than you consume, those credits may expire unused at year-end.",
+  "t": "<strong>திரும்ப வாங்குதல் எல்லா இடத்திலும் பணமாக இல்லை.</strong> சில DISCOM-கள் பணம் தருவதற்குப் பதிலாக எதிர்கால பில்களில் யூனிட்களை வரவு வைக்கின்றன. நீங்கள் பயன்படுத்துவதைவிட மிக அதிகமாக ஏற்றுமதி செய்தால், அந்த வரவுகள் ஆண்டு இறுதியில் பயன்படுத்தப்படாமலேயே காலாவதியாகலாம்."
+ },
+ {
+  "id": "ab083f134f",
+  "en": "<strong>Realistic returns:</strong> A 10 kWp rooftop in Delhi (₹7/kWh) on a home using about 600 units a month self-uses about 47% of its output and, in this calculator, returns about 16% in the first year and pays back in about 6.3 years. Push self-consumption higher (run the AC, charge an EV during the day) and it improves sharply; export most of it and the yield falls towards 10–13%. <a href=\"guides/surplus-space.html\">Worked tables for 5–20 kW and 10 states</a>.",
+  "t": "<strong>யதார்த்தமான வருமானம்:</strong> மாதம் சுமார் 600 யூனிட் பயன்படுத்தும் டெல்லி வீட்டில் (₹7/kWh) 10 kWp ரூஃப்டாப், அதன் உற்பத்தியில் சுமார் 47% சொந்தமாகப் பயன்படுத்துகிறது; இந்தக் கால்குலேட்டரில் முதல் ஆண்டில் சுமார் 16% வருமானம் தந்து, சுமார் 6.3 ஆண்டுகளில் முதலீடு திரும்புகிறது. சொந்தப் பயன்பாட்டை அதிகரித்தால் (பகலில் AC ஓட்டுதல், EV சார்ஜ் செய்தல்) இது கணிசமாக மேம்படும்; பெரும்பகுதியை ஏற்றுமதி செய்தால் ஈட்டம் 10–13% நோக்கிக் குறையும். <a href=\"guides/surplus-space.html\">5–20 kW மற்றும் 10 மாநிலங்களுக்கான கணக்கிடப்பட்ட அட்டவணைகள்</a>."
+ },
+ {
+  "id": "f290ccb296",
+  "en": "<strong>Best for:</strong> Homeowners with large terraces, small businesses with warehouse roofs, or anyone sitting on an idle plot near an existing electricity connection.",
+  "t": "<strong>யாருக்கு ஏற்றது:</strong> பெரிய மொட்டை மாடி உள்ள வீட்டு உரிமையாளர்கள், கிடங்குக் கூரை உள்ள சிறு வணிகங்கள், அல்லது ஏற்கெனவே உள்ள மின் இணைப்புக்கு அருகில் பயன்படுத்தாத நிலம் வைத்திருக்கும் எவரும்."
+ },
+ {
+  "id": "b3cc369bee",
+  "en": "Side-by-side comparison",
+  "t": "பக்கவாட்டு ஒப்பீடு"
+ },
+ {
+  "id": "c8455ac655",
+  "en": "All figures for a typical residential setup, 2025 prices.",
+  "t": "அனைத்து எண்களும் வழக்கமான வீட்டு அமைப்புக்கானவை, 2025 விலைகள்."
+ },
+ {
+  "id": "14ae0793a8",
+  "en": "Surplus Space",
+  "t": "உபரி இடம்"
+ },
+ {
+  "id": "bacac6d3cc",
+  "en": "Sized to",
+  "t": "எதற்கேற்ப அளவு"
+ },
+ {
+  "id": "7d9fa1359d",
+  "en": "Your consumption",
+  "t": "உங்கள் பயன்பாடு"
+ },
+ {
+  "id": "2e885a6729",
+  "en": "Your worst day",
+  "t": "உங்கள் மிக மோசமான நாள்"
+ },
+ {
+  "id": "7787299a40",
+  "en": "Your available space",
+  "t": "உங்களிடம் உள்ள இடம்"
+ },
+ {
+  "id": "eb919c65b3",
+  "en": "Battery required",
+  "t": "பேட்டரி தேவையா"
+ },
+ {
+  "id": "1f8441ab64",
+  "en": "No",
+  "t": "இல்லை"
+ },
+ {
+  "id": "ef3ae3d2de",
+  "en": "Yes",
+  "t": "ஆம்"
+ },
+ {
+  "id": "269f007d46",
+  "en": "Cost per kWp",
+  "t": "kWp ஒன்றுக்கு விலை"
+ },
+ {
+  "id": "c4eac6f628",
+  "en": "₹50–65k <small>(scale discount)</small>",
+  "t": "₹50–65k <small>(அளவுத் தள்ளுபடி)</small>"
+ },
+ {
+  "id": "57cbf97ffc",
+  "en": "PM Surya Ghar subsidy",
+  "t": "PM Surya Ghar மானியம்"
+ },
+ {
+  "id": "a04292274e",
+  "en": "✓ Max ₹78,000",
+  "t": "✓ அதிகபட்சம் ₹78,000"
+ },
+ {
+  "id": "39a67ebde8",
+  "en": "✗ Not eligible",
+  "t": "✗ தகுதியில்லை"
+ },
+ {
+  "id": "177a025cae",
+  "en": "✓ Max ₹78,000 (≥3kWp)",
+  "t": "✓ அதிகபட்சம் ₹78,000 (≥3kWp)"
+ },
+ {
+  "id": "7e305f57ca",
+  "en": "Works during blackout",
+  "t": "மின்தடையில் இயங்குமா"
+ },
+ {
+  "id": "c402c1214d",
+  "en": "✗ Auto shutdown",
+  "t": "✗ தானாக அணைந்துவிடும்"
+ },
+ {
+  "id": "8d77e102a4",
+  "en": "✓ Full backup",
+  "t": "✓ முழு பேக்கப்"
+ },
+ {
+  "id": "9aa9dfd630",
+  "en": "Sell power back",
+  "t": "மின்சாரத்தை விற்கலாமா"
+ },
+ {
+  "id": "9f06d44fbc",
+  "en": "✓ Small surplus",
+  "t": "✓ சிறிய உபரி"
+ },
+ {
+  "id": "fc225e2a2f",
+  "en": "✗ No export",
+  "t": "✗ ஏற்றுமதி இல்லை"
+ }
+]

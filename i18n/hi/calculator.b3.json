@@ -1,0 +1,302 @@
+[
+ {
+  "id": "f43db14de8",
+  "en": "Zero capex",
+  "t": "कोई capex नहीं"
+ },
+ {
+  "id": "6d57890207",
+  "en": "RESCO model",
+  "t": "RESCO मॉडल"
+ },
+ {
+  "id": "056518729e",
+  "en": "Compare this: no upfront outlay, but you forgo the asset and the upside",
+  "t": "इससे तुलना करें: शुरू में कोई खर्च नहीं, लेकिन सिस्टम आपका नहीं होता और ज़्यादा मुनाफ़ा भी आपको नहीं मिलता"
+ },
+ {
+  "id": "210be508cc",
+  "en": "Rooftop solar financing",
+  "t": "रूफटॉप सोलर फ़ाइनेंसिंग"
+ },
+ {
+  "id": "0962058faa",
+  "en": "Many banks offer solar loans linked to home loans at competitive rates over long tenures.",
+  "t": "कई बैंक होम लोन से जुड़े सोलर लोन प्रतिस्पर्धी दरों पर लंबी अवधि के लिए देते हैं।"
+ },
+ {
+  "id": "88a3332b0c",
+  "en": "Long tenure",
+  "t": "लंबी अवधि"
+ },
+ {
+  "id": "3c0366f079",
+  "en": "If the loan rate is below your yield, financing improves return on your own capital",
+  "t": "अगर लोन की ब्याज दर आपकी यील्ड से कम है, तो फ़ाइनेंसिंग से आपकी अपनी पूंजी पर रिटर्न बढ़ता है"
+ },
+ {
+  "id": "b1769143b8",
+  "en": "Is the inverter grid-tied with anti-islanding certification?",
+  "t": "क्या इन्वर्टर ग्रिड-टाइड है और उसके पास एंटी-आइलैंडिंग सर्टिफ़िकेशन है?"
+ },
+ {
+  "id": "a04809f127",
+  "en": "Who files the PM Surya Ghar subsidy application — you or me?",
+  "t": "पीएम सूर्य घर सब्सिडी का आवेदन कौन भरेगा — आप या मैं?"
+ },
+ {
+  "id": "088c30580d",
+  "en": "What is the net metering approval timeline with my DISCOM?",
+  "t": "मेरे DISCOM से नेट मीटरिंग की मंज़ूरी में कितना समय लगेगा?"
+ },
+ {
+  "id": "7ac058ba05",
+  "en": "Is the bi-directional meter cost included?",
+  "t": "क्या बाई-डायरेक्शनल मीटर की लागत शामिल है?"
+ },
+ {
+  "id": "7bac7ec9e5",
+  "en": "Panel warranty vs performance warranty — what are both?",
+  "t": "पैनल वारंटी और परफ़ॉर्मेंस वारंटी — दोनों क्या हैं?"
+ },
+ {
+  "id": "6cde2fdd79",
+  "en": "Is there a written O&amp;M contract for the first 5 years?",
+  "t": "क्या पहले 5 साल के लिए लिखित O&amp;M कॉन्ट्रैक्ट है?"
+ },
+ {
+  "id": "a6ddd8b5aa",
+  "en": "What happens to my system during a power cut?",
+  "t": "बिजली कटने पर मेरे सिस्टम का क्या होगा?"
+ },
+ {
+  "id": "7951e418e7",
+  "en": "What is the exact battery chemistry, capacity, and depth-of-discharge?",
+  "t": "बैटरी की सटीक केमिस्ट्री, क्षमता और डेप्थ-ऑफ़-डिस्चार्ज क्या है?"
+ },
+ {
+  "id": "df75256482",
+  "en": "What is the written battery warranty period and replacement cost?",
+  "t": "बैटरी की लिखित वारंटी अवधि और उसे बदलने की लागत क्या है?"
+ },
+ {
+  "id": "62d56d426b",
+  "en": "How many days of autonomy is this sized for?",
+  "t": "इसे बिना धूप के कितने दिन चलने के हिसाब से बनाया गया है?"
+ },
+ {
+  "id": "453efe8697",
+  "en": "Is the inverter pure sine wave? What is its surge rating?",
+  "t": "क्या इन्वर्टर प्योर साइन वेव है? उसकी सर्ज रेटिंग क्या है?"
+ },
+ {
+  "id": "e1d09a8366",
+  "en": "What happens if I have 3 consecutive cloudy days?",
+  "t": "अगर लगातार 3 दिन बादल रहें तो क्या होगा?"
+ },
+ {
+  "id": "3dd1ae3579",
+  "en": "Is there a charge controller? MPPT or PWM?",
+  "t": "क्या चार्ज कंट्रोलर है? MPPT या PWM?"
+ },
+ {
+  "id": "7dcffd8d3c",
+  "en": "Total cost of ownership over 15 years including battery replacement?",
+  "t": "बैटरी बदलने समेत 15 साल में कुल लागत कितनी होगी?"
+ },
+ {
+  "id": "a0b658e1f6",
+  "en": "What is my sanctioned load, and what system size does my DISCOM permit against it?",
+  "t": "मेरा स्वीकृत लोड कितना है, और उसके हिसाब से मेरा DISCOM कितने साइज़ का सिस्टम लगाने देता है?"
+ },
+ {
+  "id": "d62a40f151",
+  "en": "Does my DISCOM pay cash for exported units, or only credit them against future bills?",
+  "t": "क्या मेरा DISCOM एक्सपोर्ट की गई यूनिटों का नकद भुगतान करता है, या सिर्फ़ आगे के बिलों में क्रेडिट देता है?"
+ },
+ {
+  "id": "1e40c67263",
+  "en": "Do unused export credits expire at year-end? Many DISCOMs zero them out each March.",
+  "t": "क्या बचे हुए एक्सपोर्ट क्रेडिट साल के अंत में खत्म हो जाते हैं? कई DISCOM हर मार्च में इन्हें शून्य कर देते हैं।"
+ },
+ {
+  "id": "92da6f6e7a",
+  "en": "Is a connection upgrade needed, and what does it cost?",
+  "t": "क्या कनेक्शन अपग्रेड की ज़रूरत है, और उसकी लागत कितनी है?"
+ },
+ {
+  "id": "02b953bc79",
+  "en": "Will you file the net metering application, or is that on me?",
+  "t": "नेट मीटरिंग का आवेदन आप भरेंगे, या यह मुझे करना होगा?"
+ },
+ {
+  "id": "e73df190f8",
+  "en": "For commercial: can I claim 40% accelerated depreciation in year one?",
+  "t": "कमर्शियल के लिए: क्या मैं पहले साल में 40% एक्सेलरेटेड डेप्रिसिएशन क्लेम कर सकता हूं?"
+ },
+ {
+  "id": "2c838aa987",
+  "en": "What is the guaranteed generation, and is there a performance guarantee clause?",
+  "t": "गारंटीड उत्पादन कितना है, और क्या परफ़ॉर्मेंस गारंटी की शर्त है?"
+ },
+ {
+  "id": "70ff51e180",
+  "en": "Is the structure engineered for my roof's load-bearing capacity?",
+  "t": "क्या स्ट्रक्चर मेरी छत की भार सहने की क्षमता के हिसाब से डिज़ाइन किया गया है?"
+ },
+ {
+  "id": "789aeb9aa2",
+  "en": "Configure your space →",
+  "t": "अपनी जगह की जानकारी दें →"
+ },
+ {
+  "id": "87a843dad4",
+  "en": "Configure your system →",
+  "t": "अपना सिस्टम सेट करें →"
+ },
+ {
+  "id": "b0b5e36ba6",
+  "en": "Configure your surplus space",
+  "t": "अपनी खाली जगह की जानकारी दें"
+ },
+ {
+  "id": "8b383847b1",
+  "en": "Configure your off-grid system",
+  "t": "अपना ऑफ-ग्रिड सिस्टम सेट करें"
+ },
+ {
+  "id": "a06a25d2e7",
+  "en": "Configure your on-grid system",
+  "t": "अपना ऑन-ग्रिड सिस्टम सेट करें"
+ },
+ {
+  "id": "114ad7b76e",
+  "en": " units/month</strong> → <strong>",
+  "t": " यूनिट/महीना</strong> → <strong>"
+ },
+ {
+  "id": "85cdc10477",
+  "en": " kWh/day</strong> average at ₹",
+  "t": " kWh/दिन</strong> औसत, दर ₹"
+ },
+ {
+  "id": "7be90a5645",
+  "en": "Enter your bill or units to estimate daily load.",
+  "t": "रोज़ का लोड जानने के लिए अपना बिल या यूनिट डालें।"
+ },
+ {
+  "id": "19ed1d4fa4",
+  "en": "Available land (acres)",
+  "t": "उपलब्ध ज़मीन (एकड़)"
+ },
+ {
+  "id": "f852f774b9",
+  "en": "Available shadow-free area (sq ft)",
+  "t": "छाया-मुक्त उपलब्ध जगह (sq ft)"
+ },
+ {
+  "id": "4d4f9006f3",
+  "en": ",1)\">+</button></div>\n      <div class=\"ap-fld\"><span class=\"ap-fld-l\">Hrs/day</span><input type=\"number\" class=\"ap-in\" min=\"0\" max=\"24\" step=\"0.5\" value=\"",
+  "t": ",1)\">+</button></div>\n      <div class=\"ap-fld\"><span class=\"ap-fld-l\">घंटे/दिन</span><input type=\"number\" class=\"ap-in\" min=\"0\" max=\"24\" step=\"0.5\" value=\""
+ },
+ {
+  "id": "d8959b3f4d",
+  "en": "].h=parseFloat(this.value)||0;calcAll()\"></div>\n      <div class=\"ap-fld\"><span class=\"ap-fld-l\">Watts ✎</span><input type=\"number\" class=\"ap-in\" min=\"1\" max=\"20000\" value=\"",
+  "t": "].h=parseFloat(this.value)||0;calcAll()\"></div>\n      <div class=\"ap-fld\"><span class=\"ap-fld-l\">वॉट ✎</span><input type=\"number\" class=\"ap-in\" min=\"1\" max=\"20000\" value=\""
+ },
+ {
+  "id": "fa60e06565",
+  "en": "Appliance name:",
+  "t": "उपकरण का नाम:"
+ },
+ {
+  "id": "e2a1d48c1f",
+  "en": "Custom appliance",
+  "t": "कस्टम उपकरण"
+ },
+ {
+  "id": "c0f1ac6089",
+  "en": "Wattage (W):",
+  "t": "वॉट क्षमता (W):"
+ },
+ {
+  "id": "cea8c88208",
+  "en": "Daily usage (hours):",
+  "t": "रोज़ का इस्तेमाल (घंटे):"
+ },
+ {
+  "id": "419f55e3d2",
+  "en": "y</b></span><span>Degr: <b>",
+  "t": "साल</b></span><span>क्षरण: <b>"
+ },
+ {
+  "id": "1f976dbcd1",
+  "en": " peak sun hours/day. ",
+  "t": " पीक सन ऑवर/दिन। "
+ },
+ {
+  "id": "7f9e140650",
+  "en": "Electricity tariff (₹/kWh) <span style=\"color:var(--green);font-size:10px\">← auto</span>",
+  "t": "बिजली टैरिफ (₹/kWh) <span style=\"color:var(--green);font-size:10px\">← ऑटो</span>"
+ },
+ {
+  "id": "86812fa016",
+  "en": "Export / buyback rate (₹/kWh) <span style=\"color:var(--green);font-size:10px\">← auto</span>",
+  "t": "एक्सपोर्ट / बायबैक दर (₹/kWh) <span style=\"color:var(--green);font-size:10px\">← ऑटो</span>"
+ },
+ {
+  "id": "d00f74ea7c",
+  "en": "/kWh domestic · Buyback ₹",
+  "t": "/kWh घरेलू · बायबैक ₹"
+ },
+ {
+  "id": "51a13da7ad",
+  "en": "/kWh · DISCOM: ",
+  "t": "/kWh · DISCOM: "
+ },
+ {
+  "id": "51f7339b0c",
+  "en": "Export / buyback rate (₹/kWh) <span style=\"color:var(--amber);font-size:10px\">← edited</span>",
+  "t": "एक्सपोर्ट / बायबैक दर (₹/kWh) <span style=\"color:var(--amber);font-size:10px\">← बदला गया</span>"
+ },
+ {
+  "id": "7cab90b412",
+  "en": " (capped by your load)",
+  "t": " (आपके लोड से सीमित)"
+ },
+ {
+  "id": "3b5afeee5f",
+  "en": " sq ft",
+  "t": " sq ft"
+ },
+ {
+  "id": "88e6712879",
+  "en": "% efficiency fits about <strong>",
+  "t": "% दक्षता पर इसमें लगभग <strong>"
+ },
+ {
+  "id": "6fe9d0f5b0",
+  "en": " (ground mount needs 1.4× the area of rooftop due to row spacing)",
+  "t": " (ग्राउंड माउंट में पंक्तियों के बीच दूरी के कारण छत से 1.4× जगह लगती है)"
+ },
+ {
+  "id": "5e4a2649a3",
+  "en": ". That generates roughly <strong>",
+  "t": "। इससे लगभग <strong>"
+ },
+ {
+  "id": "3a5f75cccb",
+  "en": " kWh/year</strong> — against your own use of ",
+  "t": " kWh/साल</strong> बिजली बनेगी — जबकि आपकी अपनी खपत है "
+ },
+ {
+  "id": "7f45158c5c",
+  "en": "<div class=\"info i-a\"><strong>Your sanctioned load is the binding constraint.</strong> Your space fits ",
+  "t": "<div class=\"info i-a\"><strong>असली सीमा आपका स्वीकृत लोड है।</strong> आपकी जगह में "
+ },
+ {
+  "id": "49c737ec6b",
+  "en": " kWp, but at ",
+  "t": " kWp आ सकता है, लेकिन "
+ }
+]

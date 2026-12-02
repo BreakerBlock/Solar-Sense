@@ -1,0 +1,297 @@
+[
+ {
+  "id": "e3fbfc7817",
+  "en": "Battery manufacturer (direct)",
+  "t": "బ్యాటరీ తయారీదారు (నేరుగా)"
+ },
+ {
+  "id": "e41c47e5a0",
+  "en": "Buying the battery through its maker gives you a direct warranty — critical when the bank fails in year 5.",
+  "t": "బ్యాటరీని దాని తయారీదారు ద్వారా కొంటే నేరుగా వారంటీ వస్తుంది — 5వ సంవత్సరంలో బ్యాంక్ పాడైనప్పుడు ఇది చాలా కీలకం."
+ },
+ {
+  "id": "9fae3238c6",
+  "en": "Direct warranty",
+  "t": "నేరుగా వారంటీ"
+ },
+ {
+  "id": "81548dec20",
+  "en": "OEM backed",
+  "t": "OEM మద్దతు"
+ },
+ {
+  "id": "285d6debb0",
+  "en": "Direct battery warranty matters more than any other single factor",
+  "t": "నేరుగా బ్యాటరీ వారంటీ అన్నిటికంటే ఎక్కువ ముఖ్యం"
+ },
+ {
+  "id": "51f441a949",
+  "en": "Local installer with service network",
+  "t": "సర్వీస్ నెట్‌వర్క్ ఉన్న స్థానిక ఇన్‌స్టాలర్"
+ },
+ {
+  "id": "e553190137",
+  "en": "For remote or rural sites, a vendor who can physically reach you for service beats a distant national brand.",
+  "t": "దూర ప్రాంతాలు లేదా గ్రామీణ సైట్‌లకు, దూరంగా ఉన్న జాతీయ బ్రాండ్ కంటే సర్వీస్ కోసం మీ దగ్గరికి నిజంగా రాగల వెండర్ మేలు."
+ },
+ {
+  "id": "c91583f82b",
+  "en": "Serviceable",
+  "t": "సర్వీస్ అందుబాటు"
+ },
+ {
+  "id": "8f913029aa",
+  "en": "Local presence",
+  "t": "స్థానికంగా ఉంటారు"
+ },
+ {
+  "id": "9decbc2ab5",
+  "en": "Off-grid needs hands-on maintenance — proximity is a real advantage",
+  "t": "ఆఫ్-గ్రిడ్‌కు ప్రత్యక్ష మెయింటెనెన్స్ కావాలి — దగ్గరగా ఉండటం నిజమైన ప్రయోజనం"
+ },
+ {
+  "id": "e309c0a1f1",
+  "en": "MNRE channel partner",
+  "t": "MNRE ఛానల్ పార్ట్‌నర్"
+ },
+ {
+  "id": "95a80d5473",
+  "en": "State-certified installers, often 20–30% cheaper than national brands. Insist on a written battery warranty.",
+  "t": "రాష్ట్ర సర్టిఫైడ్ ఇన్‌స్టాలర్లు, తరచుగా జాతీయ బ్రాండ్‌ల కంటే 20–30% చౌక. రాతపూర్వక బ్యాటరీ వారంటీ తప్పనిసరిగా అడగండి."
+ },
+ {
+  "id": "1a7edb2564",
+  "en": "Lower cost",
+  "t": "తక్కువ ఖర్చు"
+ },
+ {
+  "id": "ab3b5fda48",
+  "en": "Cheaper, but get every warranty term in writing",
+  "t": "చౌకైనది, కానీ ప్రతి వారంటీ నిబంధనను రాతపూర్వకంగా తీసుకోండి"
+ },
+ {
+  "id": "fcb4a47331",
+  "en": "Institutional / hybrid specialist",
+  "t": "సంస్థాగత / హైబ్రిడ్ నిపుణుడు"
+ },
+ {
+  "id": "70e0257dee",
+  "en": "For farmhouses, schools, or telecom sites, vendors experienced with larger hybrid installations.",
+  "t": "ఫామ్‌హౌస్‌లు, స్కూళ్లు లేదా టెలికాం సైట్‌ల కోసం, పెద్ద హైబ్రిడ్ ఇన్‌స్టాలేషన్‌లలో అనుభవం ఉన్న వెండర్లు."
+ },
+ {
+  "id": "4a209a7fc7",
+  "en": "Institutional",
+  "t": "సంస్థాగత"
+ },
+ {
+  "id": "7f459f83f1",
+  "en": "Hybrid ready",
+  "t": "హైబ్రిడ్ సిద్ధం"
+ },
+ {
+  "id": "3e0eb45bc6",
+  "en": "Suited to bigger or mission-critical off-grid sites",
+  "t": "పెద్ద లేదా అత్యంత కీలకమైన ఆఫ్-గ్రిడ్ సైట్‌లకు తగినది"
+ },
+ {
+  "id": "31d0cfa154",
+  "en": "Your DISCOM — first call",
+  "t": "మీ DISCOM — మొదటి కాల్"
+ },
+ {
+  "id": "94719677ae",
+  "en": "Confirm your sanctioned load, the export cap, and whether buyback is paid in cash or credited against future bills.",
+  "t": "మీ సాంక్షన్డ్ లోడ్, ఎక్స్‌పోర్ట్ పరిమితి, బైబ్యాక్ నగదుగా చెల్లిస్తారా లేదా భవిష్యత్ బిల్లులకు క్రెడిట్ చేస్తారా అనేది నిర్ధారించుకోండి."
+ },
+ {
+  "id": "e07f6acd29",
+  "en": "Mandatory first step",
+  "t": "తప్పనిసరి మొదటి స్టెప్"
+ },
+ {
+  "id": "0bb61fa638",
+  "en": "Free",
+  "t": "ఉచితం"
+ },
+ {
+  "id": "2bc4f1ca3e",
+  "en": "This determines your maximum legal system size — do it before getting any quotes",
+  "t": "మీరు చట్టబద్ధంగా పెట్టగల గరిష్ఠ సిస్టమ్ సైజును ఇదే నిర్ణయిస్తుంది — ఏ కోట్ తీసుకునే ముందైనా ఇది చేయండి"
+ },
+ {
+  "id": "89b80a2ee7",
+  "en": "Commercial-capable EPC",
+  "t": "కమర్షియల్ సామర్థ్యం ఉన్న EPC"
+ },
+ {
+  "id": "750b3b281b",
+  "en": "For 20 kWp+, a contractor experienced with commercial rooftop who can be a single accountable party.",
+  "t": "20 kWp+ కోసం, కమర్షియల్ రూఫ్‌టాప్‌లో అనుభవం ఉండి, మొత్తం బాధ్యత వహించగల ఒకే కాంట్రాక్టర్."
+ },
+ {
+  "id": "1e4b194239",
+  "en": "Commercial scale",
+  "t": "కమర్షియల్ స్థాయి"
+ },
+ {
+  "id": "022593ebbd",
+  "en": "Worth it when the array is large enough to need proper engineering",
+  "t": "సరైన ఇంజనీరింగ్ అవసరమయ్యేంత పెద్ద అరే అయినప్పుడు ఇది విలువైనది"
+ },
+ {
+  "id": "247192daca",
+  "en": "Manufacturer at scale",
+  "t": "పెద్ద స్థాయి తయారీదారు"
+ },
+ {
+  "id": "3f40c3920b",
+  "en": "At 25 kWp+, buying closer to the panel maker is where the per-kWp scale discount actually appears.",
+  "t": "25 kWp+ వద్ద, ప్యానెల్ తయారీదారుకు దగ్గరగా కొన్నప్పుడే kWp కు స్కేల్ డిస్కౌంట్ నిజంగా కనిపిస్తుంది."
+ },
+ {
+  "id": "09f9130b87",
+  "en": "Scale pricing",
+  "t": "స్కేల్ ధర"
+ },
+ {
+  "id": "0ec4ed09b6",
+  "en": "Direct supply",
+  "t": "నేరుగా సరఫరా"
+ },
+ {
+  "id": "21fc4dbf3d",
+  "en": "Where larger systems get genuinely cheaper per watt",
+  "t": "పెద్ద సిస్టమ్‌లు వాట్‌కు నిజంగా చౌకగా మారే చోటు ఇదే"
+ },
+ {
+  "id": "9864447d71",
+  "en": "OPEX / RESCO provider",
+  "t": "OPEX / RESCO ప్రొవైడర్"
+ },
+ {
+  "id": "aa47aea0ba",
+  "en": "They fund and own the system; you buy the power at a fixed rate below grid tariff. Zero upfront cost.",
+  "t": "వారే సిస్టమ్‌కు నిధులు పెట్టి, దాని యజమానులుగా ఉంటారు; మీరు గ్రిడ్ టారిఫ్ కంటే తక్కువ స్థిర రేటుకు కరెంట్ కొంటారు. ముందస్తు ఖర్చు సున్నా."
+ },
+ {
+  "id": "f43db14de8",
+  "en": "Zero capex",
+  "t": "సున్నా capex"
+ },
+ {
+  "id": "6d57890207",
+  "en": "RESCO model",
+  "t": "RESCO మోడల్"
+ },
+ {
+  "id": "056518729e",
+  "en": "Compare this: no upfront outlay, but you forgo the asset and the upside",
+  "t": "దీన్ని పోల్చండి: ముందస్తు పెట్టుబడి లేదు, కానీ ఆస్తి, అదనపు లాభం మీకు దక్కవు"
+ },
+ {
+  "id": "210be508cc",
+  "en": "Rooftop solar financing",
+  "t": "రూఫ్‌టాప్ సోలార్ ఫైనాన్సింగ్"
+ },
+ {
+  "id": "0962058faa",
+  "en": "Many banks offer solar loans linked to home loans at competitive rates over long tenures.",
+  "t": "చాలా బ్యాంకులు హోమ్ లోన్‌లకు అనుసంధానమైన సోలార్ లోన్‌లను పోటీ రేట్లతో, దీర్ఘకాల వ్యవధికి ఇస్తాయి."
+ },
+ {
+  "id": "22b32fcf22",
+  "en": "Financing",
+  "t": "ఫైనాన్సింగ్"
+ },
+ {
+  "id": "88a3332b0c",
+  "en": "Long tenure",
+  "t": "దీర్ఘకాల వ్యవధి"
+ },
+ {
+  "id": "3c0366f079",
+  "en": "If the loan rate is below your yield, financing improves return on your own capital",
+  "t": "లోన్ రేటు మీ యీల్డ్ కంటే తక్కువైతే, ఫైనాన్సింగ్ మీ సొంత పెట్టుబడిపై రాబడిని పెంచుతుంది"
+ },
+ {
+  "id": "b1769143b8",
+  "en": "Is the inverter grid-tied with anti-islanding certification?",
+  "t": "ఇన్వర్టర్ యాంటీ-ఐలాండింగ్ సర్టిఫికేషన్‌తో గ్రిడ్-టైడ్‌గా ఉందా?"
+ },
+ {
+  "id": "a04809f127",
+  "en": "Who files the PM Surya Ghar subsidy application — you or me?",
+  "t": "పీఎం సూర్య ఘర్ సబ్సిడీ దరఖాస్తు ఎవరు ఫైల్ చేస్తారు — మీరా, నేనా?"
+ },
+ {
+  "id": "088c30580d",
+  "en": "What is the net metering approval timeline with my DISCOM?",
+  "t": "నా DISCOM తో నెట్ మీటరింగ్ అనుమతికి ఎంత సమయం పడుతుంది?"
+ },
+ {
+  "id": "7ac058ba05",
+  "en": "Is the bi-directional meter cost included?",
+  "t": "బై-డైరెక్షనల్ మీటర్ ఖర్చు ఇందులో కలిపి ఉందా?"
+ },
+ {
+  "id": "7bac7ec9e5",
+  "en": "Panel warranty vs performance warranty — what are both?",
+  "t": "ప్యానెల్ వారంటీ vs పర్ఫార్మెన్స్ వారంటీ — రెండూ ఎంత?"
+ },
+ {
+  "id": "6cde2fdd79",
+  "en": "Is there a written O&amp;M contract for the first 5 years?",
+  "t": "మొదటి 5 సంవత్సరాలకు రాతపూర్వక O&amp;M ఒప్పందం ఉందా?"
+ },
+ {
+  "id": "a6ddd8b5aa",
+  "en": "What happens to my system during a power cut?",
+  "t": "కరెంట్ పోయినప్పుడు నా సిస్టమ్‌కు ఏమవుతుంది?"
+ },
+ {
+  "id": "7951e418e7",
+  "en": "What is the exact battery chemistry, capacity, and depth-of-discharge?",
+  "t": "బ్యాటరీ కెమిస్ట్రీ, సామర్థ్యం, డెప్త్-ఆఫ్-డిశ్చార్జ్ సరిగ్గా ఎంత?"
+ },
+ {
+  "id": "df75256482",
+  "en": "What is the written battery warranty period and replacement cost?",
+  "t": "రాతపూర్వక బ్యాటరీ వారంటీ వ్యవధి, మార్పు ఖర్చు ఎంత?"
+ },
+ {
+  "id": "62d56d426b",
+  "en": "How many days of autonomy is this sized for?",
+  "t": "ఇది ఎన్ని ఆటానమీ రోజులకు సైజు చేశారు?"
+ },
+ {
+  "id": "453efe8697",
+  "en": "Is the inverter pure sine wave? What is its surge rating?",
+  "t": "ఇన్వర్టర్ ప్యూర్ సైన్ వేవ్ రకమా? దాని సర్జ్ రేటింగ్ ఎంత?"
+ },
+ {
+  "id": "e1d09a8366",
+  "en": "What happens if I have 3 consecutive cloudy days?",
+  "t": "వరుసగా 3 మబ్బు రోజులు ఉంటే ఏమవుతుంది?"
+ },
+ {
+  "id": "3dd1ae3579",
+  "en": "Is there a charge controller? MPPT or PWM?",
+  "t": "ఛార్జ్ కంట్రోలర్ ఉందా? MPPT నా, PWM నా?"
+ },
+ {
+  "id": "7dcffd8d3c",
+  "en": "Total cost of ownership over 15 years including battery replacement?",
+  "t": "బ్యాటరీ మార్పుతో కలిపి 15 సంవత్సరాల మొత్తం యాజమాన్య ఖర్చు ఎంత?"
+ },
+ {
+  "id": "a0b658e1f6",
+  "en": "What is my sanctioned load, and what system size does my DISCOM permit against it?",
+  "t": "నా సాంక్షన్డ్ లోడ్ ఎంత, దాని ప్రకారం నా DISCOM ఎంత సిస్టమ్ సైజుకు అనుమతిస్తుంది?"
+ },
+ {
+  "id": "d62a40f151",
+  "en": "Does my DISCOM pay cash for exported units, or only credit them against future bills?",
+  "t": "ఎక్స్‌పోర్ట్ చేసిన యూనిట్లకు నా DISCOM నగదు ఇస్తుందా, లేక భవిష్యత్ బిల్లులకు క్రెడిట్ మాత్రమే చేస్తుందా?"
+ }
+]

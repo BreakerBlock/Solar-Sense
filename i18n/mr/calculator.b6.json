@@ -1,0 +1,277 @@
+[
+ {
+  "id": "dc51637e36",
+  "en": "Annual benefit",
+  "t": "वार्षिक फायदा"
+ },
+ {
+  "id": "020d88a697",
+  "en": "bill + diesel saved",
+  "t": "बिल + डिझेल बचत"
+ },
+ {
+  "id": "53e0caf7bd",
+  "en": "bill saved + export",
+  "t": "बिल बचत + एक्सपोर्ट"
+ },
+ {
+  "id": "931fa13b47",
+  "en": "Payback period",
+  "t": "परतफेड कालावधी"
+ },
+ {
+  "id": "03860c4dfb",
+  "en": "25-yr net benefit",
+  "t": "25 वर्षांतील निव्वळ फायदा"
+ },
+ {
+  "id": "4ef1671fa0",
+  "en": "after battery swaps",
+  "t": "बॅटरी बदलण्याचा खर्च वजा करून"
+ },
+ {
+  "id": "260b46d038",
+  "en": "\n    <div style=\"display:flex;justify-content:space-between;font-size:11.5px;color:var(--tx3);margin-bottom:4px\"><span>Grid bill avoided</span><span style=\"font-weight:700;color:var(--green-dk)\">₹",
+  "t": "\n    <div style=\"display:flex;justify-content:space-between;font-size:11.5px;color:var(--tx3);margin-bottom:4px\"><span>वाचलेले ग्रिड बिल</span><span style=\"font-weight:700;color:var(--green-dk)\">₹"
+ },
+ {
+  "id": "24123d787c",
+  "en": "%;background:var(--green)\"></div></div>\n    <div style=\"display:flex;justify-content:space-between;font-size:11.5px;color:var(--tx3);margin:7px 0 4px\"><span>Diesel generator fuel avoided</span><span style=\"font-weight:700;color:var(--amber)\">₹",
+  "t": "%;background:var(--green)\"></div></div>\n    <div style=\"display:flex;justify-content:space-between;font-size:11.5px;color:var(--tx3);margin:7px 0 4px\"><span>वाचलेले डिझेल जनरेटर इंधन</span><span style=\"font-weight:700;color:var(--amber)\">₹"
+ },
+ {
+  "id": "bb8fbc08c5",
+  "en": "\n    <div style=\"display:flex;justify-content:space-between;font-size:11.5px;color:var(--tx3);margin-bottom:4px\"><span>Self-consumed (",
+  "t": "\n    <div style=\"display:flex;justify-content:space-between;font-size:11.5px;color:var(--tx3);margin-bottom:4px\"><span>स्वतः वापरलेली ("
+ },
+ {
+  "id": "6a714b7e48",
+  "en": " kWh</span><span style=\"font-weight:700;color:var(--green-dk)\">₹",
+  "t": " kWh</span><span style=\"font-weight:700;color:var(--green-dk)\">₹"
+ },
+ {
+  "id": "8215bedec7",
+  "en": "%;background:var(--green)\"></div></div>\n    <div style=\"display:flex;justify-content:space-between;font-size:11.5px;color:var(--tx3);margin:7px 0 4px\"><span>Exported (",
+  "t": "%;background:var(--green)\"></div></div>\n    <div style=\"display:flex;justify-content:space-between;font-size:11.5px;color:var(--tx3);margin:7px 0 4px\"><span>एक्सपोर्ट केलेली ("
+ },
+ {
+  "id": "354db82fc2",
+  "en": " kWh</span><span style=\"font-weight:700;color:var(--amber)\">₹",
+  "t": " kWh</span><span style=\"font-weight:700;color:var(--amber)\">₹"
+ },
+ {
+  "id": "88096db26a",
+  "en": "/yr @ ₹",
+  "t": "/वर्ष @ ₹"
+ },
+ {
+  "id": "a1ebeb871c",
+  "en": "<strong>Off-grid economics:</strong> Payback of ",
+  "t": "<strong>ऑफ-ग्रिडचे गणित:</strong> "
+ },
+ {
+  "id": "bb9f715aed",
+  "en": " years assumes you were running a diesel generator for ~30% of your load at ₹18/unit. Without DG displacement, payback stretches to about ",
+  "t": " वर्षांचा परतफेड कालावधी असे गृहीत धरतो की तुम्ही तुमच्या ~30% लोडसाठी ₹18/युनिट दराने डिझेल जनरेटर चालवत होता. डिझेल जनरेटरचा वापर कमी होत नसेल, तर परतफेड कालावधी सुमारे "
+ },
+ {
+  "id": "f0d0418dda",
+  "en": " years. The real value is <em>uninterrupted power</em>, which is hard to price.",
+  "t": " वर्षांपर्यंत वाढतो. खरे मूल्य <em>अखंड वीजपुरवठ्याचे</em> आहे, ज्याची किंमत ठरवणे कठीण आहे."
+ },
+ {
+  "id": "9d04cc64eb",
+  "en": "<strong>How this works:</strong> You consume ",
+  "t": "<strong>हे कसे काम करते:</strong> निर्माण झालेल्या विजेपैकी "
+ },
+ {
+  "id": "0b5d7d4959",
+  "en": "% of generation directly, offsetting ₹",
+  "t": "% वीज तुम्ही थेट वापरता, ज्यामुळे ₹"
+ },
+ {
+  "id": "4633f40af8",
+  "en": "/unit. The surplus ",
+  "t": "/युनिटची बचत होते. उरलेल्या "
+ },
+ {
+  "id": "0c34f6876f",
+  "en": " kWh earns ₹",
+  "t": " kWh मधून ₹"
+ },
+ {
+  "id": "9e1c01e4e5",
+  "en": "/unit. Self-consumption is always worth more — run heavy loads during daylight.",
+  "t": "/युनिट मिळतात. स्वतःचा वापर नेहमीच जास्त फायदेशीर — जास्त वीज लागणारी उपकरणे दिवसा चालवा."
+ },
+ {
+  "id": "5c7a3fdcd4",
+  "en": "Daily generation",
+  "t": "रोजचे उत्पादन"
+ },
+ {
+  "id": "23c88b3f92",
+  "en": "kWh/day avg",
+  "t": "kWh/दिवस सरासरी"
+ },
+ {
+  "id": "5b3e004e2e",
+  "en": "Annual generation",
+  "t": "वार्षिक उत्पादन"
+ },
+ {
+  "id": "6e8768cc52",
+  "en": "Solar covers",
+  "t": "सोलरमधून भागणारा वापर"
+ },
+ {
+  "id": "2afc53d5c7",
+  "en": "of your consumption",
+  "t": "तुमच्या एकूण वापरापैकी"
+ },
+ {
+  "id": "31a38a1c2d",
+  "en": "Earning from your ",
+  "t": "कमाई: तुमचे "
+ },
+ {
+  "id": "aed83b74d8",
+  "en": " kWp",
+  "t": " kWp"
+ },
+ {
+  "id": "21dda28c14",
+  "en": " · load-capped",
+  "t": " · लोडमुळे मर्यादित"
+ },
+ {
+  "id": "cd90df913f",
+  "en": "after subsidy/depreciation",
+  "t": "सबसिडी/घसाऱ्यानंतर"
+ },
+ {
+  "id": "c3a4c2c187",
+  "en": "Annual earnings",
+  "t": "वार्षिक कमाई"
+ },
+ {
+  "id": "d2f67dc7a3",
+  "en": "saved + sold",
+  "t": "बचत + विक्री"
+ },
+ {
+  "id": "c086424e85",
+  "en": "Simple payback",
+  "t": "साधा परतफेड कालावधी"
+ },
+ {
+  "id": "21483b37a6",
+  "en": "Annual yield",
+  "t": "वार्षिक परतावा"
+ },
+ {
+  "id": "9dbf6c7926",
+  "en": "on net cost",
+  "t": "निव्वळ खर्चावर"
+ },
+ {
+  "id": "7a1dfac641",
+  "en": " panels</small></div><div class=\"cb-v\">",
+  "t": " पॅनल</small></div><div class=\"cb-v\">"
+ },
+ {
+  "id": "537b90f42e",
+  "en": "Three-phase string inverter",
+  "t": "थ्री-फेज स्ट्रिंग इन्व्हर्टर"
+ },
+ {
+  "id": "c4db7dfda0",
+  "en": "Single-phase grid-tied inverter",
+  "t": "सिंगल-फेज ग्रिड-टाइड इन्व्हर्टर"
+ },
+ {
+  "id": "aa3d2b8075",
+  "en": "</div></div>\n  <div class=\"cb-row\"><div class=\"cb-k\">Mounting structure<small>",
+  "t": "</div></div>\n  <div class=\"cb-row\"><div class=\"cb-k\">माउंटिंग स्ट्रक्चर<small>"
+ },
+ {
+  "id": "6391b99c37",
+  "en": "Ground-mount galvanised frames, concrete footings",
+  "t": "ग्राउंड-माउंटसाठी गॅल्व्हनाइज्ड फ्रेम, काँक्रीट फाउंडेशन"
+ },
+ {
+  "id": "9ec431a0ef",
+  "en": "Elevated roof structure, wind-rated",
+  "t": "उंच रूफ स्ट्रक्चर, जोराचा वारा सहन करणारे"
+ },
+ {
+  "id": "ffb6a616d8",
+  "en": "</div></div>\n  <div class=\"cb-row\"><div class=\"cb-k\">Balance of system<small>Cabling, DC/AC boxes, earthing, protection</small></div><div class=\"cb-v\">",
+  "t": "</div></div>\n  <div class=\"cb-row\"><div class=\"cb-k\">बॅलन्स ऑफ सिस्टम<small>केबलिंग, DC/AC बॉक्स, अर्थिंग, संरक्षण</small></div><div class=\"cb-v\">"
+ },
+ {
+  "id": "35e9ae085e",
+  "en": "<div class=\"cb-row\"><div class=\"cb-k\">Civil works<small>Levelling, fencing, foundations, access</small></div><div class=\"cb-v\">",
+  "t": "<div class=\"cb-row\"><div class=\"cb-k\">सिव्हिल काम<small>सपाटीकरण, कुंपण, पाया, ये-जा करण्याचा मार्ग</small></div><div class=\"cb-v\">"
+ },
+ {
+  "id": "7fc999158b",
+  "en": "<div class=\"cb-row\"><div class=\"cb-k\">Installation &amp; commissioning<small>Labour, testing, DISCOM liaison</small></div><div class=\"cb-v\">",
+  "t": "<div class=\"cb-row\"><div class=\"cb-k\">इन्स्टॉलेशन आणि कमिशनिंग<small>मजुरी, टेस्टिंग, DISCOM शी समन्वय</small></div><div class=\"cb-v\">"
+ },
+ {
+  "id": "2585884394",
+  "en": "</div></div>\n  <div class=\"cb-row\"><div class=\"cb-k\">Net meter<small>",
+  "t": "</div></div>\n  <div class=\"cb-row\"><div class=\"cb-k\">नेट मीटर<small>"
+ },
+ {
+  "id": "0107d17e93",
+  "en": "Three-phase bi-directional",
+  "t": "थ्री-फेज बाय-डायरेक्शनल"
+ },
+ {
+  "id": "e651c0cd30",
+  "en": "Single-phase bi-directional",
+  "t": "सिंगल-फेज बाय-डायरेक्शनल"
+ },
+ {
+  "id": "a572ca73eb",
+  "en": "</div></div>\n  <div class=\"cb-row\" style=\"border-top:1px solid var(--bd);margin-top:4px;padding-top:11px\"><div class=\"cb-k\"><strong>Gross cost</strong><small>₹",
+  "t": "</div></div>\n  <div class=\"cb-row\" style=\"border-top:1px solid var(--bd);margin-top:4px;padding-top:11px\"><div class=\"cb-k\"><strong>एकूण खर्च</strong><small>₹"
+ },
+ {
+  "id": "e5ff923cfa",
+  "en": " — includes scale discount",
+  "t": " — मोठ्या प्रमाणाची सवलत समाविष्ट"
+ },
+ {
+  "id": "3bdc2870a3",
+  "en": "<div class=\"cb-row sub\"><div class=\"cb-k\">Less: PM Surya Ghar subsidy<small>Hard cap ₹78,000 — same for any system 3 kWp+</small></div><div class=\"cb-v\">− ",
+  "t": "<div class=\"cb-row sub\"><div class=\"cb-k\">वजा: PM सूर्य घर सबसिडी<small>कमाल मर्यादा ₹78,000 — 3 kWp+ च्या कोणत्याही सिस्टमसाठी सारखीच</small></div><div class=\"cb-v\">− "
+ },
+ {
+  "id": "d56f50daf5",
+  "en": "<div class=\"cb-row sub\"><div class=\"cb-k\">Less: Accelerated depreciation<small>40% of asset written off in year 1 @ 30% tax — only if you have business income</small></div><div class=\"cb-v\">− ",
+  "t": "<div class=\"cb-row sub\"><div class=\"cb-k\">वजा: ॲक्सिलरेटेड डेप्रिसिएशन<small>मालमत्तेचे 40% मूल्य वर्ष 1 मध्ये राइट-ऑफ, 30% कर दराने — फक्त व्यावसायिक उत्पन्न असल्यास</small></div><div class=\"cb-v\">− "
+ },
+ {
+  "id": "79d8e324b9",
+  "en": "<div class=\"info i-a\" style=\"margin-top:14px\">No subsidy applies at this scale or connection type.</div>",
+  "t": "<div class=\"info i-a\" style=\"margin-top:14px\">या आकाराला किंवा या कनेक्शन प्रकाराला कोणतीही सबसिडी लागू होत नाही.</div>"
+ },
+ {
+  "id": "b0c818b741",
+  "en": "\n  <div style=\"display:flex;justify-content:space-between;font-size:11.5px;color:var(--tx3);margin-bottom:4px\">\n    <span>Self-consumed (",
+  "t": "\n  <div style=\"display:flex;justify-content:space-between;font-size:11.5px;color:var(--tx3);margin-bottom:4px\">\n    <span>स्वतः वापरलेली ("
+ },
+ {
+  "id": "6e7069d151",
+  "en": " kWh @ ₹",
+  "t": " kWh @ ₹"
+ },
+ {
+  "id": "2ed777e60a",
+  "en": "%;background:var(--green)\"></div></div>\n  <div style=\"display:flex;justify-content:space-between;font-size:11.5px;color:var(--tx3);margin:7px 0 4px\">\n    <span>Exported (",
+  "t": "%;background:var(--green)\"></div></div>\n  <div style=\"display:flex;justify-content:space-between;font-size:11.5px;color:var(--tx3);margin:7px 0 4px\">\n    <span>एक्सपोर्ट केलेली ("
+ }
+]

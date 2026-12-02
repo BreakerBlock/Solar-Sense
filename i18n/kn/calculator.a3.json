@@ -1,0 +1,302 @@
+[
+ {
+  "id": "7e305f57ca",
+  "en": "Works during blackout",
+  "t": "ವಿದ್ಯುತ್ ಕಡಿತದಲ್ಲಿ ಕೆಲಸ ಮಾಡುತ್ತದೆ"
+ },
+ {
+  "id": "c402c1214d",
+  "en": "✗ Auto shutdown",
+  "t": "✗ ತಾನಾಗಿ ಸ್ಥಗಿತ"
+ },
+ {
+  "id": "8d77e102a4",
+  "en": "✓ Full backup",
+  "t": "✓ ಪೂರ್ಣ ಬ್ಯಾಕಪ್"
+ },
+ {
+  "id": "9aa9dfd630",
+  "en": "Sell power back",
+  "t": "ವಿದ್ಯುತ್ ಮಾರಾಟ"
+ },
+ {
+  "id": "9f06d44fbc",
+  "en": "✓ Small surplus",
+  "t": "✓ ಸಣ್ಣ ಹೆಚ್ಚುವರಿ"
+ },
+ {
+  "id": "fc225e2a2f",
+  "en": "✗ No export",
+  "t": "✗ ಎಕ್ಸ್‌ಪೋರ್ಟ್ ಇಲ್ಲ"
+ },
+ {
+  "id": "6d5a3988b6",
+  "en": "✓ Primary income",
+  "t": "✓ ಮುಖ್ಯ ಆದಾಯ"
+ },
+ {
+  "id": "aba394dfcc",
+  "en": "Typical payback",
+  "t": "ಸಾಮಾನ್ಯ ಪೇಬ್ಯಾಕ್"
+ },
+ {
+  "id": "5dd5f012be",
+  "en": "3–5 yrs",
+  "t": "3–5 ವರ್ಷ"
+ },
+ {
+  "id": "013e24d9ff",
+  "en": "6–9 yrs",
+  "t": "6–9 ವರ್ಷ"
+ },
+ {
+  "id": "e07369b41b",
+  "en": "5–7 yrs",
+  "t": "5–7 ವರ್ಷ"
+ },
+ {
+  "id": "0d77b0f858",
+  "en": "Maintenance",
+  "t": "ನಿರ್ವಹಣೆ"
+ },
+ {
+  "id": "a63c970d79",
+  "en": "Low",
+  "t": "ಕಡಿಮೆ"
+ },
+ {
+  "id": "93f54012b0",
+  "en": "Medium <small>(battery swap yr 6)</small>",
+  "t": "ಮಧ್ಯಮ <small>(6 ನೇ ವರ್ಷ ಬ್ಯಾಟರಿ ಬದಲಾವಣೆ)</small>"
+ },
+ {
+  "id": "6a148d9baf",
+  "en": "Low–Medium",
+  "t": "ಕಡಿಮೆ–ಮಧ್ಯಮ"
+ },
+ {
+  "id": "4d039aa35d",
+  "en": "DISCOM approval",
+  "t": "DISCOM ಅನುಮೋದನೆ"
+ },
+ {
+  "id": "4da5a5601d",
+  "en": "Required",
+  "t": "ಅಗತ್ಯ"
+ },
+ {
+  "id": "ae6d49f902",
+  "en": "Not needed",
+  "t": "ಬೇಕಿಲ್ಲ"
+ },
+ {
+  "id": "d927104f16",
+  "en": "Required + load check",
+  "t": "ಅಗತ್ಯ + ಲೋಡ್ ಪರಿಶೀಲನೆ"
+ },
+ {
+  "id": "e5e7944846",
+  "en": "Main constraint",
+  "t": "ಮುಖ್ಯ ನಿರ್ಬಂಧ"
+ },
+ {
+  "id": "8636123d1a",
+  "en": "Your bill size",
+  "t": "ನಿಮ್ಮ ಬಿಲ್ ಮೊತ್ತ"
+ },
+ {
+  "id": "13e683c43f",
+  "en": "Battery cost",
+  "t": "ಬ್ಯಾಟರಿ ವೆಚ್ಚ"
+ },
+ {
+  "id": "e937fe174d",
+  "en": "Sanctioned load cap",
+  "t": "ಮಂಜೂರಾದ ಲೋಡ್ ಮಿತಿ"
+ },
+ {
+  "id": "bb97a1d65e",
+  "en": "Best for",
+  "t": "ಯಾರಿಗೆ ಉತ್ತಮ"
+ },
+ {
+  "id": "ca800ab47f",
+  "en": "Urban homes, stable grid",
+  "t": "ನಗರ ಮನೆಗಳು, ಸ್ಥಿರ ಗ್ರಿಡ್"
+ },
+ {
+  "id": "4df69a44c9",
+  "en": "Rural, outage-prone",
+  "t": "ಗ್ರಾಮೀಣ, ವಿದ್ಯುತ್ ಕಡಿತ ಹೆಚ್ಚಿರುವಲ್ಲಿ"
+ },
+ {
+  "id": "617b133c60",
+  "en": "Big terraces, sheds, plots",
+  "t": "ದೊಡ್ಡ ಟೆರೇಸ್, ಶೆಡ್, ಜಮೀನು"
+ },
+ {
+  "id": "4a0c3d9ef6",
+  "en": "Select a purchase type to continue →",
+  "t": "ಮುಂದುವರಿಯಲು ಖರೀದಿ ಪ್ರಕಾರ ಆಯ್ಕೆಮಾಡಿ →"
+ },
+ {
+  "id": "b01590926c",
+  "en": "Step Two",
+  "t": "ಎರಡನೇ ಹಂತ"
+ },
+ {
+  "id": "cb622c91df",
+  "en": "Configure your system",
+  "t": "ನಿಮ್ಮ ಸಿಸ್ಟಮ್ ಕಾನ್ಫಿಗರ್ ಮಾಡಿ"
+ },
+ {
+  "id": "aa55d72d43",
+  "en": "Location &amp; tariff",
+  "t": "ಸ್ಥಳ &amp; ವಿದ್ಯುತ್ ದರ"
+ },
+ {
+  "id": "d248ad75f2",
+  "en": "State",
+  "t": "ರಾಜ್ಯ"
+ },
+ {
+  "id": "1f6547fdd4",
+  "en": "Select state…",
+  "t": "ರಾಜ್ಯ ಆಯ್ಕೆಮಾಡಿ…"
+ },
+ {
+  "id": "563c5f272f",
+  "en": "Electricity tariff (₹/kWh)",
+  "t": "ವಿದ್ಯುತ್ ದರ (₹/kWh)"
+ },
+ {
+  "id": "ec1e1d2059",
+  "en": "Export / buyback rate (₹/kWh)",
+  "t": "ಎಕ್ಸ್‌ಪೋರ್ಟ್ / ಬೈಬ್ಯಾಕ್ ದರ (₹/kWh)"
+ },
+ {
+  "id": "72cab59ede",
+  "en": "Sanctioned load (kW) <span style=\"font-weight:400;color:var(--tx3)\">from your bill</span>",
+  "t": "ಮಂಜೂರಾದ ಲೋಡ್ (kW) <span style=\"font-weight:400;color:var(--tx3)\">ನಿಮ್ಮ ಬಿಲ್‌ನಿಂದ</span>"
+ },
+ {
+  "id": "94e9302cff",
+  "en": "How would you like to calculate?",
+  "t": "ನೀವು ಹೇಗೆ ಲೆಕ್ಕ ಹಾಕಲು ಬಯಸುತ್ತೀರಿ?"
+ },
+ {
+  "id": "57b2858788",
+  "en": "⚙️ By Appliances",
+  "t": "⚙️ ಉಪಕರಣಗಳ ಮೂಲಕ"
+ },
+ {
+  "id": "a63c0d7a0f",
+  "en": "List what you own. Most accurate for sizing.",
+  "t": "ನಿಮ್ಮ ಬಳಿ ಇರುವುದನ್ನು ಪಟ್ಟಿ ಮಾಡಿ. ಗಾತ್ರ ನಿರ್ಧರಿಸಲು ಅತ್ಯಂತ ನಿಖರ."
+ },
+ {
+  "id": "df3c727cda",
+  "en": "₹ By Monthly Bill",
+  "t": "₹ ಮಾಸಿಕ ಬಿಲ್ ಮೂಲಕ"
+ },
+ {
+  "id": "5419fb71d1",
+  "en": "Enter your average bill amount or units.",
+  "t": "ನಿಮ್ಮ ಸರಾಸರಿ ಬಿಲ್ ಮೊತ್ತ ಅಥವಾ ಯೂನಿಟ್ ನಮೂದಿಸಿ."
+ },
+ {
+  "id": "a71f7be5be",
+  "en": "Average monthly bill (₹)",
+  "t": "ಸರಾಸರಿ ಮಾಸಿಕ ಬಿಲ್ (₹)"
+ },
+ {
+  "id": "6b983d0079",
+  "en": "— or — monthly units (kWh)",
+  "t": "— ಅಥವಾ — ಮಾಸಿಕ ಯೂನಿಟ್ (kWh)"
+ },
+ {
+  "id": "103783724f",
+  "en": "Enter your bill or units to estimate daily load.",
+  "t": "ದೈನಂದಿನ ಲೋಡ್ ಅಂದಾಜು ಮಾಡಲು ನಿಮ್ಮ ಬಿಲ್ ಅಥವಾ ಯೂನಿಟ್ ನಮೂದಿಸಿ."
+ },
+ {
+  "id": "ff45b5b1d7",
+  "en": "Your appliances",
+  "t": "ನಿಮ್ಮ ಉಪಕರಣಗಳು"
+ },
+ {
+  "id": "2ad4dc42e3",
+  "en": "Set quantity, daily hours, and wattage. Click ✕ to skip any item.",
+  "t": "ಸಂಖ್ಯೆ, ದಿನದ ಗಂಟೆಗಳು ಮತ್ತು ವ್ಯಾಟೇಜ್ ಹೊಂದಿಸಿ. ಯಾವುದನ್ನಾದರೂ ಬಿಡಲು ✕ ಕ್ಲಿಕ್ ಮಾಡಿ."
+ },
+ {
+  "id": "f4a0ec594f",
+  "en": "✎ Watts column is editable",
+  "t": "✎ ವ್ಯಾಟ್ಸ್ ಕಾಲಂ ಬದಲಾಯಿಸಬಹುದು"
+ },
+ {
+  "id": "94022cc376",
+  "en": "Appliance",
+  "t": "ಉಪಕರಣ"
+ },
+ {
+  "id": "ea7900b9d2",
+  "en": "Qty",
+  "t": "ಸಂಖ್ಯೆ"
+ },
+ {
+  "id": "c17177b746",
+  "en": "Hrs/day",
+  "t": "ಗಂಟೆ/ದಿನ"
+ },
+ {
+  "id": "f806ce7e53",
+  "en": "Watts ✎",
+  "t": "ವ್ಯಾಟ್ಸ್ ✎"
+ },
+ {
+  "id": "57b477d2f4",
+  "en": "Off",
+  "t": "ಆಫ್"
+ },
+ {
+  "id": "a05f5be0e0",
+  "en": "+ Add custom appliance",
+  "t": "+ ನಿಮ್ಮದೇ ಉಪಕರಣ ಸೇರಿಸಿ"
+ },
+ {
+  "id": "a967d73a4c",
+  "en": "Options",
+  "t": "ಆಯ್ಕೆಗಳು"
+ },
+ {
+  "id": "332119d118",
+  "en": "Exclude high-powered appliances",
+  "t": "ಹೆಚ್ಚು ವಿದ್ಯುತ್ ಬಳಸುವ ಉಪಕರಣಗಳನ್ನು ಹೊರಗಿಡಿ"
+ },
+ {
+  "id": "3dc1e1c37f",
+  "en": "ACs, geysers, OTG, EV charger — let the grid handle these",
+  "t": "AC, ಗೀಸರ್, OTG, EV ಚಾರ್ಜರ್ — ಇವನ್ನು ಗ್ರಿಡ್ ನೋಡಿಕೊಳ್ಳಲಿ"
+ },
+ {
+  "id": "30763ba447",
+  "en": "Add battery backup (hybrid)",
+  "t": "ಬ್ಯಾಟರಿ ಬ್ಯಾಕಪ್ ಸೇರಿಸಿ (ಹೈಬ್ರಿಡ್)"
+ },
+ {
+  "id": "c25faaa26c",
+  "en": "Keeps essentials running during outages. Adds ~60% to cost.",
+  "t": "ವಿದ್ಯುತ್ ಕಡಿತದ ವೇಳೆ ಅಗತ್ಯ ಉಪಕರಣಗಳನ್ನು ಚಾಲನೆಯಲ್ಲಿಡುತ್ತದೆ. ವೆಚ್ಚಕ್ಕೆ ~60% ಸೇರಿಸುತ್ತದೆ."
+ },
+ {
+  "id": "be119e90a3",
+  "en": "Off-grid battery sizing",
+  "t": "ಆಫ್-ಗ್ರಿಡ್ ಬ್ಯಾಟರಿ ಗಾತ್ರ"
+ },
+ {
+  "id": "710296831d",
+  "en": "Days of autonomy",
+  "t": "ಸ್ವಾವಲಂಬನೆಯ ದಿನಗಳು (ಆಟೋನಮಿ)"
+ }
+]

@@ -1,0 +1,302 @@
+[
+ {
+  "id": "7e305f57ca",
+  "en": "Works during blackout",
+  "t": "బ్లాక్‌అవుట్‌లో పనిచేస్తుందా"
+ },
+ {
+  "id": "c402c1214d",
+  "en": "✗ Auto shutdown",
+  "t": "✗ ఆటోమేటిక్ షట్‌డౌన్"
+ },
+ {
+  "id": "8d77e102a4",
+  "en": "✓ Full backup",
+  "t": "✓ పూర్తి బ్యాకప్"
+ },
+ {
+  "id": "9aa9dfd630",
+  "en": "Sell power back",
+  "t": "కరెంట్ తిరిగి అమ్మడం"
+ },
+ {
+  "id": "9f06d44fbc",
+  "en": "✓ Small surplus",
+  "t": "✓ కొద్దిపాటి మిగులు"
+ },
+ {
+  "id": "fc225e2a2f",
+  "en": "✗ No export",
+  "t": "✗ ఎక్స్‌పోర్ట్ లేదు"
+ },
+ {
+  "id": "6d5a3988b6",
+  "en": "✓ Primary income",
+  "t": "✓ ప్రధాన ఆదాయం"
+ },
+ {
+  "id": "aba394dfcc",
+  "en": "Typical payback",
+  "t": "సాధారణ పేబ్యాక్"
+ },
+ {
+  "id": "5dd5f012be",
+  "en": "3–5 yrs",
+  "t": "3–5 ఏళ్లు"
+ },
+ {
+  "id": "013e24d9ff",
+  "en": "6–9 yrs",
+  "t": "6–9 ఏళ్లు"
+ },
+ {
+  "id": "e07369b41b",
+  "en": "5–7 yrs",
+  "t": "5–7 ఏళ్లు"
+ },
+ {
+  "id": "0d77b0f858",
+  "en": "Maintenance",
+  "t": "మెయింటెనెన్స్"
+ },
+ {
+  "id": "a63c970d79",
+  "en": "Low",
+  "t": "తక్కువ"
+ },
+ {
+  "id": "93f54012b0",
+  "en": "Medium <small>(battery swap yr 6)</small>",
+  "t": "మధ్యస్థం <small>(6వ ఏట బ్యాటరీ మార్పు)</small>"
+ },
+ {
+  "id": "6a148d9baf",
+  "en": "Low–Medium",
+  "t": "తక్కువ–మధ్యస్థం"
+ },
+ {
+  "id": "4d039aa35d",
+  "en": "DISCOM approval",
+  "t": "DISCOM అనుమతి"
+ },
+ {
+  "id": "4da5a5601d",
+  "en": "Required",
+  "t": "అవసరం"
+ },
+ {
+  "id": "ae6d49f902",
+  "en": "Not needed",
+  "t": "అవసరం లేదు"
+ },
+ {
+  "id": "d927104f16",
+  "en": "Required + load check",
+  "t": "అవసరం + లోడ్ తనిఖీ"
+ },
+ {
+  "id": "e5e7944846",
+  "en": "Main constraint",
+  "t": "ప్రధాన పరిమితి"
+ },
+ {
+  "id": "8636123d1a",
+  "en": "Your bill size",
+  "t": "మీ బిల్లు పరిమాణం"
+ },
+ {
+  "id": "13e683c43f",
+  "en": "Battery cost",
+  "t": "బ్యాటరీ ఖర్చు"
+ },
+ {
+  "id": "e937fe174d",
+  "en": "Sanctioned load cap",
+  "t": "సాంక్షన్డ్ లోడ్ పరిమితి"
+ },
+ {
+  "id": "bb97a1d65e",
+  "en": "Best for",
+  "t": "ఎవరికి ఉత్తమం"
+ },
+ {
+  "id": "ca800ab47f",
+  "en": "Urban homes, stable grid",
+  "t": "నగర ఇళ్లు, స్థిరమైన గ్రిడ్"
+ },
+ {
+  "id": "4df69a44c9",
+  "en": "Rural, outage-prone",
+  "t": "గ్రామీణ, తరచూ కరెంట్ కోతలు"
+ },
+ {
+  "id": "617b133c60",
+  "en": "Big terraces, sheds, plots",
+  "t": "పెద్ద టెర్రస్‌లు, షెడ్‌లు, ప్లాట్లు"
+ },
+ {
+  "id": "4a0c3d9ef6",
+  "en": "Select a purchase type to continue →",
+  "t": "కొనసాగడానికి కొనుగోలు రకాన్ని ఎంచుకోండి →"
+ },
+ {
+  "id": "b01590926c",
+  "en": "Step Two",
+  "t": "రెండో స్టెప్"
+ },
+ {
+  "id": "cb622c91df",
+  "en": "Configure your system",
+  "t": "మీ సిస్టమ్‌ను కాన్ఫిగర్ చేయండి"
+ },
+ {
+  "id": "aa55d72d43",
+  "en": "Location &amp; tariff",
+  "t": "ప్రాంతం &amp; టారిఫ్"
+ },
+ {
+  "id": "d248ad75f2",
+  "en": "State",
+  "t": "రాష్ట్రం"
+ },
+ {
+  "id": "1f6547fdd4",
+  "en": "Select state…",
+  "t": "రాష్ట్రాన్ని ఎంచుకోండి…"
+ },
+ {
+  "id": "563c5f272f",
+  "en": "Electricity tariff (₹/kWh)",
+  "t": "విద్యుత్ టారిఫ్ (₹/kWh)"
+ },
+ {
+  "id": "ec1e1d2059",
+  "en": "Export / buyback rate (₹/kWh)",
+  "t": "ఎక్స్‌పోర్ట్ / బైబ్యాక్ రేట్ (₹/kWh)"
+ },
+ {
+  "id": "72cab59ede",
+  "en": "Sanctioned load (kW) <span style=\"font-weight:400;color:var(--tx3)\">from your bill</span>",
+  "t": "సాంక్షన్డ్ లోడ్ (kW) <span style=\"font-weight:400;color:var(--tx3)\">మీ బిల్లు నుండి</span>"
+ },
+ {
+  "id": "94e9302cff",
+  "en": "How would you like to calculate?",
+  "t": "మీరు ఎలా లెక్కించాలనుకుంటున్నారు?"
+ },
+ {
+  "id": "57b2858788",
+  "en": "⚙️ By Appliances",
+  "t": "⚙️ ఉపకరణాల ఆధారంగా"
+ },
+ {
+  "id": "a63c0d7a0f",
+  "en": "List what you own. Most accurate for sizing.",
+  "t": "మీ దగ్గర ఉన్నవి జాబితా చేయండి. సైజింగ్‌కు అత్యంత ఖచ్చితమైనది."
+ },
+ {
+  "id": "df3c727cda",
+  "en": "₹ By Monthly Bill",
+  "t": "₹ నెలవారీ బిల్లు ఆధారంగా"
+ },
+ {
+  "id": "5419fb71d1",
+  "en": "Enter your average bill amount or units.",
+  "t": "మీ సగటు బిల్లు మొత్తం లేదా యూనిట్లు నమోదు చేయండి."
+ },
+ {
+  "id": "a71f7be5be",
+  "en": "Average monthly bill (₹)",
+  "t": "సగటు నెలవారీ బిల్లు (₹)"
+ },
+ {
+  "id": "6b983d0079",
+  "en": "— or — monthly units (kWh)",
+  "t": "— లేదా — నెలవారీ యూనిట్లు (kWh)"
+ },
+ {
+  "id": "103783724f",
+  "en": "Enter your bill or units to estimate daily load.",
+  "t": "రోజువారీ లోడ్ అంచనా కోసం మీ బిల్లు లేదా యూనిట్లు నమోదు చేయండి."
+ },
+ {
+  "id": "ff45b5b1d7",
+  "en": "Your appliances",
+  "t": "మీ ఉపకరణాలు"
+ },
+ {
+  "id": "2ad4dc42e3",
+  "en": "Set quantity, daily hours, and wattage. Click ✕ to skip any item.",
+  "t": "సంఖ్య, రోజువారీ గంటలు, వాటేజ్ సెట్ చేయండి. ఏదైనా అంశాన్ని వదిలేయడానికి ✕ నొక్కండి."
+ },
+ {
+  "id": "f4a0ec594f",
+  "en": "✎ Watts column is editable",
+  "t": "✎ వాట్స్ కాలమ్‌ను మార్చవచ్చు"
+ },
+ {
+  "id": "94022cc376",
+  "en": "Appliance",
+  "t": "ఉపకరణం"
+ },
+ {
+  "id": "ea7900b9d2",
+  "en": "Qty",
+  "t": "సంఖ్య"
+ },
+ {
+  "id": "c17177b746",
+  "en": "Hrs/day",
+  "t": "గంటలు/రోజు"
+ },
+ {
+  "id": "f806ce7e53",
+  "en": "Watts ✎",
+  "t": "వాట్స్ ✎"
+ },
+ {
+  "id": "57b477d2f4",
+  "en": "Off",
+  "t": "ఆఫ్"
+ },
+ {
+  "id": "a05f5be0e0",
+  "en": "+ Add custom appliance",
+  "t": "+ మీ సొంత ఉపకరణం జోడించండి"
+ },
+ {
+  "id": "a967d73a4c",
+  "en": "Options",
+  "t": "ఆప్షన్లు"
+ },
+ {
+  "id": "332119d118",
+  "en": "Exclude high-powered appliances",
+  "t": "ఎక్కువ పవర్ వాడే ఉపకరణాలను మినహాయించండి"
+ },
+ {
+  "id": "3dc1e1c37f",
+  "en": "ACs, geysers, OTG, EV charger — let the grid handle these",
+  "t": "ACలు, గీజర్లు, OTG, EV ఛార్జర్ — వీటిని గ్రిడ్‌కే వదిలేయండి"
+ },
+ {
+  "id": "30763ba447",
+  "en": "Add battery backup (hybrid)",
+  "t": "బ్యాటరీ బ్యాకప్ జోడించండి (హైబ్రిడ్)"
+ },
+ {
+  "id": "c25faaa26c",
+  "en": "Keeps essentials running during outages. Adds ~60% to cost.",
+  "t": "కరెంట్ కోతల సమయంలో ముఖ్యమైనవి నడుస్తూ ఉంటాయి. ఖర్చుకు ~60% కలుస్తుంది."
+ },
+ {
+  "id": "be119e90a3",
+  "en": "Off-grid battery sizing",
+  "t": "ఆఫ్-గ్రిడ్ బ్యాటరీ సైజింగ్"
+ },
+ {
+  "id": "710296831d",
+  "en": "Days of autonomy",
+  "t": "ఆటానమీ రోజులు"
+ }
+]

@@ -1,0 +1,617 @@
+[
+ {
+  "id": "929edef9e9",
+  "kind": "html",
+  "en": "SolarSense India — Free Rooftop Solar Calculator, Subsidy & Tariffs"
+ },
+ {
+  "id": "497263b5e2",
+  "kind": "attr",
+  "en": "Free rooftop solar calculator for Indian homes. Estimate system size, cost, PM Surya Ghar subsidy, and payback. On-grid, off-grid, surplus space. Live state tariffs."
+ },
+ {
+  "id": "36cdb743f0",
+  "kind": "attr",
+  "en": "SolarSense India — Free Rooftop Solar Calculator"
+ },
+ {
+  "id": "2269bdd95c",
+  "kind": "attr",
+  "en": "Estimate solar cost, PM Surya Ghar subsidy, and payback for your Indian home in 3 minutes."
+ },
+ {
+  "id": "261f4fb02d",
+  "kind": "attr",
+  "en": "SolarSense India: free solar calculator for rooftop solar size, cost, subsidy and payback"
+ },
+ {
+  "id": "86876f8963",
+  "kind": "ld",
+  "en": "SolarSense India"
+ },
+ {
+  "id": "f05b09739c",
+  "kind": "ld",
+  "en": "Independent rooftop solar calculator and guides for Indian homeowners and businesses — system sizing, cost, PM Surya Ghar subsidy and state electricity tariffs."
+ },
+ {
+  "id": "180859ac47",
+  "kind": "ld",
+  "en": "India"
+ },
+ {
+  "id": "a54aa58557",
+  "kind": "ld",
+  "en": "SolarSense"
+ },
+ {
+  "id": "9407ad93fe",
+  "kind": "html",
+  "en": "☀️ Free · No sign-up · India-specific"
+ },
+ {
+  "id": "64e29df346",
+  "kind": "html",
+  "en": "Should you go solar?<br>Find out in 3 minutes."
+ },
+ {
+  "id": "dd6f0bebd0",
+  "kind": "html",
+  "en": "The only India-specific calculator that shows real subsidy slabs, itemised costs, actual battery replacement costs, and honest payback — not just a pretty estimate to capture your number."
+ },
+ {
+  "id": "2e8f7dd139",
+  "kind": "html",
+  "en": "<a class=\"hero-cta\" href=\"calculator.html\">Estimate my savings →</a>"
+ },
+ {
+  "id": "ba2366f204",
+  "kind": "html",
+  "en": "<span>PM Surya Ghar subsidy included</span>\n      <span>22 state tariffs live</span>\n      <span>On-grid, off-grid &amp; surplus space</span>"
+ },
+ {
+  "id": "88f7b75c66",
+  "kind": "html",
+  "en": "Max residential<br>solar subsidy"
+ },
+ {
+  "id": "87557c247d",
+  "kind": "html",
+  "en": "3–5 yr"
+ },
+ {
+  "id": "51ebb66a2d",
+  "kind": "html",
+  "en": "Payback in states like<br>Haryana &amp; Delhi"
+ },
+ {
+  "id": "bc4a4634b7",
+  "kind": "html",
+  "en": "States with live<br>DISCOM tariffs"
+ },
+ {
+  "id": "2a08801ad6",
+  "kind": "html",
+  "en": "Free forever —<br>no account needed"
+ },
+ {
+  "id": "d93d3e4952",
+  "kind": "html",
+  "en": "Start here"
+ },
+ {
+  "id": "7a5897f090",
+  "kind": "html",
+  "en": "What's your goal?"
+ },
+ {
+  "id": "bd3cf22851",
+  "kind": "html",
+  "en": "Each path has different economics, different costs, and different constraints. Pick the one that fits your situation."
+ },
+ {
+  "id": "f7c0a01ff5",
+  "kind": "html",
+  "en": "On-Grid Solar"
+ },
+ {
+  "id": "48087d7aed",
+  "kind": "html",
+  "en": "Stay connected to the grid. Cut your bill, export the surplus, claim the PM Surya Ghar subsidy. No batteries needed."
+ },
+ {
+  "id": "fa7c956ed8",
+  "kind": "html",
+  "en": "<b>Cost:</b> ₹55–85k / kWp"
+ },
+ {
+  "id": "55426605e1",
+  "kind": "html",
+  "en": "<b>Subsidy:</b> Up to ₹78,000"
+ },
+ {
+  "id": "96ad73154f",
+  "kind": "html",
+  "en": "<b>Backup:</b> None during outage"
+ },
+ {
+  "id": "430778f8ff",
+  "kind": "html",
+  "en": "Off-Grid Solar"
+ },
+ {
+  "id": "ffbb4fc6dd",
+  "kind": "html",
+  "en": "Fully independent with battery storage. Works through every blackout. For farmhouses, rural homes, outage-prone areas."
+ },
+ {
+  "id": "7a4de53d51",
+  "kind": "html",
+  "en": "<b>Cost:</b> ₹85k–1.4 lakh / kWp"
+ },
+ {
+  "id": "ef3d2dba5f",
+  "kind": "html",
+  "en": "<b>Subsidy:</b> Not eligible"
+ },
+ {
+  "id": "b8e026c1aa",
+  "kind": "html",
+  "en": "<b>Backup:</b> Full autonomy"
+ },
+ {
+  "id": "4502c8738a",
+  "kind": "html",
+  "en": "Earn from Surplus Space"
+ },
+ {
+  "id": "b2bd373951",
+  "kind": "html",
+  "en": "Spare terrace, warehouse roof, or idle plot? Oversize the system and sell everything you don't use back to the grid."
+ },
+ {
+  "id": "2cf4931b0c",
+  "kind": "html",
+  "en": "<b>Start from:</b> 500 sq ft"
+ },
+ {
+  "id": "494c498522",
+  "kind": "html",
+  "en": "<b>Yield:</b> 8–18% a year"
+ },
+ {
+  "id": "e9a8b5947c",
+  "kind": "html",
+  "en": "<b>Payback:</b> 5.5–12 years"
+ },
+ {
+  "id": "f1c68c70ca",
+  "kind": "html",
+  "en": "The process"
+ },
+ {
+  "id": "31afb2b1c5",
+  "kind": "html",
+  "en": "How the calculator works"
+ },
+ {
+  "id": "c483200c90",
+  "kind": "html",
+  "en": "Four steps. No registration. Your data never leaves your browser."
+ },
+ {
+  "id": "57076ba64f",
+  "kind": "html",
+  "en": "Enter your usage"
+ },
+ {
+  "id": "39887aa7e9",
+  "kind": "html",
+  "en": "Your appliances (with editable wattages) or just your monthly bill amount."
+ },
+ {
+  "id": "6f7d5c064e",
+  "kind": "html",
+  "en": "Choose panels"
+ },
+ {
+  "id": "ee1ed5e69c",
+  "kind": "html",
+  "en": "Pick panel technology and see exactly how much roof space each needs."
+ },
+ {
+  "id": "24c70a4df3",
+  "kind": "html",
+  "en": "See the full picture"
+ },
+ {
+  "id": "b21bc1e2a1",
+  "kind": "html",
+  "en": "Itemised cost, subsidy, monthly savings, payback, 25-year generation chart, CO₂ offset."
+ },
+ {
+  "id": "c93d96bad8",
+  "kind": "html",
+  "en": "See your full estimate"
+ },
+ {
+  "id": "c2226fd797",
+  "kind": "html",
+  "en": "System size, cost breakdown, subsidy, and payback — laid out clearly to share with vendors."
+ },
+ {
+  "id": "4666a97432",
+  "kind": "html",
+  "en": "State tariffs"
+ },
+ {
+  "id": "4657fa3544",
+  "kind": "html",
+  "en": "Where solar pays back fastest"
+ },
+ {
+  "id": "f8475f9536",
+  "kind": "html",
+  "en": "The higher your electricity tariff, the faster solar pays for itself. Here are India's top states."
+ },
+ {
+  "id": "eecfe49cf6",
+  "kind": "html",
+  "en": "Domestic electricity tariff — top 8 states"
+ },
+ {
+  "id": "1035e02ebc",
+  "kind": "html",
+  "en": "Tap any bar to see the full state breakdown including buyback rate, DISCOM, and solar estimate."
+ },
+ {
+  "id": "a2422aa9c9",
+  "kind": "html",
+  "en": "Showing top 8 by domestic tariff. <a href=\"tariffs/index.html\" style=\"color:#0f6e56;font-weight:600\">View all 22 states →</a>\n        <span style=\"float:right\">Updated January 2026</span>"
+ },
+ {
+  "id": "cbd25012c9",
+  "kind": "html",
+  "en": "PM Surya Ghar Muft Bijli Yojana"
+ },
+ {
+  "id": "38edcdda1a",
+  "kind": "html",
+  "en": "Up to ₹78,000 in government subsidy"
+ },
+ {
+  "id": "10a8b5ccf3",
+  "kind": "html",
+  "en": "India's flagship residential solar scheme. ₹30,000/kW for first 2 kW · ₹18,000 for the 3rd kW · ₹78,000 hard cap for 3 kW+."
+ },
+ {
+  "id": "43c111a689",
+  "kind": "html",
+  "en": "<a class=\"subsidy-cta\" href=\"subsidy.html\">Full subsidy guide →</a>"
+ },
+ {
+  "id": "8365cad7e3",
+  "kind": "html",
+  "en": "<span class=\"slab-v\">₹30k</span><span class=\"slab-l\">per kW<br>up to 2 kW</span>"
+ },
+ {
+  "id": "e15c9e0667",
+  "kind": "html",
+  "en": "<span class=\"slab-v\">₹78k</span><span class=\"slab-l\">total for<br>3 kW system</span>"
+ },
+ {
+  "id": "2a5a682e9e",
+  "kind": "html",
+  "en": "<span class=\"slab-v\">₹78k</span><span class=\"slab-l\">hard cap —<br>3 kW or larger</span>"
+ },
+ {
+  "id": "fd62ba2147",
+  "kind": "html",
+  "en": "Why SolarSense"
+ },
+ {
+  "id": "cb2200923b",
+  "kind": "html",
+  "en": "Built differently"
+ },
+ {
+  "id": "d022b217c5",
+  "kind": "html",
+  "en": "Most solar calculators are lead-capture forms in disguise. This one isn't."
+ },
+ {
+  "id": "3aa62e6c1b",
+  "kind": "html",
+  "en": "Real India data"
+ },
+ {
+  "id": "2a57eb273e",
+  "kind": "html",
+  "en": "Actual SERC tariffs and exact PM Surya Ghar subsidy slabs — not generic numbers rounded to the nearest thousand."
+ },
+ {
+  "id": "f48f5ee378",
+  "kind": "html",
+  "en": "Nothing hidden"
+ },
+ {
+  "id": "e42d289a95",
+  "kind": "html",
+  "en": "Batteries, their replacement every 5–12 years, meters, labour — every line item you'd normally find out after signing a contract."
+ },
+ {
+  "id": "a9088289c6",
+  "kind": "html",
+  "en": "Clear, shareable numbers"
+ },
+ {
+  "id": "8b9cf95333",
+  "kind": "html",
+  "en": "Your full calculation is laid out clearly so you can compare quotes, talk to vendors, or show your family why the numbers work."
+ },
+ {
+  "id": "cbb615d45c",
+  "kind": "html",
+  "en": "Your data stays yours"
+ },
+ {
+  "id": "d33841605d",
+  "kind": "html",
+  "en": "The calculator runs entirely in your browser. We don't ask for your phone number to show you a number."
+ },
+ {
+  "id": "8c2a340dac",
+  "kind": "html",
+  "en": "Three paths, one tool"
+ },
+ {
+  "id": "35d56cce54",
+  "kind": "html",
+  "en": "On-grid, off-grid, and surplus-space earning are meaningfully different. Each gets its own calculator, not a one-size-fits-all form."
+ },
+ {
+  "id": "c4b78a083b",
+  "kind": "html",
+  "en": "Know what to ask"
+ },
+ {
+  "id": "4ecea51f1c",
+  "kind": "html",
+  "en": "Step 5 is a curated checklist of questions to put to any installer — so you can compare quotes on equal terms."
+ },
+ {
+  "id": "e15c3cbe0f",
+  "kind": "html",
+  "en": "Free tools"
+ },
+ {
+  "id": "7617e05d10",
+  "kind": "html",
+  "en": "Everything in one place"
+ },
+ {
+  "id": "274f5bf928",
+  "kind": "html",
+  "en": "Rooftop Solar Calculator"
+ },
+ {
+  "id": "31ef7f8a1b",
+  "kind": "html",
+  "en": "Enter appliances or bill. Get system size, itemised cost, subsidy, savings, and payback."
+ },
+ {
+  "id": "dc8179b7a1",
+  "kind": "html",
+  "en": "PM Surya Ghar Subsidy"
+ },
+ {
+  "id": "eb7ee75cbc",
+  "kind": "html",
+  "en": "The exact slabs, a quick subsidy calculator, eligibility rules, and step-by-step application process explained plainly."
+ },
+ {
+  "id": "5d2d1368f1",
+  "kind": "html",
+  "en": "State Tariff Comparison"
+ },
+ {
+  "id": "a96d07f63e",
+  "kind": "html",
+  "en": "Domestic tariff, net-metering buyback rate, and DISCOM for all 22 states — with visual ranking."
+ },
+ {
+  "id": "fa63e7a6ae",
+  "kind": "html",
+  "en": "Solar guides"
+ },
+ {
+  "id": "3b9c417daa",
+  "kind": "html",
+  "en": "Answers to the questions people ask before going solar"
+ },
+ {
+  "id": "b9c1a3655f",
+  "kind": "html",
+  "en": "Most guides work through examples with the calculator&#39;s own tariffs, subsidy slabs and formulas, so you can reproduce them with your own numbers."
+ },
+ {
+  "id": "f6ce4fe6e4",
+  "kind": "html",
+  "en": "What size do I need?"
+ },
+ {
+  "id": "ed0f9d6f49",
+  "kind": "html",
+  "en": "<a href=\"guides/how-many-solar-panels.html\">How many solar panels do I need?</a><span>From your bill or units to kW, panel count and roof space</span>"
+ },
+ {
+  "id": "6583c11cde",
+  "kind": "html",
+  "en": "<a href=\"guides/solar-for-units-per-month.html\">Solar for 200, 300 or 500 units a month</a><span>Size, cost after subsidy and payback by usage</span>"
+ },
+ {
+  "id": "07438fd708",
+  "kind": "html",
+  "en": "<a href=\"guides/solar-for-2bhk-3bhk-home.html\">Solar for a 2 BHK or 3 BHK home</a><span>Typical units, kW and roof space by home size</span>"
+ },
+ {
+  "id": "031642288a",
+  "kind": "html",
+  "en": "<a href=\"guides/1kw-2kw-solar-system.html\">1 kW and 2 kW solar system</a><span>For small homes and low bills</span>"
+ },
+ {
+  "id": "5e38b62266",
+  "kind": "html",
+  "en": "<a href=\"guides/3kw-vs-5kw-solar.html\">3 kW vs 5 kW solar</a><span>Which size pays back better for your usage</span>"
+ },
+ {
+  "id": "4773b77abe",
+  "kind": "html",
+  "en": "<a href=\"guides/5kw-solar-system.html\">5 kW solar system</a> and <a href=\"guides/10kw-solar-system.html\">10 kW solar system</a><span>Price, units, subsidy and payback by state</span>"
+ },
+ {
+  "id": "df021084df",
+  "kind": "html",
+  "en": "<a href=\"guides/solar-inverter-size.html\">Solar inverter size</a><span>Which inverter kW to pair with your panels</span>"
+ },
+ {
+  "id": "6d00def6a1",
+  "kind": "html",
+  "en": "What will it cost and save?"
+ },
+ {
+  "id": "555bb42419",
+  "kind": "html",
+  "en": "<a href=\"guides/solar-panel-cost.html\">Solar panel cost in India (2026)</a><span>Price per kW and the 1–10 kW price list after subsidy</span>"
+ },
+ {
+  "id": "03374da1af",
+  "kind": "html",
+  "en": "<a href=\"guides/solar-payback-roi.html\">Is solar worth it? Payback and ROI</a><span>Payback by units and state, and 25-year savings</span>"
+ },
+ {
+  "id": "37b4041aee",
+  "kind": "html",
+  "en": "<a href=\"guides/solar-panel-maintenance.html\">Solar panel cleaning and maintenance</a><span>How often to clean, and what dust and AMC cost</span>"
+ },
+ {
+  "id": "758623b803",
+  "kind": "html",
+  "en": "<a href=\"guides/net-metering.html\">Net metering and buyback rates by state</a><span>What your exported units earn, state by state</span>"
+ },
+ {
+  "id": "e3131114b4",
+  "kind": "html",
+  "en": "<a href=\"guides/solar-generation-per-kw.html\">Units a 1 kW system generates</a><span>Per day, month and year in each state</span>"
+ },
+ {
+  "id": "6896d4e6c4",
+  "kind": "html",
+  "en": "<a href=\"guides/solar-loan-emi.html\">Solar loan and EMI</a><span>PM Surya Ghar loan terms and EMI vs monthly savings</span>"
+ },
+ {
+  "id": "710289656e",
+  "kind": "html",
+  "en": "<a href=\"guides/panel-types.html\">Mono PERC vs TOPCon vs bifacial</a><span>Price per watt and what the extra yield is worth</span>"
+ },
+ {
+  "id": "62e0c601b3",
+  "kind": "html",
+  "en": "<a href=\"guides/hybrid.html\">Hybrid solar and battery size</a><span>Backup hours and cost when the grid goes down</span>"
+ },
+ {
+  "id": "060086fe8c",
+  "kind": "html",
+  "en": "Solar for a specific need"
+ },
+ {
+  "id": "9dd50634b1",
+  "kind": "html",
+  "en": "<a href=\"guides/solar-for-ac.html\">Solar to run an AC</a><span>Units per AC and the kW to add</span>"
+ },
+ {
+  "id": "07b474a907",
+  "kind": "html",
+  "en": "<a href=\"guides/solar-for-ev-charging.html\">Solar for EV charging at home</a><span>kW to add for an electric car or scooter</span>"
+ },
+ {
+  "id": "08a58b2029",
+  "kind": "html",
+  "en": "<a href=\"guides/housing-society-solar.html\">Solar for housing societies and RWAs</a><span>The ₹18,000/kW common-area subsidy, size and payback</span>"
+ },
+ {
+  "id": "aee86ada84",
+  "kind": "html",
+  "en": "<a href=\"guides/commercial-rooftop-solar.html\">Solar for shops, offices and factories</a><span>Sizing, depreciation and payback for businesses</span>"
+ },
+ {
+  "id": "3061479487",
+  "kind": "html",
+  "en": "<a href=\"guides/solar-water-pump.html\">Solar water pump (PM-KUSUM)</a><span>Scheme status, pump size by HP and solar vs diesel</span>"
+ },
+ {
+  "id": "e83a13f37b",
+  "kind": "html",
+  "en": "<a href=\"guides/off-grid.html#farmhouse\">Solar for a farmhouse</a><span>On-grid, hybrid or off-grid by grid and use</span>"
+ },
+ {
+  "id": "53271ac3e5",
+  "kind": "html",
+  "en": "Ready to see your numbers?"
+ },
+ {
+  "id": "f76c13db12",
+  "kind": "html",
+  "en": "Takes 3 minutes. No sign-up. Free forever."
+ },
+ {
+  "id": "2d8aad7dcb",
+  "kind": "html",
+  "en": "<a class=\"cta-white\" href=\"calculator.html\">Open the solar panel cost calculator →</a>\n    <a class=\"cta-ghost\" href=\"guides/index.html\">Read the guides</a>"
+ },
+ {
+  "id": "412302d535",
+  "kind": "html",
+  "en": "<span class=\"ni\">ℹ️</span>\n    <span>All figures on SolarSense are indicative estimates based on standard assumptions and public data. Actual costs, generation, and subsidy depend on your site, DISCOM, and vendor. Always get quotes from certified installers before deciding. Not financial or engineering advice.</span>"
+ },
+ {
+  "id": "32dcf256e7",
+  "kind": "js",
+  "en": "West Bengal"
+ },
+ {
+  "id": "0b71b11dfc",
+  "kind": "js",
+  "en": "Haryana"
+ },
+ {
+  "id": "2ee3a85db3",
+  "kind": "js",
+  "en": "Delhi"
+ },
+ {
+  "id": "08db42406c",
+  "kind": "js",
+  "en": "Punjab"
+ },
+ {
+  "id": "96db58c2aa",
+  "kind": "js",
+  "en": "Maharashtra"
+ },
+ {
+  "id": "67a4f5891d",
+  "kind": "js",
+  "en": "Rajasthan"
+ },
+ {
+  "id": "77f92d2ca6",
+  "kind": "js",
+  "en": "Uttar Pradesh"
+ },
+ {
+  "id": "eaf4345114",
+  "kind": "js",
+  "en": "Karnataka"
+ }
+]

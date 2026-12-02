@@ -1,0 +1,302 @@
+[
+ {
+  "id": "f2f95a5c51",
+  "en": ". Every unit exported earns only ₹",
+  "t": " ఆదా చేస్తుంది. ఎక్స్‌పోర్ట్ చేసే ప్రతి యూనిట్‌కు కేవలం ₹"
+ },
+ {
+  "id": "30ba9413b3",
+  "en": " — that's <strong>",
+  "t": " మాత్రమే వస్తుంది — అంటే <strong>"
+ },
+ {
+  "id": "3409746eac",
+  "en": "% less</strong>. Raising self-consumption is worth more than adding panels.",
+  "t": "% తక్కువ</strong>. ప్యానెల్స్ పెంచడం కంటే సొంత వినియోగాన్ని పెంచడం ఎక్కువ విలువైనది."
+ },
+ {
+  "id": "fd24f5d423",
+  "en": "Capacity from your space",
+  "t": "మీ స్థలం నుండి సామర్థ్యం"
+ },
+ {
+  "id": "f4c45eb395",
+  "en": " kWp</span>",
+  "t": " kWp</span>"
+ },
+ {
+  "id": "13650ca373",
+  "en": "<span style=\"color:var(--amber)\">Space fits ",
+  "t": "<span style=\"color:var(--amber)\">స్థలంలో "
+ },
+ {
+  "id": "d0cfadbcb2",
+  "en": " kWp, but your sanctioned load caps you at ",
+  "t": " kWp సరిపోతుంది, కానీ మీ సాంక్షన్డ్ లోడ్ మిమ్మల్ని "
+ },
+ {
+  "id": "b4abf2d932",
+  "en": " kWp.</span> Switching to ",
+  "t": " kWp కి పరిమితం చేస్తుంది.</span> "
+ },
+ {
+  "id": "dcc49f6fa3",
+  "en": " doesn't help — the limit is regulatory, not physical.",
+  "t": " కు మారినా లాభం లేదు — ఈ పరిమితి నియమాల వల్ల వచ్చింది, స్థలం వల్ల కాదు."
+ },
+ {
+  "id": "11fa509fc8",
+  "en": "Your ",
+  "t": "మీ "
+ },
+ {
+  "id": "a233deb00a",
+  "en": " supports the full ",
+  "t": " లో పూర్తి "
+ },
+ {
+  "id": "80d2032c0d",
+  "en": " kWp with ",
+  "t": " kWp సరిపోతుంది, "
+ },
+ {
+  "id": "cc86d36f25",
+  "en": " panels — about ",
+  "t": " ప్యానెల్స్‌తో — సుమారు "
+ },
+ {
+  "id": "078f0415e0",
+  "en": " panels.",
+  "t": " ప్యానెల్స్."
+ },
+ {
+  "id": "f45bc7d3a1",
+  "en": "% efficiency: your ",
+  "t": "% ఎఫిషియెన్సీతో: మీ "
+ },
+ {
+  "id": "fcc17e1e1c",
+  "en": " yields <strong>",
+  "t": " నుండి <strong>"
+ },
+ {
+  "id": "139a626adc",
+  "en": " kWp</strong>. A higher-efficiency panel packs more capacity into the same space — switch to TOPCon or Bifacial to raise output without expanding the site. Pro: ",
+  "t": " kWp</strong> వస్తుంది. ఎక్కువ ఎఫిషియెన్సీ ఉన్న ప్యానెల్ అదే స్థలంలో ఎక్కువ సామర్థ్యం ఇస్తుంది — సైట్‌ను పెంచకుండా ఉత్పత్తి పెంచడానికి TOPCon లేదా బైఫేషియల్‌కు మారండి. ప్లస్: "
+ },
+ {
+  "id": "0e943046a4",
+  "en": ". Con: ",
+  "t": ". మైనస్: "
+ },
+ {
+  "id": "95cc352d40",
+  "en": "Does it fit your roof?",
+  "t": "ఇది మీ రూఫ్‌పై సరిపోతుందా?"
+ },
+ {
+  "id": "da532f9e3b",
+  "en": "<span style=\"color:var(--green-dk)\">✓ Fits — ",
+  "t": "<span style=\"color:var(--green-dk)\">✓ సరిపోతుంది — "
+ },
+ {
+  "id": "ae4dd78610",
+  "en": " of ",
+  "t": " / "
+ },
+ {
+  "id": "5c2d116cc3",
+  "en": " sq ft</span>",
+  "t": " sq ft</span>"
+ },
+ {
+  "id": "f01a60e99f",
+  "en": "<span style=\"color:var(--red)\">✗ Short by ",
+  "t": "<span style=\"color:var(--red)\">✗ తక్కువ పడింది: "
+ },
+ {
+  "id": "2ee7abebb6",
+  "en": " kWp system needs ",
+  "t": " kWp సిస్టమ్‌కు "
+ },
+ {
+  "id": "a30ba34568",
+  "en": " sq ft. You have ",
+  "t": " sq ft కావాలి. మీ దగ్గర ఇంకా "
+ },
+ {
+  "id": "e4d0236c68",
+  "en": " sq ft to spare.",
+  "t": " sq ft ఖాళీగా ఉంది."
+ },
+ {
+  "id": "2fcece47e7",
+  "en": " <strong>That's enough for another ",
+  "t": " <strong>ఇది మరో "
+ },
+ {
+  "id": "5e7cd74a33",
+  "en": " kWp</strong> — consider the <em>Earn from Surplus Space</em> path instead.",
+  "t": " kWp కి సరిపోతుంది</strong> — బదులుగా <em>ఖాళీ స్థలం నుండి ఆదాయం</em> మార్గాన్ని పరిశీలించండి."
+ },
+ {
+  "id": "b31eb248fe",
+  "en": "<span style=\"color:var(--red)\">Doesn't fit with ",
+  "t": "<span style=\"color:var(--red)\">ప్యానెల్ "
+ },
+ {
+  "id": "2c12414466",
+  "en": ".</span> Switching to <strong>",
+  "t": " తో సరిపోదు.</span> <strong>"
+ },
+ {
+  "id": "fe046c2108",
+  "en": "%) drops the requirement to ",
+  "t": "%) కు మారితే అవసరమైన స్థలం "
+ },
+ {
+  "id": "ee69324c69",
+  "en": " sq ft, which fits. Costs ",
+  "t": " sq ft కి తగ్గుతుంది, అది సరిపోతుంది. వాట్‌కు ఖర్చు "
+ },
+ {
+  "id": "aef5d32237",
+  "en": "% more per watt.",
+  "t": "% ఎక్కువ."
+ },
+ {
+  "id": "4bae4e8c9f",
+  "en": "<span style=\"color:var(--red)\">Doesn't fit even with the highest-efficiency panel.</span> You'll need to reduce load — turn off some appliances in Step 2 — or accept a smaller system that covers part of your consumption.",
+  "t": "<span style=\"color:var(--red)\">అత్యధిక ఎఫిషియెన్సీ ప్యానెల్‌తో కూడా సరిపోదు.</span> మీరు లోడ్ తగ్గించాలి — స్టెప్ 2లో కొన్ని ఉపకరణాలను ఆఫ్ చేయండి — లేదా మీ వినియోగంలో కొంత భాగాన్ని మాత్రమే కవర్ చేసే చిన్న సిస్టమ్‌తో సరిపెట్టుకోండి."
+ },
+ {
+  "id": "66f5da4a99",
+  "en": " kWp system needs <strong>",
+  "t": " kWp సిస్టమ్‌కు <strong>"
+ },
+ {
+  "id": "8e3a3c2e6a",
+  "en": " sq ft</strong> (",
+  "t": " sq ft</strong> కావాలి ("
+ },
+ {
+  "id": "e5d5f024ab",
+  "en": " m²) — roughly <strong>",
+  "t": " m²) — సుమారు <strong>"
+ },
+ {
+  "id": "9bee22beb8",
+  "en": " panels</strong>. Pro: ",
+  "t": " ప్యానెల్స్</strong>. ప్లస్: "
+ },
+ {
+  "id": "d658188550",
+  "en": "Your off-grid system",
+  "t": "మీ ఆఫ్-గ్రిడ్ సిస్టమ్"
+ },
+ {
+  "id": "8dafbfc3ab",
+  "en": "Your hybrid system",
+  "t": "మీ హైబ్రిడ్ సిస్టమ్"
+ },
+ {
+  "id": "8c6fc15075",
+  "en": "Your on-grid system",
+  "t": "మీ ఆన్-గ్రిడ్ సిస్టమ్"
+ },
+ {
+  "id": "dbe1f3e45e",
+  "en": "Battery is the biggest line item. Note the year-",
+  "t": "బ్యాటరీయే అతిపెద్ద ఖర్చు అంశం. గమనించండి: సంవత్సరం-"
+ },
+ {
+  "id": "601a3c3ce6",
+  "en": " replacement.",
+  "t": " లో బ్యాటరీ మార్పు."
+ },
+ {
+  "id": "17488185d5",
+  "en": "Itemised — every component and what it costs.",
+  "t": "అంశాల వారీగా — ప్రతి భాగం, దాని ఖర్చు."
+ },
+ {
+  "id": "a5a50b8cb9",
+  "en": "Daily load",
+  "t": "రోజువారీ లోడ్"
+ },
+ {
+  "id": "b2b833de55",
+  "en": "System size",
+  "t": "సిస్టమ్ సైజు"
+ },
+ {
+  "id": "1294c3ae6d",
+  "en": " (35% oversized)",
+  "t": " (35% పెద్దగా)"
+ },
+ {
+  "id": "bc8bf1636a",
+  "en": "Area needed",
+  "t": "కావలసిన స్థలం"
+ },
+ {
+  "id": "1759076765",
+  "en": "Gross cost",
+  "t": "మొత్తం ఖర్చు"
+ },
+ {
+  "id": "5e6cfcb881",
+  "en": "all hardware",
+  "t": "అన్ని హార్డ్‌వేర్"
+ },
+ {
+  "id": "066cc347aa",
+  "en": "Subsidy",
+  "t": "సబ్సిడీ"
+ },
+ {
+  "id": "1e5a11f45a",
+  "en": "not eligible off-grid",
+  "t": "ఆఫ్-గ్రిడ్‌కు అర్హత లేదు"
+ },
+ {
+  "id": "3c6ae093ef",
+  "en": "PM Surya Ghar subsidy",
+  "t": "పీఎం సూర్య ఘర్ సబ్సిడీ"
+ },
+ {
+  "id": "dcde140744",
+  "en": "govt. benefit",
+  "t": "ప్రభుత్వ ప్రయోజనం"
+ },
+ {
+  "id": "5f04d48ea1",
+  "en": "Net cost",
+  "t": "నికర ఖర్చు"
+ },
+ {
+  "id": "4184a5a1fc",
+  "en": "you pay",
+  "t": "మీరు చెల్లించేది"
+ },
+ {
+  "id": "11609c007b",
+  "en": "<div class=\"cb-row\"><div class=\"cb-k\">Solar panels<small>",
+  "t": "<div class=\"cb-row\"><div class=\"cb-k\">సోలార్ ప్యానెల్స్<small>"
+ },
+ {
+  "id": "53a2542bd1",
+  "en": "yr warranty</small></div><div class=\"cb-v\">",
+  "t": " ఏళ్ల వారంటీ</small></div><div class=\"cb-v\">"
+ },
+ {
+  "id": "e365338b7c",
+  "en": "Off-grid inverter with charge controller",
+  "t": "ఛార్జ్ కంట్రోలర్‌తో ఆఫ్-గ్రిడ్ ఇన్వర్టర్"
+ },
+ {
+  "id": "4f8d327171",
+  "en": "Grid-tied string inverter, anti-islanding",
+  "t": "గ్రిడ్-టైడ్ స్ట్రింగ్ ఇన్వర్టర్, యాంటీ-ఐలాండింగ్"
+ }
+]

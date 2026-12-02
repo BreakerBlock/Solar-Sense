@@ -1,0 +1,277 @@
+[
+ {
+  "id": "d00f74ea7c",
+  "en": "/kWh domestic · Buyback ₹",
+  "t": "/kWh घरगुती · बायबॅक ₹"
+ },
+ {
+  "id": "51a13da7ad",
+  "en": "/kWh · DISCOM: ",
+  "t": "/kWh · DISCOM: "
+ },
+ {
+  "id": "51f7339b0c",
+  "en": "Export / buyback rate (₹/kWh) <span style=\"color:var(--amber);font-size:10px\">← edited</span>",
+  "t": "एक्सपोर्ट / बायबॅक दर (₹/kWh) <span style=\"color:var(--amber);font-size:10px\">← बदलले</span>"
+ },
+ {
+  "id": "a64a129649",
+  "en": " Cr",
+  "t": " कोटी"
+ },
+ {
+  "id": "7cab90b412",
+  "en": " (capped by your load)",
+  "t": " (तुमच्या लोडमुळे मर्यादित)"
+ },
+ {
+  "id": "8274c51c4b",
+  "en": " acres",
+  "t": " एकर"
+ },
+ {
+  "id": "3b5afeee5f",
+  "en": " sq ft",
+  "t": " sq ft"
+ },
+ {
+  "id": "8a910674a2",
+  "en": "</strong> at ",
+  "t": "</strong> — "
+ },
+ {
+  "id": "88e6712879",
+  "en": "% efficiency fits about <strong>",
+  "t": "% कार्यक्षमतेने या जागेत सुमारे <strong>"
+ },
+ {
+  "id": "025dd28f03",
+  "en": " kWp</strong>",
+  "t": " kWp</strong> क्षमता बसते"
+ },
+ {
+  "id": "6fe9d0f5b0",
+  "en": " (ground mount needs 1.4× the area of rooftop due to row spacing)",
+  "t": " (ओळींमधील अंतरामुळे ग्राउंड माउंटला रूफटॉपपेक्षा 1.4× जागा लागते)"
+ },
+ {
+  "id": "5e4a2649a3",
+  "en": ". That generates roughly <strong>",
+  "t": ". त्यातून सुमारे <strong>"
+ },
+ {
+  "id": "3a5f75cccb",
+  "en": " kWh/year</strong> — against your own use of ",
+  "t": " kWh/वर्ष</strong> वीज निर्माण होते — तर तुमचा स्वतःचा वापर "
+ },
+ {
+  "id": "cc905852a5",
+  "en": " kWh.",
+  "t": " kWh आहे."
+ },
+ {
+  "id": "7f45158c5c",
+  "en": "<div class=\"info i-a\"><strong>Your sanctioned load is the binding constraint.</strong> Your space fits ",
+  "t": "<div class=\"info i-a\"><strong>तुमचा मंजूर लोड हीच खरी मर्यादा आहे.</strong> तुमच्या जागेत "
+ },
+ {
+  "id": "49c737ec6b",
+  "en": " kWp, but at ",
+  "t": " kWp बसते, पण "
+ },
+ {
+  "id": "6c55252cfd",
+  "en": " kW sanctioned load and a ",
+  "t": " kW मंजूर लोड आणि "
+ },
+ {
+  "id": "f936c981b7",
+  "en": "% cap, your DISCOM will only permit <strong>",
+  "t": "% एक्सपोर्ट मर्यादेमुळे तुमची DISCOM फक्त <strong>"
+ },
+ {
+  "id": "b9a681f90c",
+  "en": " kWp</strong>. To use the full roof you would need to apply for a load enhancement — usually a ₹5,000–25,000 fee plus a revised connection agreement. <em>Verify this with your DISCOM before buying panels.</em></div>",
+  "t": " kWp</strong> पर्यंतच परवानगी देईल. संपूर्ण छत वापरण्यासाठी तुम्हाला लोड वाढवण्यासाठी अर्ज करावा लागेल — साधारण ₹5,000–25,000 शुल्क आणि सुधारित कनेक्शन करार. <em>पॅनल खरेदी करण्यापूर्वी तुमच्या DISCOM कडून याची खात्री करा.</em></div>"
+ },
+ {
+  "id": "2a0e17d0cd",
+  "en": "<div class=\"info i-g\"><strong>Within limits.</strong> Your ",
+  "t": "<div class=\"info i-g\"><strong>मर्यादेत.</strong> तुमची "
+ },
+ {
+  "id": "a4d75e7dac",
+  "en": " kWp system sits under the ",
+  "t": " kWp सिस्टम "
+ },
+ {
+  "id": "6fe4ad8be6",
+  "en": " kWp your ",
+  "t": " kWp मर्यादेच्या आत आहे — तुमच्या "
+ },
+ {
+  "id": "6eb7c6e5b5",
+  "en": " kW connection permits at a ",
+  "t": " kW कनेक्शनला "
+ },
+ {
+  "id": "6802784d14",
+  "en": "% cap. No load enhancement needed.</div>",
+  "t": "% मर्यादेवर इतकी परवानगी आहे. लोड वाढवण्याची गरज नाही.</div>"
+ },
+ {
+  "id": "dc3bc0f452",
+  "en": "<strong>You can't consume more than you use.</strong> Your daily load of ",
+  "t": "<strong>तुम्ही वापरता त्यापेक्षा जास्त वीज स्वतः वापरू शकत नाही.</strong> तुमचा रोजचा लोड "
+ },
+ {
+  "id": "e028f86eba",
+  "en": " kWh caps self-consumption at ",
+  "t": " kWh असल्याने स्वतःचा वापर जास्तीत जास्त "
+ },
+ {
+  "id": "da03a95f26",
+  "en": "% of a ",
+  "t": "% पर्यंत मर्यादित राहतो — एका "
+ },
+ {
+  "id": "a93738df15",
+  "en": " kWp system's output. The other ",
+  "t": " kWp सिस्टमच्या उत्पादनाच्या तुलनेत. उरलेली "
+ },
+ {
+  "id": "e987444905",
+  "en": "% must be exported at ₹",
+  "t": "% वीज ₹"
+ },
+ {
+  "id": "7fa39c28bc",
+  "en": "/kWh — worth ",
+  "t": "/kWh दराने एक्सपोर्ट करावी लागते — स्वतः वापरलेल्या युनिटपेक्षा तिची किंमत "
+ },
+ {
+  "id": "e2ca719b46",
+  "en": "% less than a unit you consume yourself. <em>Shifting loads to daytime (EV charging, water heating, AC pre-cooling) is the single highest-return change you can make.</em>",
+  "t": "% कमी आहे. <em>वीजवापर दिवसाच्या वेळेत हलवणे (EV चार्जिंग, पाणी गरम करणे, AC ने आधीच घर थंड करणे) हा सर्वाधिक फायदा देणारा एकमेव बदल आहे.</em>"
+ },
+ {
+  "id": "715f02ecf2",
+  "en": "Every unit you consume yourself saves ₹",
+  "t": "स्वतः वापरलेले प्रत्येक युनिट ₹"
+ },
+ {
+  "id": "f2f95a5c51",
+  "en": ". Every unit exported earns only ₹",
+  "t": " वाचवते. एक्सपोर्ट केलेले प्रत्येक युनिट फक्त ₹"
+ },
+ {
+  "id": "30ba9413b3",
+  "en": " — that's <strong>",
+  "t": " मिळवून देते — म्हणजे <strong>"
+ },
+ {
+  "id": "3409746eac",
+  "en": "% less</strong>. Raising self-consumption is worth more than adding panels.",
+  "t": "% कमी</strong>. पॅनल वाढवण्यापेक्षा स्वतःचा वापर वाढवणे जास्त फायदेशीर आहे."
+ },
+ {
+  "id": "fd24f5d423",
+  "en": "Capacity from your space",
+  "t": "तुमच्या जागेतून मिळणारी क्षमता"
+ },
+ {
+  "id": "f4c45eb395",
+  "en": " kWp</span>",
+  "t": " kWp</span>"
+ },
+ {
+  "id": "13650ca373",
+  "en": "<span style=\"color:var(--amber)\">Space fits ",
+  "t": "<span style=\"color:var(--amber)\">जागेत "
+ },
+ {
+  "id": "d0cfadbcb2",
+  "en": " kWp, but your sanctioned load caps you at ",
+  "t": " kWp बसते, पण तुमच्या मंजूर लोडमुळे मर्यादा "
+ },
+ {
+  "id": "b4abf2d932",
+  "en": " kWp.</span> Switching to ",
+  "t": " kWp आहे.</span> "
+ },
+ {
+  "id": "dcc49f6fa3",
+  "en": " doesn't help — the limit is regulatory, not physical.",
+  "t": " पॅनल वापरूनही उपयोग नाही — ही मर्यादा नियमांची आहे, जागेची नाही."
+ },
+ {
+  "id": "11fa509fc8",
+  "en": "Your ",
+  "t": "तुमच्या "
+ },
+ {
+  "id": "a233deb00a",
+  "en": " supports the full ",
+  "t": " जागेत संपूर्ण "
+ },
+ {
+  "id": "80d2032c0d",
+  "en": " kWp with ",
+  "t": " kWp बसते, "
+ },
+ {
+  "id": "cc86d36f25",
+  "en": " panels — about ",
+  "t": " पॅनल वापरून — सुमारे "
+ },
+ {
+  "id": "078f0415e0",
+  "en": " panels.",
+  "t": " पॅनल."
+ },
+ {
+  "id": "f45bc7d3a1",
+  "en": "% efficiency: your ",
+  "t": "% कार्यक्षमता: तुमच्या "
+ },
+ {
+  "id": "fcc17e1e1c",
+  "en": " yields <strong>",
+  "t": " जागेतून <strong>"
+ },
+ {
+  "id": "139a626adc",
+  "en": " kWp</strong>. A higher-efficiency panel packs more capacity into the same space — switch to TOPCon or Bifacial to raise output without expanding the site. Pro: ",
+  "t": " kWp</strong> क्षमता मिळते. जास्त कार्यक्षमतेचा पॅनल त्याच जागेत जास्त क्षमता बसवतो — जागा न वाढवता उत्पादन वाढवण्यासाठी TOPCon किंवा बायफेशियल वापरा. फायदा: "
+ },
+ {
+  "id": "0e943046a4",
+  "en": ". Con: ",
+  "t": ". तोटा: "
+ },
+ {
+  "id": "95cc352d40",
+  "en": "Does it fit your roof?",
+  "t": "तुमच्या छतावर बसेल का?"
+ },
+ {
+  "id": "da532f9e3b",
+  "en": "<span style=\"color:var(--green-dk)\">✓ Fits — ",
+  "t": "<span style=\"color:var(--green-dk)\">✓ बसते — लागणारी जागा "
+ },
+ {
+  "id": "ae4dd78610",
+  "en": " of ",
+  "t": ", उपलब्ध "
+ },
+ {
+  "id": "5c2d116cc3",
+  "en": " sq ft</span>",
+  "t": " sq ft</span>"
+ },
+ {
+  "id": "f01a60e99f",
+  "en": "<span style=\"color:var(--red)\">✗ Short by ",
+  "t": "<span style=\"color:var(--red)\">✗ कमी पडणारी जागा: "
+ }
+]

@@ -1,0 +1,247 @@
+[
+ {
+  "id": "35e9ae085e",
+  "en": "<div class=\"cb-row\"><div class=\"cb-k\">Civil works<small>Levelling, fencing, foundations, access</small></div><div class=\"cb-v\">",
+  "t": "<div class=\"cb-row\"><div class=\"cb-k\">సివిల్ పనులు<small>నేల చదును, ఫెన్సింగ్, పునాదులు, దారి</small></div><div class=\"cb-v\">"
+ },
+ {
+  "id": "7fc999158b",
+  "en": "<div class=\"cb-row\"><div class=\"cb-k\">Installation &amp; commissioning<small>Labour, testing, DISCOM liaison</small></div><div class=\"cb-v\">",
+  "t": "<div class=\"cb-row\"><div class=\"cb-k\">ఇన్‌స్టాలేషన్ &amp; కమిషనింగ్<small>లేబర్, టెస్టింగ్, DISCOM తో సమన్వయం</small></div><div class=\"cb-v\">"
+ },
+ {
+  "id": "2585884394",
+  "en": "</div></div>\n  <div class=\"cb-row\"><div class=\"cb-k\">Net meter<small>",
+  "t": "</div></div>\n  <div class=\"cb-row\"><div class=\"cb-k\">నెట్ మీటర్<small>"
+ },
+ {
+  "id": "0107d17e93",
+  "en": "Three-phase bi-directional",
+  "t": "త్రీ-ఫేజ్ బై-డైరెక్షనల్"
+ },
+ {
+  "id": "e651c0cd30",
+  "en": "Single-phase bi-directional",
+  "t": "సింగిల్-ఫేజ్ బై-డైరెక్షనల్"
+ },
+ {
+  "id": "a572ca73eb",
+  "en": "</div></div>\n  <div class=\"cb-row\" style=\"border-top:1px solid var(--bd);margin-top:4px;padding-top:11px\"><div class=\"cb-k\"><strong>Gross cost</strong><small>₹",
+  "t": "</div></div>\n  <div class=\"cb-row\" style=\"border-top:1px solid var(--bd);margin-top:4px;padding-top:11px\"><div class=\"cb-k\"><strong>మొత్తం ఖర్చు</strong><small>₹"
+ },
+ {
+  "id": "e5ff923cfa",
+  "en": " — includes scale discount",
+  "t": " — స్కేల్ డిస్కౌంట్‌తో కలిపి"
+ },
+ {
+  "id": "3bdc2870a3",
+  "en": "<div class=\"cb-row sub\"><div class=\"cb-k\">Less: PM Surya Ghar subsidy<small>Hard cap ₹78,000 — same for any system 3 kWp+</small></div><div class=\"cb-v\">− ",
+  "t": "<div class=\"cb-row sub\"><div class=\"cb-k\">తగ్గింపు: పీఎం సూర్య ఘర్ సబ్సిడీ<small>గరిష్ఠ పరిమితి ₹78,000 — 3 kWp+ ఏ సిస్టమ్‌కైనా అదే</small></div><div class=\"cb-v\">− "
+ },
+ {
+  "id": "d56f50daf5",
+  "en": "<div class=\"cb-row sub\"><div class=\"cb-k\">Less: Accelerated depreciation<small>40% of asset written off in year 1 @ 30% tax — only if you have business income</small></div><div class=\"cb-v\">− ",
+  "t": "<div class=\"cb-row sub\"><div class=\"cb-k\">తగ్గింపు: యాక్సిలరేటెడ్ డిప్రిసియేషన్<small>1వ సంవత్సరంలో ఆస్తిలో 40% రైట్-ఆఫ్, 30% పన్ను రేటుతో — మీకు వ్యాపార ఆదాయం ఉంటేనే</small></div><div class=\"cb-v\">− "
+ },
+ {
+  "id": "79d8e324b9",
+  "en": "<div class=\"info i-a\" style=\"margin-top:14px\">No subsidy applies at this scale or connection type.</div>",
+  "t": "<div class=\"info i-a\" style=\"margin-top:14px\">ఈ స్థాయికి లేదా ఈ కనెక్షన్ రకానికి ఎలాంటి సబ్సిడీ వర్తించదు.</div>"
+ },
+ {
+  "id": "b0c818b741",
+  "en": "\n  <div style=\"display:flex;justify-content:space-between;font-size:11.5px;color:var(--tx3);margin-bottom:4px\">\n    <span>Self-consumed (",
+  "t": "\n  <div style=\"display:flex;justify-content:space-between;font-size:11.5px;color:var(--tx3);margin-bottom:4px\">\n    <span>సొంత వినియోగం ("
+ },
+ {
+  "id": "6e7069d151",
+  "en": " kWh @ ₹",
+  "t": " kWh @ ₹"
+ },
+ {
+  "id": "2ed777e60a",
+  "en": "%;background:var(--green)\"></div></div>\n  <div style=\"display:flex;justify-content:space-between;font-size:11.5px;color:var(--tx3);margin:7px 0 4px\">\n    <span>Exported (",
+  "t": "%;background:var(--green)\"></div></div>\n  <div style=\"display:flex;justify-content:space-between;font-size:11.5px;color:var(--tx3);margin:7px 0 4px\">\n    <span>ఎక్స్‌పోర్ట్ ("
+ },
+ {
+  "id": "b584e21c65",
+  "en": "From bill savings",
+  "t": "బిల్లు పొదుపు నుండి"
+ },
+ {
+  "id": "2e6e5c2dd4",
+  "en": "% of earnings",
+  "t": "% ఆదాయంలో వాటా"
+ },
+ {
+  "id": "680b9bd079",
+  "en": "From export",
+  "t": "ఎక్స్‌పోర్ట్ నుండి"
+ },
+ {
+  "id": "da49cd8a3e",
+  "en": "Blended rate",
+  "t": "సగటు రేట్"
+ },
+ {
+  "id": "35332dc23c",
+  "en": "per kWh generated",
+  "t": "ఉత్పత్తి అయిన ప్రతి kWh కు"
+ },
+ {
+  "id": "c5fa073623",
+  "en": "<strong>The self-consumption gap:</strong> You export ",
+  "t": "<strong>సొంత వినియోగ అంతరం:</strong> మీరు "
+ },
+ {
+  "id": "fb49506d62",
+  "en": " kWh at ₹",
+  "t": " kWh ను ₹"
+ },
+ {
+  "id": "f9afe87315",
+  "en": " that would be worth ₹",
+  "t": " కు ఎక్స్‌పోర్ట్ చేస్తారు, మీరే వాడుకుంటే వాటి విలువ ₹"
+ },
+ {
+  "id": "c31069aab5",
+  "en": " if you used them. That gap costs you <strong>₹",
+  "t": " ఉండేది. ఆ అంతరం వల్ల మీకు <strong>₹"
+ },
+ {
+  "id": "b00af93150",
+  "en": "/year</strong>. Every 10 percentage points of self-consumption you can shift adds roughly <strong>₹",
+  "t": "/సంవత్సరం</strong> నష్టం. సొంత వినియోగాన్ని ప్రతి 10 శాతం పాయింట్లు పెంచితే సుమారు <strong>₹"
+ },
+ {
+  "id": "1dd6142b4e",
+  "en": "/year</strong>. Practical moves: charge an EV during daylight, run the washing machine and dishwasher at noon, pre-cool the house before evening, heat water electrically instead of with gas.",
+  "t": "/సంవత్సరం</strong> అదనంగా వస్తుంది. ఆచరణాత్మక మార్పులు: పగటిపూట EV ఛార్జ్ చేయండి, వాషింగ్ మెషీన్, డిష్‌వాషర్‌ను మధ్యాహ్నం నడపండి, సాయంత్రానికి ముందే ఇంటిని చల్లబరచండి, గ్యాస్‌కు బదులు కరెంట్‌తో నీళ్లు వేడి చేయండి."
+ },
+ {
+  "id": "b30b9f28bc",
+  "en": "on ₹",
+  "t": "పెట్టుబడి ₹"
+ },
+ {
+  "id": "89a10961b9",
+  "en": "Payback",
+  "t": "పేబ్యాక్"
+ },
+ {
+  "id": "513dc6a99b",
+  "en": "Break-even year",
+  "t": "బ్రేక్-ఈవెన్ సంవత్సరం"
+ },
+ {
+  "id": "e205532cc1",
+  "en": "Yr ",
+  "t": "సం. "
+ },
+ {
+  "id": "2b65b5f845",
+  "en": "incl. O&M + escalation",
+  "t": "O&M + పెరుగుదలతో కలిపి"
+ },
+ {
+  "id": "aee6e3b09b",
+  "en": "25-yr net",
+  "t": "25 ఏళ్ల నికరం"
+ },
+ {
+  "id": "0c2f4511b3",
+  "en": "after all costs",
+  "t": "అన్ని ఖర్చుల తర్వాత"
+ },
+ {
+  "id": "6331c6357b",
+  "en": "<strong>Reading this:</strong> Your ",
+  "t": "<strong>దీన్ని ఎలా అర్థం చేసుకోవాలి:</strong> మీ "
+ },
+ {
+  "id": "4f80fb4f1b",
+  "en": "% annual yield is the return on the ₹",
+  "t": "% వార్షిక యీల్డ్ అంటే మీరు నిజంగా ఖర్చు చేసే ₹"
+ },
+ {
+  "id": "417c249f6e",
+  "en": " you actually spend. ",
+  "t": " పై వచ్చే రాబడి. "
+ },
+ {
+  "id": "2d90ba92c4",
+  "en": "That comfortably beats a fixed deposit and most debt funds, and it is effectively tax-free since avoided electricity bills are not income.",
+  "t": "ఇది ఫిక్స్‌డ్ డిపాజిట్, చాలా డెట్ ఫండ్‌ల కంటే సులభంగా మెరుగైనది, పైగా తప్పించుకున్న కరెంట్ బిల్లులు ఆదాయం కాదు కాబట్టి ఇది వాస్తవంగా పన్ను రహితం."
+ },
+ {
+  "id": "e49b03cc5b",
+  "en": "That is competitive with debt mutual funds, and it is effectively tax-free since avoided bills are not taxable income.",
+  "t": "ఇది డెట్ మ్యూచువల్ ఫండ్‌లతో పోటీ పడుతుంది, పైగా తప్పించుకున్న బిల్లులు పన్ను విధించే ఆదాయం కాదు కాబట్టి ఇది వాస్తవంగా పన్ను రహితం."
+ },
+ {
+  "id": "74639ca56a",
+  "en": "That is modest — check whether your self-consumption assumption is realistic, or whether a smaller system sized closer to your own load would pay back faster.",
+  "t": "ఇది తక్కువే — మీ సొంత వినియోగ అంచనా వాస్తవికమైనదేనా, లేదా మీ సొంత లోడ్‌కు దగ్గరగా సైజు చేసిన చిన్న సిస్టమ్ త్వరగా పేబ్యాక్ అవుతుందేమో చెక్ చేయండి."
+ },
+ {
+  "id": "018c404e84",
+  "en": " The yield improves every year as grid tariffs rise ~3% annually while your cost is fixed. ",
+  "t": " మీ ఖర్చు స్థిరంగా ఉండగా గ్రిడ్ టారిఫ్‌లు ఏటా ~3% పెరుగుతాయి, కాబట్టి యీల్డ్ ప్రతి సంవత్సరం మెరుగవుతుంది. "
+ },
+ {
+  "id": "2d63d40354",
+  "en": "<br><br><strong>Note:</strong> Your system is capped by sanctioned load, not by space. Upgrading your connection could unlock ",
+  "t": "<br><br><strong>గమనిక:</strong> మీ సిస్టమ్ స్థలం వల్ల కాదు, సాంక్షన్డ్ లోడ్ వల్ల పరిమితమైంది. మీ కనెక్షన్ అప్‌గ్రేడ్ చేస్తే అదనంగా "
+ },
+ {
+  "id": "29635998d4",
+  "en": " kWp of additional capacity.",
+  "t": " kWp సామర్థ్యం అందుబాటులోకి రావచ్చు."
+ },
+ {
+  "id": "6b43d5be42",
+  "en": "25-yr cumulative",
+  "t": "25 ఏళ్ల మొత్తం"
+ },
+ {
+  "id": "4ce4b2f88b",
+  "en": "net of O&M",
+  "t": "O&M తీసివేసి"
+ },
+ {
+  "id": "23cff176a7",
+  "en": "Lifetime generation",
+  "t": "జీవితకాల ఉత్పత్తి"
+ },
+ {
+  "id": "bba65b3bf3",
+  "en": "kWh over 25 yrs",
+  "t": "25 ఏళ్లలో kWh"
+ },
+ {
+  "id": "769bbfe4ec",
+  "en": "Effective cost",
+  "t": "ప్రభావవంతమైన ఖర్చు"
+ },
+ {
+  "id": "74882c46a8",
+  "en": "₹/kWh over life",
+  "t": "జీవితకాలంలో ₹/kWh"
+ },
+ {
+  "id": "39020c319f",
+  "en": "Space",
+  "t": "స్థలం"
+ },
+ {
+  "id": "df1ad7347c",
+  "en": "Before anything else, <strong>call your DISCOM</strong> and confirm your sanctioned load and export cap. That single number determines your maximum legal system size — and it kills more projects than cost does.",
+  "t": "అన్నిటికంటే ముందు, <strong>మీ DISCOM కు కాల్ చేసి</strong> మీ సాంక్షన్డ్ లోడ్, ఎక్స్‌పోర్ట్ పరిమితిని నిర్ధారించుకోండి. మీరు చట్టబద్ధంగా పెట్టగల గరిష్ఠ సిస్టమ్ సైజును ఆ ఒక్క సంఖ్యే నిర్ణయిస్తుంది — ఖర్చు కంటే ఇదే ఎక్కువ ప్రాజెక్టులను ఆపేస్తుంది."
+ },
+ {
+  "id": "ad5677f07d",
+  "en": "Type",
+  "t": "రకం"
+ }
+]

@@ -1,0 +1,302 @@
+[
+ {
+  "id": "188ad04334",
+  "en": "1 day — minimum, sunny climates",
+  "t": "1 రోజు — కనీసం, ఎండ ఎక్కువ ఉండే ప్రాంతాలు"
+ },
+ {
+  "id": "08ecfbd1fd",
+  "en": "1.5 days — recommended",
+  "t": "1.5 రోజులు — సిఫార్సు"
+ },
+ {
+  "id": "004ce4621c",
+  "en": "2 days — monsoon-safe",
+  "t": "2 రోజులు — వర్షాకాలానికి సురక్షితం"
+ },
+ {
+  "id": "2aa1a3e7e7",
+  "en": "3 days — remote / critical",
+  "t": "3 రోజులు — దూర ప్రాంతాలు / అత్యవసరమైనవి"
+ },
+ {
+  "id": "3a9b87b874",
+  "en": "Battery chemistry",
+  "t": "బ్యాటరీ రకం"
+ },
+ {
+  "id": "c86e694f53",
+  "en": "Lead-acid tubular — ₹12k/kWh, 5 yr life",
+  "t": "లెడ్-యాసిడ్ ట్యూబ్యులర్ — ₹12k/kWh, 5 ఏళ్ల జీవితకాలం"
+ },
+ {
+  "id": "d6030814f4",
+  "en": "Lithium LFP — ₹28k/kWh, 12 yr life",
+  "t": "లిథియం LFP — ₹28k/kWh, 12 ఏళ్ల జీవితకాలం"
+ },
+ {
+  "id": "96dabb8a46",
+  "en": "Lithium premium — ₹38k/kWh, 15 yr life",
+  "t": "లిథియం ప్రీమియం — ₹38k/kWh, 15 ఏళ్ల జీవితకాలం"
+ },
+ {
+  "id": "4be4e551a7",
+  "en": "<strong>Why autonomy matters:</strong> Off-grid systems must survive consecutive cloudy days with zero grid backup. 1.5 days is the practical minimum for most of India; monsoon-heavy regions like Kerala and coastal Karnataka should use 2–3 days.",
+  "t": "<strong>ఆటానమీ ఎందుకు ముఖ్యం:</strong> ఆఫ్-గ్రిడ్ సిస్టమ్‌లు గ్రిడ్ బ్యాకప్ ఏమాత్రం లేకుండా వరుస మబ్బు రోజులను తట్టుకోవాలి. భారతదేశంలో చాలా ప్రాంతాలకు 1.5 రోజులు ఆచరణాత్మక కనీసం; కేరళ, తీర కర్ణాటక వంటి భారీ వర్షాలు ఉండే ప్రాంతాలు 2–3 రోజులు ఎంచుకోవాలి."
+ },
+ {
+  "id": "cea65f5b7b",
+  "en": "What kind of space do you have?",
+  "t": "మీ దగ్గర ఎలాంటి స్థలం ఉంది?"
+ },
+ {
+  "id": "80c02b504d",
+  "en": "🏠 Spare rooftop",
+  "t": "🏠 ఖాళీ రూఫ్"
+ },
+ {
+  "id": "da4fba0a15",
+  "en": "500 – 1,500 sq ft · 5–15 kWp",
+  "t": "500 – 1,500 sq ft · 5–15 kWp"
+ },
+ {
+  "id": "69da9691c9",
+  "en": "Large terrace on a home. Residential tariff. PM Surya Ghar subsidy: max ₹78,000.",
+  "t": "ఇంటిపై పెద్ద టెర్రస్. రెసిడెన్షియల్ టారిఫ్. పీఎం సూర్య ఘర్ సబ్సిడీ: గరిష్ఠం ₹78,000."
+ },
+ {
+  "id": "3c7bb1cc3f",
+  "en": "🏢 Commercial roof",
+  "t": "🏢 కమర్షియల్ రూఫ్"
+ },
+ {
+  "id": "d4200f2510",
+  "en": "2,000 – 10,000 sq ft · 20–100 kWp",
+  "t": "2,000 – 10,000 sq ft · 20–100 kWp"
+ },
+ {
+  "id": "9a7429860b",
+  "en": "Warehouse, shop, factory shed. No subsidy, but accelerated depreciation.",
+  "t": "గోడౌన్, షాప్, ఫ్యాక్టరీ షెడ్. సబ్సిడీ లేదు, కానీ యాక్సిలరేటెడ్ డిప్రిసియేషన్ ఉంది."
+ },
+ {
+  "id": "7b1a286c3e",
+  "en": "🌾 Small ground mount",
+  "t": "🌾 చిన్న గ్రౌండ్ మౌంట్"
+ },
+ {
+  "id": "05a456e2d4",
+  "en": "0.25 – 2 acres · 50–400 kWp",
+  "t": "0.25 – 2 ఎకరాలు · 50–400 kWp"
+ },
+ {
+  "id": "f348cda038",
+  "en": "Idle plot. Needs land conversion + full DISCOM application.",
+  "t": "ఖాళీ ప్లాట్. భూమి మార్పిడి + పూర్తి DISCOM దరఖాస్తు అవసరం."
+ },
+ {
+  "id": "35aecc35be",
+  "en": "Your space",
+  "t": "మీ స్థలం"
+ },
+ {
+  "id": "eb9dcd67b6",
+  "en": "Available shadow-free area (sq ft)",
+  "t": "అందుబాటులో ఉన్న నీడ లేని స్థలం (sq ft)"
+ },
+ {
+  "id": "aa3b9f8fbc",
+  "en": "Your own daily consumption (kWh)",
+  "t": "మీ సొంత రోజువారీ వినియోగం (kWh)"
+ },
+ {
+  "id": "f9df96be60",
+  "en": "Monthly bill ÷ tariff ÷ 30. Units you consume are worth more than units you sell.",
+  "t": "నెలవారీ బిల్లు ÷ టారిఫ్ ÷ 30. మీరు వాడే యూనిట్లు మీరు అమ్మే యూనిట్ల కంటే ఎక్కువ విలువైనవి."
+ },
+ {
+  "id": "630eb0a44e",
+  "en": "Grid connection",
+  "t": "గ్రిడ్ కనెక్షన్"
+ },
+ {
+  "id": "ca75b8c9ea",
+  "en": "Sanctioned load (kW) <span style=\"font-weight:400;color:var(--tx3)\">check your bill</span>",
+  "t": "సాంక్షన్డ్ లోడ్ (kW) <span style=\"font-weight:400;color:var(--tx3)\">మీ బిల్లులో చూడండి</span>"
+ },
+ {
+  "id": "4f2e418ab6",
+  "en": "State export cap (% of sanctioned load)",
+  "t": "రాష్ట్ర ఎక్స్‌పోర్ట్ పరిమితి (సాంక్షన్డ్ లోడ్‌లో %)"
+ },
+ {
+  "id": "ebb90f5530",
+  "en": "100% — conservative (most states)",
+  "t": "100% — జాగ్రత్తైనది (చాలా రాష్ట్రాలు)"
+ },
+ {
+  "id": "0095347d49",
+  "en": "150% — common allowance",
+  "t": "150% — సాధారణ అనుమతి"
+ },
+ {
+  "id": "faa50085c8",
+  "en": "200% — liberal (select DISCOMs)",
+  "t": "200% — ఉదారమైనది (కొన్ని DISCOM లు)"
+ },
+ {
+  "id": "f7e2fba2ba",
+  "en": "No cap — ground mount / open access",
+  "t": "పరిమితి లేదు — గ్రౌండ్ మౌంట్ / ఓపెన్ యాక్సెస్"
+ },
+ {
+  "id": "7f2c69a9bc",
+  "en": "Self-consumption",
+  "t": "సొంత వినియోగం"
+ },
+ {
+  "id": "44940a62e6",
+  "en": "How much of your generation will you use yourself? <strong id=\"selfLbl\">—</strong>",
+  "t": "మీ ఉత్పత్తిలో ఎంత మీరు సొంతంగా వాడుకుంటారు? <strong id=\"selfLbl\">—</strong>"
+ },
+ {
+  "id": "394129dc81",
+  "en": "Continue to panels →",
+  "t": "ప్యానెల్స్‌కు కొనసాగండి →"
+ },
+ {
+  "id": "967c59bc1e",
+  "en": "← Back to purchase type",
+  "t": "← కొనుగోలు రకానికి వెనక్కి"
+ },
+ {
+  "id": "1203d7cfa7",
+  "en": "Step Three",
+  "t": "మూడో స్టెప్"
+ },
+ {
+  "id": "f37b083a6e",
+  "en": "Choose your panel technology",
+  "t": "మీ ప్యానెల్ టెక్నాలజీని ఎంచుకోండి"
+ },
+ {
+  "id": "f736818885",
+  "en": "Panel type",
+  "t": "ప్యానెల్ రకం"
+ },
+ {
+  "id": "5afe171c97",
+  "en": "Higher efficiency means less area for the same output — matters most when space is tight.",
+  "t": "ఎక్కువ ఎఫిషియెన్సీ అంటే అదే ఉత్పత్తికి తక్కువ స్థలం — స్థలం తక్కువగా ఉన్నప్పుడు ఇది చాలా ముఖ్యం."
+ },
+ {
+  "id": "770c671376",
+  "en": "Does it fit your roof?",
+  "t": "ఇది మీ రూఫ్‌పై సరిపోతుందా?"
+ },
+ {
+  "id": "bea65c438c",
+  "en": "See results →",
+  "t": "ఫలితాలు చూడండి →"
+ },
+ {
+  "id": "428d0d2bfe",
+  "en": "← Back to configure",
+  "t": "← కాన్ఫిగర్‌కు వెనక్కి"
+ },
+ {
+  "id": "03f8c075ba",
+  "en": "Step Four",
+  "t": "నాలుగో స్టెప్"
+ },
+ {
+  "id": "744c6ac1b3",
+  "en": "Your system",
+  "t": "మీ సిస్టమ్"
+ },
+ {
+  "id": "5b30f7fcb8",
+  "en": "Cost breakdown",
+  "t": "ఖర్చు వివరాలు"
+ },
+ {
+  "id": "95b4e8b0dc",
+  "en": "Itemised — every component and what it costs.",
+  "t": "అంశాల వారీగా — ప్రతి భాగం, దాని ఖర్చు."
+ },
+ {
+  "id": "b3463ea226",
+  "en": "Savings &amp; payback",
+  "t": "పొదుపు &amp; పేబ్యాక్"
+ },
+ {
+  "id": "51f66f8dcb",
+  "en": "Energy split",
+  "t": "ఎనర్జీ విభజన"
+ },
+ {
+  "id": "8d57296ca4",
+  "en": "Generation pattern",
+  "t": "ఉత్పత్తి నమూనా"
+ },
+ {
+  "id": "3d8f5a2015",
+  "en": "Monthly output based on your location's irradiance profile.",
+  "t": "మీ ప్రాంతపు సూర్యకాంతి (ఇర్రేడియన్స్) ప్రొఫైల్ ఆధారంగా నెలవారీ ఉత్పత్తి."
+ },
+ {
+  "id": "8e79470533",
+  "en": "Environmental impact",
+  "t": "పర్యావరణ ప్రభావం"
+ },
+ {
+  "id": "b45de92a7b",
+  "en": "CO₂ emissions mitigated (25 yrs)",
+  "t": "తగ్గిన CO₂ ఉద్గారాలు (25 ఏళ్లు)"
+ },
+ {
+  "id": "ed0b22a283",
+  "en": "Trees planted equivalent",
+  "t": "నాటిన చెట్లకు సమానం"
+ },
+ {
+  "id": "5b7cefbcad",
+  "en": "Where your money comes from",
+  "t": "మీ డబ్బు ఎక్కడి నుండి వస్తుంది"
+ },
+ {
+  "id": "8edfef58c3",
+  "en": "Self-consumed units avoid your tariff. Exported units earn the buyback rate — always lower.",
+  "t": "సొంతంగా వాడిన యూనిట్లు మీ టారిఫ్‌ను తప్పిస్తాయి. ఎక్స్‌పోర్ట్ చేసిన యూనిట్లకు బైబ్యాక్ రేట్ వస్తుంది — ఇది ఎప్పుడూ తక్కువే."
+ },
+ {
+  "id": "b91dfcc695",
+  "en": "Returns",
+  "t": "రాబడి"
+ },
+ {
+  "id": "690a4e61f2",
+  "en": "25-year cumulative earnings",
+  "t": "25 ఏళ్ల మొత్తం సంపాదన"
+ },
+ {
+  "id": "b757e2736a",
+  "en": "Assumes panel degradation and 3% annual tariff escalation. Bar height = cumulative net position.",
+  "t": "ప్యానెల్ డీగ్రేడేషన్, ఏటా 3% టారిఫ్ పెరుగుదలను పరిగణిస్తుంది. బార్ ఎత్తు = మొత్తం నికర స్థితి."
+ },
+ {
+  "id": "adc69cce50",
+  "en": "<span>Yr 1</span><span>Yr 13</span><span>Yr 25</span>",
+  "t": "<span>సం. 1</span><span>సం. 13</span><span>సం. 25</span>"
+ },
+ {
+  "id": "dcc1c13da9",
+  "en": "CO₂ mitigated (25 yrs)",
+  "t": "తగ్గిన CO₂ (25 ఏళ్లు)"
+ },
+ {
+  "id": "512fce944b",
+  "en": "The computation is indicative in nature. Generation and financial savings may vary based on actual solar irradiation, panel efficiency, shading, and local grid conditions. Subsidy amounts are as per PM Surya Ghar Muft Bijli Yojana guidelines for residential consumers and are subject to change. Export caps and buyback rates vary by DISCOM. Consult a certified solar advisor for a precise assessment.",
+  "t": "ఈ లెక్క సూచనాత్మకమైనది మాత్రమే. ఉత్పత్తి, ఆర్థిక పొదుపు అసలు సూర్యకాంతి, ప్యానెల్ ఎఫిషియెన్సీ, నీడ, స్థానిక గ్రిడ్ పరిస్థితులను బట్టి మారవచ్చు. సబ్సిడీ మొత్తాలు రెసిడెన్షియల్ వినియోగదారుల కోసం పీఎం సూర్య ఘర్ ముఫ్త్ బిజిలీ యోజన మార్గదర్శకాల ప్రకారం ఉంటాయి, అవి మారవచ్చు. ఎక్స్‌పోర్ట్ పరిమితులు, బైబ్యాక్ రేట్లు DISCOM ను బట్టి మారుతాయి. ఖచ్చితమైన అంచనా కోసం సర్టిఫైడ్ సోలార్ సలహాదారుని సంప్రదించండి."
+ }
+]

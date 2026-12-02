@@ -1,0 +1,842 @@
+[
+ {
+  "id": "70724f91e3",
+  "kind": "html",
+  "en": "Solar Subsidy 2026: PM Surya Ghar Slabs, State Top-Ups & How to Apply | SolarSense"
+ },
+ {
+  "id": "529989a8aa",
+  "kind": "attr",
+  "en": "PM Surya Ghar solar subsidy calculator 2026: exact slabs for 1–10 kW, state top-ups in Delhi, UP, Gujarat, Maharashtra and Rajasthan, eligibility and how to apply."
+ },
+ {
+  "id": "e2c2b38ba3",
+  "kind": "attr",
+  "en": "Solar Subsidy 2026: PM Surya Ghar Slabs, State Top-Ups &amp; How to Apply"
+ },
+ {
+  "id": "261f4fb02d",
+  "kind": "attr",
+  "en": "SolarSense India: free solar calculator for rooftop solar size, cost, subsidy and payback"
+ },
+ {
+  "id": "5c3a6d22ec",
+  "kind": "ld",
+  "en": "Home"
+ },
+ {
+  "id": "b0b19d841f",
+  "kind": "ld",
+  "en": "PM Surya Ghar Subsidy"
+ },
+ {
+  "id": "2191dfbdfe",
+  "kind": "ld",
+  "en": "PM Surya Ghar Muft Bijli Yojana"
+ },
+ {
+  "id": "9d4d6d2c2a",
+  "kind": "ld",
+  "en": "PM Surya Ghar solar subsidy calculator 2026: exact slabs for 1–10 kW, state top-ups in Delhi, UP, Gujarat, Maharashtra and Rajasthan, eligibility and how to apply."
+ },
+ {
+  "id": "86876f8963",
+  "kind": "ld",
+  "en": "SolarSense India"
+ },
+ {
+  "id": "8d99e74c20",
+  "kind": "ld",
+  "en": "How do I calculate my solar subsidy?"
+ },
+ {
+  "id": "aa9b48b53d",
+  "kind": "ld",
+  "en": "Multiply your system size by ₹30,000 per kW up to 2 kW, add ₹18,000 per kW for the part between 2 and 3 kW, and stop there: the central PM Surya Ghar subsidy is capped at ₹78,000 for 3 kW or more. So 1.5 kW gets ₹45,000, 2.5 kW ₹69,000 and any system of 3 kW or larger ₹78,000. In special category states (the North-East and hill states) each rate is 10% higher, up to ₹85,800, and a housing society or RWA gets ₹18,000 per kW (₹19,800 in special category states) for common facilities, on up to 3 kW per home and 500 kW in all. The quick solar subsidy calculator above works it out for any size; state top-ups are paid on top."
+ },
+ {
+  "id": "d5a29f7414",
+  "kind": "ld",
+  "en": "Does the subsidy come before or after I pay?"
+ },
+ {
+  "id": "1ee37d9f51",
+  "kind": "ld",
+  "en": "After. You pay the full system cost upfront (or finance it), and the subsidy lands in your bank account after commissioning and inspection — typically within 30–45 days. Budget for the gross cost and treat the subsidy as a reimbursement."
+ },
+ {
+  "id": "685415b631",
+  "kind": "ld",
+  "en": "Why does the calculator show more than ₹78,000?"
+ },
+ {
+  "id": "9ec5f44d45",
+  "kind": "ld",
+  "en": "It shouldn't — we've corrected this. The PM Surya Ghar central subsidy is capped at ₹78,000 for any system 3 kW or larger. Some earlier versions of the calculator incorrectly applied an additional ₹9,000/kW above 3 kW — that figure is wrong. The correct answer is ₹78,000 hard cap."
+ },
+ {
+  "id": "49656c4211",
+  "kind": "ld",
+  "en": "Can I get the subsidy on a hybrid system?"
+ },
+ {
+  "id": "c1b11b72db",
+  "kind": "ld",
+  "en": "Yes, on the solar portion only — provided the system is grid-connected, has export capability, and a net meter is installed. The battery is never subsidised. Rules vary by DISCOM; confirm before assuming."
+ },
+ {
+  "id": "8106deed3a",
+  "kind": "ld",
+  "en": "Can I get the PM Surya Ghar subsidy for a solar water pump?"
+ },
+ {
+  "id": "ef07fc1a0f",
+  "kind": "ld",
+  "en": "No. PM Surya Ghar covers rooftop solar on residential electricity connections only, so a farm or irrigation pump does not qualify. Solar pumps had their own scheme, PM-KUSUM, whose first phase ended on 31 March 2026; PM-KUSUM 2.0 has been proposed but its subsidy rates still await government approval as of November 2026. A pump that runs off your home's own connection, such as an overhead-tank pump, is simply part of your household use, and rooftop solar sized to that use is covered by PM Surya Ghar in the normal way. See the solar water pump guide for pump sizes, 2026 prices and state schemes."
+ },
+ {
+  "id": "4248f33a62",
+  "kind": "ld",
+  "en": "What if my system is larger than 3 kW?"
+ },
+ {
+  "id": "62a9f05c1a",
+  "kind": "ld",
+  "en": "You still get ₹78,000 — the same as a 3 kW system. No additional central subsidy is available above 3 kW. Larger systems fully qualify for net metering and you can sell surplus to the grid, but the extra capacity is self-funded."
+ },
+ {
+  "id": "e0949f3737",
+  "kind": "ld",
+  "en": "Is the solar subsidy higher in the North-East and hill states?"
+ },
+ {
+  "id": "f137202382",
+  "kind": "ld",
+  "en": "Yes, by 10%. In PM Surya Ghar's special category states and UTs (Uttarakhand, Himachal Pradesh, Jammu & Kashmir, Ladakh, the North-Eastern states including Sikkim, Andaman & Nicobar and Lakshadweep) the central subsidy is ₹33,000 per kW for the first 2 kW and ₹19,800 for the third kW, up to ₹85,800 for 3 kW or more, against ₹78,000 elsewhere. Housing societies there get ₹19,800 per kW for common facilities. The calculator uses the general rates, so it understates the subsidy by up to ₹7,800 in these states; see special category states."
+ },
+ {
+  "id": "20c0af33d9",
+  "kind": "ld",
+  "en": "Are there state top-up subsidies?"
+ },
+ {
+  "id": "0515307201",
+  "kind": "ld",
+  "en": "Yes, a few states add their own subsidy on top of the central amount. As of November 2026: Delhi gives up to ₹26,000 per kW (capped at ₹78,000), Uttar Pradesh ₹15,000 per kW (capped at ₹30,000), Gujarat covers the cost above a 10% household share (5% for SC/ST) for systems up to 2.18 kW, Maharashtra's SMART scheme gives ₹10,000–17,500 for 1 kW systems in homes using under 100 units a month, and Rajasthan pays ₹17,000 to households in its 150-unit free electricity scheme. The calculator includes only the central subsidy. See state solar subsidy top-ups for the conditions."
+ },
+ {
+  "id": "82db1a6ff4",
+  "kind": "ld",
+  "en": "Is rooftop solar free in Delhi?"
+ },
+ {
+  "id": "939fb686df",
+  "kind": "ld",
+  "en": "For many homes, yes. Under the September 2026 amendment to the Delhi Solar Energy Policy, residential consumers who averaged up to 400 units a month can get a system of up to 3 kW at no cost through the government's utility-led route, with the central and state subsidies and any extra state support covering the price. Homes above 400 units, or those installing through their own vendor, can still get up to ₹78,000 central plus up to ₹78,000 state subsidy for 3 kW. Check your eligibility on the Delhi solar portal or with BSES / Tata Power Delhi."
+ },
+ {
+  "id": "a618dc5b07",
+  "kind": "html",
+  "en": "<a href=\"index.html\">Home</a> › PM Surya Ghar Subsidy"
+ },
+ {
+  "id": "cbd25012c9",
+  "kind": "html",
+  "en": "PM Surya Ghar Muft Bijli Yojana"
+ },
+ {
+  "id": "0228387889",
+  "kind": "html",
+  "en": "India's flagship residential rooftop solar subsidy — up to <strong>₹78,000</strong> credited directly to your bank account. Here are the exact slabs, who qualifies, and how to apply."
+ },
+ {
+  "id": "931c08fef4",
+  "kind": "html",
+  "en": "₹30k/kW"
+ },
+ {
+  "id": "d9ed85f7e4",
+  "kind": "html",
+  "en": "First 2 kW<br>(60% of benchmark cost)"
+ },
+ {
+  "id": "9c0f02a456",
+  "kind": "html",
+  "en": "Third kW only<br>(40% of benchmark cost)"
+ },
+ {
+  "id": "67ea90d0ec",
+  "kind": "html",
+  "en": "Hard cap — applies to<br><strong>any system 3 kW or larger</strong>"
+ },
+ {
+  "id": "d7ecfb3b0f",
+  "kind": "html",
+  "en": "<strong>Important:</strong> ₹78,000 is the absolute ceiling regardless of how large your system is. A 5 kW, 10 kW, or 20 kW system gets the same ₹78,000 as a 3 kW system. The scheme is designed to make the 1–3 kW residential segment affordable — not to subsidise large arrays."
+ },
+ {
+  "id": "9574bd4f80",
+  "kind": "html",
+  "en": "<strong>Scheme status (November 2026):</strong> around 66 lakh homes had rooftop solar under PM Surya Ghar by mid-November 2026, against the scheme's target of 1 crore, according to the Union Minister for New and Renewable Energy (13 November 2026); earlier in the month he said over 21 lakh homes had received a zero electricity bill (2 and 4 November 2026). The central subsidy slabs below have not changed."
+ },
+ {
+  "id": "530439e8da",
+  "kind": "html",
+  "en": "The exact subsidy slabs"
+ },
+ {
+  "id": "262683aca5",
+  "kind": "html",
+  "en": "System size"
+ },
+ {
+  "id": "752ac17b1a",
+  "kind": "html",
+  "en": "Calculation"
+ },
+ {
+  "id": "b5c4e66cd8",
+  "kind": "html",
+  "en": "Central subsidy"
+ },
+ {
+  "id": "af940617d2",
+  "kind": "html",
+  "en": "1 kW"
+ },
+ {
+  "id": "630abe3505",
+  "kind": "html",
+  "en": "2 kW"
+ },
+ {
+  "id": "7fb83f8b8e",
+  "kind": "html",
+  "en": "3 kW"
+ },
+ {
+  "id": "69a55cb716",
+  "kind": "html",
+  "en": "<strong>₹78,000 ← cap</strong>"
+ },
+ {
+  "id": "deef6335cb",
+  "kind": "html",
+  "en": "4 kW"
+ },
+ {
+  "id": "ef94d05ecf",
+  "kind": "html",
+  "en": "Same as 3 kW"
+ },
+ {
+  "id": "ac41c67525",
+  "kind": "html",
+  "en": "5 kW"
+ },
+ {
+  "id": "611975f6d7",
+  "kind": "html",
+  "en": "10 kW+"
+ },
+ {
+  "id": "1b25662f6b",
+  "kind": "html",
+  "en": "<strong>Reading this table:</strong> ₹30,000/kW for the first 2 kW. ₹18,000 for the 3rd kW. That's it — ₹78,000 is the hard ceiling. Any system larger than 3 kW gets the same ₹78,000. The North-East and hill states get 10% more (₹85,800 at 3 kW; see <a href=\"#special-category\">special category states</a> below). Some states (Delhi, Uttar Pradesh, Gujarat, Maharashtra, Rajasthan) add their own top-up on top of the central amount — see <a href=\"#state-top-ups\">state solar subsidy top-ups</a> below."
+ },
+ {
+  "id": "61c0ab6e8a",
+  "kind": "html",
+  "en": "Solar subsidy calculator: how your amount is worked out"
+ },
+ {
+  "id": "4b035eb21b",
+  "kind": "html",
+  "en": "The central subsidy depends only on the capacity of your grid-connected rooftop system. It does not change with the price you pay or the panel brand, and it is the same in every state except the special category states below, which get 10% more. The slabs are applied pro rata, so part-kilowatt sizes get a proportional amount. This is the same formula our <a href=\"calculator.html\">solar subsidy calculator</a> uses:"
+ },
+ {
+  "id": "7718910e41",
+  "kind": "html",
+  "en": "<strong>Up to 2 kW:</strong> capacity × ₹30,000"
+ },
+ {
+  "id": "b1cecec14c",
+  "kind": "html",
+  "en": "<strong>Between 2 and 3 kW:</strong> ₹60,000 + (capacity − 2) × ₹18,000"
+ },
+ {
+  "id": "ad9e852765",
+  "kind": "html",
+  "en": "<strong>3 kW or more:</strong> ₹78,000, whatever the size"
+ },
+ {
+  "id": "e59e4d8663",
+  "kind": "html",
+  "en": "Quick solar subsidy calculator"
+ },
+ {
+  "id": "e5081b5bec",
+  "kind": "html",
+  "en": "Enter your system size to see the central PM Surya Ghar subsidy, worked out with the slabs above. Choose a special category state if you live in the North-East or a hill state (see <a href=\"#special-category\">below</a>), and \"housing society\" for a society or RWA system for common facilities."
+ },
+ {
+  "id": "59bd747ba1",
+  "kind": "html",
+  "en": "System size (kW of panels)"
+ },
+ {
+  "id": "85593a8b94",
+  "kind": "html",
+  "en": "Who is installing"
+ },
+ {
+  "id": "254caa4819",
+  "kind": "html",
+  "en": "A home (own electricity connection)"
+ },
+ {
+  "id": "17ccc3e9e7",
+  "kind": "html",
+  "en": "Housing society / RWA (common facilities)"
+ },
+ {
+  "id": "0d82b3ddf0",
+  "kind": "html",
+  "en": "Where"
+ },
+ {
+  "id": "bb331c5f3b",
+  "kind": "html",
+  "en": "Any other state or UT"
+ },
+ {
+  "id": "accba16917",
+  "kind": "html",
+  "en": "Special category state (North-East, hill states, islands)"
+ },
+ {
+  "id": "969ff033ac",
+  "kind": "html",
+  "en": "Homes in the society"
+ },
+ {
+  "id": "051cd18b97",
+  "kind": "html",
+  "en": "Central subsidy: <span class=\"big\">₹78,000</span><br>₹30,000 × 2 kW + ₹18,000 for the 3rd kW; the cap is reached at 3 kW."
+ },
+ {
+  "id": "7be9b6a94f",
+  "kind": "html",
+  "en": "This is the central subsidy only. State top-ups (Delhi, Uttar Pradesh and others, <a href=\"#state-top-ups\">below</a>) are paid on top, and the subsidy is paid only for a grid-connected system with DCR panels installed by a registered vendor. For the system's cost, savings and payback, use the <a href=\"calculator.html\">rooftop solar calculator</a>; it applies the general-state home rates."
+ },
+ {
+  "id": "0c066f00fd",
+  "kind": "html",
+  "en": "Working"
+ },
+ {
+  "id": "6e68aca5a8",
+  "kind": "html",
+  "en": "Subsidy per kW"
+ },
+ {
+  "id": "338de043f4",
+  "kind": "html",
+  "en": "1.5 kW"
+ },
+ {
+  "id": "209bc7331d",
+  "kind": "html",
+  "en": "2.5 kW"
+ },
+ {
+  "id": "7c26be8e29",
+  "kind": "html",
+  "en": "2.7 kW"
+ },
+ {
+  "id": "fe07e1b1d6",
+  "kind": "html",
+  "en": "Capped"
+ },
+ {
+  "id": "459bfc648a",
+  "kind": "html",
+  "en": "10 kW"
+ },
+ {
+  "id": "e379574ca9",
+  "kind": "html",
+  "en": "The last column is the useful one. Support per kilowatt is highest up to 2 kW and falls quickly beyond 3 kW, so the subsidy covers a large share of a small system and only a small share of a big one. That doesn't mean you should stop at 3 kW: size the system to your electricity use, because unused capacity only earns your DISCOM's lower buyback rate. The <a href=\"calculator.html\">rooftop solar calculator</a> sizes the system from your bill or appliances, applies the subsidy above, and shows your net cost and payback using your <a href=\"tariffs/index.html\">state's electricity tariff</a>. Because of these slabs, payback is shortest for homes using about 300–400 units a month; the <a href=\"guides/solar-payback-roi.html#payback-by-units\">solar payback and ROI guide</a> shows it by monthly units and by state."
+ },
+ {
+  "id": "51f38b852f",
+  "kind": "html",
+  "en": "Higher subsidy in special category states (North-East and hill states)"
+ },
+ {
+  "id": "00650bf71b",
+  "kind": "html",
+  "en": "PM Surya Ghar pays 10% more in its <strong>special category states and UTs</strong>: Uttarakhand, Himachal Pradesh, Jammu &amp; Kashmir, Ladakh, the North-Eastern states including Sikkim, Andaman &amp; Nicobar Islands and Lakshadweep. There a home gets <strong>₹33,000 per kW</strong> for the first 2 kW and <strong>₹19,800</strong> for the third kW, and a housing society or RWA gets ₹19,800 per kW for common facilities instead of ₹18,000. The same pro-rata rule applies:"
+ },
+ {
+  "id": "7be5bff598",
+  "kind": "html",
+  "en": "General states"
+ },
+ {
+  "id": "33b92726c4",
+  "kind": "html",
+  "en": "Special category states"
+ },
+ {
+  "id": "dd576ea3de",
+  "kind": "html",
+  "en": "Difference"
+ },
+ {
+  "id": "b6ee0880e9",
+  "kind": "html",
+  "en": "3 kW or more"
+ },
+ {
+  "id": "7aa7b2ff81",
+  "kind": "html",
+  "en": "The calculator applies the general rates in every state, so for homes in <a href=\"tariffs/assam.html\">Assam</a>, <a href=\"tariffs/himachal-pradesh.html\">Himachal Pradesh</a> and <a href=\"tariffs/uttarakhand.html\">Uttarakhand</a> (the special category states it covers) its subsidy is up to ₹7,800 lower than you will actually get, and its net cost and payback slightly pessimistic. Rates are from MNRE's PM Surya Ghar operational guidelines (CFA table and the list of special category states)."
+ },
+ {
+  "id": "21d942adee",
+  "kind": "html",
+  "en": "Remember the subsidy is paid after commissioning, so you (or your loan) cover the full cost first; our <a href=\"guides/solar-loan-emi.html\">solar loan and EMI guide</a> shows how to put the subsidy towards the loan when it arrives. State top-ups, where they exist, are added separately and are not included in the calculator's figure."
+ },
+ {
+  "id": "c30fcf6acc",
+  "kind": "html",
+  "en": "State solar subsidy top-ups (November 2026)"
+ },
+ {
+  "id": "cc90f2f2b6",
+  "kind": "html",
+  "en": "A few states pay their own subsidy on top of the central PM Surya Ghar amount. These are separate state schemes with their own rules, budgets and deadlines, and our <a href=\"calculator.html\">solar subsidy calculator</a> does not add them, so if you live in one of these states your net cost can be lower than the calculator shows. The table lists the top-ups we could confirm from the state's notification or from more than one independent news report."
+ },
+ {
+  "id": "d248ad75f2",
+  "kind": "html",
+  "en": "State"
+ },
+ {
+  "id": "10a3292434",
+  "kind": "html",
+  "en": "State top-up"
+ },
+ {
+  "id": "3063fe8d20",
+  "kind": "html",
+  "en": "Who qualifies"
+ },
+ {
+  "id": "e06981e1f6",
+  "kind": "html",
+  "en": "Status"
+ },
+ {
+  "id": "6c350f25c6",
+  "kind": "html",
+  "en": "<a href=\"tariffs/delhi.html\">Delhi</a>"
+ },
+ {
+  "id": "1edffe5854",
+  "kind": "html",
+  "en": "Up to ₹26,000 per kW, capped at ₹78,000 (the 3 kW amount)"
+ },
+ {
+  "id": "8fab461f15",
+  "kind": "html",
+  "en": "Residential consumers. Homes averaging up to 400 units a month can get a system of up to 3 kW at no cost through the government's utility-led route"
+ },
+ {
+  "id": "5486cb4dc6",
+  "kind": "html",
+  "en": "Second amendment to the Delhi Solar Energy Policy, approved by the Cabinet in September 2026 and notified on 17 September 2026 (replaced the earlier ₹10,000 per kW, ₹30,000 cap)"
+ },
+ {
+  "id": "1d7633a9e9",
+  "kind": "html",
+  "en": "<a href=\"tariffs/uttar-pradesh.html\">Uttar Pradesh</a>"
+ },
+ {
+  "id": "c2b90c3d82",
+  "kind": "html",
+  "en": "₹15,000 per kW, capped at ₹30,000"
+ },
+ {
+  "id": "73148589ab",
+  "kind": "html",
+  "en": "Residential, net-metered homes installing through a UPNEDA-empanelled vendor"
+ },
+ {
+  "id": "f0886b9f44",
+  "kind": "html",
+  "en": "Paid by UPNEDA from the state budget, which can run out before the central scheme does"
+ },
+ {
+  "id": "bb07864a72",
+  "kind": "html",
+  "en": "<a href=\"tariffs/gujarat.html\">Gujarat</a>"
+ },
+ {
+  "id": "496f2d1f87",
+  "kind": "html",
+  "en": "The balance of the benchmark cost after the central subsidy, so the household pays only 10% (5% for SC/ST households)"
+ },
+ {
+  "id": "6f4488e4e3",
+  "kind": "html",
+  "en": "Residential systems up to 2.18 kW commissioned on or after 22 October 2026; no further capacity can be added for 3 years"
+ },
+ {
+  "id": "012d87a562",
+  "kind": "html",
+  "en": "Approved by the state Cabinet on 21 October 2026; paid through the DISCOMs, with GUVNL as the nodal agency"
+ },
+ {
+  "id": "568dc29d7b",
+  "kind": "html",
+  "en": "<a href=\"tariffs/maharashtra.html\">Maharashtra</a>"
+ },
+ {
+  "id": "32b770a042",
+  "kind": "html",
+  "en": "₹17,500 (BPL), ₹15,000 (SC/ST) or ₹10,000 (other eligible homes) for a 1 kW system"
+ },
+ {
+  "id": "a5a0751b48",
+  "kind": "html",
+  "en": "Homes using under 100 units a month (SMART scheme, run by MSEDCL); no state top-up above 100 units"
+ },
+ {
+  "id": "86230931cb",
+  "kind": "html",
+  "en": "Launched October 2025"
+ },
+ {
+  "id": "5b9ce12de9",
+  "kind": "html",
+  "en": "<a href=\"tariffs/rajasthan.html\">Rajasthan</a>"
+ },
+ {
+  "id": "77485f3448",
+  "kind": "html",
+  "en": "₹17,000, one time"
+ },
+ {
+  "id": "6462538544",
+  "kind": "html",
+  "en": "Households registered under the Chief Minister's 150-unit free electricity scheme that install rooftop solar under PM Surya Ghar"
+ },
+ {
+  "id": "b4581bb5e0",
+  "kind": "html",
+  "en": "First payments to consumers reported in December 2025"
+ },
+ {
+  "id": "fe86a3582a",
+  "kind": "html",
+  "en": "How the amounts stack up, using the central slabs above:"
+ },
+ {
+  "id": "1613976396",
+  "kind": "html",
+  "en": "<strong>Uttar Pradesh:</strong> 1 kW gets ₹30,000 + ₹15,000 = <strong>₹45,000</strong>; 2 kW gets ₹60,000 + ₹30,000 = <strong>₹90,000</strong>; 3 kW or more gets ₹78,000 + ₹30,000 = <strong>₹1,08,000</strong>."
+ },
+ {
+  "id": "efd35477de",
+  "kind": "html",
+  "en": "<strong>Delhi:</strong> a 3 kW system can get up to ₹78,000 central + ₹78,000 state = <strong>₹1,56,000</strong>, and a 2 kW system up to ₹60,000 + ₹52,000 = ₹1,12,000. The state share is limited to the system's cost minus the central subsidy, so the two together never exceed what the system costs. On the free route the subsidies go towards the system rather than to your bank account."
+ },
+ {
+  "id": "cb963d0ccb",
+  "kind": "html",
+  "en": "<strong>Maharashtra (SMART):</strong> on a 1 kW system benchmarked at about ₹50,000, the central ₹30,000 plus the state share leaves a BPL household paying about ₹2,500, an SC/ST household about ₹5,000 and other eligible homes about ₹10,000."
+ },
+ {
+  "id": "4669127a37",
+  "kind": "html",
+  "en": "<strong>Rajasthan:</strong> the ₹17,000 is added to the central subsidy for your size. Some websites quote ₹95,000 for a 1.1 kW system by adding ₹78,000; the central subsidy for 1.1 kW is ₹33,000, so the total is about ₹50,000."
+ },
+ {
+  "id": "c498e5d2b0",
+  "kind": "html",
+  "en": "<strong>Other states:</strong> some websites list top-ups for Odisha, Bihar, Haryana (low-income households) and a few others, but we could not confirm the amounts from more than one reliable source, so they are not in the table. Ask your DISCOM or state nodal agency when you apply, and check the date of anything you read: Delhi's and Gujarat's schemes changed in September and October 2026."
+ },
+ {
+  "id": "d68c54d5a5",
+  "kind": "html",
+  "en": "Who is eligible"
+ },
+ {
+  "id": "b1bb4de2ff",
+  "kind": "html",
+  "en": "You must be a <strong style=\"color:#191b17\">residential</strong> electricity consumer — not commercial or industrial"
+ },
+ {
+  "id": "b13ae32a9d",
+  "kind": "html",
+  "en": "You must <strong style=\"color:#191b17\">own the roof</strong>, or have clear rights to install on it"
+ },
+ {
+  "id": "32766819b6",
+  "kind": "html",
+  "en": "The system must be <strong style=\"color:#191b17\">grid-connected with net metering</strong> — off-grid does not qualify (see <a href=\"guides/on-grid.html\">how on-grid solar works</a>; a <a href=\"guides/hybrid.html\">hybrid system</a> qualifies for the solar part, never the battery)"
+ },
+ {
+  "id": "fcbddfddf2",
+  "kind": "html",
+  "en": "Panels must be <strong style=\"color:#191b17\">DCR</strong> (domestic content requirement: made with Indian cells) and on MNRE's <strong style=\"color:#191b17\">ALMM</strong> (Approved List of Models and Manufacturers) — non-DCR panels make the system ineligible; your installer handles this, and <a href=\"guides/panel-types.html\">solar panel types compared</a> lists DCR vs non-DCR prices per watt"
+ },
+ {
+  "id": "296d1be535",
+  "kind": "html",
+  "en": "You apply through the <strong style=\"color:#191b17\">national portal</strong> (pmsuryaghar.gov.in) using a DISCOM-registered vendor"
+ },
+ {
+  "id": "49a795e590",
+  "kind": "html",
+  "en": "<strong>Not eligible:</strong> Off-grid systems (see <a href=\"guides/off-grid.html\">off-grid solar cost without a subsidy</a>), commercial/industrial connections (businesses can claim accelerated depreciation instead; see <a href=\"guides/commercial-rooftop-solar.html\">commercial rooftop solar</a>), and the housing society common-area scheme (separate RWA rates apply: ₹18,000 per kW, see <a href=\"guides/housing-society-solar.html\">solar for housing societies</a>), and farm pump connections (solar pumps for irrigation came under PM-KUSUM instead; see <a href=\"guides/solar-water-pump.html\">solar water pump and PM-KUSUM</a>). The subsidy is per household — not per system."
+ },
+ {
+  "id": "6fca2e0a36",
+  "kind": "html",
+  "en": "How to apply — step by step"
+ },
+ {
+  "id": "57b640043f",
+  "kind": "html",
+  "en": "<strong>Register on the portal</strong>Go to pmsuryaghar.gov.in. Enter your electricity consumer number and mobile number. Verification is via OTP."
+ },
+ {
+  "id": "724058c146",
+  "kind": "html",
+  "en": "<strong>Apply for feasibility</strong>Submit an application to your DISCOM for rooftop solar feasibility approval. They check grid capacity and technical viability."
+ },
+ {
+  "id": "60931e111d",
+  "kind": "html",
+  "en": "<strong>Get the system installed</strong>Use a DISCOM-empanelled installer. They must use DCR panels on the ALMM list (inverters are not on an ALMM list; see <a href=\"guides/panel-types.html\">panel types</a> for DCR vs non-DCR). The subsidy is worked out on the panel kW, not the inverter kW, so a bigger inverter does not raise it (see <a href=\"guides/solar-inverter-size.html#sanctioned-load\">solar inverter size</a>). Verify empanelment before signing anything."
+ },
+ {
+  "id": "3da069bae0",
+  "kind": "html",
+  "en": "<strong>Apply for net meter</strong>Your installer submits the net metering application. The DISCOM installs a bi-directional meter — typically free of charge."
+ },
+ {
+  "id": "249674edec",
+  "kind": "html",
+  "en": "<strong>Commissioning and inspection</strong>DISCOM inspects and commissions the system. They generate a commissioning certificate."
+ },
+ {
+  "id": "e2eb291edd",
+  "kind": "html",
+  "en": "<strong>Submit bank details, receive subsidy</strong>Enter your bank account on the portal. The central subsidy is credited via Direct Benefit Transfer — typically within 30–45 days of commissioning."
+ },
+ {
+  "id": "c1dbe931da",
+  "kind": "html",
+  "en": "<strong>Tip:</strong> A good installer files steps 3–5 on your behalf. Ask any prospective vendor: \"Who files the subsidy application and net-metering paperwork — you or me?\" If they say you, factor in the time cost."
+ },
+ {
+  "id": "4db2d9e475",
+  "kind": "html",
+  "en": "Frequently asked questions"
+ },
+ {
+  "id": "dfdc4b57ba",
+  "kind": "html",
+  "en": "How do I calculate my solar subsidy?"
+ },
+ {
+  "id": "39a3744556",
+  "kind": "html",
+  "en": "Multiply your system size by ₹30,000 per kW up to 2 kW, add ₹18,000 per kW for the part between 2 and 3 kW, and stop there: the central PM Surya Ghar subsidy is capped at ₹78,000 for 3 kW or more. So 1.5 kW gets ₹45,000, 2.5 kW ₹69,000 and any system of 3 kW or larger ₹78,000. In special category states (the North-East and hill states) each rate is 10% higher, up to ₹85,800, and a housing society or RWA gets ₹18,000 per kW (₹19,800 in special category states) for common facilities, on up to 3 kW per home and 500 kW in all. The <a href=\"#quick-subsidy-calculator\">quick solar subsidy calculator</a> above works it out for any size; state top-ups are paid on top."
+ },
+ {
+  "id": "c174ef4f04",
+  "kind": "html",
+  "en": "Does the subsidy come before or after I pay?"
+ },
+ {
+  "id": "defb39dadf",
+  "kind": "html",
+  "en": "After. You pay the full system cost upfront (or finance it), and the subsidy lands in your bank account after commissioning and inspection — typically within 30–45 days. Budget for the gross cost and treat the subsidy as a reimbursement."
+ },
+ {
+  "id": "9d46621fc6",
+  "kind": "html",
+  "en": "Why does the calculator show more than ₹78,000?"
+ },
+ {
+  "id": "15d8f4523f",
+  "kind": "html",
+  "en": "It shouldn't — we've corrected this. The PM Surya Ghar central subsidy is capped at ₹78,000 for any system 3 kW or larger. Some earlier versions of the calculator incorrectly applied an additional ₹9,000/kW above 3 kW — that figure is wrong. The correct answer is ₹78,000 hard cap."
+ },
+ {
+  "id": "05cdaf188a",
+  "kind": "html",
+  "en": "Can I get the subsidy on a hybrid system?"
+ },
+ {
+  "id": "7db858fb2c",
+  "kind": "html",
+  "en": "Yes, on the solar portion only — provided the system is grid-connected, has export capability, and a net meter is installed. The battery is never subsidised. Rules vary by DISCOM; confirm before assuming."
+ },
+ {
+  "id": "3ce338b1e1",
+  "kind": "html",
+  "en": "Can I get the PM Surya Ghar subsidy for a solar water pump?"
+ },
+ {
+  "id": "fdb46cfd5c",
+  "kind": "html",
+  "en": "No. PM Surya Ghar covers rooftop solar on residential electricity connections only, so a farm or irrigation pump does not qualify. Solar pumps had their own scheme, PM-KUSUM, whose first phase ended on 31 March 2026; PM-KUSUM 2.0 has been proposed but its subsidy rates still await government approval as of November 2026. A pump that runs off your home's own connection, such as an overhead-tank pump, is simply part of your household use, and rooftop solar sized to that use is covered by PM Surya Ghar in the normal way. See the <a href=\"guides/solar-water-pump.html\">solar water pump guide</a> for pump sizes, 2026 prices and state schemes."
+ },
+ {
+  "id": "97235ca03a",
+  "kind": "html",
+  "en": "What if my system is larger than 3 kW?"
+ },
+ {
+  "id": "d05916b4b1",
+  "kind": "html",
+  "en": "You still get ₹78,000 — the same as a 3 kW system. No additional central subsidy is available above 3 kW. Larger systems fully qualify for net metering and you can <a href=\"guides/surplus-space.html\">sell surplus to the grid</a>, but the extra capacity is self-funded."
+ },
+ {
+  "id": "f917eccd48",
+  "kind": "html",
+  "en": "Is the solar subsidy higher in the North-East and hill states?"
+ },
+ {
+  "id": "cb413da22f",
+  "kind": "html",
+  "en": "Yes, by 10%. In PM Surya Ghar's special category states and UTs (Uttarakhand, Himachal Pradesh, Jammu &amp; Kashmir, Ladakh, the North-Eastern states including Sikkim, Andaman &amp; Nicobar and Lakshadweep) the central subsidy is ₹33,000 per kW for the first 2 kW and ₹19,800 for the third kW, up to ₹85,800 for 3 kW or more, against ₹78,000 elsewhere. Housing societies there get ₹19,800 per kW for common facilities. The calculator uses the general rates, so it understates the subsidy by up to ₹7,800 in these states; see <a href=\"#special-category\">special category states</a>."
+ },
+ {
+  "id": "6c930a2962",
+  "kind": "html",
+  "en": "Are there state top-up subsidies?"
+ },
+ {
+  "id": "2654837990",
+  "kind": "html",
+  "en": "Yes, a few states add their own subsidy on top of the central amount. As of November 2026: Delhi gives up to ₹26,000 per kW (capped at ₹78,000), Uttar Pradesh ₹15,000 per kW (capped at ₹30,000), Gujarat covers the cost above a 10% household share (5% for SC/ST) for systems up to 2.18 kW, Maharashtra's SMART scheme gives ₹10,000–17,500 for 1 kW systems in homes using under 100 units a month, and Rajasthan pays ₹17,000 to households in its 150-unit free electricity scheme. The calculator includes only the central subsidy. See <a href=\"#state-top-ups\">state solar subsidy top-ups</a> for the conditions."
+ },
+ {
+  "id": "80bb2c0abf",
+  "kind": "html",
+  "en": "Is rooftop solar free in Delhi?"
+ },
+ {
+  "id": "e17dbf4315",
+  "kind": "html",
+  "en": "For many homes, yes. Under the September 2026 amendment to the Delhi Solar Energy Policy, residential consumers who averaged up to 400 units a month can get a system of up to 3 kW at no cost through the government's utility-led route, with the central and state subsidies and any extra state support covering the price. Homes above 400 units, or those installing through their own vendor, can still get up to ₹78,000 central plus up to ₹78,000 state subsidy for 3 kW. Check your eligibility on the Delhi solar portal or with BSES / Tata Power Delhi."
+ },
+ {
+  "id": "36e93b5852",
+  "kind": "html",
+  "en": "See your exact subsidy"
+ },
+ {
+  "id": "d52d152630",
+  "kind": "html",
+  "en": "The calculator applies the correct slab to your system size and shows your net cost after subsidy."
+ },
+ {
+  "id": "754f5c9a04",
+  "kind": "html",
+  "en": "<a class=\"btn btn-p btn-lg\" href=\"calculator.html\" style=\"display:inline-block;padding:13px 28px;border-radius:10px;background:#1d9e75;color:#fff;font-weight:700;font-size:15px;text-decoration:none\">Open the calculator →</a>"
+ },
+ {
+  "id": "f45d7cb561",
+  "kind": "html",
+  "en": "<span style=\"flex-shrink:0;font-size:14px\">ℹ️</span>\n    <span>Subsidy amounts are as per PM Surya Ghar Muft Bijli Yojana guidelines (MNRE). Always verify current rates at <strong>pmsuryaghar.gov.in</strong> before deciding. State top-up subsidies vary and change annually. Not financial advice.</span>"
+ },
+ {
+  "id": "ea224fdd70",
+  "kind": "js",
+  "en": "Enter a system size to see the subsidy."
+ },
+ {
+  "id": "fd9963d653",
+  "kind": "js",
+  "en": "Enter the number of homes in the society."
+ },
+ {
+  "id": "55a903346c",
+  "kind": "js",
+  "en": " per kW for common facilities, on up to 3 kW per home and 500 kW in all ("
+ },
+ {
+  "id": "2007dc92ff",
+  "kind": "js",
+  "en": " kW for "
+ },
+ {
+  "id": "cbb05a233d",
+  "kind": "js",
+  "en": " homes)."
+ },
+ {
+  "id": "f84326eb8c",
+  "kind": "js",
+  "en": " Only "
+ },
+ {
+  "id": "d6c87be5f8",
+  "kind": "js",
+  "en": " kW of your "
+ },
+ {
+  "id": "cfa9215126",
+  "kind": "js",
+  "en": " kW qualifies."
+ },
+ {
+  "id": "d3e026ffd3",
+  "kind": "js",
+  "en": " kW × "
+ },
+ {
+  "id": "46a7210d33",
+  "kind": "js",
+  "en": " per kW."
+ },
+ {
+  "id": "a0c7d51446",
+  "kind": "js",
+  "en": " × 2 kW + "
+ },
+ {
+  "id": "9272c1a856",
+  "kind": "js",
+  "en": " for the 3rd kW; the cap is reached at 3 kW"
+ },
+ {
+  "id": "7caa217946",
+  "kind": "js",
+  "en": ", so the other "
+ },
+ {
+  "id": "8c8f30c854",
+  "kind": "js",
+  "en": " kW get no subsidy"
+ },
+ {
+  "id": "dc1c8d49e2",
+  "kind": "js",
+  "en": "Central subsidy: <span class=\"big\">"
+ },
+ {
+  "id": "36d5d6539b",
+  "kind": "js",
+  "en": " That is about "
+ }
+]

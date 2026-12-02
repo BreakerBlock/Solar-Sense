@@ -1,0 +1,302 @@
+[
+ {
+  "id": "04be7bb547",
+  "en": "Each 1 kW makes about 1,570 units a year here (about 131 a month) and needs roughly 55 sq ft of Mono PERC panels, so a 3 kW system covers about 166 sq ft and a 5 kW system about 276 sq ft before walkways. Payback is shortest at 2–3 kW because the subsidy stops growing at 3 kW; above that, every extra kW is paid for in full. In a state with cheaper power or fewer sun hours the cost is the same but payback is longer: a 3 kW system pays back in about 4.5 years in Rajasthan and 9.3 years in Goa (see the <a href=\"tariffs/index.html#payback-by-state\">payback table for all 22 states</a>). Delhi homes can pay less than shown, because Delhi adds its own <a href=\"subsidy.html#state-top-ups\">state top-up</a> that the calculator leaves out. Typical 2026 market quotes for 1–10 kW are compared with these estimates in the <a href=\"guides/solar-panel-cost.html\">solar panel cost guide</a>, and the <a href=\"guides/solar-payback-roi.html\">payback and ROI guide</a> shows how the return changes with your bill.",
+  "t": "इथे प्रत्येक 1 kW वर्षाला सुमारे 1,570 युनिट (महिन्याला सुमारे 131) वीज देतो आणि त्याला साधारण 55 sq ft Mono PERC पॅनल लागतात, म्हणजे चालण्याची वाट सोडून 3 kW सिस्टम सुमारे 166 sq ft आणि 5 kW सिस्टम सुमारे 276 sq ft जागा घेते. 2–3 kW वर पेबॅक सर्वात कमी असतो, कारण 3 kW नंतर सबसिडी वाढत नाही; त्यापुढील प्रत्येक जास्तीच्या kW चा पूर्ण खर्च तुम्हाला करावा लागतो. स्वस्त वीज किंवा कमी सूर्यप्रकाशाचे तास असलेल्या राज्यात खर्च तोच राहतो पण पेबॅक जास्त लागतो: 3 kW सिस्टमचा पेबॅक राजस्थानमध्ये सुमारे 4.5 वर्षांत आणि गोव्यात 9.3 वर्षांत होतो (पाहा <a href=\"tariffs/index.html#payback-by-state\">सर्व 22 राज्यांचे पेबॅक टेबल</a>). दिल्लीतील घरांना दाखवलेल्यापेक्षा कमी खर्च येऊ शकतो, कारण दिल्ली स्वतःची <a href=\"subsidy.html#state-top-ups\">राज्याची अतिरिक्त सबसिडी</a> देते, जी कॅल्क्युलेटर धरत नाही. 1–10 kW साठी 2026 च्या बाजारातील सामान्य कोटेशनची या अंदाजांशी तुलना <a href=\"guides/solar-panel-cost.html\">सोलर पॅनल खर्च मार्गदर्शकात</a> केली आहे, आणि <a href=\"guides/solar-payback-roi.html\">पेबॅक आणि ROI मार्गदर्शकात</a> तुमच्या बिलानुसार परतावा कसा बदलतो ते दाखवले आहे."
+ },
+ {
+  "id": "a53b9ab985",
+  "en": "Solar calculator FAQ",
+  "t": "सोलर कॅल्क्युलेटर FAQ"
+ },
+ {
+  "id": "57186a1303",
+  "en": "How many kW of solar do I need for a ₹3,000 monthly electricity bill?",
+  "t": "₹3,000 मासिक वीज बिलासाठी मला किती kW सोलर लागेल?"
+ },
+ {
+  "id": "b815dba45c",
+  "en": "At ₹7 per unit, a ₹3,000 bill is about 430 units a month, or 14.3 kWh a day. Divided by Delhi's 5.5 peak sun hours, that is a <strong>2.6–2.7 kW</strong> system (2.6 kW if you enter the rupee amount, 2.7 kW if you enter 430 units, because the result is rounded up to the next 0.1 kW). In a lower-sunshine state with 4.5 hours, it is closer to 3.2 kW. As a rule of thumb, at 5 peak sun hours the calculator sizes about 1 kW for every 150 units of monthly use. Enter your own bill above for your state's figure.",
+  "t": "₹7 प्रति युनिट दराने ₹3,000 चे बिल म्हणजे महिन्याला सुमारे 430 युनिट, म्हणजे दिवसाला 14.3 kWh. दिल्लीच्या 5.5 पीक सन अवर्सने भागल्यास <strong>2.6–2.7 kW</strong> ची सिस्टम येते (रुपयांतील रक्कम टाकल्यास 2.6 kW, 430 युनिट टाकल्यास 2.7 kW, कारण निकाल पुढच्या 0.1 kW पर्यंत वर पूर्ण केला जातो). 4.5 तास सूर्यप्रकाश असलेल्या कमी उन्हाच्या राज्यात ती सुमारे 3.2 kW च्या जवळ जाते. ढोबळ नियम म्हणून, 5 पीक सन अवर्सला कॅल्क्युलेटर दर महिन्याच्या 150 युनिट वापरामागे सुमारे 1 kW सिस्टम सुचवतो. तुमच्या राज्याचा आकडा पाहण्यासाठी वर तुमचे स्वतःचे बिल टाका."
+ },
+ {
+  "id": "b7e24810c1",
+  "en": "How much does a 3 kW rooftop solar system cost after subsidy?",
+  "t": "3 kW रूफटॉप सोलर सिस्टमचा सबसिडीनंतर खर्च किती येतो?"
+ },
+ {
+  "id": "baed0412cc",
+  "en": "Using the calculator's benchmark rates, a 3 kW on-grid system costs about <strong>₹2.0–2.1 lakh</strong> before subsidy with polycrystalline or Mono PERC panels, including the net meter. After the ₹78,000 PM Surya Ghar subsidy, you pay roughly <strong>₹1.25–1.32 lakh</strong>. Quotes typically vary 15–25% by city and installer, and premium panels cost more.",
+  "t": "कॅल्क्युलेटरचे बेंचमार्क दर वापरल्यास, पॉलीक्रिस्टलाइन किंवा Mono PERC पॅनलसह 3 kW ऑन-ग्रिड सिस्टमचा खर्च नेट मीटरसह सबसिडीपूर्वी सुमारे <strong>₹2.0–2.1 लाख</strong> येतो. ₹78,000 PM सूर्य घर सबसिडीनंतर तुम्हाला साधारण <strong>₹1.25–1.32 लाख</strong> भरावे लागतात. शहर आणि इंस्टॉलरनुसार कोटेशनमध्ये साधारणपणे 15–25% फरक असतो, आणि प्रीमियम पॅनल अधिक महाग असतात."
+ },
+ {
+  "id": "8fb1f36deb",
+  "en": "What is the payback period for rooftop solar in India?",
+  "t": "भारतात रूफटॉप सोलरचा पेबॅक कालावधी किती असतो?"
+ },
+ {
+  "id": "73f5c3b181",
+  "en": "For most homes on grid-connected solar, it is roughly 4–8 years in most states, and up to about 10 years where tariffs are low. For example, the Delhi household above, with a 2.7 kW system costing ₹1.17 lakh after a ₹72,600 subsidy, generates about 4,200 units a year. It saves around ₹24,000 a year in bill savings and export credit, a payback of about <strong>4.8 years</strong>. Higher tariffs, more daytime use and sunnier states all shorten payback. Panels are usually warrantied for 25–30 years, so most of their life is free electricity. The <a href=\"guides/solar-payback-roi.html\">solar payback and ROI guide</a> shows payback and the yearly return by monthly units and by state, and the 25-year savings.",
+  "t": "ग्रिडशी जोडलेले सोलर असलेल्या बहुतेक घरांसाठी, बहुतेक राज्यांत तो साधारण 4–8 वर्षे असतो, आणि जिथे वीज दर कमी आहेत तिथे सुमारे 10 वर्षांपर्यंत जातो. उदाहरणार्थ, वरील दिल्लीतील घर, ज्याची 2.7 kW सिस्टम ₹72,600 सबसिडीनंतर ₹1.17 लाखांना पडते, वर्षाला सुमारे 4,200 युनिट वीज निर्माण करते. बिलातील बचत आणि एक्सपोर्ट क्रेडिट मिळून ते वर्षाला सुमारे ₹24,000 वाचवते, म्हणजे सुमारे <strong>4.8 वर्षांचा</strong> पेबॅक. जास्त वीज दर, दिवसा जास्त वापर आणि जास्त उन्हाची राज्ये या सर्वांमुळे पेबॅक कमी होतो. पॅनलवर साधारणपणे 25–30 वर्षांची वॉरंटी असते, त्यामुळे त्यांच्या आयुष्यातील बहुतेक काळ वीज मोफत मिळते. <a href=\"guides/solar-payback-roi.html\">सोलर पेबॅक आणि ROI मार्गदर्शकात</a> मासिक युनिट आणि राज्यानुसार पेबॅक व वार्षिक परतावा, तसेच 25 वर्षांची बचत दिली आहे."
+ },
+ {
+  "id": "03d2d304b1",
+  "en": "Does the PM Surya Ghar subsidy apply to off-grid or commercial solar?",
+  "t": "PM सूर्य घर सबसिडी ऑफ-ग्रिड किंवा व्यावसायिक सोलरला लागू होते का?"
+ },
+ {
+  "id": "dd68ef8856",
+  "en": "No. The PM Surya Ghar subsidy is for grid-connected rooftop systems on residential connections, installed through a vendor registered on the national portal. Off-grid battery systems and commercial or industrial connections are not eligible, so the calculator shows ₹0 subsidy for them. Businesses can instead claim accelerated depreciation.",
+  "t": "नाही. PM सूर्य घर सबसिडी फक्त निवासी कनेक्शनवरील, राष्ट्रीय पोर्टलवर नोंदणीकृत व्हेंडरमार्फत बसवलेल्या ग्रिडशी जोडलेल्या रूफटॉप सिस्टमसाठी आहे. ऑफ-ग्रिड बॅटरी सिस्टम आणि व्यावसायिक किंवा औद्योगिक कनेक्शन पात्र नाहीत, त्यामुळे कॅल्क्युलेटर त्यांच्यासाठी ₹0 सबसिडी दाखवतो. त्याऐवजी व्यवसाय ॲक्सिलरेटेड डेप्रिसिएशन (जलद घसारा) क्लेम करू शकतात."
+ },
+ {
+  "id": "65c2827ba7",
+  "en": "Can I use this solar calculator for my state?",
+  "t": "मी माझ्या राज्यासाठी हा सोलर कॅल्क्युलेटर वापरू शकतो का?"
+ },
+ {
+  "id": "bd41271b96",
+  "en": "Yes. Choose your state in step 2 and the calculator fills in that state's domestic tariff and solar buyback rate, and uses its peak sun hours, which run from 4.5 a day in Kerala and West Bengal to 6.5 in Rajasthan. You can overwrite the tariff and buyback rate with the figures on your own bill. The same 300 units a month needs about <strong>1.6 kW</strong> of solar in Rajasthan but <strong>2.3 kW</strong> in Kerala, and a 3 kW system pays back in about 4.5 years in Rajasthan against 9.3 years in Goa, where power is cheapest. Each <a href=\"#more\">state page</a> links to this calculator with the state already selected, and the <a href=\"tariffs/index.html#payback-by-state\">state payback table</a> compares all 22.",
+  "t": "हो. पायरी 2 मध्ये तुमचे राज्य निवडा, आणि कॅल्क्युलेटर त्या राज्याचा घरगुती वीज दर आणि सोलर बायबॅक दर भरतो, तसेच तिथले पीक सन अवर्स वापरतो, जे केरळ आणि पश्चिम बंगालमध्ये दिवसाला 4.5 पासून राजस्थानमध्ये 6.5 पर्यंत आहेत. वीज दर आणि बायबॅक दर तुम्ही तुमच्या स्वतःच्या बिलावरील आकड्यांनी बदलू शकता. महिन्याला तेवढ्याच 300 युनिटसाठी राजस्थानमध्ये सुमारे <strong>1.6 kW</strong> सोलर लागते, पण केरळमध्ये <strong>2.3 kW</strong>, आणि 3 kW सिस्टमचा पेबॅक राजस्थानमध्ये सुमारे 4.5 वर्षांत होतो, तर सर्वात स्वस्त वीज असलेल्या गोव्यात 9.3 वर्षांत. प्रत्येक <a href=\"#more\">राज्याचे पेज</a> राज्य आधीच निवडलेल्या स्थितीत या कॅल्क्युलेटरशी लिंक करते, आणि <a href=\"tariffs/index.html#payback-by-state\">राज्यनिहाय पेबॅक टेबलमध्ये</a> सर्व 22 राज्यांची तुलना आहे."
+ },
+ {
+  "id": "3614c3fb74",
+  "en": "Does the calculator include state solar subsidies?",
+  "t": "कॅल्क्युलेटरमध्ये राज्य सरकारची सोलर सबसिडी धरली आहे का?"
+ },
+ {
+  "id": "c8e0ae882c",
+  "en": "No. It applies only the central PM Surya Ghar subsidy: ₹30,000 per kW for the first 2 kW and ₹18,000 for the third, up to ₹78,000 for a home. <a href=\"subsidy.html#state-top-ups\">State top-ups</a>, which Delhi, Uttar Pradesh, Gujarat, Maharashtra and Rajasthan pay to some homes, are not added, so your net cost and payback there can be lower than shown. In <a href=\"subsidy.html#special-category\">special category states</a> such as Assam, Himachal Pradesh and Uttarakhand the central subsidy is 10% higher, up to ₹85,800, but the calculator uses the general rate in every state. The <a href=\"subsidy.html#quick-subsidy-calculator\">quick solar subsidy calculator</a> works out the central amount for any size and for special category states.",
+  "t": "नाही. तो फक्त केंद्राची PM सूर्य घर सबसिडी लावतो: पहिल्या 2 kW साठी प्रति kW ₹30,000 आणि तिसऱ्या kW साठी ₹18,000, एका घरासाठी कमाल ₹78,000. दिल्ली, उत्तर प्रदेश, गुजरात, महाराष्ट्र आणि राजस्थान काही घरांना देत असलेली <a href=\"subsidy.html#state-top-ups\">राज्याची अतिरिक्त (टॉप-अप) सबसिडी</a> यात जोडलेली नाही, त्यामुळे तिथे तुमचा निव्वळ खर्च आणि पेबॅक दाखवलेल्यापेक्षा कमी असू शकतो. आसाम, हिमाचल प्रदेश आणि उत्तराखंडसारख्या <a href=\"subsidy.html#special-category\">विशेष श्रेणीतील राज्यांत</a> केंद्राची सबसिडी 10% जास्त, कमाल ₹85,800 असते, पण कॅल्क्युलेटर प्रत्येक राज्यात सर्वसाधारण दरच वापरतो. <a href=\"subsidy.html#quick-subsidy-calculator\">झटपट सोलर सबसिडी कॅल्क्युलेटर</a> कोणत्याही आकारासाठी आणि विशेष श्रेणीतील राज्यांसाठी केंद्राची रक्कम काढून देतो."
+ },
+ {
+  "id": "648ebf6d81",
+  "en": "Why is exporting solar power worth less than using it?",
+  "t": "सोलर वीज वापरण्यापेक्षा ती एक्सपोर्ट करणे कमी फायदेशीर का असते?"
+ },
+ {
+  "id": "d0f86a65c7",
+  "en": "Under net metering, your DISCOM credits exported units at a buyback rate that is usually ₹2–3.5 per unit, well below the ₹4–7.5 you pay for grid power. Every unit you use yourself is worth your full tariff. That is why shifting loads such as washing, water heating or EV charging to daytime often improves returns more than adding panels.",
+  "t": "नेट मीटरिंगमध्ये तुमची DISCOM एक्सपोर्ट केलेल्या युनिटना बायबॅक दराने क्रेडिट देते, जो साधारणपणे प्रति युनिट ₹2–3.5 असतो, म्हणजे ग्रिडच्या विजेसाठी तुम्ही भरत असलेल्या ₹4–7.5 पेक्षा बराच कमी. तुम्ही स्वतः वापरलेल्या प्रत्येक युनिटची किंमत तुमच्या पूर्ण वीज दराइतकी असते. म्हणूनच कपडे धुणे, पाणी गरम करणे किंवा EV चार्जिंगसारखे लोड दिवसा हलवल्याने अनेकदा जास्त पॅनल लावण्यापेक्षा परतावा जास्त सुधारतो."
+ },
+ {
+  "id": "a2600109fb",
+  "en": "How much roof space do I need for solar panels?",
+  "t": "सोलर पॅनलसाठी मला छतावर किती जागा लागेल?"
+ },
+ {
+  "id": "faf41d75ff",
+  "en": "The panels themselves take about 55 sq ft per kW with Mono PERC (about 50 sq ft with TOPCon, 67 sq ft with polycrystalline). Including walkways and spacing to avoid shading, plan for roughly 80–100 sq ft of shadow-free roof per kW. A typical 3 kW home system therefore needs about 240–300 sq ft.",
+  "t": "Mono PERC पॅनल स्वतः प्रति kW सुमारे 55 sq ft जागा घेतात (TOPCon सह सुमारे 50 sq ft, पॉलीक्रिस्टलाइनसह 67 sq ft). चालण्याची वाट आणि सावली टाळण्यासाठी लागणारे अंतर धरून, प्रति kW साधारण 80–100 sq ft सावलीविरहित छताचे नियोजन करा. त्यामुळे घरासाठीच्या सामान्य 3 kW सिस्टमला सुमारे 240–300 sq ft जागा लागते."
+ },
+ {
+  "id": "d60afe7e43",
+  "en": "How accurate is this solar panel cost calculator?",
+  "t": "हा सोलर पॅनल खर्च कॅल्क्युलेटर किती अचूक आहे?"
+ },
+ {
+  "id": "e93d27d216",
+  "en": "It is designed for a realistic first estimate, not a binding quote. Sizing and generation use state-level sunshine data and a standard loss factor, while costs use national benchmark rates. Your actual quote depends on roof type, cable runs, panel and inverter brand, and local DISCOM charges. Use the estimate to judge whether quotes are in the right range.",
+  "t": "तो वास्तववादी प्राथमिक अंदाजासाठी बनवला आहे, बंधनकारक कोटेशन म्हणून नाही. आकार आणि वीजनिर्मितीसाठी राज्यस्तरीय सूर्यप्रकाशाची माहिती आणि एक प्रमाणित लॉस फॅक्टर वापरला जातो, तर खर्चासाठी राष्ट्रीय बेंचमार्क दर वापरले जातात. तुमचे प्रत्यक्ष कोटेशन छताचा प्रकार, केबलची लांबी, पॅनल आणि इन्व्हर्टरचा ब्रँड आणि स्थानिक DISCOM शुल्कांवर अवलंबून असते. कोटेशन योग्य मर्यादेत आहेत का हे ठरवण्यासाठी हा अंदाज वापरा."
+ },
+ {
+  "id": "90687d8ccb",
+  "en": "More solar guides and state calculators",
+  "t": "आणखी सोलर मार्गदर्शक आणि राज्यनिहाय कॅल्क्युलेटर"
+ },
+ {
+  "id": "c2ae527c93",
+  "en": "<a href=\"guides/solar-panel-cost.html\">Solar panel cost in India (2026)</a>: price per kW and a 1–10 kW price list after subsidy",
+  "t": "<a href=\"guides/solar-panel-cost.html\">भारतातील सोलर पॅनलचा खर्च (2026)</a>: प्रति kW किंमत आणि सबसिडीनंतरची 1–10 kW किंमत यादी"
+ },
+ {
+  "id": "7ca760f7aa",
+  "en": "<a href=\"guides/how-many-solar-panels.html\">How many solar panels do I need?</a>: units to kW, panel count and roof space",
+  "t": "<a href=\"guides/how-many-solar-panels.html\">मला किती सोलर पॅनल लागतील?</a>: युनिटवरून kW, पॅनलची संख्या आणि छतावरील जागा"
+ },
+ {
+  "id": "5e913f353c",
+  "en": "<a href=\"guides/solar-for-units-per-month.html\">Solar for 200, 300 or 500 units a month</a>: size, cost after subsidy, saving and payback by monthly units",
+  "t": "<a href=\"guides/solar-for-units-per-month.html\">महिन्याला 200, 300 किंवा 500 युनिटसाठी सोलर</a>: मासिक युनिटनुसार आकार, सबसिडीनंतरचा खर्च, बचत आणि पेबॅक"
+ },
+ {
+  "id": "3a8ff80a4d",
+  "en": "<a href=\"guides/solar-for-2bhk-3bhk-home.html\">Solar for a 2 BHK or 3 BHK home</a>: typical units, kW and cost after subsidy by home size",
+  "t": "<a href=\"guides/solar-for-2bhk-3bhk-home.html\">2 BHK किंवा 3 BHK घरासाठी सोलर</a>: घराच्या आकारानुसार सामान्य युनिट, kW आणि सबसिडीनंतरचा खर्च"
+ },
+ {
+  "id": "f4e4f206f7",
+  "en": "<a href=\"guides/solar-for-ev-charging.html\">Solar for EV charging at home</a>: units an electric car uses and how many kW to add",
+  "t": "<a href=\"guides/solar-for-ev-charging.html\">घरी EV चार्जिंगसाठी सोलर</a>: इलेक्ट्रिक कार किती युनिट वापरते आणि किती kW जोडावे"
+ },
+ {
+  "id": "e232223388",
+  "en": "<a href=\"guides/3kw-vs-5kw-solar.html\">3 kW vs 5 kW solar</a>: which size suits your bill, cost after subsidy and payback",
+  "t": "<a href=\"guides/3kw-vs-5kw-solar.html\">3 kW विरुद्ध 5 kW सोलर</a>: तुमच्या बिलाला कोणता आकार योग्य, सबसिडीनंतरचा खर्च आणि पेबॅक"
+ },
+ {
+  "id": "d7152f54d9",
+  "en": "<a href=\"guides/5kw-solar-system.html\">5 kW solar system</a>: price, units per day and payback in every state for homes using 675–975 units a month",
+  "t": "<a href=\"guides/5kw-solar-system.html\">5 kW सोलर सिस्टम</a>: महिन्याला 675–975 युनिट वापरणाऱ्या घरांसाठी प्रत्येक राज्यातील किंमत, दिवसाचे युनिट आणि पेबॅक"
+ },
+ {
+  "id": "bd86c7ed03",
+  "en": "<a href=\"guides/1kw-2kw-solar-system.html\">1 kW and 2 kW solar system</a>: price, subsidy and payback for homes using 135–390 units a month",
+  "t": "<a href=\"guides/1kw-2kw-solar-system.html\">1 kW आणि 2 kW सोलर सिस्टम</a>: महिन्याला 135–390 युनिट वापरणाऱ्या घरांसाठी किंमत, सबसिडी आणि पेबॅक"
+ },
+ {
+  "id": "d258c03924",
+  "en": "<a href=\"guides/10kw-solar-system.html\">10 kW solar system for home</a>: price, units per day and payback for large homes",
+  "t": "<a href=\"guides/10kw-solar-system.html\">घरासाठी 10 kW सोलर सिस्टम</a>: मोठ्या घरांसाठी किंमत, दिवसाचे युनिट आणि पेबॅक"
+ },
+ {
+  "id": "d39ad19feb",
+  "en": "<a href=\"guides/solar-generation-per-kw.html\">Solar generation per kW</a>: units per day and year in every state",
+  "t": "<a href=\"guides/solar-generation-per-kw.html\">प्रति kW सोलर वीजनिर्मिती</a>: प्रत्येक राज्यात दिवसाला आणि वर्षाला किती युनिट"
+ },
+ {
+  "id": "ef2f5a14e6",
+  "en": "<a href=\"guides/solar-loan-emi.html\">Solar loan and EMI</a>: PM Surya Ghar loan terms and EMI vs monthly savings",
+  "t": "<a href=\"guides/solar-loan-emi.html\">सोलर लोन आणि EMI</a>: PM सूर्य घर कर्जाच्या अटी आणि EMI विरुद्ध मासिक बचत"
+ },
+ {
+  "id": "302e853287",
+  "en": "<a href=\"guides/solar-payback-roi.html\">Solar payback period and ROI</a>: is solar worth it, payback by monthly units and state, and 25-year savings",
+  "t": "<a href=\"guides/solar-payback-roi.html\">सोलर पेबॅक कालावधी आणि ROI</a>: सोलर फायदेशीर आहे का, मासिक युनिट आणि राज्यानुसार पेबॅक, आणि 25 वर्षांची बचत"
+ },
+ {
+  "id": "42b77f521f",
+  "en": "<a href=\"guides/solar-panel-maintenance.html\">Solar panel cleaning and maintenance</a>: how often to clean, what dust costs in units and rupees, and PM Surya Ghar's 5-year O&amp;M",
+  "t": "<a href=\"guides/solar-panel-maintenance.html\">सोलर पॅनलची स्वच्छता आणि देखभाल</a>: किती वेळा स्वच्छ करावे, धुळीमुळे युनिट आणि रुपयांत किती नुकसान होते, आणि PM सूर्य घरची 5 वर्षांची O&amp;M"
+ },
+ {
+  "id": "9a65dc57bd",
+  "en": "<a href=\"guides/solar-for-ac.html\">Solar for AC and appliances</a>: how many kW a 1.5 ton AC needs",
+  "t": "<a href=\"guides/solar-for-ac.html\">AC आणि उपकरणांसाठी सोलर</a>: 1.5 टन AC ला किती kW लागतात"
+ },
+ {
+  "id": "fd44488140",
+  "en": "<a href=\"guides/on-grid.html\">On-grid solar system</a>: price and payback by monthly units and state, and how to get connected",
+  "t": "<a href=\"guides/on-grid.html\">ऑन-ग्रिड सोलर सिस्टम</a>: मासिक युनिट आणि राज्यानुसार किंमत व पेबॅक, आणि कनेक्शन कसे मिळवायचे"
+ },
+ {
+  "id": "d4ba27bbcb",
+  "en": "<a href=\"guides/panel-types.html\">Solar panel types</a>: Mono PERC vs TOPCon vs bifacial, price per watt and roof space",
+  "t": "<a href=\"guides/panel-types.html\">सोलर पॅनलचे प्रकार</a>: Mono PERC विरुद्ध TOPCon विरुद्ध बायफेशियल, प्रति वॅट किंमत आणि छतावरील जागा"
+ },
+ {
+  "id": "a79cd27344",
+  "en": "<a href=\"guides/off-grid.html\">Off-grid solar with batteries</a>: battery size for days of autonomy, cost and payback",
+  "t": "<a href=\"guides/off-grid.html\">बॅटरीसह ऑफ-ग्रिड सोलर</a>: स्वावलंबनाच्या दिवसांनुसार बॅटरीचा आकार, खर्च आणि पेबॅक"
+ },
+ {
+  "id": "3e323e505a",
+  "en": "<a href=\"guides/hybrid.html\">Hybrid solar with battery backup</a>: battery size for backup hours, cost and payback vs on-grid",
+  "t": "<a href=\"guides/hybrid.html\">बॅटरी बॅकअपसह हायब्रिड सोलर</a>: बॅकअप तासांनुसार बॅटरीचा आकार, खर्च आणि ऑन-ग्रिडच्या तुलनेत पेबॅक"
+ },
+ {
+  "id": "05c7124384",
+  "en": "<a href=\"guides/solar-inverter-size.html\">Solar inverter size</a>: what kW inverter your panels need, and sanctioned load limits",
+  "t": "<a href=\"guides/solar-inverter-size.html\">सोलर इन्व्हर्टरचा आकार</a>: तुमच्या पॅनलना किती kW चा इन्व्हर्टर लागतो, आणि मंजूर लोडच्या मर्यादा"
+ },
+ {
+  "id": "b0f57030df",
+  "en": "<a href=\"guides/net-metering.html\">Net metering and solar buyback rate by state</a>: how exported units are credited and what they earn in 22 states",
+  "t": "<a href=\"guides/net-metering.html\">नेट मीटरिंग आणि राज्यनिहाय सोलर बायबॅक दर</a>: 22 राज्यांत एक्सपोर्ट केलेल्या युनिटना क्रेडिट कसे मिळते आणि त्यातून किती कमाई होते"
+ },
+ {
+  "id": "6cb070a94d",
+  "en": "<a href=\"guides/commercial-rooftop-solar.html\">Commercial rooftop solar for shops, offices and factories</a>: sizing, depreciation and payback for businesses",
+  "t": "<a href=\"guides/commercial-rooftop-solar.html\">दुकाने, ऑफिस आणि कारखान्यांसाठी व्यावसायिक रूफटॉप सोलर</a>: व्यवसायांसाठी आकार, डेप्रिसिएशन आणि पेबॅक"
+ },
+ {
+  "id": "766e321a79",
+  "en": "<a href=\"guides/housing-society-solar.html\">Solar for housing societies</a>: the ₹18,000/kW RWA subsidy, sizing, cost and payback",
+  "t": "<a href=\"guides/housing-society-solar.html\">हाउसिंग सोसायट्यांसाठी सोलर</a>: ₹18,000/kW RWA सबसिडी, आकार, खर्च आणि पेबॅक"
+ },
+ {
+  "id": "29a2ecbb3b",
+  "en": "<a href=\"guides/surplus-space.html\">Earn from surplus roof or land</a>: what a spare terrace or plot earns, and why bigger systems return less per rupee",
+  "t": "<a href=\"guides/surplus-space.html\">अतिरिक्त छत किंवा जमिनीतून कमाई</a>: रिकामी टेरेस किंवा प्लॉट किती कमवून देतो, आणि मोठ्या सिस्टम प्रति रुपया कमी परतावा का देतात"
+ },
+ {
+  "id": "521ccbbe3d",
+  "en": "<a href=\"guides/solar-water-pump.html\">Solar water pump and PM-KUSUM</a>: pump subsidy status in 2026, size by HP and price",
+  "t": "<a href=\"guides/solar-water-pump.html\">सोलर वॉटर पंप आणि PM-KUSUM</a>: 2026 मधील पंप सबसिडीची स्थिती, HP नुसार आकार आणि किंमत"
+ },
+ {
+  "id": "3b63e44f16",
+  "en": "<a href=\"guides/index.html\">All solar guides</a>",
+  "t": "<a href=\"guides/index.html\">सर्व सोलर मार्गदर्शक</a>"
+ },
+ {
+  "id": "17edf42ec2",
+  "en": "Solar calculator by state",
+  "t": "राज्यनिहाय सोलर कॅल्क्युलेटर"
+ },
+ {
+  "id": "70571cabf9",
+  "en": "Each state page lists the domestic tariff, buyback rate, peak sun hours and typical payback, with a link that opens this calculator prefilled for that state.",
+  "t": "प्रत्येक राज्याच्या पेजवर घरगुती वीज दर, बायबॅक दर, पीक सन अवर्स आणि सामान्य पेबॅक दिला आहे, तसेच त्या राज्यासाठी आधीच भरलेला हा कॅल्क्युलेटर उघडणारी लिंक आहे."
+ },
+ {
+  "id": "3a98c614d3",
+  "en": "<a href=\"tariffs/andhra-pradesh.html\">Andhra Pradesh</a> · <a href=\"tariffs/assam.html\">Assam</a> · <a href=\"tariffs/bihar.html\">Bihar</a> · <a href=\"tariffs/chhattisgarh.html\">Chhattisgarh</a> · <a href=\"tariffs/delhi.html\">Delhi</a> · <a href=\"tariffs/goa.html\">Goa</a> · <a href=\"tariffs/gujarat.html\">Gujarat</a> · <a href=\"tariffs/haryana.html\">Haryana</a> · <a href=\"tariffs/himachal-pradesh.html\">Himachal Pradesh</a> · <a href=\"tariffs/jharkhand.html\">Jharkhand</a> · <a href=\"tariffs/karnataka.html\">Karnataka</a> · <a href=\"tariffs/kerala.html\">Kerala</a> · <a href=\"tariffs/madhya-pradesh.html\">Madhya Pradesh</a> · <a href=\"tariffs/maharashtra.html\">Maharashtra</a> · <a href=\"tariffs/odisha.html\">Odisha</a> · <a href=\"tariffs/punjab.html\">Punjab</a> · <a href=\"tariffs/rajasthan.html\">Rajasthan</a> · <a href=\"tariffs/tamil-nadu.html\">Tamil Nadu</a> · <a href=\"tariffs/telangana.html\">Telangana</a> · <a href=\"tariffs/uttar-pradesh.html\">Uttar Pradesh</a> · <a href=\"tariffs/uttarakhand.html\">Uttarakhand</a> · <a href=\"tariffs/west-bengal.html\">West Bengal</a>",
+  "t": "<a href=\"tariffs/andhra-pradesh.html\">आंध्र प्रदेश</a> · <a href=\"tariffs/assam.html\">आसाम</a> · <a href=\"tariffs/bihar.html\">बिहार</a> · <a href=\"tariffs/chhattisgarh.html\">छत्तीसगड</a> · <a href=\"tariffs/delhi.html\">दिल्ली</a> · <a href=\"tariffs/goa.html\">गोवा</a> · <a href=\"tariffs/gujarat.html\">गुजरात</a> · <a href=\"tariffs/haryana.html\">हरियाणा</a> · <a href=\"tariffs/himachal-pradesh.html\">हिमाचल प्रदेश</a> · <a href=\"tariffs/jharkhand.html\">झारखंड</a> · <a href=\"tariffs/karnataka.html\">कर्नाटक</a> · <a href=\"tariffs/kerala.html\">केरळ</a> · <a href=\"tariffs/madhya-pradesh.html\">मध्य प्रदेश</a> · <a href=\"tariffs/maharashtra.html\">महाराष्ट्र</a> · <a href=\"tariffs/odisha.html\">ओडिशा</a> · <a href=\"tariffs/punjab.html\">पंजाब</a> · <a href=\"tariffs/rajasthan.html\">राजस्थान</a> · <a href=\"tariffs/tamil-nadu.html\">तमिळनाडू</a> · <a href=\"tariffs/telangana.html\">तेलंगणा</a> · <a href=\"tariffs/uttar-pradesh.html\">उत्तर प्रदेश</a> · <a href=\"tariffs/uttarakhand.html\">उत्तराखंड</a> · <a href=\"tariffs/west-bengal.html\">पश्चिम बंगाल</a>"
+ },
+ {
+  "id": "0e203c5cfa",
+  "en": "APEPDCL / APSPDCL",
+  "t": "APEPDCL / APSPDCL"
+ },
+ {
+  "id": "5c02e37925",
+  "en": "NBPDCL / SBPDCL",
+  "t": "NBPDCL / SBPDCL"
+ },
+ {
+  "id": "3857ce99fa",
+  "en": "BSES / Tata Power Delhi",
+  "t": "BSES / Tata Power Delhi"
+ },
+ {
+  "id": "d50c78df8a",
+  "en": "Goa Electricity Dept.",
+  "t": "गोवा वीज विभाग"
+ },
+ {
+  "id": "5ca8e1168a",
+  "en": "DGVCL / MGVCL / PGVCL",
+  "t": "DGVCL / MGVCL / PGVCL"
+ },
+ {
+  "id": "b33b6cc578",
+  "en": "DHBVN / UHBVN",
+  "t": "DHBVN / UHBVN"
+ },
+ {
+  "id": "39d21566fe",
+  "en": "BESCOM / HESCOM",
+  "t": "BESCOM / HESCOM"
+ },
+ {
+  "id": "7ac67a7778",
+  "en": "MPEZ / MPMKVVCL",
+  "t": "MPEZ / MPMKVVCL"
+ },
+ {
+  "id": "ea4c2b942c",
+  "en": "MSEDCL / Adani / Tata",
+  "t": "MSEDCL / Adani / Tata"
+ },
+ {
+  "id": "6395e82f14",
+  "en": "TPCODL / TPNODL",
+  "t": "TPCODL / TPNODL"
+ },
+ {
+  "id": "613b4addc5",
+  "en": "AVVNL / JDVVNL / JVVNL",
+  "t": "AVVNL / JDVVNL / JVVNL"
+ }
+]

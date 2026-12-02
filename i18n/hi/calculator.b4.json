@@ -1,0 +1,302 @@
+[
+ {
+  "id": "6c55252cfd",
+  "en": " kW sanctioned load and a ",
+  "t": " kW स्वीकृत लोड और "
+ },
+ {
+  "id": "f936c981b7",
+  "en": "% cap, your DISCOM will only permit <strong>",
+  "t": "% की सीमा पर आपका DISCOM सिर्फ़ <strong>"
+ },
+ {
+  "id": "b9a681f90c",
+  "en": " kWp</strong>. To use the full roof you would need to apply for a load enhancement — usually a ₹5,000–25,000 fee plus a revised connection agreement. <em>Verify this with your DISCOM before buying panels.</em></div>",
+  "t": " kWp</strong> की अनुमति देगा। पूरी छत इस्तेमाल करने के लिए आपको लोड बढ़वाने का आवेदन करना होगा — आमतौर पर ₹5,000–25,000 फ़ीस और नया कनेक्शन एग्रीमेंट। <em>पैनल खरीदने से पहले अपने DISCOM से इसकी पुष्टि करें।</em></div>"
+ },
+ {
+  "id": "2a0e17d0cd",
+  "en": "<div class=\"info i-g\"><strong>Within limits.</strong> Your ",
+  "t": "<div class=\"info i-g\"><strong>सीमा के भीतर।</strong> आपका "
+ },
+ {
+  "id": "a4d75e7dac",
+  "en": " kWp system sits under the ",
+  "t": " kWp सिस्टम उस "
+ },
+ {
+  "id": "6fe4ad8be6",
+  "en": " kWp your ",
+  "t": " kWp की सीमा से कम है, जिसकी अनुमति आपका "
+ },
+ {
+  "id": "6eb7c6e5b5",
+  "en": " kW connection permits at a ",
+  "t": " kW कनेक्शन "
+ },
+ {
+  "id": "6802784d14",
+  "en": "% cap. No load enhancement needed.</div>",
+  "t": "% कैप पर देता है। लोड बढ़वाने की ज़रूरत नहीं।</div>"
+ },
+ {
+  "id": "dc3bc0f452",
+  "en": "<strong>You can't consume more than you use.</strong> Your daily load of ",
+  "t": "<strong>आप अपनी ज़रूरत से ज़्यादा बिजली खुद इस्तेमाल नहीं कर सकते।</strong> आपका रोज़ का लोड "
+ },
+ {
+  "id": "e028f86eba",
+  "en": " kWh caps self-consumption at ",
+  "t": " kWh है, इसलिए आप खुद अधिकतम "
+ },
+ {
+  "id": "da03a95f26",
+  "en": "% of a ",
+  "t": "% हिस्सा ही इस्तेमाल कर सकते हैं, एक "
+ },
+ {
+  "id": "a93738df15",
+  "en": " kWp system's output. The other ",
+  "t": " kWp सिस्टम के उत्पादन का। बाकी "
+ },
+ {
+  "id": "e987444905",
+  "en": "% must be exported at ₹",
+  "t": "% को ₹"
+ },
+ {
+  "id": "7fa39c28bc",
+  "en": "/kWh — worth ",
+  "t": "/kWh पर एक्सपोर्ट करना होगा, जिसकी कीमत खुद इस्तेमाल की गई यूनिट से "
+ },
+ {
+  "id": "e2ca719b46",
+  "en": "% less than a unit you consume yourself. <em>Shifting loads to daytime (EV charging, water heating, AC pre-cooling) is the single highest-return change you can make.</em>",
+  "t": "% कम है। <em>लोड को दिन के समय पर ले जाना (EV चार्जिंग, पानी गर्म करना, AC से पहले ही घर ठंडा करना) सबसे ज़्यादा फ़ायदा देने वाला अकेला बदलाव है।</em>"
+ },
+ {
+  "id": "715f02ecf2",
+  "en": "Every unit you consume yourself saves ₹",
+  "t": "खुद इस्तेमाल की गई हर यूनिट ₹"
+ },
+ {
+  "id": "f2f95a5c51",
+  "en": ". Every unit exported earns only ₹",
+  "t": " बचाती है। एक्सपोर्ट की गई हर यूनिट सिर्फ़ ₹"
+ },
+ {
+  "id": "30ba9413b3",
+  "en": " — that's <strong>",
+  "t": " कमाती है — यानी <strong>"
+ },
+ {
+  "id": "3409746eac",
+  "en": "% less</strong>. Raising self-consumption is worth more than adding panels.",
+  "t": "% कम</strong>। पैनल बढ़ाने से ज़्यादा फ़ायदा खुद की खपत बढ़ाने में है।"
+ },
+ {
+  "id": "fd24f5d423",
+  "en": "Capacity from your space",
+  "t": "आपकी जगह से क्षमता"
+ },
+ {
+  "id": "13650ca373",
+  "en": "<span style=\"color:var(--amber)\">Space fits ",
+  "t": "<span style=\"color:var(--amber)\">जगह में "
+ },
+ {
+  "id": "d0cfadbcb2",
+  "en": " kWp, but your sanctioned load caps you at ",
+  "t": " kWp आ सकता है, लेकिन आपका स्वीकृत लोड आपको "
+ },
+ {
+  "id": "b4abf2d932",
+  "en": " kWp.</span> Switching to ",
+  "t": " kWp तक सीमित करता है।</span> "
+ },
+ {
+  "id": "dcc49f6fa3",
+  "en": " doesn't help — the limit is regulatory, not physical.",
+  "t": " पर स्विच करने से फ़ायदा नहीं — यह सीमा नियमों की है, जगह की नहीं।"
+ },
+ {
+  "id": "a233deb00a",
+  "en": " supports the full ",
+  "t": " में पूरा "
+ },
+ {
+  "id": "80d2032c0d",
+  "en": " kWp with ",
+  "t": " kWp आ जाता है, "
+ },
+ {
+  "id": "cc86d36f25",
+  "en": " panels — about ",
+  "t": " पैनलों के साथ — लगभग "
+ },
+ {
+  "id": "f45bc7d3a1",
+  "en": "% efficiency: your ",
+  "t": "% दक्षता पर: आपके "
+ },
+ {
+  "id": "139a626adc",
+  "en": " kWp</strong>. A higher-efficiency panel packs more capacity into the same space — switch to TOPCon or Bifacial to raise output without expanding the site. Pro: ",
+  "t": " kWp</strong> क्षमता मिलती है। ज़्यादा दक्षता वाला पैनल उतनी ही जगह में ज़्यादा क्षमता देता है — साइट बढ़ाए बिना उत्पादन बढ़ाने के लिए TOPCon या Bifacial पर स्विच करें। फ़ायदा: "
+ },
+ {
+  "id": "0e943046a4",
+  "en": ". Con: ",
+  "t": "। नुकसान: "
+ },
+ {
+  "id": "95cc352d40",
+  "en": "Does it fit your roof?",
+  "t": "क्या यह आपकी छत पर फिट होगा?"
+ },
+ {
+  "id": "da532f9e3b",
+  "en": "<span style=\"color:var(--green-dk)\">✓ Fits — ",
+  "t": "<span style=\"color:var(--green-dk)\">✓ फिट — "
+ },
+ {
+  "id": "5c2d116cc3",
+  "en": " sq ft</span>",
+  "t": " sq ft</span>"
+ },
+ {
+  "id": "f01a60e99f",
+  "en": "<span style=\"color:var(--red)\">✗ Short by ",
+  "t": "<span style=\"color:var(--red)\">✗ कमी: "
+ },
+ {
+  "id": "2ee7abebb6",
+  "en": " kWp system needs ",
+  "t": " kWp सिस्टम को "
+ },
+ {
+  "id": "a30ba34568",
+  "en": " sq ft. You have ",
+  "t": " sq ft चाहिए। आपके पास "
+ },
+ {
+  "id": "e4d0236c68",
+  "en": " sq ft to spare.",
+  "t": " sq ft जगह बचती है।"
+ },
+ {
+  "id": "2fcece47e7",
+  "en": " <strong>That's enough for another ",
+  "t": " <strong>इतने में और "
+ },
+ {
+  "id": "5e7cd74a33",
+  "en": " kWp</strong> — consider the <em>Earn from Surplus Space</em> path instead.",
+  "t": " kWp</strong> आ सकता है — इसके बजाय <em>खाली जगह से कमाई</em> वाला विकल्प देखें।"
+ },
+ {
+  "id": "b31eb248fe",
+  "en": "<span style=\"color:var(--red)\">Doesn't fit with ",
+  "t": "<span style=\"color:var(--red)\">फिट नहीं होता: "
+ },
+ {
+  "id": "2c12414466",
+  "en": ".</span> Switching to <strong>",
+  "t": "।</span> अगर <strong>"
+ },
+ {
+  "id": "fe046c2108",
+  "en": "%) drops the requirement to ",
+  "t": "%) पर स्विच करें, तो ज़रूरत घटकर "
+ },
+ {
+  "id": "ee69324c69",
+  "en": " sq ft, which fits. Costs ",
+  "t": " sq ft रह जाती है, जो फिट है। इसकी लागत प्रति वॉट "
+ },
+ {
+  "id": "aef5d32237",
+  "en": "% more per watt.",
+  "t": "% ज़्यादा है।"
+ },
+ {
+  "id": "4bae4e8c9f",
+  "en": "<span style=\"color:var(--red)\">Doesn't fit even with the highest-efficiency panel.</span> You'll need to reduce load — turn off some appliances in Step 2 — or accept a smaller system that covers part of your consumption.",
+  "t": "<span style=\"color:var(--red)\">सबसे ज़्यादा दक्षता वाले पैनल से भी फिट नहीं होता।</span> आपको लोड घटाना होगा — स्टेप 2 में कुछ उपकरण बंद करें — या ऐसा छोटा सिस्टम लें जो आपकी खपत का कुछ हिस्सा ही पूरा करे।"
+ },
+ {
+  "id": "66f5da4a99",
+  "en": " kWp system needs <strong>",
+  "t": " kWp सिस्टम को <strong>"
+ },
+ {
+  "id": "8e3a3c2e6a",
+  "en": " sq ft</strong> (",
+  "t": " sq ft</strong> चाहिए ("
+ },
+ {
+  "id": "e5d5f024ab",
+  "en": " m²) — roughly <strong>",
+  "t": " m²) — लगभग <strong>"
+ },
+ {
+  "id": "9bee22beb8",
+  "en": " panels</strong>. Pro: ",
+  "t": " पैनल</strong>। फ़ायदा: "
+ },
+ {
+  "id": "d658188550",
+  "en": "Your off-grid system",
+  "t": "आपका ऑफ-ग्रिड सिस्टम"
+ },
+ {
+  "id": "8dafbfc3ab",
+  "en": "Your hybrid system",
+  "t": "आपका हाइब्रिड सिस्टम"
+ },
+ {
+  "id": "8c6fc15075",
+  "en": "Your on-grid system",
+  "t": "आपका ऑन-ग्रिड सिस्टम"
+ },
+ {
+  "id": "dbe1f3e45e",
+  "en": "Battery is the biggest line item. Note the year-",
+  "t": "बैटरी सबसे बड़ा खर्च है। ध्यान दें: साल "
+ },
+ {
+  "id": "17488185d5",
+  "en": "Itemised — every component and what it costs.",
+  "t": "हर हिस्से का ब्योरा — हर कंपोनेंट और उसकी लागत।"
+ },
+ {
+  "id": "a5a50b8cb9",
+  "en": "Daily load",
+  "t": "रोज़ का लोड"
+ },
+ {
+  "id": "b2b833de55",
+  "en": "System size",
+  "t": "सिस्टम साइज़"
+ },
+ {
+  "id": "1294c3ae6d",
+  "en": " (35% oversized)",
+  "t": " (35% बड़ा रखा गया)"
+ },
+ {
+  "id": "bc8bf1636a",
+  "en": "Area needed",
+  "t": "ज़रूरी जगह"
+ },
+ {
+  "id": "1759076765",
+  "en": "Gross cost",
+  "t": "कुल लागत"
+ },
+ {
+  "id": "5e6cfcb881",
+  "en": "all hardware",
+  "t": "सारा हार्डवेयर"
+ }
+]

@@ -1,0 +1,302 @@
+[
+ {
+  "id": "13650ca373",
+  "en": "<span style=\"color:var(--amber)\">Space fits ",
+  "t": "<span style=\"color:var(--amber)\">ಜಾಗದಲ್ಲಿ "
+ },
+ {
+  "id": "d0cfadbcb2",
+  "en": " kWp, but your sanctioned load caps you at ",
+  "t": " kWp ಹಿಡಿಸುತ್ತದೆ, ಆದರೆ ನಿಮ್ಮ ಮಂಜೂರಾದ ಲೋಡ್ ನಿಮ್ಮನ್ನು "
+ },
+ {
+  "id": "b4abf2d932",
+  "en": " kWp.</span> Switching to ",
+  "t": " kWp ಗೆ ಸೀಮಿತಗೊಳಿಸುತ್ತದೆ.</span> ಪ್ಯಾನೆಲ್ ಅನ್ನು "
+ },
+ {
+  "id": "dcc49f6fa3",
+  "en": " doesn't help — the limit is regulatory, not physical.",
+  "t": " ಗೆ ಬದಲಿಸುವುದರಿಂದ ಪ್ರಯೋಜನವಿಲ್ಲ — ಈ ಮಿತಿ ನಿಯಮಗಳದ್ದು, ಜಾಗದ್ದಲ್ಲ."
+ },
+ {
+  "id": "11fa509fc8",
+  "en": "Your ",
+  "t": "ನಿಮ್ಮ "
+ },
+ {
+  "id": "a233deb00a",
+  "en": " supports the full ",
+  "t": " ಜಾಗದಲ್ಲಿ ಪೂರ್ಣ "
+ },
+ {
+  "id": "80d2032c0d",
+  "en": " kWp with ",
+  "t": " kWp, "
+ },
+ {
+  "id": "cc86d36f25",
+  "en": " panels — about ",
+  "t": " ಪ್ಯಾನೆಲ್‌ಗಳೊಂದಿಗೆ ಹಿಡಿಸುತ್ತದೆ — ಸುಮಾರು "
+ },
+ {
+  "id": "078f0415e0",
+  "en": " panels.",
+  "t": " ಪ್ಯಾನೆಲ್‌ಗಳು."
+ },
+ {
+  "id": "f45bc7d3a1",
+  "en": "% efficiency: your ",
+  "t": "% ದಕ್ಷತೆಯಲ್ಲಿ: ನಿಮ್ಮ "
+ },
+ {
+  "id": "fcc17e1e1c",
+  "en": " yields <strong>",
+  "t": " ಜಾಗದಿಂದ <strong>"
+ },
+ {
+  "id": "139a626adc",
+  "en": " kWp</strong>. A higher-efficiency panel packs more capacity into the same space — switch to TOPCon or Bifacial to raise output without expanding the site. Pro: ",
+  "t": " kWp</strong> ಸಿಗುತ್ತದೆ. ಹೆಚ್ಚು ದಕ್ಷತೆಯ ಪ್ಯಾನೆಲ್ ಅದೇ ಜಾಗದಲ್ಲಿ ಹೆಚ್ಚು ಸಾಮರ್ಥ್ಯ ತುಂಬುತ್ತದೆ — ಸೈಟ್ ವಿಸ್ತರಿಸದೆ ಉತ್ಪಾದನೆ ಹೆಚ್ಚಿಸಲು TOPCon ಅಥವಾ ಬೈಫೇಶಿಯಲ್‌ಗೆ ಬದಲಿಸಿ. ಅನುಕೂಲ: "
+ },
+ {
+  "id": "0e943046a4",
+  "en": ". Con: ",
+  "t": ". ಅನಾನುಕೂಲ: "
+ },
+ {
+  "id": "95cc352d40",
+  "en": "Does it fit your roof?",
+  "t": "ನಿಮ್ಮ ಛಾವಣಿಯಲ್ಲಿ ಹಿಡಿಸುತ್ತದೆಯೇ?"
+ },
+ {
+  "id": "da532f9e3b",
+  "en": "<span style=\"color:var(--green-dk)\">✓ Fits — ",
+  "t": "<span style=\"color:var(--green-dk)\">✓ ಹಿಡಿಸುತ್ತದೆ — "
+ },
+ {
+  "id": "ae4dd78610",
+  "en": " of ",
+  "t": " / "
+ },
+ {
+  "id": "5c2d116cc3",
+  "en": " sq ft</span>",
+  "t": " sq ft</span>"
+ },
+ {
+  "id": "f01a60e99f",
+  "en": "<span style=\"color:var(--red)\">✗ Short by ",
+  "t": "<span style=\"color:var(--red)\">✗ ಕೊರತೆ: "
+ },
+ {
+  "id": "2ee7abebb6",
+  "en": " kWp system needs ",
+  "t": " kWp ಸಿಸ್ಟಮ್‌ಗೆ "
+ },
+ {
+  "id": "a30ba34568",
+  "en": " sq ft. You have ",
+  "t": " sq ft ಬೇಕು. ನಿಮ್ಮ ಬಳಿ "
+ },
+ {
+  "id": "e4d0236c68",
+  "en": " sq ft to spare.",
+  "t": " sq ft ಜಾಗ ಹೆಚ್ಚುವರಿಯಾಗಿ ಉಳಿಯುತ್ತದೆ."
+ },
+ {
+  "id": "2fcece47e7",
+  "en": " <strong>That's enough for another ",
+  "t": " <strong>ಇದರಲ್ಲಿ ಇನ್ನೂ "
+ },
+ {
+  "id": "5e7cd74a33",
+  "en": " kWp</strong> — consider the <em>Earn from Surplus Space</em> path instead.",
+  "t": " kWp</strong> ಹಿಡಿಸುತ್ತದೆ — ಬದಲಿಗೆ <em>ಹೆಚ್ಚುವರಿ ಜಾಗದಿಂದ ಗಳಿಸಿ</em> ಆಯ್ಕೆಯನ್ನು ಪರಿಗಣಿಸಿ."
+ },
+ {
+  "id": "b31eb248fe",
+  "en": "<span style=\"color:var(--red)\">Doesn't fit with ",
+  "t": "<span style=\"color:var(--red)\">ಹಿಡಿಸುವುದಿಲ್ಲ: "
+ },
+ {
+  "id": "2c12414466",
+  "en": ".</span> Switching to <strong>",
+  "t": ".</span> <strong>"
+ },
+ {
+  "id": "fe046c2108",
+  "en": "%) drops the requirement to ",
+  "t": "%) ಗೆ ಬದಲಿಸಿದರೆ ಬೇಕಾದ ಜಾಗ "
+ },
+ {
+  "id": "ee69324c69",
+  "en": " sq ft, which fits. Costs ",
+  "t": " sq ft ಗೆ ಇಳಿಯುತ್ತದೆ, ಅದು ಹಿಡಿಸುತ್ತದೆ. ಪ್ರತಿ ವ್ಯಾಟ್‌ಗೆ "
+ },
+ {
+  "id": "aef5d32237",
+  "en": "% more per watt.",
+  "t": "% ಹೆಚ್ಚು ವೆಚ್ಚ."
+ },
+ {
+  "id": "4bae4e8c9f",
+  "en": "<span style=\"color:var(--red)\">Doesn't fit even with the highest-efficiency panel.</span> You'll need to reduce load — turn off some appliances in Step 2 — or accept a smaller system that covers part of your consumption.",
+  "t": "<span style=\"color:var(--red)\">ಅತಿ ಹೆಚ್ಚು ದಕ್ಷತೆಯ ಪ್ಯಾನೆಲ್‌ನಲ್ಲೂ ಹಿಡಿಸುವುದಿಲ್ಲ.</span> ನೀವು ಲೋಡ್ ಕಡಿಮೆ ಮಾಡಬೇಕು — ಹಂತ 2 ರಲ್ಲಿ ಕೆಲವು ಉಪಕರಣಗಳನ್ನು ಆಫ್ ಮಾಡಿ — ಅಥವಾ ನಿಮ್ಮ ಬಳಕೆಯ ಒಂದು ಭಾಗವನ್ನು ಮಾತ್ರ ಪೂರೈಸುವ ಚಿಕ್ಕ ಸಿಸ್ಟಮ್ ಒಪ್ಪಿಕೊಳ್ಳಬೇಕು."
+ },
+ {
+  "id": "66f5da4a99",
+  "en": " kWp system needs <strong>",
+  "t": " kWp ಸಿಸ್ಟಮ್‌ಗೆ <strong>"
+ },
+ {
+  "id": "8e3a3c2e6a",
+  "en": " sq ft</strong> (",
+  "t": " sq ft</strong> ಬೇಕು ("
+ },
+ {
+  "id": "e5d5f024ab",
+  "en": " m²) — roughly <strong>",
+  "t": " m²) — ಸುಮಾರು <strong>"
+ },
+ {
+  "id": "9bee22beb8",
+  "en": " panels</strong>. Pro: ",
+  "t": " ಪ್ಯಾನೆಲ್‌ಗಳು</strong>. ಅನುಕೂಲ: "
+ },
+ {
+  "id": "d658188550",
+  "en": "Your off-grid system",
+  "t": "ನಿಮ್ಮ ಆಫ್-ಗ್ರಿಡ್ ಸಿಸ್ಟಮ್"
+ },
+ {
+  "id": "8dafbfc3ab",
+  "en": "Your hybrid system",
+  "t": "ನಿಮ್ಮ ಹೈಬ್ರಿಡ್ ಸಿಸ್ಟಮ್"
+ },
+ {
+  "id": "8c6fc15075",
+  "en": "Your on-grid system",
+  "t": "ನಿಮ್ಮ ಆನ್-ಗ್ರಿಡ್ ಸಿಸ್ಟಮ್"
+ },
+ {
+  "id": "dbe1f3e45e",
+  "en": "Battery is the biggest line item. Note the year-",
+  "t": "ಬ್ಯಾಟರಿಯೇ ಅತಿ ದೊಡ್ಡ ವೆಚ್ಚದ ಅಂಶ. ಗಮನಿಸಿ: "
+ },
+ {
+  "id": "601a3c3ce6",
+  "en": " replacement.",
+  "t": " ನೇ ವರ್ಷದಲ್ಲಿ ಅದನ್ನು ಬದಲಾಯಿಸಬೇಕು."
+ },
+ {
+  "id": "17488185d5",
+  "en": "Itemised — every component and what it costs.",
+  "t": "ಪ್ರತಿ ಭಾಗ ಮತ್ತು ಅದರ ವೆಚ್ಚ — ವಿವರವಾಗಿ."
+ },
+ {
+  "id": "a5a50b8cb9",
+  "en": "Daily load",
+  "t": "ದೈನಂದಿನ ಲೋಡ್"
+ },
+ {
+  "id": "b2b833de55",
+  "en": "System size",
+  "t": "ಸಿಸ್ಟಮ್ ಗಾತ್ರ"
+ },
+ {
+  "id": "1294c3ae6d",
+  "en": " (35% oversized)",
+  "t": " (35% ಹೆಚ್ಚುವರಿ ಗಾತ್ರ)"
+ },
+ {
+  "id": "bc8bf1636a",
+  "en": "Area needed",
+  "t": "ಬೇಕಾದ ಜಾಗ"
+ },
+ {
+  "id": "1759076765",
+  "en": "Gross cost",
+  "t": "ಒಟ್ಟು ವೆಚ್ಚ"
+ },
+ {
+  "id": "5e6cfcb881",
+  "en": "all hardware",
+  "t": "ಎಲ್ಲಾ ಹಾರ್ಡ್‌ವೇರ್"
+ },
+ {
+  "id": "066cc347aa",
+  "en": "Subsidy",
+  "t": "ಸಬ್ಸಿಡಿ"
+ },
+ {
+  "id": "1e5a11f45a",
+  "en": "not eligible off-grid",
+  "t": "ಆಫ್-ಗ್ರಿಡ್‌ಗೆ ಅರ್ಹವಲ್ಲ"
+ },
+ {
+  "id": "3c6ae093ef",
+  "en": "PM Surya Ghar subsidy",
+  "t": "PM ಸೂರ್ಯ ಘರ್ ಸಬ್ಸಿಡಿ"
+ },
+ {
+  "id": "dcde140744",
+  "en": "govt. benefit",
+  "t": "ಸರ್ಕಾರಿ ಸೌಲಭ್ಯ"
+ },
+ {
+  "id": "5f04d48ea1",
+  "en": "Net cost",
+  "t": "ನಿವ್ವಳ ವೆಚ್ಚ"
+ },
+ {
+  "id": "4184a5a1fc",
+  "en": "you pay",
+  "t": "ನೀವು ಪಾವತಿಸುವುದು"
+ },
+ {
+  "id": "11609c007b",
+  "en": "<div class=\"cb-row\"><div class=\"cb-k\">Solar panels<small>",
+  "t": "<div class=\"cb-row\"><div class=\"cb-k\">ಸೋಲಾರ್ ಪ್ಯಾನೆಲ್‌ಗಳು<small>"
+ },
+ {
+  "id": "53a2542bd1",
+  "en": "yr warranty</small></div><div class=\"cb-v\">",
+  "t": " ವರ್ಷ ವಾರಂಟಿ</small></div><div class=\"cb-v\">"
+ },
+ {
+  "id": "e365338b7c",
+  "en": "Off-grid inverter with charge controller",
+  "t": "ಚಾರ್ಜ್ ಕಂಟ್ರೋಲರ್ ಸಹಿತ ಆಫ್-ಗ್ರಿಡ್ ಇನ್ವರ್ಟರ್"
+ },
+ {
+  "id": "4f8d327171",
+  "en": "Grid-tied string inverter, anti-islanding",
+  "t": "ಗ್ರಿಡ್-ಟೈಡ್ ಸ್ಟ್ರಿಂಗ್ ಇನ್ವರ್ಟರ್, ಆಂಟಿ-ಐಲ್ಯಾಂಡಿಂಗ್"
+ },
+ {
+  "id": "6d8b71c76a",
+  "en": "<div class=\"cb-row\"><div class=\"cb-k\">Battery bank<small>",
+  "t": "<div class=\"cb-row\"><div class=\"cb-k\">ಬ್ಯಾಟರಿ ಬ್ಯಾಂಕ್<small>"
+ },
+ {
+  "id": "07a173a38a",
+  "en": " kWh · ",
+  "t": " kWh · "
+ },
+ {
+  "id": "810077260f",
+  "en": "yr life · ",
+  "t": " ವರ್ಷ ಬಾಳಿಕೆ · "
+ },
+ {
+  "id": "cee7d1a566",
+  "en": "% DoD</small></div><div class=\"cb-v\">",
+  "t": "% DoD</small></div><div class=\"cb-v\">"
+ },
+ {
+  "id": "eeeed30255",
+  "en": "<div class=\"cb-row\"><div class=\"cb-k\">Mounting structure<small>Galvanised steel, wind-rated</small></div><div class=\"cb-v\">",
+  "t": "<div class=\"cb-row\"><div class=\"cb-k\">ಮೌಂಟಿಂಗ್ ಸ್ಟ್ರಕ್ಚರ್<small>ಗ್ಯಾಲ್ವನೈಸ್ಡ್ ಸ್ಟೀಲ್, ಬಲವಾದ ಗಾಳಿಗೆ ರೇಟ್ ಮಾಡಲಾಗಿದೆ</small></div><div class=\"cb-v\">"
+ }
+]

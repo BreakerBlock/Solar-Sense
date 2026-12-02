@@ -1,0 +1,302 @@
+[
+ {
+  "id": "1e5a11f45a",
+  "en": "not eligible off-grid",
+  "t": "ऑफ-ग्रिड पर लागू नहीं"
+ },
+ {
+  "id": "3c6ae093ef",
+  "en": "PM Surya Ghar subsidy",
+  "t": "पीएम सूर्य घर सब्सिडी"
+ },
+ {
+  "id": "dcde140744",
+  "en": "govt. benefit",
+  "t": "सरकारी लाभ"
+ },
+ {
+  "id": "5f04d48ea1",
+  "en": "Net cost",
+  "t": "शुद्ध लागत"
+ },
+ {
+  "id": "4184a5a1fc",
+  "en": "you pay",
+  "t": "आप चुकाते हैं"
+ },
+ {
+  "id": "11609c007b",
+  "en": "<div class=\"cb-row\"><div class=\"cb-k\">Solar panels<small>",
+  "t": "<div class=\"cb-row\"><div class=\"cb-k\">सोलर पैनल<small>"
+ },
+ {
+  "id": "53a2542bd1",
+  "en": "yr warranty</small></div><div class=\"cb-v\">",
+  "t": " साल वारंटी</small></div><div class=\"cb-v\">"
+ },
+ {
+  "id": "e365338b7c",
+  "en": "Off-grid inverter with charge controller",
+  "t": "चार्ज कंट्रोलर के साथ ऑफ-ग्रिड इन्वर्टर"
+ },
+ {
+  "id": "4f8d327171",
+  "en": "Grid-tied string inverter, anti-islanding",
+  "t": "ग्रिड-टाइड स्ट्रिंग इन्वर्टर, एंटी-आइलैंडिंग"
+ },
+ {
+  "id": "6d8b71c76a",
+  "en": "<div class=\"cb-row\"><div class=\"cb-k\">Battery bank<small>",
+  "t": "<div class=\"cb-row\"><div class=\"cb-k\">बैटरी बैंक<small>"
+ },
+ {
+  "id": "07a173a38a",
+  "en": " kWh · ",
+  "t": " kWh · "
+ },
+ {
+  "id": "810077260f",
+  "en": "yr life · ",
+  "t": " साल लाइफ़ · "
+ },
+ {
+  "id": "cee7d1a566",
+  "en": "% DoD</small></div><div class=\"cb-v\">",
+  "t": "% DoD</small></div><div class=\"cb-v\">"
+ },
+ {
+  "id": "eeeed30255",
+  "en": "<div class=\"cb-row\"><div class=\"cb-k\">Mounting structure<small>Galvanised steel, wind-rated</small></div><div class=\"cb-v\">",
+  "t": "<div class=\"cb-row\"><div class=\"cb-k\">माउंटिंग स्ट्रक्चर<small>गैल्वनाइज़्ड स्टील, तेज़ हवा के लिए रेटेड</small></div><div class=\"cb-v\">"
+ },
+ {
+  "id": "c91ea003c0",
+  "en": "</div></div>\n  <div class=\"cb-row\"><div class=\"cb-k\">Balance of system<small>Cables, DC/AC boxes, earthing, lightning arrestor</small></div><div class=\"cb-v\">",
+  "t": "</div></div>\n  <div class=\"cb-row\"><div class=\"cb-k\">बैलेंस ऑफ़ सिस्टम<small>केबल, DC/AC बॉक्स, अर्थिंग, लाइटनिंग अरेस्टर</small></div><div class=\"cb-v\">"
+ },
+ {
+  "id": "bd7b04a9eb",
+  "en": "</div></div>\n  <div class=\"cb-row\"><div class=\"cb-k\">Installation &amp; commissioning<small>Labour, testing, handover</small></div><div class=\"cb-v\">",
+  "t": "</div></div>\n  <div class=\"cb-row\"><div class=\"cb-k\">इंस्टॉलेशन &amp; कमीशनिंग<small>मज़दूरी, टेस्टिंग, हैंडओवर</small></div><div class=\"cb-v\">"
+ },
+ {
+  "id": "d412de7b92",
+  "en": "<div class=\"cb-row\"><div class=\"cb-k\">Bi-directional meter<small>Required for net metering</small></div><div class=\"cb-v\">",
+  "t": "<div class=\"cb-row\"><div class=\"cb-k\">बाई-डायरेक्शनल मीटर<small>नेट मीटरिंग के लिए ज़रूरी</small></div><div class=\"cb-v\">"
+ },
+ {
+  "id": "d856661dd5",
+  "en": "<div class=\"cb-row\" style=\"border-top:1px solid var(--bd);margin-top:4px;padding-top:11px\"><div class=\"cb-k\"><strong>Gross system cost</strong></div><div class=\"cb-v\">",
+  "t": "<div class=\"cb-row\" style=\"border-top:1px solid var(--bd);margin-top:4px;padding-top:11px\"><div class=\"cb-k\"><strong>सिस्टम की कुल लागत</strong></div><div class=\"cb-v\">"
+ },
+ {
+  "id": "2f5871bef1",
+  "en": "<div class=\"cb-row sub\"><div class=\"cb-k\">Less: PM Surya Ghar subsidy<small>Credited post-commissioning</small></div><div class=\"cb-v\">− ",
+  "t": "<div class=\"cb-row sub\"><div class=\"cb-k\">घटाएं: पीएम सूर्य घर सब्सिडी<small>कमीशनिंग के बाद खाते में आती है</small></div><div class=\"cb-v\">− "
+ },
+ {
+  "id": "716b20309e",
+  "en": "<div class=\"cb-row total\"><div class=\"cb-k\">Net cost to you</div><div class=\"cb-v\">",
+  "t": "<div class=\"cb-row total\"><div class=\"cb-k\">आपकी शुद्ध लागत</div><div class=\"cb-v\">"
+ },
+ {
+  "id": "3b7d12ed7a",
+  "en": "<div class=\"info i-a\" style=\"margin-top:14px\"><strong>Lifetime battery cost:</strong> Your ",
+  "t": "<div class=\"info i-a\" style=\"margin-top:14px\"><strong>पूरी अवधि में बैटरी की लागत:</strong> आपका "
+ },
+ {
+  "id": "a7b7c99e2f",
+  "en": " bank lasts ~",
+  "t": " बैंक ~"
+ },
+ {
+  "id": "229540e37e",
+  "en": " years. Over 25 years you'll replace it <strong>",
+  "t": " साल चलता है। 25 साल में आपको इसे <strong>"
+ },
+ {
+  "id": "953c3b8e4b",
+  "en": "</strong>, adding roughly <strong>",
+  "t": "</strong> बदलना होगा, जिससे आज के पैसे के हिसाब से लगभग <strong>"
+ },
+ {
+  "id": "fb029f9e57",
+  "en": "</strong> in today's money.</div>",
+  "t": "</strong> और खर्च होंगे।</div>"
+ },
+ {
+  "id": "dc51637e36",
+  "en": "Annual benefit",
+  "t": "सालाना फ़ायदा"
+ },
+ {
+  "id": "020d88a697",
+  "en": "bill + diesel saved",
+  "t": "बिल + डीज़ल की बचत"
+ },
+ {
+  "id": "53e0caf7bd",
+  "en": "bill saved + export",
+  "t": "बिल बचत + एक्सपोर्ट"
+ },
+ {
+  "id": "931fa13b47",
+  "en": "Payback period",
+  "t": "पेबैक अवधि"
+ },
+ {
+  "id": "03860c4dfb",
+  "en": "25-yr net benefit",
+  "t": "25 साल का शुद्ध फ़ायदा"
+ },
+ {
+  "id": "4ef1671fa0",
+  "en": "after battery swaps",
+  "t": "बैटरी बदलने के बाद"
+ },
+ {
+  "id": "260b46d038",
+  "en": "\n    <div style=\"display:flex;justify-content:space-between;font-size:11.5px;color:var(--tx3);margin-bottom:4px\"><span>Grid bill avoided</span><span style=\"font-weight:700;color:var(--green-dk)\">₹",
+  "t": "\n    <div style=\"display:flex;justify-content:space-between;font-size:11.5px;color:var(--tx3);margin-bottom:4px\"><span>ग्रिड बिल की बचत</span><span style=\"font-weight:700;color:var(--green-dk)\">₹"
+ },
+ {
+  "id": "24123d787c",
+  "en": "%;background:var(--green)\"></div></div>\n    <div style=\"display:flex;justify-content:space-between;font-size:11.5px;color:var(--tx3);margin:7px 0 4px\"><span>Diesel generator fuel avoided</span><span style=\"font-weight:700;color:var(--amber)\">₹",
+  "t": "%;background:var(--green)\"></div></div>\n    <div style=\"display:flex;justify-content:space-between;font-size:11.5px;color:var(--tx3);margin:7px 0 4px\"><span>डीज़ल जनरेटर के ईंधन की बचत</span><span style=\"font-weight:700;color:var(--amber)\">₹"
+ },
+ {
+  "id": "bb8fbc08c5",
+  "en": "\n    <div style=\"display:flex;justify-content:space-between;font-size:11.5px;color:var(--tx3);margin-bottom:4px\"><span>Self-consumed (",
+  "t": "\n    <div style=\"display:flex;justify-content:space-between;font-size:11.5px;color:var(--tx3);margin-bottom:4px\"><span>खुद इस्तेमाल ("
+ },
+ {
+  "id": "6a714b7e48",
+  "en": " kWh</span><span style=\"font-weight:700;color:var(--green-dk)\">₹",
+  "t": " kWh</span><span style=\"font-weight:700;color:var(--green-dk)\">₹"
+ },
+ {
+  "id": "8215bedec7",
+  "en": "%;background:var(--green)\"></div></div>\n    <div style=\"display:flex;justify-content:space-between;font-size:11.5px;color:var(--tx3);margin:7px 0 4px\"><span>Exported (",
+  "t": "%;background:var(--green)\"></div></div>\n    <div style=\"display:flex;justify-content:space-between;font-size:11.5px;color:var(--tx3);margin:7px 0 4px\"><span>एक्सपोर्ट ("
+ },
+ {
+  "id": "354db82fc2",
+  "en": " kWh</span><span style=\"font-weight:700;color:var(--amber)\">₹",
+  "t": " kWh</span><span style=\"font-weight:700;color:var(--amber)\">₹"
+ },
+ {
+  "id": "88096db26a",
+  "en": "/yr @ ₹",
+  "t": "/साल @ ₹"
+ },
+ {
+  "id": "a1ebeb871c",
+  "en": "<strong>Off-grid economics:</strong> Payback of ",
+  "t": "<strong>ऑफ-ग्रिड का हिसाब:</strong> "
+ },
+ {
+  "id": "bb9f715aed",
+  "en": " years assumes you were running a diesel generator for ~30% of your load at ₹18/unit. Without DG displacement, payback stretches to about ",
+  "t": " साल का पेबैक यह मानकर निकाला गया है कि आप अपने लोड का ~30% डीज़ल जनरेटर से ₹18/यूनिट पर चला रहे थे। जनरेटर की जगह लेने का फ़ायदा न गिनें, तो पेबैक बढ़कर लगभग "
+ },
+ {
+  "id": "f0d0418dda",
+  "en": " years. The real value is <em>uninterrupted power</em>, which is hard to price.",
+  "t": " साल हो जाता है। असली फ़ायदा <em>बिना रुकावट बिजली</em> है, जिसकी कीमत आंकना मुश्किल है।"
+ },
+ {
+  "id": "9d04cc64eb",
+  "en": "<strong>How this works:</strong> You consume ",
+  "t": "<strong>यह कैसे काम करता है:</strong> आप उत्पादन का "
+ },
+ {
+  "id": "0b5d7d4959",
+  "en": "% of generation directly, offsetting ₹",
+  "t": "% सीधे खुद इस्तेमाल करते हैं, जिससे ₹"
+ },
+ {
+  "id": "4633f40af8",
+  "en": "/unit. The surplus ",
+  "t": "/यूनिट की बचत होती है। बची हुई "
+ },
+ {
+  "id": "0c34f6876f",
+  "en": " kWh earns ₹",
+  "t": " kWh से ₹"
+ },
+ {
+  "id": "9e1c01e4e5",
+  "en": "/unit. Self-consumption is always worth more — run heavy loads during daylight.",
+  "t": "/यूनिट की कमाई होती है। खुद इस्तेमाल हमेशा ज़्यादा फ़ायदेमंद है — भारी उपकरण दिन की रोशनी में चलाएं।"
+ },
+ {
+  "id": "5c7a3fdcd4",
+  "en": "Daily generation",
+  "t": "रोज़ का उत्पादन"
+ },
+ {
+  "id": "23c88b3f92",
+  "en": "kWh/day avg",
+  "t": "kWh/दिन औसत"
+ },
+ {
+  "id": "5b3e004e2e",
+  "en": "Annual generation",
+  "t": "सालाना उत्पादन"
+ },
+ {
+  "id": "6e8768cc52",
+  "en": "Solar covers",
+  "t": "सोलर से पूरी"
+ },
+ {
+  "id": "2afc53d5c7",
+  "en": "of your consumption",
+  "t": "आपकी खपत का"
+ },
+ {
+  "id": "31a38a1c2d",
+  "en": "Earning from your ",
+  "t": "कमाई — आपकी "
+ },
+ {
+  "id": "21dda28c14",
+  "en": " · load-capped",
+  "t": " · लोड से सीमित"
+ },
+ {
+  "id": "cd90df913f",
+  "en": "after subsidy/depreciation",
+  "t": "सब्सिडी/डेप्रिसिएशन के बाद"
+ },
+ {
+  "id": "c3a4c2c187",
+  "en": "Annual earnings",
+  "t": "सालाना कमाई"
+ },
+ {
+  "id": "d2f67dc7a3",
+  "en": "saved + sold",
+  "t": "बचत + बिक्री"
+ },
+ {
+  "id": "c086424e85",
+  "en": "Simple payback",
+  "t": "सामान्य पेबैक"
+ },
+ {
+  "id": "21483b37a6",
+  "en": "Annual yield",
+  "t": "सालाना यील्ड"
+ },
+ {
+  "id": "9dbf6c7926",
+  "en": "on net cost",
+  "t": "शुद्ध लागत पर"
+ },
+ {
+  "id": "537b90f42e",
+  "en": "Three-phase string inverter",
+  "t": "थ्री-फ़ेज़ स्ट्रिंग इन्वर्टर"
+ }
+]

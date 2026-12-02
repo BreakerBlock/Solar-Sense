@@ -1,0 +1,302 @@
+[
+ {
+  "id": "188ad04334",
+  "en": "1 day — minimum, sunny climates",
+  "t": "1 ದಿನ — ಕನಿಷ್ಠ, ಬಿಸಿಲಿನ ಹವಾಮಾನ"
+ },
+ {
+  "id": "08ecfbd1fd",
+  "en": "1.5 days — recommended",
+  "t": "1.5 ದಿನ — ಶಿಫಾರಸು"
+ },
+ {
+  "id": "004ce4621c",
+  "en": "2 days — monsoon-safe",
+  "t": "2 ದಿನ — ಮಳೆಗಾಲಕ್ಕೂ ಸುರಕ್ಷಿತ"
+ },
+ {
+  "id": "2aa1a3e7e7",
+  "en": "3 days — remote / critical",
+  "t": "3 ದಿನ — ದೂರದ / ಅತ್ಯಗತ್ಯ ಸ್ಥಳಗಳು"
+ },
+ {
+  "id": "3a9b87b874",
+  "en": "Battery chemistry",
+  "t": "ಬ್ಯಾಟರಿ ರಸಾಯನ (ಕೆಮಿಸ್ಟ್ರಿ)"
+ },
+ {
+  "id": "c86e694f53",
+  "en": "Lead-acid tubular — ₹12k/kWh, 5 yr life",
+  "t": "ಲೆಡ್-ಆಸಿಡ್ ಟ್ಯುಬ್ಯುಲರ್ — ₹12k/kWh, 5 ವರ್ಷ ಬಾಳಿಕೆ"
+ },
+ {
+  "id": "d6030814f4",
+  "en": "Lithium LFP — ₹28k/kWh, 12 yr life",
+  "t": "ಲಿಥಿಯಂ LFP — ₹28k/kWh, 12 ವರ್ಷ ಬಾಳಿಕೆ"
+ },
+ {
+  "id": "96dabb8a46",
+  "en": "Lithium premium — ₹38k/kWh, 15 yr life",
+  "t": "ಲಿಥಿಯಂ ಪ್ರೀಮಿಯಂ — ₹38k/kWh, 15 ವರ್ಷ ಬಾಳಿಕೆ"
+ },
+ {
+  "id": "4be4e551a7",
+  "en": "<strong>Why autonomy matters:</strong> Off-grid systems must survive consecutive cloudy days with zero grid backup. 1.5 days is the practical minimum for most of India; monsoon-heavy regions like Kerala and coastal Karnataka should use 2–3 days.",
+  "t": "<strong>ಆಟೋನಮಿ ಏಕೆ ಮುಖ್ಯ:</strong> ಆಫ್-ಗ್ರಿಡ್ ಸಿಸ್ಟಮ್‌ಗಳು ಗ್ರಿಡ್ ಬ್ಯಾಕಪ್ ಇಲ್ಲದೆ ಸತತ ಮೋಡ ಕವಿದ ದಿನಗಳನ್ನು ತಾಳಿಕೊಳ್ಳಬೇಕು. ಭಾರತದ ಹೆಚ್ಚಿನ ಭಾಗಕ್ಕೆ 1.5 ದಿನ ಪ್ರಾಯೋಗಿಕ ಕನಿಷ್ಠ; ಕೇರಳ ಮತ್ತು ಕರಾವಳಿ ಕರ್ನಾಟಕದಂತಹ ಭಾರೀ ಮಳೆಯ ಪ್ರದೇಶಗಳು 2–3 ದಿನ ಬಳಸಬೇಕು."
+ },
+ {
+  "id": "cea65f5b7b",
+  "en": "What kind of space do you have?",
+  "t": "ನಿಮ್ಮ ಬಳಿ ಯಾವ ರೀತಿಯ ಜಾಗವಿದೆ?"
+ },
+ {
+  "id": "80c02b504d",
+  "en": "🏠 Spare rooftop",
+  "t": "🏠 ಖಾಲಿ ಛಾವಣಿ"
+ },
+ {
+  "id": "da4fba0a15",
+  "en": "500 – 1,500 sq ft · 5–15 kWp",
+  "t": "500 – 1,500 sq ft · 5–15 kWp"
+ },
+ {
+  "id": "69da9691c9",
+  "en": "Large terrace on a home. Residential tariff. PM Surya Ghar subsidy: max ₹78,000.",
+  "t": "ಮನೆಯ ಮೇಲಿನ ದೊಡ್ಡ ಟೆರೇಸ್. ವಸತಿ ವಿದ್ಯುತ್ ದರ. PM ಸೂರ್ಯ ಘರ್ ಸಬ್ಸಿಡಿ: ಗರಿಷ್ಠ ₹78,000."
+ },
+ {
+  "id": "3c7bb1cc3f",
+  "en": "🏢 Commercial roof",
+  "t": "🏢 ವಾಣಿಜ್ಯ ಛಾವಣಿ"
+ },
+ {
+  "id": "d4200f2510",
+  "en": "2,000 – 10,000 sq ft · 20–100 kWp",
+  "t": "2,000 – 10,000 sq ft · 20–100 kWp"
+ },
+ {
+  "id": "9a7429860b",
+  "en": "Warehouse, shop, factory shed. No subsidy, but accelerated depreciation.",
+  "t": "ಗೋದಾಮು, ಅಂಗಡಿ, ಕಾರ್ಖಾನೆ ಶೆಡ್. ಸಬ್ಸಿಡಿ ಇಲ್ಲ, ಆದರೆ ವೇಗವರ್ಧಿತ ಸವಕಳಿ ಲಾಭ."
+ },
+ {
+  "id": "7b1a286c3e",
+  "en": "🌾 Small ground mount",
+  "t": "🌾 ಸಣ್ಣ ಗ್ರೌಂಡ್ ಮೌಂಟ್"
+ },
+ {
+  "id": "05a456e2d4",
+  "en": "0.25 – 2 acres · 50–400 kWp",
+  "t": "0.25 – 2 ಎಕರೆ · 50–400 kWp"
+ },
+ {
+  "id": "f348cda038",
+  "en": "Idle plot. Needs land conversion + full DISCOM application.",
+  "t": "ಖಾಲಿ ಜಮೀನು. ಭೂ ಪರಿವರ್ತನೆ + ಪೂರ್ಣ DISCOM ಅರ್ಜಿ ಅಗತ್ಯ."
+ },
+ {
+  "id": "35aecc35be",
+  "en": "Your space",
+  "t": "ನಿಮ್ಮ ಜಾಗ"
+ },
+ {
+  "id": "eb9dcd67b6",
+  "en": "Available shadow-free area (sq ft)",
+  "t": "ಲಭ್ಯವಿರುವ ನೆರಳಿಲ್ಲದ ಜಾಗ (sq ft)"
+ },
+ {
+  "id": "aa3b9f8fbc",
+  "en": "Your own daily consumption (kWh)",
+  "t": "ನಿಮ್ಮ ಸ್ವಂತ ದೈನಂದಿನ ಬಳಕೆ (kWh)"
+ },
+ {
+  "id": "f9df96be60",
+  "en": "Monthly bill ÷ tariff ÷ 30. Units you consume are worth more than units you sell.",
+  "t": "ಮಾಸಿಕ ಬಿಲ್ ÷ ವಿದ್ಯುತ್ ದರ ÷ 30. ನೀವು ಬಳಸುವ ಯೂನಿಟ್‌ಗಳು ನೀವು ಮಾರುವ ಯೂನಿಟ್‌ಗಳಿಗಿಂತ ಹೆಚ್ಚು ಮೌಲ್ಯದವು."
+ },
+ {
+  "id": "630eb0a44e",
+  "en": "Grid connection",
+  "t": "ಗ್ರಿಡ್ ಸಂಪರ್ಕ"
+ },
+ {
+  "id": "ca75b8c9ea",
+  "en": "Sanctioned load (kW) <span style=\"font-weight:400;color:var(--tx3)\">check your bill</span>",
+  "t": "ಮಂಜೂರಾದ ಲೋಡ್ (kW) <span style=\"font-weight:400;color:var(--tx3)\">ನಿಮ್ಮ ಬಿಲ್ ನೋಡಿ</span>"
+ },
+ {
+  "id": "4f2e418ab6",
+  "en": "State export cap (% of sanctioned load)",
+  "t": "ರಾಜ್ಯದ ಎಕ್ಸ್‌ಪೋರ್ಟ್ ಮಿತಿ (ಮಂಜೂರಾದ ಲೋಡ್‌ನ %)"
+ },
+ {
+  "id": "ebb90f5530",
+  "en": "100% — conservative (most states)",
+  "t": "100% — ಎಚ್ಚರಿಕೆಯ ಅಂದಾಜು (ಹೆಚ್ಚಿನ ರಾಜ್ಯಗಳು)"
+ },
+ {
+  "id": "0095347d49",
+  "en": "150% — common allowance",
+  "t": "150% — ಸಾಮಾನ್ಯ ಅನುಮತಿ"
+ },
+ {
+  "id": "faa50085c8",
+  "en": "200% — liberal (select DISCOMs)",
+  "t": "200% — ಉದಾರ (ಕೆಲವು DISCOM ಗಳು)"
+ },
+ {
+  "id": "f7e2fba2ba",
+  "en": "No cap — ground mount / open access",
+  "t": "ಮಿತಿ ಇಲ್ಲ — ಗ್ರೌಂಡ್ ಮೌಂಟ್ / ಓಪನ್ ಆಕ್ಸೆಸ್"
+ },
+ {
+  "id": "7f2c69a9bc",
+  "en": "Self-consumption",
+  "t": "ಸ್ವಂತ ಬಳಕೆ"
+ },
+ {
+  "id": "44940a62e6",
+  "en": "How much of your generation will you use yourself? <strong id=\"selfLbl\">—</strong>",
+  "t": "ನಿಮ್ಮ ಉತ್ಪಾದನೆಯಲ್ಲಿ ಎಷ್ಟನ್ನು ನೀವೇ ಬಳಸುತ್ತೀರಿ? <strong id=\"selfLbl\">—</strong>"
+ },
+ {
+  "id": "394129dc81",
+  "en": "Continue to panels →",
+  "t": "ಪ್ಯಾನೆಲ್‌ಗಳಿಗೆ ಮುಂದುವರಿಯಿರಿ →"
+ },
+ {
+  "id": "967c59bc1e",
+  "en": "← Back to purchase type",
+  "t": "← ಖರೀದಿ ಪ್ರಕಾರಕ್ಕೆ ಹಿಂತಿರುಗಿ"
+ },
+ {
+  "id": "1203d7cfa7",
+  "en": "Step Three",
+  "t": "ಮೂರನೇ ಹಂತ"
+ },
+ {
+  "id": "f37b083a6e",
+  "en": "Choose your panel technology",
+  "t": "ನಿಮ್ಮ ಪ್ಯಾನೆಲ್ ತಂತ್ರಜ್ಞಾನ ಆಯ್ಕೆಮಾಡಿ"
+ },
+ {
+  "id": "f736818885",
+  "en": "Panel type",
+  "t": "ಪ್ಯಾನೆಲ್ ಪ್ರಕಾರ"
+ },
+ {
+  "id": "5afe171c97",
+  "en": "Higher efficiency means less area for the same output — matters most when space is tight.",
+  "t": "ಹೆಚ್ಚಿನ ದಕ್ಷತೆ ಎಂದರೆ ಅದೇ ಉತ್ಪಾದನೆಗೆ ಕಡಿಮೆ ಜಾಗ — ಜಾಗ ಕಡಿಮೆ ಇರುವಾಗ ಇದು ಹೆಚ್ಚು ಮುಖ್ಯ."
+ },
+ {
+  "id": "770c671376",
+  "en": "Does it fit your roof?",
+  "t": "ನಿಮ್ಮ ಛಾವಣಿಯಲ್ಲಿ ಹಿಡಿಸುತ್ತದೆಯೇ?"
+ },
+ {
+  "id": "bea65c438c",
+  "en": "See results →",
+  "t": "ಫಲಿತಾಂಶಗಳನ್ನು ನೋಡಿ →"
+ },
+ {
+  "id": "428d0d2bfe",
+  "en": "← Back to configure",
+  "t": "← ಕಾನ್ಫಿಗರ್‌ಗೆ ಹಿಂತಿರುಗಿ"
+ },
+ {
+  "id": "03f8c075ba",
+  "en": "Step Four",
+  "t": "ನಾಲ್ಕನೇ ಹಂತ"
+ },
+ {
+  "id": "744c6ac1b3",
+  "en": "Your system",
+  "t": "ನಿಮ್ಮ ಸಿಸ್ಟಮ್"
+ },
+ {
+  "id": "5b30f7fcb8",
+  "en": "Cost breakdown",
+  "t": "ವೆಚ್ಚದ ವಿವರ"
+ },
+ {
+  "id": "95b4e8b0dc",
+  "en": "Itemised — every component and what it costs.",
+  "t": "ಪ್ರತಿ ಭಾಗ ಮತ್ತು ಅದರ ವೆಚ್ಚ — ವಿವರವಾಗಿ."
+ },
+ {
+  "id": "b3463ea226",
+  "en": "Savings &amp; payback",
+  "t": "ಉಳಿತಾಯ &amp; ಪೇಬ್ಯಾಕ್"
+ },
+ {
+  "id": "51f66f8dcb",
+  "en": "Energy split",
+  "t": "ಶಕ್ತಿ ಹಂಚಿಕೆ"
+ },
+ {
+  "id": "8d57296ca4",
+  "en": "Generation pattern",
+  "t": "ಉತ್ಪಾದನೆಯ ಮಾದರಿ"
+ },
+ {
+  "id": "3d8f5a2015",
+  "en": "Monthly output based on your location's irradiance profile.",
+  "t": "ನಿಮ್ಮ ಸ್ಥಳದ ಸೌರ ವಿಕಿರಣ (irradiance) ಪ್ರೊಫೈಲ್ ಆಧರಿಸಿ ಮಾಸಿಕ ಉತ್ಪಾದನೆ."
+ },
+ {
+  "id": "8e79470533",
+  "en": "Environmental impact",
+  "t": "ಪರಿಸರದ ಮೇಲಿನ ಪರಿಣಾಮ"
+ },
+ {
+  "id": "b45de92a7b",
+  "en": "CO₂ emissions mitigated (25 yrs)",
+  "t": "ತಪ್ಪಿಸಿದ CO₂ ಹೊರಸೂಸುವಿಕೆ (25 ವರ್ಷ)"
+ },
+ {
+  "id": "ed0b22a283",
+  "en": "Trees planted equivalent",
+  "t": "ನೆಟ್ಟ ಮರಗಳಿಗೆ ಸಮಾನ"
+ },
+ {
+  "id": "5b7cefbcad",
+  "en": "Where your money comes from",
+  "t": "ನಿಮ್ಮ ಹಣ ಎಲ್ಲಿಂದ ಬರುತ್ತದೆ"
+ },
+ {
+  "id": "8edfef58c3",
+  "en": "Self-consumed units avoid your tariff. Exported units earn the buyback rate — always lower.",
+  "t": "ಸ್ವಂತ ಬಳಕೆಯ ಯೂನಿಟ್‌ಗಳು ನಿಮ್ಮ ವಿದ್ಯುತ್ ದರವನ್ನು ಉಳಿಸುತ್ತವೆ. ಎಕ್ಸ್‌ಪೋರ್ಟ್ ಯೂನಿಟ್‌ಗಳಿಗೆ ಬೈಬ್ಯಾಕ್ ದರ ಸಿಗುತ್ತದೆ — ಅದು ಯಾವಾಗಲೂ ಕಡಿಮೆ."
+ },
+ {
+  "id": "b91dfcc695",
+  "en": "Returns",
+  "t": "ಆದಾಯ"
+ },
+ {
+  "id": "690a4e61f2",
+  "en": "25-year cumulative earnings",
+  "t": "25 ವರ್ಷಗಳ ಒಟ್ಟು ಗಳಿಕೆ"
+ },
+ {
+  "id": "b757e2736a",
+  "en": "Assumes panel degradation and 3% annual tariff escalation. Bar height = cumulative net position.",
+  "t": "ಪ್ಯಾನೆಲ್ ಕ್ಷೀಣತೆ ಮತ್ತು ವಾರ್ಷಿಕ 3% ವಿದ್ಯುತ್ ದರ ಏರಿಕೆ ಊಹಿಸಲಾಗಿದೆ. ಬಾರ್ ಎತ್ತರ = ಒಟ್ಟು ನಿವ್ವಳ ಸ್ಥಿತಿ."
+ },
+ {
+  "id": "adc69cce50",
+  "en": "<span>Yr 1</span><span>Yr 13</span><span>Yr 25</span>",
+  "t": "<span>ವರ್ಷ 1</span><span>ವರ್ಷ 13</span><span>ವರ್ಷ 25</span>"
+ },
+ {
+  "id": "dcc1c13da9",
+  "en": "CO₂ mitigated (25 yrs)",
+  "t": "ತಪ್ಪಿಸಿದ CO₂ (25 ವರ್ಷ)"
+ },
+ {
+  "id": "512fce944b",
+  "en": "The computation is indicative in nature. Generation and financial savings may vary based on actual solar irradiation, panel efficiency, shading, and local grid conditions. Subsidy amounts are as per PM Surya Ghar Muft Bijli Yojana guidelines for residential consumers and are subject to change. Export caps and buyback rates vary by DISCOM. Consult a certified solar advisor for a precise assessment.",
+  "t": "ಈ ಲೆಕ್ಕಾಚಾರ ಸೂಚಕ ಸ್ವರೂಪದ್ದು. ನಿಜವಾದ ಸೌರ ವಿಕಿರಣ, ಪ್ಯಾನೆಲ್ ದಕ್ಷತೆ, ನೆರಳು ಮತ್ತು ಸ್ಥಳೀಯ ಗ್ರಿಡ್ ಸ್ಥಿತಿಗಳನ್ನು ಅವಲಂಬಿಸಿ ಉತ್ಪಾದನೆ ಮತ್ತು ಆರ್ಥಿಕ ಉಳಿತಾಯ ಬದಲಾಗಬಹುದು. ಸಬ್ಸಿಡಿ ಮೊತ್ತಗಳು ವಸತಿ ಗ್ರಾಹಕರಿಗಾಗಿ PM ಸೂರ್ಯ ಘರ್ ಮುಫ್ತ್ ಬಿಜ್ಲಿ ಯೋಜನೆ ಮಾರ್ಗಸೂಚಿಗಳ ಪ್ರಕಾರ ಇವೆ ಮತ್ತು ಬದಲಾವಣೆಗೆ ಒಳಪಟ್ಟಿವೆ. ಎಕ್ಸ್‌ಪೋರ್ಟ್ ಮಿತಿಗಳು ಮತ್ತು ಬೈಬ್ಯಾಕ್ ದರಗಳು DISCOM ಅನುಸಾರ ಬದಲಾಗುತ್ತವೆ. ನಿಖರ ಮೌಲ್ಯಮಾಪನಕ್ಕಾಗಿ ಪ್ರಮಾಣೀಕೃತ ಸೋಲಾರ್ ಸಲಹೆಗಾರರನ್ನು ಸಂಪರ್ಕಿಸಿ."
+ }
+]

@@ -1,0 +1,302 @@
+[
+ {
+  "id": "004ce4621c",
+  "en": "2 days — monsoon-safe",
+  "t": "2 दिवस — पावसाळ्यासाठी सुरक्षित"
+ },
+ {
+  "id": "2aa1a3e7e7",
+  "en": "3 days — remote / critical",
+  "t": "3 दिवस — दुर्गम / अत्यावश्यक"
+ },
+ {
+  "id": "3a9b87b874",
+  "en": "Battery chemistry",
+  "t": "बॅटरीचा प्रकार"
+ },
+ {
+  "id": "c86e694f53",
+  "en": "Lead-acid tubular — ₹12k/kWh, 5 yr life",
+  "t": "लेड-ॲसिड ट्युब्युलर — ₹12k/kWh, 5 वर्षे आयुष्य"
+ },
+ {
+  "id": "d6030814f4",
+  "en": "Lithium LFP — ₹28k/kWh, 12 yr life",
+  "t": "लिथियम LFP — ₹28k/kWh, 12 वर्षे आयुष्य"
+ },
+ {
+  "id": "96dabb8a46",
+  "en": "Lithium premium — ₹38k/kWh, 15 yr life",
+  "t": "लिथियम प्रीमियम — ₹38k/kWh, 15 वर्षे आयुष्य"
+ },
+ {
+  "id": "4be4e551a7",
+  "en": "<strong>Why autonomy matters:</strong> Off-grid systems must survive consecutive cloudy days with zero grid backup. 1.5 days is the practical minimum for most of India; monsoon-heavy regions like Kerala and coastal Karnataka should use 2–3 days.",
+  "t": "<strong>स्वावलंबन का महत्त्वाचे:</strong> ऑफ-ग्रिड सिस्टमला ग्रिडच्या कोणत्याही बॅकअपशिवाय सलग ढगाळ दिवस निभावून न्यावे लागतात. बहुतेक भारतासाठी 1.5 दिवस हे व्यावहारिक किमान आहे; केरळ आणि किनारी कर्नाटकसारख्या जोरदार पावसाच्या भागांत 2–3 दिवस धरावेत."
+ },
+ {
+  "id": "cea65f5b7b",
+  "en": "What kind of space do you have?",
+  "t": "तुमच्याकडे कोणत्या प्रकारची जागा आहे?"
+ },
+ {
+  "id": "80c02b504d",
+  "en": "🏠 Spare rooftop",
+  "t": "🏠 रिकामे छत"
+ },
+ {
+  "id": "da4fba0a15",
+  "en": "500 – 1,500 sq ft · 5–15 kWp",
+  "t": "500 – 1,500 sq ft · 5–15 kWp"
+ },
+ {
+  "id": "69da9691c9",
+  "en": "Large terrace on a home. Residential tariff. PM Surya Ghar subsidy: max ₹78,000.",
+  "t": "घरावरील मोठी टेरेस. निवासी वीज दर. PM सूर्य घर सबसिडी: कमाल ₹78,000."
+ },
+ {
+  "id": "3c7bb1cc3f",
+  "en": "🏢 Commercial roof",
+  "t": "🏢 व्यावसायिक छत"
+ },
+ {
+  "id": "d4200f2510",
+  "en": "2,000 – 10,000 sq ft · 20–100 kWp",
+  "t": "2,000 – 10,000 sq ft · 20–100 kWp"
+ },
+ {
+  "id": "9a7429860b",
+  "en": "Warehouse, shop, factory shed. No subsidy, but accelerated depreciation.",
+  "t": "गोदाम, दुकान, कारखान्याची शेड. सबसिडी नाही, पण ॲक्सिलरेटेड डेप्रिसिएशन."
+ },
+ {
+  "id": "7b1a286c3e",
+  "en": "🌾 Small ground mount",
+  "t": "🌾 लहान ग्राउंड माउंट"
+ },
+ {
+  "id": "05a456e2d4",
+  "en": "0.25 – 2 acres · 50–400 kWp",
+  "t": "0.25 – 2 एकर · 50–400 kWp"
+ },
+ {
+  "id": "f348cda038",
+  "en": "Idle plot. Needs land conversion + full DISCOM application.",
+  "t": "पडीक प्लॉट. जमिनीचा वापर बदल (NA) + पूर्ण DISCOM अर्ज आवश्यक."
+ },
+ {
+  "id": "35aecc35be",
+  "en": "Your space",
+  "t": "तुमची जागा"
+ },
+ {
+  "id": "eb9dcd67b6",
+  "en": "Available shadow-free area (sq ft)",
+  "t": "उपलब्ध सावलीविरहित क्षेत्र (sq ft)"
+ },
+ {
+  "id": "aa3b9f8fbc",
+  "en": "Your own daily consumption (kWh)",
+  "t": "तुमचा स्वतःचा रोजचा वापर (kWh)"
+ },
+ {
+  "id": "f9df96be60",
+  "en": "Monthly bill ÷ tariff ÷ 30. Units you consume are worth more than units you sell.",
+  "t": "मासिक बिल ÷ वीज दर ÷ 30. तुम्ही वापरलेल्या युनिटची किंमत विकलेल्या युनिटपेक्षा जास्त असते."
+ },
+ {
+  "id": "630eb0a44e",
+  "en": "Grid connection",
+  "t": "ग्रिड कनेक्शन"
+ },
+ {
+  "id": "ca75b8c9ea",
+  "en": "Sanctioned load (kW) <span style=\"font-weight:400;color:var(--tx3)\">check your bill</span>",
+  "t": "मंजूर लोड (kW) <span style=\"font-weight:400;color:var(--tx3)\">तुमचे बिल तपासा</span>"
+ },
+ {
+  "id": "4f2e418ab6",
+  "en": "State export cap (% of sanctioned load)",
+  "t": "राज्याची एक्सपोर्ट मर्यादा (मंजूर लोडच्या %)"
+ },
+ {
+  "id": "ebb90f5530",
+  "en": "100% — conservative (most states)",
+  "t": "100% — सावध (बहुतेक राज्ये)"
+ },
+ {
+  "id": "0095347d49",
+  "en": "150% — common allowance",
+  "t": "150% — सामान्य परवानगी"
+ },
+ {
+  "id": "faa50085c8",
+  "en": "200% — liberal (select DISCOMs)",
+  "t": "200% — उदार (काही DISCOM)"
+ },
+ {
+  "id": "f7e2fba2ba",
+  "en": "No cap — ground mount / open access",
+  "t": "मर्यादा नाही — ग्राउंड माउंट / ओपन ॲक्सेस"
+ },
+ {
+  "id": "7f2c69a9bc",
+  "en": "Self-consumption",
+  "t": "स्वतःचा वापर"
+ },
+ {
+  "id": "44940a62e6",
+  "en": "How much of your generation will you use yourself? <strong id=\"selfLbl\">—</strong>",
+  "t": "तुमच्या उत्पादनापैकी किती वीज तुम्ही स्वतः वापराल? <strong id=\"selfLbl\">—</strong>"
+ },
+ {
+  "id": "394129dc81",
+  "en": "Continue to panels →",
+  "t": "पॅनलकडे पुढे जा →"
+ },
+ {
+  "id": "967c59bc1e",
+  "en": "← Back to purchase type",
+  "t": "← खरेदीच्या प्रकाराकडे परत"
+ },
+ {
+  "id": "1203d7cfa7",
+  "en": "Step Three",
+  "t": "तिसरी पायरी"
+ },
+ {
+  "id": "f37b083a6e",
+  "en": "Choose your panel technology",
+  "t": "तुमचे पॅनल तंत्रज्ञान निवडा"
+ },
+ {
+  "id": "f736818885",
+  "en": "Panel type",
+  "t": "पॅनलचा प्रकार"
+ },
+ {
+  "id": "5afe171c97",
+  "en": "Higher efficiency means less area for the same output — matters most when space is tight.",
+  "t": "जास्त कार्यक्षमता म्हणजे तेवढ्याच उत्पादनासाठी कमी जागा — जागा कमी असताना हे सर्वात महत्त्वाचे ठरते."
+ },
+ {
+  "id": "770c671376",
+  "en": "Does it fit your roof?",
+  "t": "तुमच्या छतावर बसेल का?"
+ },
+ {
+  "id": "bea65c438c",
+  "en": "See results →",
+  "t": "निकाल पाहा →"
+ },
+ {
+  "id": "428d0d2bfe",
+  "en": "← Back to configure",
+  "t": "← कॉन्फिगरेशनकडे परत"
+ },
+ {
+  "id": "03f8c075ba",
+  "en": "Step Four",
+  "t": "चौथी पायरी"
+ },
+ {
+  "id": "744c6ac1b3",
+  "en": "Your system",
+  "t": "तुमची सिस्टम"
+ },
+ {
+  "id": "5b30f7fcb8",
+  "en": "Cost breakdown",
+  "t": "खर्चाचा तपशील"
+ },
+ {
+  "id": "95b4e8b0dc",
+  "en": "Itemised — every component and what it costs.",
+  "t": "प्रत्येक घटक आणि त्याचा खर्च — सविस्तर."
+ },
+ {
+  "id": "b3463ea226",
+  "en": "Savings &amp; payback",
+  "t": "बचत &amp; पेबॅक"
+ },
+ {
+  "id": "51f66f8dcb",
+  "en": "Energy split",
+  "t": "ऊर्जेची विभागणी"
+ },
+ {
+  "id": "8d57296ca4",
+  "en": "Generation pattern",
+  "t": "वीजनिर्मितीचा पॅटर्न"
+ },
+ {
+  "id": "3d8f5a2015",
+  "en": "Monthly output based on your location's irradiance profile.",
+  "t": "तुमच्या ठिकाणाच्या सूर्यप्रकाश प्रोफाइलवर आधारित मासिक उत्पादन."
+ },
+ {
+  "id": "8e79470533",
+  "en": "Environmental impact",
+  "t": "पर्यावरणावरील परिणाम"
+ },
+ {
+  "id": "b45de92a7b",
+  "en": "CO₂ emissions mitigated (25 yrs)",
+  "t": "टाळलेले CO₂ उत्सर्जन (25 वर्षे)"
+ },
+ {
+  "id": "ed0b22a283",
+  "en": "Trees planted equivalent",
+  "t": "लावलेल्या झाडांच्या समतुल्य"
+ },
+ {
+  "id": "5b7cefbcad",
+  "en": "Where your money comes from",
+  "t": "तुमचे पैसे कुठून येतात"
+ },
+ {
+  "id": "8edfef58c3",
+  "en": "Self-consumed units avoid your tariff. Exported units earn the buyback rate — always lower.",
+  "t": "स्वतः वापरलेल्या युनिटमुळे तुमच्या वीज दराचा खर्च टळतो. एक्सपोर्ट केलेल्या युनिटना बायबॅक दर मिळतो — जो नेहमी कमी असतो."
+ },
+ {
+  "id": "b91dfcc695",
+  "en": "Returns",
+  "t": "परतावा"
+ },
+ {
+  "id": "690a4e61f2",
+  "en": "25-year cumulative earnings",
+  "t": "25 वर्षांची एकूण कमाई"
+ },
+ {
+  "id": "b757e2736a",
+  "en": "Assumes panel degradation and 3% annual tariff escalation. Bar height = cumulative net position.",
+  "t": "पॅनलची कार्यक्षमता घट आणि वीज दरात दरवर्षी 3% वाढ गृहीत धरली आहे. बारची उंची = एकत्रित निव्वळ स्थिती."
+ },
+ {
+  "id": "adc69cce50",
+  "en": "<span>Yr 1</span><span>Yr 13</span><span>Yr 25</span>",
+  "t": "<span>वर्ष 1</span><span>वर्ष 13</span><span>वर्ष 25</span>"
+ },
+ {
+  "id": "dcc1c13da9",
+  "en": "CO₂ mitigated (25 yrs)",
+  "t": "टाळलेले CO₂ (25 वर्षे)"
+ },
+ {
+  "id": "512fce944b",
+  "en": "The computation is indicative in nature. Generation and financial savings may vary based on actual solar irradiation, panel efficiency, shading, and local grid conditions. Subsidy amounts are as per PM Surya Ghar Muft Bijli Yojana guidelines for residential consumers and are subject to change. Export caps and buyback rates vary by DISCOM. Consult a certified solar advisor for a precise assessment.",
+  "t": "हे गणित फक्त अंदाजासाठी आहे. प्रत्यक्ष सूर्यप्रकाश, पॅनलची कार्यक्षमता, सावली आणि स्थानिक ग्रिडच्या परिस्थितीनुसार वीजनिर्मिती आणि आर्थिक बचत बदलू शकते. सबसिडीची रक्कम निवासी ग्राहकांसाठीच्या PM सूर्य घर मोफत वीज योजनेच्या मार्गदर्शक तत्त्वांनुसार आहे आणि ती बदलू शकते. एक्सपोर्ट मर्यादा आणि बायबॅक दर DISCOM नुसार वेगवेगळे असतात. अचूक मूल्यमापनासाठी प्रमाणित सोलर सल्लागाराचा सल्ला घ्या."
+ },
+ {
+  "id": "cfc3da3b65",
+  "en": "Optional",
+  "t": "ऐच्छिक"
+ },
+ {
+  "id": "c92191a841",
+  "en": "Want 3 free quotes from verified installers?",
+  "t": "व्हेरिफाइड इंस्टॉलरकडून 3 मोफत कोटेशन हवी आहेत का?"
+ }
+]

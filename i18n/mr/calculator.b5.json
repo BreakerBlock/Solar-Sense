@@ -1,0 +1,277 @@
+[
+ {
+  "id": "2ee7abebb6",
+  "en": " kWp system needs ",
+  "t": " kWp सिस्टमला "
+ },
+ {
+  "id": "a30ba34568",
+  "en": " sq ft. You have ",
+  "t": " sq ft जागा लागते. तुमच्याकडे "
+ },
+ {
+  "id": "e4d0236c68",
+  "en": " sq ft to spare.",
+  "t": " sq ft जागा जास्तीची आहे."
+ },
+ {
+  "id": "2fcece47e7",
+  "en": " <strong>That's enough for another ",
+  "t": " <strong>त्यात आणखी "
+ },
+ {
+  "id": "5e7cd74a33",
+  "en": " kWp</strong> — consider the <em>Earn from Surplus Space</em> path instead.",
+  "t": " kWp</strong> बसू शकते — त्याऐवजी <em>अतिरिक्त जागेतून कमाई</em> हा पर्याय विचारात घ्या."
+ },
+ {
+  "id": "b31eb248fe",
+  "en": "<span style=\"color:var(--red)\">Doesn't fit with ",
+  "t": "<span style=\"color:var(--red)\">या पॅनलने जागा पुरत नाही: "
+ },
+ {
+  "id": "2c12414466",
+  "en": ".</span> Switching to <strong>",
+  "t": ".</span> त्याऐवजी <strong>"
+ },
+ {
+  "id": "fe046c2108",
+  "en": "%) drops the requirement to ",
+  "t": "%) वापरल्यास आवश्यक जागा "
+ },
+ {
+  "id": "ee69324c69",
+  "en": " sq ft, which fits. Costs ",
+  "t": " sq ft पर्यंत कमी होते, जी बसते. याचा खर्च प्रति वॉट "
+ },
+ {
+  "id": "aef5d32237",
+  "en": "% more per watt.",
+  "t": "% जास्त आहे."
+ },
+ {
+  "id": "4bae4e8c9f",
+  "en": "<span style=\"color:var(--red)\">Doesn't fit even with the highest-efficiency panel.</span> You'll need to reduce load — turn off some appliances in Step 2 — or accept a smaller system that covers part of your consumption.",
+  "t": "<span style=\"color:var(--red)\">सर्वाधिक कार्यक्षमतेचा पॅनल वापरूनही जागा पुरत नाही.</span> तुम्हाला लोड कमी करावा लागेल — पायरी 2 मध्ये काही उपकरणे बंद करा — किंवा तुमच्या वापराचा काही भागच भागवणारी लहान सिस्टम स्वीकारावी लागेल."
+ },
+ {
+  "id": "66f5da4a99",
+  "en": " kWp system needs <strong>",
+  "t": " kWp सिस्टमला <strong>"
+ },
+ {
+  "id": "8e3a3c2e6a",
+  "en": " sq ft</strong> (",
+  "t": " sq ft</strong> ("
+ },
+ {
+  "id": "e5d5f024ab",
+  "en": " m²) — roughly <strong>",
+  "t": " m²) जागा लागते — सुमारे <strong>"
+ },
+ {
+  "id": "9bee22beb8",
+  "en": " panels</strong>. Pro: ",
+  "t": " पॅनल</strong>. फायदा: "
+ },
+ {
+  "id": "d658188550",
+  "en": "Your off-grid system",
+  "t": "तुमची ऑफ-ग्रिड सिस्टम"
+ },
+ {
+  "id": "8dafbfc3ab",
+  "en": "Your hybrid system",
+  "t": "तुमची हायब्रिड सिस्टम"
+ },
+ {
+  "id": "8c6fc15075",
+  "en": "Your on-grid system",
+  "t": "तुमची ऑन-ग्रिड सिस्टम"
+ },
+ {
+  "id": "dbe1f3e45e",
+  "en": "Battery is the biggest line item. Note the year-",
+  "t": "बॅटरी हा सर्वात मोठा खर्च आहे. वर्ष "
+ },
+ {
+  "id": "601a3c3ce6",
+  "en": " replacement.",
+  "t": " मध्ये बॅटरी बदलावी लागेल, हे लक्षात घ्या."
+ },
+ {
+  "id": "17488185d5",
+  "en": "Itemised — every component and what it costs.",
+  "t": "सविस्तर — प्रत्येक घटक आणि त्याचा खर्च."
+ },
+ {
+  "id": "a5a50b8cb9",
+  "en": "Daily load",
+  "t": "रोजचा लोड"
+ },
+ {
+  "id": "b2b833de55",
+  "en": "System size",
+  "t": "सिस्टमचा आकार"
+ },
+ {
+  "id": "1294c3ae6d",
+  "en": " (35% oversized)",
+  "t": " (35% जास्त आकार)"
+ },
+ {
+  "id": "bc8bf1636a",
+  "en": "Area needed",
+  "t": "लागणारी जागा"
+ },
+ {
+  "id": "1759076765",
+  "en": "Gross cost",
+  "t": "एकूण खर्च"
+ },
+ {
+  "id": "5e6cfcb881",
+  "en": "all hardware",
+  "t": "सर्व हार्डवेअर"
+ },
+ {
+  "id": "066cc347aa",
+  "en": "Subsidy",
+  "t": "सबसिडी"
+ },
+ {
+  "id": "1e5a11f45a",
+  "en": "not eligible off-grid",
+  "t": "ऑफ-ग्रिडसाठी पात्र नाही"
+ },
+ {
+  "id": "3c6ae093ef",
+  "en": "PM Surya Ghar subsidy",
+  "t": "PM सूर्य घर सबसिडी"
+ },
+ {
+  "id": "dcde140744",
+  "en": "govt. benefit",
+  "t": "सरकारी लाभ"
+ },
+ {
+  "id": "5f04d48ea1",
+  "en": "Net cost",
+  "t": "निव्वळ खर्च"
+ },
+ {
+  "id": "4184a5a1fc",
+  "en": "you pay",
+  "t": "तुम्ही भरता"
+ },
+ {
+  "id": "11609c007b",
+  "en": "<div class=\"cb-row\"><div class=\"cb-k\">Solar panels<small>",
+  "t": "<div class=\"cb-row\"><div class=\"cb-k\">सोलर पॅनल<small>"
+ },
+ {
+  "id": "53a2542bd1",
+  "en": "yr warranty</small></div><div class=\"cb-v\">",
+  "t": " वर्षे वॉरंटी</small></div><div class=\"cb-v\">"
+ },
+ {
+  "id": "e365338b7c",
+  "en": "Off-grid inverter with charge controller",
+  "t": "चार्ज कंट्रोलरसह ऑफ-ग्रिड इन्व्हर्टर"
+ },
+ {
+  "id": "4f8d327171",
+  "en": "Grid-tied string inverter, anti-islanding",
+  "t": "ग्रिड-टाइड स्ट्रिंग इन्व्हर्टर, अँटी-आयलंडिंग"
+ },
+ {
+  "id": "6d8b71c76a",
+  "en": "<div class=\"cb-row\"><div class=\"cb-k\">Battery bank<small>",
+  "t": "<div class=\"cb-row\"><div class=\"cb-k\">बॅटरी बँक<small>"
+ },
+ {
+  "id": "07a173a38a",
+  "en": " kWh · ",
+  "t": " kWh · "
+ },
+ {
+  "id": "810077260f",
+  "en": "yr life · ",
+  "t": " वर्षे आयुष्य · "
+ },
+ {
+  "id": "cee7d1a566",
+  "en": "% DoD</small></div><div class=\"cb-v\">",
+  "t": "% DoD</small></div><div class=\"cb-v\">"
+ },
+ {
+  "id": "eeeed30255",
+  "en": "<div class=\"cb-row\"><div class=\"cb-k\">Mounting structure<small>Galvanised steel, wind-rated</small></div><div class=\"cb-v\">",
+  "t": "<div class=\"cb-row\"><div class=\"cb-k\">माउंटिंग स्ट्रक्चर<small>गॅल्व्हनाइज्ड स्टील, जोराचा वारा सहन करणारे</small></div><div class=\"cb-v\">"
+ },
+ {
+  "id": "c91ea003c0",
+  "en": "</div></div>\n  <div class=\"cb-row\"><div class=\"cb-k\">Balance of system<small>Cables, DC/AC boxes, earthing, lightning arrestor</small></div><div class=\"cb-v\">",
+  "t": "</div></div>\n  <div class=\"cb-row\"><div class=\"cb-k\">बॅलन्स ऑफ सिस्टम<small>केबल, DC/AC बॉक्स, अर्थिंग, लाइटनिंग अरेस्टर</small></div><div class=\"cb-v\">"
+ },
+ {
+  "id": "bd7b04a9eb",
+  "en": "</div></div>\n  <div class=\"cb-row\"><div class=\"cb-k\">Installation &amp; commissioning<small>Labour, testing, handover</small></div><div class=\"cb-v\">",
+  "t": "</div></div>\n  <div class=\"cb-row\"><div class=\"cb-k\">इन्स्टॉलेशन आणि कमिशनिंग<small>मजुरी, टेस्टिंग, हस्तांतरण</small></div><div class=\"cb-v\">"
+ },
+ {
+  "id": "d412de7b92",
+  "en": "<div class=\"cb-row\"><div class=\"cb-k\">Bi-directional meter<small>Required for net metering</small></div><div class=\"cb-v\">",
+  "t": "<div class=\"cb-row\"><div class=\"cb-k\">बाय-डायरेक्शनल मीटर<small>नेट मीटरिंगसाठी आवश्यक</small></div><div class=\"cb-v\">"
+ },
+ {
+  "id": "d856661dd5",
+  "en": "<div class=\"cb-row\" style=\"border-top:1px solid var(--bd);margin-top:4px;padding-top:11px\"><div class=\"cb-k\"><strong>Gross system cost</strong></div><div class=\"cb-v\">",
+  "t": "<div class=\"cb-row\" style=\"border-top:1px solid var(--bd);margin-top:4px;padding-top:11px\"><div class=\"cb-k\"><strong>सिस्टमचा एकूण खर्च</strong></div><div class=\"cb-v\">"
+ },
+ {
+  "id": "2f5871bef1",
+  "en": "<div class=\"cb-row sub\"><div class=\"cb-k\">Less: PM Surya Ghar subsidy<small>Credited post-commissioning</small></div><div class=\"cb-v\">− ",
+  "t": "<div class=\"cb-row sub\"><div class=\"cb-k\">वजा: PM सूर्य घर सबसिडी<small>कमिशनिंगनंतर जमा होते</small></div><div class=\"cb-v\">− "
+ },
+ {
+  "id": "716b20309e",
+  "en": "<div class=\"cb-row total\"><div class=\"cb-k\">Net cost to you</div><div class=\"cb-v\">",
+  "t": "<div class=\"cb-row total\"><div class=\"cb-k\">तुमचा निव्वळ खर्च</div><div class=\"cb-v\">"
+ },
+ {
+  "id": "3b7d12ed7a",
+  "en": "<div class=\"info i-a\" style=\"margin-top:14px\"><strong>Lifetime battery cost:</strong> Your ",
+  "t": "<div class=\"info i-a\" style=\"margin-top:14px\"><strong>बॅटरीचा आयुष्यभराचा खर्च:</strong> तुमची "
+ },
+ {
+  "id": "a7b7c99e2f",
+  "en": " bank lasts ~",
+  "t": " बॅटरी बँक ~"
+ },
+ {
+  "id": "229540e37e",
+  "en": " years. Over 25 years you'll replace it <strong>",
+  "t": " वर्षे टिकते. 25 वर्षांत तुम्हाला ती <strong>"
+ },
+ {
+  "id": "92a44175ca",
+  "en": " times",
+  "t": " वेळा"
+ },
+ {
+  "id": "2c77b1d8c5",
+  "en": " time",
+  "t": " वेळ"
+ },
+ {
+  "id": "953c3b8e4b",
+  "en": "</strong>, adding roughly <strong>",
+  "t": "</strong> बदलावी लागेल, ज्यामुळे सुमारे <strong>"
+ },
+ {
+  "id": "fb029f9e57",
+  "en": "</strong> in today's money.</div>",
+  "t": "</strong> इतका जादा खर्च येईल, आजच्या किमतीनुसार.</div>"
+ }
+]

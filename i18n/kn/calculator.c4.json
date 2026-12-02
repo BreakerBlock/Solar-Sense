@@ -1,0 +1,302 @@
+[
+ {
+  "id": "285d6debb0",
+  "en": "Direct battery warranty matters more than any other single factor",
+  "t": "ನೇರ ಬ್ಯಾಟರಿ ವಾರಂಟಿ ಬೇರೆ ಯಾವುದೇ ಒಂದು ಅಂಶಕ್ಕಿಂತ ಹೆಚ್ಚು ಮುಖ್ಯ"
+ },
+ {
+  "id": "51f441a949",
+  "en": "Local installer with service network",
+  "t": "ಸರ್ವಿಸ್ ನೆಟ್‌ವರ್ಕ್ ಇರುವ ಸ್ಥಳೀಯ ಇನ್‌ಸ್ಟಾಲರ್"
+ },
+ {
+  "id": "e553190137",
+  "en": "For remote or rural sites, a vendor who can physically reach you for service beats a distant national brand.",
+  "t": "ದೂರದ ಅಥವಾ ಗ್ರಾಮೀಣ ಸ್ಥಳಗಳಿಗೆ, ದೂರದ ರಾಷ್ಟ್ರೀಯ ಬ್ರ್ಯಾಂಡ್‌ಗಿಂತ ಸರ್ವಿಸ್‌ಗಾಗಿ ನಿಮ್ಮ ಬಳಿಗೆ ನಿಜವಾಗಿ ಬರಬಲ್ಲ ವೆಂಡರ್ ಉತ್ತಮ."
+ },
+ {
+  "id": "c91583f82b",
+  "en": "Serviceable",
+  "t": "ಸರ್ವಿಸ್ ಸುಲಭ"
+ },
+ {
+  "id": "8f913029aa",
+  "en": "Local presence",
+  "t": "ಸ್ಥಳೀಯ ಉಪಸ್ಥಿತಿ"
+ },
+ {
+  "id": "9decbc2ab5",
+  "en": "Off-grid needs hands-on maintenance — proximity is a real advantage",
+  "t": "ಆಫ್-ಗ್ರಿಡ್‌ಗೆ ಕೈಯಾರೆ ನಿರ್ವಹಣೆ ಬೇಕು — ಹತ್ತಿರವಿರುವುದು ನಿಜವಾದ ಅನುಕೂಲ"
+ },
+ {
+  "id": "e309c0a1f1",
+  "en": "MNRE channel partner",
+  "t": "MNRE ಚಾನೆಲ್ ಪಾರ್ಟ್‌ನರ್"
+ },
+ {
+  "id": "95a80d5473",
+  "en": "State-certified installers, often 20–30% cheaper than national brands. Insist on a written battery warranty.",
+  "t": "ರಾಜ್ಯ ಪ್ರಮಾಣಿತ ಇನ್‌ಸ್ಟಾಲರ್‌ಗಳು, ಸಾಮಾನ್ಯವಾಗಿ ರಾಷ್ಟ್ರೀಯ ಬ್ರ್ಯಾಂಡ್‌ಗಳಿಗಿಂತ 20–30% ಅಗ್ಗ. ಲಿಖಿತ ಬ್ಯಾಟರಿ ವಾರಂಟಿಗೆ ಒತ್ತಾಯಿಸಿ."
+ },
+ {
+  "id": "1a7edb2564",
+  "en": "Lower cost",
+  "t": "ಕಡಿಮೆ ವೆಚ್ಚ"
+ },
+ {
+  "id": "ab3b5fda48",
+  "en": "Cheaper, but get every warranty term in writing",
+  "t": "ಅಗ್ಗ, ಆದರೆ ಪ್ರತಿಯೊಂದು ವಾರಂಟಿ ಷರತ್ತನ್ನೂ ಲಿಖಿತವಾಗಿ ಪಡೆಯಿರಿ"
+ },
+ {
+  "id": "fcb4a47331",
+  "en": "Institutional / hybrid specialist",
+  "t": "ಸಾಂಸ್ಥಿಕ / ಹೈಬ್ರಿಡ್ ತಜ್ಞರು"
+ },
+ {
+  "id": "70e0257dee",
+  "en": "For farmhouses, schools, or telecom sites, vendors experienced with larger hybrid installations.",
+  "t": "ತೋಟದ ಮನೆಗಳು, ಶಾಲೆಗಳು ಅಥವಾ ಟೆಲಿಕಾಂ ಸ್ಥಳಗಳಿಗೆ, ದೊಡ್ಡ ಹೈಬ್ರಿಡ್ ಅಳವಡಿಕೆಗಳಲ್ಲಿ ಅನುಭವವಿರುವ ವೆಂಡರ್‌ಗಳು."
+ },
+ {
+  "id": "4a209a7fc7",
+  "en": "Institutional",
+  "t": "ಸಾಂಸ್ಥಿಕ"
+ },
+ {
+  "id": "7f459f83f1",
+  "en": "Hybrid ready",
+  "t": "ಹೈಬ್ರಿಡ್‌ಗೆ ಸಿದ್ಧ"
+ },
+ {
+  "id": "3e0eb45bc6",
+  "en": "Suited to bigger or mission-critical off-grid sites",
+  "t": "ದೊಡ್ಡ ಅಥವಾ ಅತ್ಯಗತ್ಯ ಆಫ್-ಗ್ರಿಡ್ ಸ್ಥಳಗಳಿಗೆ ಸೂಕ್ತ"
+ },
+ {
+  "id": "31d0cfa154",
+  "en": "Your DISCOM — first call",
+  "t": "ನಿಮ್ಮ DISCOM — ಮೊದಲ ಕರೆ"
+ },
+ {
+  "id": "94719677ae",
+  "en": "Confirm your sanctioned load, the export cap, and whether buyback is paid in cash or credited against future bills.",
+  "t": "ನಿಮ್ಮ ಮಂಜೂರಾದ ಲೋಡ್, ಎಕ್ಸ್‌ಪೋರ್ಟ್ ಮಿತಿ, ಮತ್ತು ಬೈಬ್ಯಾಕ್ ಹಣವನ್ನು ನಗದಾಗಿ ನೀಡುತ್ತಾರೆಯೇ ಅಥವಾ ಮುಂದಿನ ಬಿಲ್‌ಗಳಿಗೆ ಕ್ರೆಡಿಟ್ ಮಾಡುತ್ತಾರೆಯೇ ಎಂದು ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ."
+ },
+ {
+  "id": "e07f6acd29",
+  "en": "Mandatory first step",
+  "t": "ಕಡ್ಡಾಯ ಮೊದಲ ಹೆಜ್ಜೆ"
+ },
+ {
+  "id": "0bb61fa638",
+  "en": "Free",
+  "t": "ಉಚಿತ"
+ },
+ {
+  "id": "2bc4f1ca3e",
+  "en": "This determines your maximum legal system size — do it before getting any quotes",
+  "t": "ಇದು ನಿಮ್ಮ ಸಿಸ್ಟಮ್‌ನ ಗರಿಷ್ಠ ಕಾನೂನುಬದ್ಧ ಗಾತ್ರವನ್ನು ನಿರ್ಧರಿಸುತ್ತದೆ — ಯಾವುದೇ ಕೊಟೇಶನ್ ಪಡೆಯುವ ಮೊದಲು ಇದನ್ನು ಮಾಡಿ"
+ },
+ {
+  "id": "89b80a2ee7",
+  "en": "Commercial-capable EPC",
+  "t": "ವಾಣಿಜ್ಯ ಸಾಮರ್ಥ್ಯದ EPC"
+ },
+ {
+  "id": "750b3b281b",
+  "en": "For 20 kWp+, a contractor experienced with commercial rooftop who can be a single accountable party.",
+  "t": "20 kWp+ ಗೆ, ವಾಣಿಜ್ಯ ರೂಫ್‌ಟಾಪ್‌ನಲ್ಲಿ ಅನುಭವವಿರುವ ಮತ್ತು ಏಕೈಕ ಹೊಣೆಗಾರರಾಗಬಲ್ಲ ಗುತ್ತಿಗೆದಾರ."
+ },
+ {
+  "id": "1e4b194239",
+  "en": "Commercial scale",
+  "t": "ವಾಣಿಜ್ಯ ಪ್ರಮಾಣ"
+ },
+ {
+  "id": "022593ebbd",
+  "en": "Worth it when the array is large enough to need proper engineering",
+  "t": "ಸರಿಯಾದ ಎಂಜಿನಿಯರಿಂಗ್ ಬೇಕಾಗುವಷ್ಟು ದೊಡ್ಡ ಅರೇ ಇದ್ದಾಗ ಇದು ಯೋಗ್ಯ"
+ },
+ {
+  "id": "247192daca",
+  "en": "Manufacturer at scale",
+  "t": "ದೊಡ್ಡ ಪ್ರಮಾಣದ ತಯಾರಕರು"
+ },
+ {
+  "id": "3f40c3920b",
+  "en": "At 25 kWp+, buying closer to the panel maker is where the per-kWp scale discount actually appears.",
+  "t": "25 kWp+ ನಲ್ಲಿ, ಪ್ಯಾನೆಲ್ ತಯಾರಕರಿಗೆ ಹತ್ತಿರದಿಂದ ಖರೀದಿಸಿದಾಗಲೇ ಪ್ರತಿ kWp ಪ್ರಮಾಣದ ರಿಯಾಯಿತಿ ನಿಜವಾಗಿ ಸಿಗುತ್ತದೆ."
+ },
+ {
+  "id": "09f9130b87",
+  "en": "Scale pricing",
+  "t": "ಪ್ರಮಾಣದ ಬೆಲೆ"
+ },
+ {
+  "id": "0ec4ed09b6",
+  "en": "Direct supply",
+  "t": "ನೇರ ಪೂರೈಕೆ"
+ },
+ {
+  "id": "21fc4dbf3d",
+  "en": "Where larger systems get genuinely cheaper per watt",
+  "t": "ದೊಡ್ಡ ಸಿಸ್ಟಮ್‌ಗಳು ಪ್ರತಿ ವ್ಯಾಟ್‌ಗೆ ನಿಜವಾಗಿಯೂ ಅಗ್ಗವಾಗುವುದು ಇಲ್ಲಿ"
+ },
+ {
+  "id": "9864447d71",
+  "en": "OPEX / RESCO provider",
+  "t": "OPEX / RESCO ಸಂಸ್ಥೆ"
+ },
+ {
+  "id": "aa47aea0ba",
+  "en": "They fund and own the system; you buy the power at a fixed rate below grid tariff. Zero upfront cost.",
+  "t": "ಅವರೇ ಸಿಸ್ಟಮ್‌ಗೆ ಹಣ ಹೂಡಿ ಅದರ ಮಾಲೀಕರಾಗಿರುತ್ತಾರೆ; ನೀವು ಗ್ರಿಡ್ ದರಕ್ಕಿಂತ ಕಡಿಮೆ ಸ್ಥಿರ ದರದಲ್ಲಿ ವಿದ್ಯುತ್ ಖರೀದಿಸುತ್ತೀರಿ. ಆರಂಭಿಕ ವೆಚ್ಚ ಶೂನ್ಯ."
+ },
+ {
+  "id": "f43db14de8",
+  "en": "Zero capex",
+  "t": "ಶೂನ್ಯ ಬಂಡವಾಳ ವೆಚ್ಚ"
+ },
+ {
+  "id": "6d57890207",
+  "en": "RESCO model",
+  "t": "RESCO ಮಾದರಿ"
+ },
+ {
+  "id": "056518729e",
+  "en": "Compare this: no upfront outlay, but you forgo the asset and the upside",
+  "t": "ಇದನ್ನು ಹೋಲಿಸಿ ನೋಡಿ: ಆರಂಭಿಕ ಹೂಡಿಕೆ ಇಲ್ಲ, ಆದರೆ ಆಸ್ತಿ ಮತ್ತು ಹೆಚ್ಚುವರಿ ಲಾಭ ನಿಮಗೆ ಸಿಗುವುದಿಲ್ಲ"
+ },
+ {
+  "id": "210be508cc",
+  "en": "Rooftop solar financing",
+  "t": "ರೂಫ್‌ಟಾಪ್ ಸೋಲಾರ್ ಸಾಲ ಸೌಲಭ್ಯ"
+ },
+ {
+  "id": "0962058faa",
+  "en": "Many banks offer solar loans linked to home loans at competitive rates over long tenures.",
+  "t": "ಹಲವು ಬ್ಯಾಂಕ್‌ಗಳು ಗೃಹ ಸಾಲಕ್ಕೆ ಜೋಡಿಸಿದ ಸೋಲಾರ್ ಸಾಲಗಳನ್ನು ಸ್ಪರ್ಧಾತ್ಮಕ ಬಡ್ಡಿ ದರದಲ್ಲಿ ದೀರ್ಘ ಅವಧಿಗೆ ನೀಡುತ್ತವೆ."
+ },
+ {
+  "id": "22b32fcf22",
+  "en": "Financing",
+  "t": "ಸಾಲ ಸೌಲಭ್ಯ"
+ },
+ {
+  "id": "88a3332b0c",
+  "en": "Long tenure",
+  "t": "ದೀರ್ಘ ಅವಧಿ"
+ },
+ {
+  "id": "3c0366f079",
+  "en": "If the loan rate is below your yield, financing improves return on your own capital",
+  "t": "ಸಾಲದ ಬಡ್ಡಿ ದರ ನಿಮ್ಮ ಇಳುವರಿಗಿಂತ ಕಡಿಮೆ ಇದ್ದರೆ, ಸಾಲ ಪಡೆಯುವುದರಿಂದ ನಿಮ್ಮ ಸ್ವಂತ ಬಂಡವಾಳದ ಮೇಲಿನ ಆದಾಯ ಹೆಚ್ಚುತ್ತದೆ"
+ },
+ {
+  "id": "b1769143b8",
+  "en": "Is the inverter grid-tied with anti-islanding certification?",
+  "t": "ಇನ್ವರ್ಟರ್ ಆಂಟಿ-ಐಲ್ಯಾಂಡಿಂಗ್ ಪ್ರಮಾಣಪತ್ರವಿರುವ ಗ್ರಿಡ್-ಟೈಡ್ ಇನ್ವರ್ಟರ್ ಆಗಿದೆಯೇ?"
+ },
+ {
+  "id": "a04809f127",
+  "en": "Who files the PM Surya Ghar subsidy application — you or me?",
+  "t": "PM ಸೂರ್ಯ ಘರ್ ಸಬ್ಸಿಡಿ ಅರ್ಜಿಯನ್ನು ಯಾರು ಸಲ್ಲಿಸುತ್ತಾರೆ — ನೀವೋ ನಾನೋ?"
+ },
+ {
+  "id": "088c30580d",
+  "en": "What is the net metering approval timeline with my DISCOM?",
+  "t": "ನನ್ನ DISCOM ನಲ್ಲಿ ನೆಟ್ ಮೀಟರಿಂಗ್ ಅನುಮೋದನೆಗೆ ಎಷ್ಟು ಸಮಯ ಬೇಕು?"
+ },
+ {
+  "id": "7ac058ba05",
+  "en": "Is the bi-directional meter cost included?",
+  "t": "ಬೈ-ಡೈರೆಕ್ಷನಲ್ ಮೀಟರ್ ವೆಚ್ಚ ಸೇರಿದೆಯೇ?"
+ },
+ {
+  "id": "7bac7ec9e5",
+  "en": "Panel warranty vs performance warranty — what are both?",
+  "t": "ಪ್ಯಾನೆಲ್ ವಾರಂಟಿ vs ಪರ್ಫಾರ್ಮೆನ್ಸ್ ವಾರಂಟಿ — ಎರಡೂ ಏನು?"
+ },
+ {
+  "id": "6cde2fdd79",
+  "en": "Is there a written O&amp;M contract for the first 5 years?",
+  "t": "ಮೊದಲ 5 ವರ್ಷಗಳಿಗೆ ಲಿಖಿತ O&amp;M ಒಪ್ಪಂದ ಇದೆಯೇ?"
+ },
+ {
+  "id": "a6ddd8b5aa",
+  "en": "What happens to my system during a power cut?",
+  "t": "ವಿದ್ಯುತ್ ಕಡಿತದ ವೇಳೆ ನನ್ನ ಸಿಸ್ಟಮ್‌ಗೆ ಏನಾಗುತ್ತದೆ?"
+ },
+ {
+  "id": "7951e418e7",
+  "en": "What is the exact battery chemistry, capacity, and depth-of-discharge?",
+  "t": "ಬ್ಯಾಟರಿಯ ನಿಖರ ಕೆಮಿಸ್ಟ್ರಿ, ಸಾಮರ್ಥ್ಯ ಮತ್ತು ಡೆಪ್ತ್-ಆಫ್-ಡಿಸ್ಚಾರ್ಜ್ ಏನು?"
+ },
+ {
+  "id": "df75256482",
+  "en": "What is the written battery warranty period and replacement cost?",
+  "t": "ಲಿಖಿತ ಬ್ಯಾಟರಿ ವಾರಂಟಿ ಅವಧಿ ಮತ್ತು ಬದಲಾವಣೆ ವೆಚ್ಚ ಎಷ್ಟು?"
+ },
+ {
+  "id": "62d56d426b",
+  "en": "How many days of autonomy is this sized for?",
+  "t": "ಇದನ್ನು ಎಷ್ಟು ದಿನಗಳ ಆಟೋನಮಿಗೆ ಗಾತ್ರ ಮಾಡಲಾಗಿದೆ?"
+ },
+ {
+  "id": "453efe8697",
+  "en": "Is the inverter pure sine wave? What is its surge rating?",
+  "t": "ಇನ್ವರ್ಟರ್ ಪ್ಯೂರ್ ಸೈನ್ ವೇವ್ ಆಗಿದೆಯೇ? ಅದರ ಸರ್ಜ್ ರೇಟಿಂಗ್ ಎಷ್ಟು?"
+ },
+ {
+  "id": "e1d09a8366",
+  "en": "What happens if I have 3 consecutive cloudy days?",
+  "t": "ಸತತ 3 ದಿನ ಮೋಡ ಕವಿದರೆ ಏನಾಗುತ್ತದೆ?"
+ },
+ {
+  "id": "3dd1ae3579",
+  "en": "Is there a charge controller? MPPT or PWM?",
+  "t": "ಚಾರ್ಜ್ ಕಂಟ್ರೋಲರ್ ಇದೆಯೇ? MPPT ಅಥವಾ PWM?"
+ },
+ {
+  "id": "7dcffd8d3c",
+  "en": "Total cost of ownership over 15 years including battery replacement?",
+  "t": "ಬ್ಯಾಟರಿ ಬದಲಾವಣೆ ಸೇರಿ 15 ವರ್ಷಗಳಲ್ಲಿ ಒಟ್ಟು ಮಾಲೀಕತ್ವದ ವೆಚ್ಚ ಎಷ್ಟು?"
+ },
+ {
+  "id": "a0b658e1f6",
+  "en": "What is my sanctioned load, and what system size does my DISCOM permit against it?",
+  "t": "ನನ್ನ ಮಂಜೂರಾದ ಲೋಡ್ ಎಷ್ಟು, ಮತ್ತು ಅದರ ಆಧಾರದಲ್ಲಿ ನನ್ನ DISCOM ಎಷ್ಟು ಗಾತ್ರದ ಸಿಸ್ಟಮ್‌ಗೆ ಅನುಮತಿಸುತ್ತದೆ?"
+ },
+ {
+  "id": "d62a40f151",
+  "en": "Does my DISCOM pay cash for exported units, or only credit them against future bills?",
+  "t": "ನನ್ನ DISCOM ಎಕ್ಸ್‌ಪೋರ್ಟ್ ಯೂನಿಟ್‌ಗಳಿಗೆ ನಗದು ನೀಡುತ್ತದೆಯೇ, ಅಥವಾ ಮುಂದಿನ ಬಿಲ್‌ಗಳಿಗೆ ಕ್ರೆಡಿಟ್ ಮಾತ್ರ ಮಾಡುತ್ತದೆಯೇ?"
+ },
+ {
+  "id": "1e40c67263",
+  "en": "Do unused export credits expire at year-end? Many DISCOMs zero them out each March.",
+  "t": "ಬಳಸದ ಎಕ್ಸ್‌ಪೋರ್ಟ್ ಕ್ರೆಡಿಟ್‌ಗಳು ವರ್ಷಾಂತ್ಯದಲ್ಲಿ ರದ್ದಾಗುತ್ತವೆಯೇ? ಹಲವು DISCOM ಗಳು ಪ್ರತಿ ಮಾರ್ಚ್‌ನಲ್ಲಿ ಅವನ್ನು ಶೂನ್ಯಗೊಳಿಸುತ್ತವೆ."
+ },
+ {
+  "id": "92da6f6e7a",
+  "en": "Is a connection upgrade needed, and what does it cost?",
+  "t": "ಸಂಪರ್ಕ ಅಪ್‌ಗ್ರೇಡ್ ಬೇಕೇ, ಮತ್ತು ಅದಕ್ಕೆ ಎಷ್ಟು ವೆಚ್ಚ?"
+ },
+ {
+  "id": "02b953bc79",
+  "en": "Will you file the net metering application, or is that on me?",
+  "t": "ನೆಟ್ ಮೀಟರಿಂಗ್ ಅರ್ಜಿಯನ್ನು ನೀವು ಸಲ್ಲಿಸುತ್ತೀರಾ, ಅಥವಾ ಅದು ನನ್ನ ಜವಾಬ್ದಾರಿಯೇ?"
+ },
+ {
+  "id": "e73df190f8",
+  "en": "For commercial: can I claim 40% accelerated depreciation in year one?",
+  "t": "ವಾಣಿಜ್ಯಕ್ಕೆ: ಮೊದಲ ವರ್ಷದಲ್ಲಿ 40% ವೇಗವರ್ಧಿತ ಸವಕಳಿ ಕ್ಲೈಮ್ ಮಾಡಬಹುದೇ?"
+ },
+ {
+  "id": "2c838aa987",
+  "en": "What is the guaranteed generation, and is there a performance guarantee clause?",
+  "t": "ಖಾತರಿಪಡಿಸಿದ ಉತ್ಪಾದನೆ ಎಷ್ಟು, ಮತ್ತು ಪರ್ಫಾರ್ಮೆನ್ಸ್ ಗ್ಯಾರಂಟಿ ಷರತ್ತು ಇದೆಯೇ?"
+ }
+]

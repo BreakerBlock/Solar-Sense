@@ -1,0 +1,292 @@
+[
+ {
+  "id": "a572ca73eb",
+  "en": "</div></div>\n  <div class=\"cb-row\" style=\"border-top:1px solid var(--bd);margin-top:4px;padding-top:11px\"><div class=\"cb-k\"><strong>Gross cost</strong><small>₹",
+  "t": "</div></div>\n  <div class=\"cb-row\" style=\"border-top:1px solid var(--bd);margin-top:4px;padding-top:11px\"><div class=\"cb-k\"><strong>ಒಟ್ಟು ವೆಚ್ಚ</strong><small>₹"
+ },
+ {
+  "id": "e5ff923cfa",
+  "en": " — includes scale discount",
+  "t": " — ಪ್ರಮಾಣದ ರಿಯಾಯಿತಿ ಸೇರಿದೆ"
+ },
+ {
+  "id": "3bdc2870a3",
+  "en": "<div class=\"cb-row sub\"><div class=\"cb-k\">Less: PM Surya Ghar subsidy<small>Hard cap ₹78,000 — same for any system 3 kWp+</small></div><div class=\"cb-v\">− ",
+  "t": "<div class=\"cb-row sub\"><div class=\"cb-k\">ಕಳೆಯಿರಿ: PM ಸೂರ್ಯ ಘರ್ ಸಬ್ಸಿಡಿ<small>ಗರಿಷ್ಠ ಮಿತಿ ₹78,000 — 3 kWp+ ನ ಯಾವುದೇ ಸಿಸ್ಟಮ್‌ಗೆ ಒಂದೇ</small></div><div class=\"cb-v\">− "
+ },
+ {
+  "id": "d56f50daf5",
+  "en": "<div class=\"cb-row sub\"><div class=\"cb-k\">Less: Accelerated depreciation<small>40% of asset written off in year 1 @ 30% tax — only if you have business income</small></div><div class=\"cb-v\">− ",
+  "t": "<div class=\"cb-row sub\"><div class=\"cb-k\">ಕಳೆಯಿರಿ: ವೇಗವರ್ಧಿತ ಸವಕಳಿ<small>ವರ್ಷ 1 ರಲ್ಲಿ ಆಸ್ತಿಯ 40% ರೈಟ್-ಆಫ್ @ 30% ತೆರಿಗೆ — ನಿಮಗೆ ವ್ಯಾಪಾರ ಆದಾಯವಿದ್ದರೆ ಮಾತ್ರ</small></div><div class=\"cb-v\">− "
+ },
+ {
+  "id": "79d8e324b9",
+  "en": "<div class=\"info i-a\" style=\"margin-top:14px\">No subsidy applies at this scale or connection type.</div>",
+  "t": "<div class=\"info i-a\" style=\"margin-top:14px\">ಈ ಪ್ರಮಾಣ ಅಥವಾ ಸಂಪರ್ಕ ಪ್ರಕಾರಕ್ಕೆ ಯಾವುದೇ ಸಬ್ಸಿಡಿ ಅನ್ವಯಿಸುವುದಿಲ್ಲ.</div>"
+ },
+ {
+  "id": "b0c818b741",
+  "en": "\n  <div style=\"display:flex;justify-content:space-between;font-size:11.5px;color:var(--tx3);margin-bottom:4px\">\n    <span>Self-consumed (",
+  "t": "\n  <div style=\"display:flex;justify-content:space-between;font-size:11.5px;color:var(--tx3);margin-bottom:4px\">\n    <span>ಸ್ವಂತ ಬಳಕೆ ("
+ },
+ {
+  "id": "6e7069d151",
+  "en": " kWh @ ₹",
+  "t": " kWh @ ₹"
+ },
+ {
+  "id": "2ed777e60a",
+  "en": "%;background:var(--green)\"></div></div>\n  <div style=\"display:flex;justify-content:space-between;font-size:11.5px;color:var(--tx3);margin:7px 0 4px\">\n    <span>Exported (",
+  "t": "%;background:var(--green)\"></div></div>\n  <div style=\"display:flex;justify-content:space-between;font-size:11.5px;color:var(--tx3);margin:7px 0 4px\">\n    <span>ಎಕ್ಸ್‌ಪೋರ್ಟ್ ("
+ },
+ {
+  "id": "b584e21c65",
+  "en": "From bill savings",
+  "t": "ಬಿಲ್ ಉಳಿತಾಯದಿಂದ"
+ },
+ {
+  "id": "2e6e5c2dd4",
+  "en": "% of earnings",
+  "t": "% ಗಳಿಕೆಯ ಪಾಲು"
+ },
+ {
+  "id": "680b9bd079",
+  "en": "From export",
+  "t": "ಎಕ್ಸ್‌ಪೋರ್ಟ್‌ನಿಂದ"
+ },
+ {
+  "id": "da49cd8a3e",
+  "en": "Blended rate",
+  "t": "ಸರಾಸರಿ ದರ"
+ },
+ {
+  "id": "35332dc23c",
+  "en": "per kWh generated",
+  "t": "ಉತ್ಪಾದಿಸಿದ ಪ್ರತಿ kWh ಗೆ"
+ },
+ {
+  "id": "c5fa073623",
+  "en": "<strong>The self-consumption gap:</strong> You export ",
+  "t": "<strong>ಸ್ವಂತ ಬಳಕೆಯ ಅಂತರ:</strong> ನೀವು "
+ },
+ {
+  "id": "fb49506d62",
+  "en": " kWh at ₹",
+  "t": " kWh ಅನ್ನು ₹"
+ },
+ {
+  "id": "f9afe87315",
+  "en": " that would be worth ₹",
+  "t": " ದರದಲ್ಲಿ ಎಕ್ಸ್‌ಪೋರ್ಟ್ ಮಾಡುತ್ತೀರಿ, ನೀವೇ ಬಳಸಿದ್ದರೆ ಅವುಗಳ ಮೌಲ್ಯ ₹"
+ },
+ {
+  "id": "c31069aab5",
+  "en": " if you used them. That gap costs you <strong>₹",
+  "t": " ಆಗುತ್ತಿತ್ತು. ಈ ಅಂತರದಿಂದ ನಿಮಗೆ <strong>₹"
+ },
+ {
+  "id": "b00af93150",
+  "en": "/year</strong>. Every 10 percentage points of self-consumption you can shift adds roughly <strong>₹",
+  "t": "/ವರ್ಷ</strong> ನಷ್ಟವಾಗುತ್ತದೆ. ಸ್ವಂತ ಬಳಕೆಯನ್ನು ನೀವು ಹೆಚ್ಚಿಸುವ ಪ್ರತಿ 10 ಶೇಕಡಾ ಅಂಕಗಳು ಸುಮಾರು <strong>₹"
+ },
+ {
+  "id": "1dd6142b4e",
+  "en": "/year</strong>. Practical moves: charge an EV during daylight, run the washing machine and dishwasher at noon, pre-cool the house before evening, heat water electrically instead of with gas.",
+  "t": "/ವರ್ಷ</strong> ಸೇರಿಸುತ್ತವೆ. ಪ್ರಾಯೋಗಿಕ ಕ್ರಮಗಳು: EV ಅನ್ನು ಹಗಲಿನಲ್ಲಿ ಚಾರ್ಜ್ ಮಾಡಿ, ವಾಷಿಂಗ್ ಮಷೀನ್ ಮತ್ತು ಡಿಶ್‌ವಾಷರ್ ಅನ್ನು ಮಧ್ಯಾಹ್ನ ಚಲಾಯಿಸಿ, ಸಂಜೆಗೆ ಮೊದಲೇ ಮನೆಯನ್ನು ತಂಪು ಮಾಡಿ, ಗ್ಯಾಸ್ ಬದಲು ವಿದ್ಯುತ್‌ನಿಂದ ನೀರು ಬಿಸಿ ಮಾಡಿ."
+ },
+ {
+  "id": "b30b9f28bc",
+  "en": "on ₹",
+  "t": "ನಿವ್ವಳ ವೆಚ್ಚ ₹"
+ },
+ {
+  "id": "89a10961b9",
+  "en": "Payback",
+  "t": "ಪೇಬ್ಯಾಕ್"
+ },
+ {
+  "id": "513dc6a99b",
+  "en": "Break-even year",
+  "t": "ಬ್ರೇಕ್-ಈವನ್ ವರ್ಷ"
+ },
+ {
+  "id": "e205532cc1",
+  "en": "Yr ",
+  "t": "ವರ್ಷ "
+ },
+ {
+  "id": "2b65b5f845",
+  "en": "incl. O&M + escalation",
+  "t": "O&M + ದರ ಏರಿಕೆ ಸೇರಿ"
+ },
+ {
+  "id": "aee6e3b09b",
+  "en": "25-yr net",
+  "t": "25 ವರ್ಷಗಳ ನಿವ್ವಳ"
+ },
+ {
+  "id": "0c2f4511b3",
+  "en": "after all costs",
+  "t": "ಎಲ್ಲಾ ವೆಚ್ಚಗಳ ನಂತರ"
+ },
+ {
+  "id": "6331c6357b",
+  "en": "<strong>Reading this:</strong> Your ",
+  "t": "<strong>ಇದನ್ನು ಹೇಗೆ ಓದುವುದು:</strong> ನಿಮ್ಮ "
+ },
+ {
+  "id": "4f80fb4f1b",
+  "en": "% annual yield is the return on the ₹",
+  "t": "% ವಾರ್ಷಿಕ ಇಳುವರಿ ಎಂದರೆ ನೀವು ನಿಜವಾಗಿ ಖರ್ಚು ಮಾಡುವ ₹"
+ },
+ {
+  "id": "417c249f6e",
+  "en": " you actually spend. ",
+  "t": " ಮೇಲಿನ ಆದಾಯ. "
+ },
+ {
+  "id": "2d90ba92c4",
+  "en": "That comfortably beats a fixed deposit and most debt funds, and it is effectively tax-free since avoided electricity bills are not income.",
+  "t": "ಇದು ಫಿಕ್ಸೆಡ್ ಡೆಪಾಸಿಟ್ ಮತ್ತು ಹೆಚ್ಚಿನ ಡೆಟ್ ಫಂಡ್‌ಗಳನ್ನು ಸುಲಭವಾಗಿ ಮೀರಿಸುತ್ತದೆ, ಮತ್ತು ತಪ್ಪಿಸಿದ ವಿದ್ಯುತ್ ಬಿಲ್‌ಗಳು ಆದಾಯವಲ್ಲದ ಕಾರಣ ಇದು ವಾಸ್ತವವಾಗಿ ತೆರಿಗೆ-ಮುಕ್ತ."
+ },
+ {
+  "id": "e49b03cc5b",
+  "en": "That is competitive with debt mutual funds, and it is effectively tax-free since avoided bills are not taxable income.",
+  "t": "ಇದು ಡೆಟ್ ಮ್ಯೂಚುವಲ್ ಫಂಡ್‌ಗಳಿಗೆ ಸರಿಸಮ, ಮತ್ತು ತಪ್ಪಿಸಿದ ಬಿಲ್‌ಗಳು ತೆರಿಗೆಗೆ ಒಳಪಡುವ ಆದಾಯವಲ್ಲದ ಕಾರಣ ಇದು ವಾಸ್ತವವಾಗಿ ತೆರಿಗೆ-ಮುಕ್ತ."
+ },
+ {
+  "id": "74639ca56a",
+  "en": "That is modest — check whether your self-consumption assumption is realistic, or whether a smaller system sized closer to your own load would pay back faster.",
+  "t": "ಇದು ಸಾಧಾರಣ — ನಿಮ್ಮ ಸ್ವಂತ ಬಳಕೆಯ ಊಹೆ ವಾಸ್ತವಿಕವೇ ಎಂದು ಪರಿಶೀಲಿಸಿ, ಅಥವಾ ನಿಮ್ಮ ಸ್ವಂತ ಲೋಡ್‌ಗೆ ಹತ್ತಿರದ ಗಾತ್ರದ ಚಿಕ್ಕ ಸಿಸ್ಟಮ್ ಬೇಗ ಪೇಬ್ಯಾಕ್ ನೀಡುತ್ತದೆಯೇ ಎಂದು ನೋಡಿ."
+ },
+ {
+  "id": "018c404e84",
+  "en": " The yield improves every year as grid tariffs rise ~3% annually while your cost is fixed. ",
+  "t": " ಗ್ರಿಡ್ ವಿದ್ಯುತ್ ದರಗಳು ವಾರ್ಷಿಕ ~3% ಏರುತ್ತವೆ, ಆದರೆ ನಿಮ್ಮ ವೆಚ್ಚ ಸ್ಥಿರ — ಹಾಗಾಗಿ ಇಳುವರಿ ಪ್ರತಿ ವರ್ಷ ಸುಧಾರಿಸುತ್ತದೆ. "
+ },
+ {
+  "id": "2d63d40354",
+  "en": "<br><br><strong>Note:</strong> Your system is capped by sanctioned load, not by space. Upgrading your connection could unlock ",
+  "t": "<br><br><strong>ಗಮನಿಸಿ:</strong> ನಿಮ್ಮ ಸಿಸ್ಟಮ್ ಜಾಗದಿಂದಲ್ಲ, ಮಂಜೂರಾದ ಲೋಡ್‌ನಿಂದ ಸೀಮಿತವಾಗಿದೆ. ನಿಮ್ಮ ಸಂಪರ್ಕವನ್ನು ಅಪ್‌ಗ್ರೇಡ್ ಮಾಡಿದರೆ "
+ },
+ {
+  "id": "29635998d4",
+  "en": " kWp of additional capacity.",
+  "t": " kWp ಹೆಚ್ಚುವರಿ ಸಾಮರ್ಥ್ಯ ಸಿಗಬಹುದು."
+ },
+ {
+  "id": "6b43d5be42",
+  "en": "25-yr cumulative",
+  "t": "25 ವರ್ಷಗಳ ಒಟ್ಟು"
+ },
+ {
+  "id": "4ce4b2f88b",
+  "en": "net of O&M",
+  "t": "O&M ಕಳೆದು"
+ },
+ {
+  "id": "23cff176a7",
+  "en": "Lifetime generation",
+  "t": "ಜೀವಿತಾವಧಿಯ ಉತ್ಪಾದನೆ"
+ },
+ {
+  "id": "bba65b3bf3",
+  "en": "kWh over 25 yrs",
+  "t": "25 ವರ್ಷಗಳಲ್ಲಿ kWh"
+ },
+ {
+  "id": "769bbfe4ec",
+  "en": "Effective cost",
+  "t": "ಪರಿಣಾಮಕಾರಿ ವೆಚ್ಚ"
+ },
+ {
+  "id": "74882c46a8",
+  "en": "₹/kWh over life",
+  "t": "₹/kWh, ಜೀವಿತಾವಧಿಯಲ್ಲಿ"
+ },
+ {
+  "id": "39020c319f",
+  "en": "Space",
+  "t": "ಜಾಗ"
+ },
+ {
+  "id": "df1ad7347c",
+  "en": "Before anything else, <strong>call your DISCOM</strong> and confirm your sanctioned load and export cap. That single number determines your maximum legal system size — and it kills more projects than cost does.",
+  "t": "ಎಲ್ಲಕ್ಕಿಂತ ಮೊದಲು, <strong>ನಿಮ್ಮ DISCOM ಗೆ ಕರೆ ಮಾಡಿ</strong> ಮತ್ತು ನಿಮ್ಮ ಮಂಜೂರಾದ ಲೋಡ್ ಹಾಗೂ ಎಕ್ಸ್‌ಪೋರ್ಟ್ ಮಿತಿಯನ್ನು ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ. ಆ ಒಂದೇ ಅಂಕಿ ನಿಮ್ಮ ಸಿಸ್ಟಮ್‌ನ ಗರಿಷ್ಠ ಕಾನೂನುಬದ್ಧ ಗಾತ್ರವನ್ನು ನಿರ್ಧರಿಸುತ್ತದೆ — ಮತ್ತು ವೆಚ್ಚಕ್ಕಿಂತ ಹೆಚ್ಚಾಗಿ ಇದೇ ಕಾರಣದಿಂದ ಯೋಜನೆಗಳು ನಿಂತುಹೋಗುತ್ತವೆ."
+ },
+ {
+  "id": "ad5677f07d",
+  "en": "Type",
+  "t": "ಪ್ರಕಾರ"
+ },
+ {
+  "id": "d60782e564",
+  "en": "Off-grid",
+  "t": "ಆಫ್-ಗ್ರಿಡ್"
+ },
+ {
+  "id": "fe434f5891",
+  "en": "Hybrid",
+  "t": "ಹೈಬ್ರಿಡ್"
+ },
+ {
+  "id": "b3589ab478",
+  "en": "On-grid",
+  "t": "ಆನ್-ಗ್ರಿಡ್"
+ },
+ {
+  "id": "0970e42a99",
+  "en": " years",
+  "t": " ವರ್ಷ"
+ },
+ {
+  "id": "23592548a8",
+  "en": "Off-grid lives or dies on <strong>battery sizing</strong>, not panels. These are the kinds of vendors to shortlist — prioritise a strong local service network, since you'll need them when the bank misbehaves.",
+  "t": "ಆಫ್-ಗ್ರಿಡ್‌ನ ಯಶಸ್ಸು ಪ್ಯಾನೆಲ್‌ಗಳ ಮೇಲಲ್ಲ, <strong>ಬ್ಯಾಟರಿ ಗಾತ್ರ</strong>ದ ಮೇಲೆ ನಿಂತಿದೆ. ಶಾರ್ಟ್‌ಲಿಸ್ಟ್ ಮಾಡಬೇಕಾದ ವೆಂಡರ್‌ಗಳ ಪ್ರಕಾರಗಳು ಇವು — ಬಲವಾದ ಸ್ಥಳೀಯ ಸರ್ವಿಸ್ ನೆಟ್‌ವರ್ಕ್‌ಗೆ ಆದ್ಯತೆ ನೀಡಿ, ಏಕೆಂದರೆ ಬ್ಯಾಟರಿ ಬ್ಯಾಂಕ್ ತೊಂದರೆ ಕೊಟ್ಟಾಗ ನಿಮಗೆ ಅವರ ಅಗತ್ಯ ಬೀಳುತ್ತದೆ."
+ },
+ {
+  "id": "0f2dab9c36",
+  "en": "These are the categories of vendor to shortlist — all should handle PM Surya Ghar paperwork and net-metering registration with <strong>",
+  "t": "ಶಾರ್ಟ್‌ಲಿಸ್ಟ್ ಮಾಡಬೇಕಾದ ವೆಂಡರ್ ವರ್ಗಗಳು ಇವು — ಎಲ್ಲರೂ PM ಸೂರ್ಯ ಘರ್ ದಾಖಲೆಪತ್ರ ಮತ್ತು <strong>"
+ },
+ {
+  "id": "f5ab7fd558",
+  "en": "your DISCOM",
+  "t": "ನಿಮ್ಮ DISCOM"
+ },
+ {
+  "id": "d5f1a01b18",
+  "en": "</strong>. Specific company names are deliberately left out; use this to know what to look for, then compare local options.",
+  "t": "</strong> ಜೊತೆ ನೆಟ್-ಮೀಟರಿಂಗ್ ನೋಂದಣಿಯನ್ನು ನಿರ್ವಹಿಸಬೇಕು. ನಿರ್ದಿಷ್ಟ ಕಂಪನಿಗಳ ಹೆಸರುಗಳನ್ನು ಉದ್ದೇಶಪೂರ್ವಕವಾಗಿ ಕೈಬಿಡಲಾಗಿದೆ; ಏನನ್ನು ನೋಡಬೇಕು ಎಂದು ತಿಳಿಯಲು ಇದನ್ನು ಬಳಸಿ, ನಂತರ ಸ್ಥಳೀಯ ಆಯ್ಕೆಗಳನ್ನು ಹೋಲಿಸಿ."
+ },
+ {
+  "id": "406402148b",
+  "en": "Please enter your name.",
+  "t": "ದಯವಿಟ್ಟು ನಿಮ್ಮ ಹೆಸರು ನಮೂದಿಸಿ."
+ },
+ {
+  "id": "3d14daa879",
+  "en": "Please enter a valid 10-digit Indian mobile number.",
+  "t": "ದಯವಿಟ್ಟು ಮಾನ್ಯವಾದ 10-ಅಂಕಿಯ ಭಾರತೀಯ ಮೊಬೈಲ್ ಸಂಖ್ಯೆ ನಮೂದಿಸಿ."
+ },
+ {
+  "id": "eea8aa8953",
+  "en": "Please enter a valid 6-digit pincode.",
+  "t": "ದಯವಿಟ್ಟು ಮಾನ್ಯವಾದ 6-ಅಂಕಿಯ ಪಿನ್‌ಕೋಡ್ ನಮೂದಿಸಿ."
+ },
+ {
+  "id": "de3fcb8438",
+  "en": "Please tick the consent box so installers can contact you.",
+  "t": "ಇನ್‌ಸ್ಟಾಲರ್‌ಗಳು ನಿಮ್ಮನ್ನು ಸಂಪರ್ಕಿಸಲು ದಯವಿಟ್ಟು ಸಮ್ಮತಿ ಬಾಕ್ಸ್ ಟಿಕ್ ಮಾಡಿ."
+ },
+ {
+  "id": "28415ea7bd",
+  "en": "Submitting…",
+  "t": "ಸಲ್ಲಿಸಲಾಗುತ್ತಿದೆ…"
+ },
+ {
+  "id": "afa41b521f",
+  "en": "bad status",
+  "t": "ತಪ್ಪಾದ ಸ್ಥಿತಿ"
+ }
+]

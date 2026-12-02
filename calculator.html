@@ -405,8 +405,28 @@ input[type=range]{width:100%;accent-color:var(--green);cursor:pointer}
 .tbl-scroll .cmp{min-width:480px;color:var(--tx2)}
 .tbl-scroll .cmp td{white-space:nowrap}
 .tbl-scroll .cmp td:first-child{font-weight:700;color:var(--tx);white-space:nowrap}
+/* Language switcher (site.js nav, and static on the calculator) */
+.lang-sw{position:relative;font-size:13px;flex-shrink:0}
+.lang-sw summary{list-style:none;cursor:pointer;padding:7px 10px;border:1px solid var(--bd);border-radius:8px;color:var(--tx2);background:var(--surf);white-space:nowrap;font-weight:500}
+.lang-sw summary::-webkit-details-marker{display:none}
+.lang-sw summary:hover{background:var(--surf2);color:var(--tx)}
+.lang-menu{position:absolute;right:0;top:calc(100% + 6px);background:var(--surf);border:1px solid var(--bd);border-radius:10px;box-shadow:0 8px 24px rgba(0,0,0,.1);padding:6px;z-index:60;min-width:150px;display:grid;gap:1px}
+.lang-menu a{padding:8px 10px;border-radius:6px;color:var(--tx);text-decoration:none;font-size:14px}
+.lang-menu a:hover{background:var(--surf2);text-decoration:none}
+.lang-menu a[aria-current]{font-weight:700;color:var(--green-dk)}
+.hdr .lang-sw{margin-left:auto}
 .ce-note{margin-top:18px;padding:13px 16px;border-radius:10px;background:var(--green-tint);border:1px solid #cfe7dc;font-size:13px;color:var(--tx2);line-height:1.65}
 </style>
+<!-- i18n:alternates -->
+<link rel="alternate" hreflang="en" href="https://solarsense.dev/calculator.html">
+<link rel="alternate" hreflang="hi" href="https://solarsense.dev/hi/calculator.html">
+<link rel="alternate" hreflang="mr" href="https://solarsense.dev/mr/calculator.html">
+<link rel="alternate" hreflang="gu" href="https://solarsense.dev/gu/calculator.html">
+<link rel="alternate" hreflang="ta" href="https://solarsense.dev/ta/calculator.html">
+<link rel="alternate" hreflang="te" href="https://solarsense.dev/te/calculator.html">
+<link rel="alternate" hreflang="kn" href="https://solarsense.dev/kn/calculator.html">
+<link rel="alternate" hreflang="x-default" href="https://solarsense.dev/calculator.html">
+<!-- /i18n:alternates -->
 </head>
 <body>
 <div class="page">
@@ -425,6 +445,7 @@ input[type=range]{width:100%;accent-color:var(--green);cursor:pointer}
     <text x="56" y="44" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="10.5" fill="#8B8F86" letter-spacing="0.2">INDIA · On-grid · Off-grid · Surplus space</text>
   </svg>
   </a>
+<!-- i18n:switcher --><details class="lang-sw"><summary aria-label="Language">🌐 English</summary><div class="lang-menu"><a href="/calculator.html" hreflang="en" lang="en" aria-current="page">English</a><a href="/hi/calculator.html" hreflang="hi" lang="hi">हिन्दी</a><a href="/mr/calculator.html" hreflang="mr" lang="mr">मराठी</a><a href="/gu/calculator.html" hreflang="gu" lang="gu">ગુજરાતી</a><a href="/ta/calculator.html" hreflang="ta" lang="ta">தமிழ்</a><a href="/te/calculator.html" hreflang="te" lang="te">తెలుగు</a><a href="/kn/calculator.html" hreflang="kn" lang="kn">ಕನ್ನಡ</a></div></details><!-- /i18n:switcher -->
 </div>
 
 <div class="calc-intro">
@@ -1517,7 +1538,7 @@ function renderResiResults(){
   rows+=`<div class="cb-row" style="border-top:1px solid var(--bd);margin-top:4px;padding-top:11px"><div class="cb-k"><strong>Gross system cost</strong></div><div class="cb-v">${fK(r.gross)}</div></div>`;
   if(r.sub>0)rows+=`<div class="cb-row sub"><div class="cb-k">Less: PM Surya Ghar subsidy<small>Credited post-commissioning</small></div><div class="cb-v">− ${fK(r.sub)}</div></div>`;
   rows+=`<div class="cb-row total"><div class="cb-k">Net cost to you</div><div class="cb-v">${fK(r.net)}</div></div>`;
-  if(r.battRepl>0)rows+=`<div class="info i-a" style="margin-top:14px"><strong>Lifetime battery cost:</strong> Your ${r.battChem.n} bank lasts ~${r.battChem.life} years. Over 25 years you'll replace it <strong>${r.battRepl} time${r.battRepl>1?'s':''}</strong>, adding roughly <strong>${fK(r.lifetimeBatt)}</strong> in today's money.</div>`;
+  if(r.battRepl>0)rows+=`<div class="info i-a" style="margin-top:14px"><strong>Lifetime battery cost:</strong> Your ${r.battChem.n} bank lasts ~${r.battChem.life} years. Over 25 years you'll replace it <strong>${r.battRepl}${r.battRepl>1?' times':' time'}</strong>, adding roughly <strong>${fK(r.lifetimeBatt)}</strong> in today's money.</div>`;
   document.getElementById('costRows').innerHTML=rows;
 
   document.getElementById('saveMetrics').innerHTML=mkM('Annual benefit','₹'+fN(r.annBenefit),isOff?'bill + diesel saved':'bill saved + export','acc')+mkM('Payback period',r.payback,'years')+mkM('25-yr net benefit',fK(r.annBenefit*25-r.lifetimeBatt),'after battery swaps');

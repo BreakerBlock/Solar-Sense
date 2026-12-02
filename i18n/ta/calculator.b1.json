@@ -1,0 +1,277 @@
+[
+ {
+  "id": "49ecb5ab84",
+  "en": "Two monsoons. Battery backup recommended.",
+  "t": "இரண்டு பருவமழைகள். பேட்டரி பேக்கப் பரிந்துரைக்கப்படுகிறது."
+ },
+ {
+  "id": "647cf2076d",
+  "en": "Moderate irradiance, significant monsoon losses.",
+  "t": "மிதமான சூரிய ஒளி, பருவமழைக் காலத்தில் கணிசமான இழப்பு."
+ },
+ {
+  "id": "d3e0e2d7b1",
+  "en": "Monsoon significantly reduces output.",
+  "t": "பருவமழை உற்பத்தியைக் கணிசமாகக் குறைக்கிறது."
+ },
+ {
+  "id": "468491da52",
+  "en": "Good irradiance, large rooftop market.",
+  "t": "நல்ல சூரிய ஒளி, பெரிய ரூஃப்டாப் சந்தை."
+ },
+ {
+  "id": "5c5ec58df2",
+  "en": "Central UP sees good solar potential.",
+  "t": "மத்திய உத்தரப் பிரதேசத்தில் நல்ல சோலார் வாய்ப்பு உள்ளது."
+ },
+ {
+  "id": "ffdc65b175",
+  "en": "Average Solar Zone",
+  "t": "சராசரி சோலார் மண்டலம்"
+ },
+ {
+  "id": "253e67841d",
+  "en": "India averages 4.5–5.5 peak sun hours.",
+  "t": "இந்தியாவில் சராசரியாக 4.5–5.5 உச்ச சூரிய மணிநேரங்கள் கிடைக்கின்றன."
+ },
+ {
+  "id": "19f68ce1c3",
+  "en": "Polycrystalline",
+  "t": "பாலிகிரிஸ்டலைன்"
+ },
+ {
+  "id": "57d2069ad7",
+  "en": "Blue-tinted budget option. Lowest cost per watt but needs the most space.",
+  "t": "நீல நிறச் சாயல் கொண்ட மலிவான தேர்வு. ஒரு வாட்டுக்கான விலை மிகக் குறைவு, ஆனால் அதிக இடம் தேவை."
+ },
+ {
+  "id": "efede3cf89",
+  "en": "Cheapest upfront",
+  "t": "ஆரம்பச் செலவு மிகக் குறைவு"
+ },
+ {
+  "id": "3ef92cd69d",
+  "en": "Largest area, lower heat tolerance",
+  "t": "அதிக இடம் தேவை, வெப்பத்தைத் தாங்கும் திறன் குறைவு"
+ },
+ {
+  "id": "277177dc0c",
+  "en": "Mono PERC",
+  "t": "Mono PERC"
+ },
+ {
+  "id": "7ffac00f85",
+  "en": "Black cells, current industry standard. Best balance of cost and efficiency.",
+  "t": "கருப்பு செல்கள், தற்போதைய தொழில்துறைத் தரம். விலைக்கும் செயல்திறனுக்கும் இடையே சிறந்த சமநிலை."
+ },
+ {
+  "id": "c2511c1932",
+  "en": "Best value, widely available",
+  "t": "சிறந்த மதிப்பு, எங்கும் கிடைக்கும்"
+ },
+ {
+  "id": "1523caa4fe",
+  "en": "Slightly costlier than poly",
+  "t": "பாலியை விடச் சற்று விலை அதிகம்"
+ },
+ {
+  "id": "9596da5368",
+  "en": "TOPCon N-Type",
+  "t": "TOPCon N-Type"
+ },
+ {
+  "id": "ae9db3f8e6",
+  "en": "Newer N-type cells. Better low-light and high-temp performance, slower degradation.",
+  "t": "புதிய N-type செல்கள். குறைந்த ஒளியிலும் அதிக வெப்பத்திலும் சிறந்த செயல்பாடு, மெதுவான தேய்மானம்."
+ },
+ {
+  "id": "fbe6e1c476",
+  "en": "30-yr warranty, low degradation",
+  "t": "30 ஆண்டு வாரண்டி, குறைந்த தேய்மானம்"
+ },
+ {
+  "id": "053ed9a8e0",
+  "en": "~20% costlier than mono",
+  "t": "மோனோவை விட ~20% விலை அதிகம்"
+ },
+ {
+  "id": "6a3d64af99",
+  "en": "Bifacial HJT",
+  "t": "Bifacial HJT"
+ },
+ {
+  "id": "c9ea35e529",
+  "en": "Generates from both faces. Needs elevated mounting or reflective ground to benefit.",
+  "t": "இரு பக்கங்களிலிருந்தும் மின்சாரம் உற்பத்தி செய்கிறது. பயன் பெற உயர்த்தப்பட்ட மவுண்டிங் அல்லது ஒளியைப் பிரதிபலிக்கும் தரை தேவை."
+ },
+ {
+  "id": "f5de5b32ca",
+  "en": "Up to +12% yield on ground mount",
+  "t": "தரை மவுண்டில் +12% வரை கூடுதல் உற்பத்தி"
+ },
+ {
+  "id": "e1c529f1a7",
+  "en": "Highest cost, needs clearance",
+  "t": "அதிக விலை, தரையிலிருந்து இடைவெளி தேவை"
+ },
+ {
+  "id": "69bdde8cd5",
+  "en": "Lead-acid tubular",
+  "t": "லெட்-ஆசிட் டியூபுலர்"
+ },
+ {
+  "id": "ccf62e4aad",
+  "en": "Lithium LFP",
+  "t": "லித்தியம் LFP"
+ },
+ {
+  "id": "6fa9d70e7d",
+  "en": "Lithium premium",
+  "t": "லித்தியம் பிரீமியம்"
+ },
+ {
+  "id": "686c7a8068",
+  "en": "Air conditioner (1.5T)",
+  "t": "ஏர் கண்டிஷனர் (1.5T)"
+ },
+ {
+  "id": "ad7d6df920",
+  "en": "EV charger (home AC, 3.3kW)",
+  "t": "EV சார்ஜர் (வீட்டு AC, 3.3kW)"
+ },
+ {
+  "id": "c04b97dce3",
+  "en": "Refrigerator",
+  "t": "ஃப்ரிட்ஜ்"
+ },
+ {
+  "id": "8abb998cbd",
+  "en": "Ceiling fans",
+  "t": "சீலிங் ஃபேன்கள்"
+ },
+ {
+  "id": "ea0054903e",
+  "en": "LED lights",
+  "t": "LED விளக்குகள்"
+ },
+ {
+  "id": "51a7b3aed9",
+  "en": "Washing machine",
+  "t": "வாஷிங் மெஷின்"
+ },
+ {
+  "id": "537e2eca5e",
+  "en": "Television",
+  "t": "டிவி"
+ },
+ {
+  "id": "4001022466",
+  "en": "Geyser / water heater",
+  "t": "கீசர் / வாட்டர் ஹீட்டர்"
+ },
+ {
+  "id": "03ea64edbe",
+  "en": "Microwave / OTG",
+  "t": "மைக்ரோவேவ் / OTG"
+ },
+ {
+  "id": "36ca7c18aa",
+  "en": "Laptop / computer",
+  "t": "லேப்டாப் / கம்ப்யூட்டர்"
+ },
+ {
+  "id": "8ade36aef3",
+  "en": "Water pump (0.5 HP)",
+  "t": "தண்ணீர் பம்ப் (0.5 HP)"
+ },
+ {
+  "id": "c22a2f7d97",
+  "en": "Induction cooktop",
+  "t": "இண்டக்ஷன் அடுப்பு"
+ },
+ {
+  "id": "eec4192b45",
+  "en": "Spare rooftop",
+  "t": "காலியான மொட்டை மாடி"
+ },
+ {
+  "id": "1c511c55fa",
+  "en": "sq ft",
+  "t": "sq ft"
+ },
+ {
+  "id": "3deb0d8bd8",
+  "en": "Typical Indian terrace: 800–1,500 sq ft usable after water tanks and stairwell.",
+  "t": "வழக்கமான இந்திய மொட்டை மாடி: தண்ணீர் தொட்டிகள், படிக்கட்டு அறை போக 800–1,500 sq ft பயன்படுத்தலாம்."
+ },
+ {
+  "id": "c1641097f3",
+  "en": "Residential connection. PM Surya Ghar: max ₹78,000 for any system 3 kWp or larger.",
+  "t": "வீட்டு மின் இணைப்பு. PM Surya Ghar: 3 kWp அல்லது அதற்கு மேற்பட்ட எந்த சிஸ்டத்துக்கும் அதிகபட்சம் ₹78,000."
+ },
+ {
+  "id": "bfa7d5707a",
+  "en": "Commercial roof",
+  "t": "வணிகக் கூரை"
+ },
+ {
+  "id": "7e03668b80",
+  "en": "Warehouse or factory shed. Measure only unshaded, load-bearing roof.",
+  "t": "கிடங்கு அல்லது தொழிற்சாலைக் கொட்டகை. நிழல் இல்லாத, எடையைத் தாங்கும் கூரைப் பகுதியை மட்டும் அளக்கவும்."
+ },
+ {
+  "id": "0f8aded461",
+  "en": "Commercial tariff. No residential subsidy, but 40% accelerated depreciation in year 1 if you have business income.",
+  "t": "வணிகக் கட்டணம். வீட்டுக்கான சப்சிடி கிடையாது, ஆனால் உங்களுக்கு வணிக வருமானம் இருந்தால் ஆண்டு 1-இல் 40% விரைவுத் தேய்மானம் கோரலாம்."
+ },
+ {
+  "id": "2b3a7ee68e",
+  "en": "Small ground mount",
+  "t": "சிறிய தரை மவுண்ட்"
+ },
+ {
+  "id": "a97f1d0f4b",
+  "en": "1 acre ≈ 43,560 sq ft. Ground mount needs ~1.4× rooftop area due to row spacing.",
+  "t": "1 ஏக்கர் ≈ 43,560 sq ft. வரிசைகளுக்கு இடையே இடைவெளி தேவைப்படுவதால், தரை மவுண்டுக்கு ரூஃப்டாப்பை விட ~1.4× இடம் தேவை."
+ },
+ {
+  "id": "880e3e101a",
+  "en": "Requires land conversion to non-agricultural use and full DISCOM connectivity application. Budget 4–8 months for approvals.",
+  "t": "நிலத்தை விவசாயம் அல்லாத பயன்பாட்டுக்கு மாற்ற வேண்டும், DISCOM-இடம் முழு இணைப்பு விண்ணப்பமும் செய்ய வேண்டும். அனுமதிகளுக்கு 4–8 மாதங்கள் ஆகும் எனத் திட்டமிடுங்கள்."
+ },
+ {
+  "id": "fdb8b561da",
+  "en": "MNRE-empanelled installer",
+  "t": "MNRE பட்டியலில் உள்ள இன்ஸ்டாலர்"
+ },
+ {
+  "id": "e69cbb0a79",
+  "en": "MNRE and your state nodal agency publish a list of vendors approved to install subsidised rooftop solar. Only these vendors can process your PM Surya Ghar claim.",
+  "t": "சப்சிடியுடன் ரூஃப்டாப் சோலார் பொருத்த அனுமதிக்கப்பட்ட விற்பனையாளர்களின் பட்டியலை MNRE-யும் உங்கள் மாநில நோடல் ஏஜென்சியும் வெளியிடுகின்றன. இந்த விற்பனையாளர்கள் மட்டுமே உங்கள் PM Surya Ghar கோரிக்கையைச் செயல்படுத்த முடியும்."
+ },
+ {
+  "id": "6bf4c77b44",
+  "en": "Subsidy eligible",
+  "t": "சப்சிடிக்குத் தகுதி"
+ },
+ {
+  "id": "5f0192ae2f",
+  "en": "State certified",
+  "t": "மாநிலச் சான்றிதழ்"
+ },
+ {
+  "id": "ba373878b6",
+  "en": "Start here — subsidy is only payable if your installer is on the approved list",
+  "t": "இங்கிருந்து தொடங்குங்கள் — உங்கள் இன்ஸ்டாலர் அனுமதிப் பட்டியலில் இருந்தால் மட்டுமே சப்சிடி கிடைக்கும்"
+ },
+ {
+  "id": "5bbb058b5b",
+  "en": "Manufacturer with in-house install",
+  "t": "சொந்தமாக இன்ஸ்டால் செய்யும் உற்பத்தியாளர்"
+ },
+ {
+  "id": "ed470fed91",
+  "en": "Panel makers who also install give you a single warranty chain — one party is accountable for both hardware and workmanship.",
+  "t": "இன்ஸ்டாலும் செய்யும் பேனல் உற்பத்தியாளர்களிடம் ஒரே வாரண்டி சங்கிலி கிடைக்கும் — ஹார்டுவேர், வேலைத்தரம் இரண்டுக்கும் ஒரே தரப்பே பொறுப்பு."
+ }
+]

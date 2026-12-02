@@ -1,0 +1,302 @@
+[
+ {
+  "id": "0bb61fa638",
+  "en": "Free",
+  "t": "મફત"
+ },
+ {
+  "id": "2bc4f1ca3e",
+  "en": "This determines your maximum legal system size — do it before getting any quotes",
+  "t": "આ તમારી સિસ્ટમની મહત્તમ કાયદેસર સાઇઝ નક્કી કરે છે — કોઈપણ ક્વોટ લેતાં પહેલાં આ કરો"
+ },
+ {
+  "id": "89b80a2ee7",
+  "en": "Commercial-capable EPC",
+  "t": "કોમર્શિયલ કામ કરી શકે તેવો EPC"
+ },
+ {
+  "id": "750b3b281b",
+  "en": "For 20 kWp+, a contractor experienced with commercial rooftop who can be a single accountable party.",
+  "t": "20 kWp+ માટે, કોમર્શિયલ રૂફટોપનો અનુભવ ધરાવતો કોન્ટ્રાક્ટર, જે એકમાત્ર જવાબદાર પક્ષ બની શકે."
+ },
+ {
+  "id": "1e4b194239",
+  "en": "Commercial scale",
+  "t": "કોમર્શિયલ સ્તર"
+ },
+ {
+  "id": "022593ebbd",
+  "en": "Worth it when the array is large enough to need proper engineering",
+  "t": "એરે એટલો મોટો હોય કે યોગ્ય એન્જિનિયરિંગ જોઈએ ત્યારે ફાયદાકારક"
+ },
+ {
+  "id": "247192daca",
+  "en": "Manufacturer at scale",
+  "t": "મોટા પાયે ઉત્પાદક"
+ },
+ {
+  "id": "3f40c3920b",
+  "en": "At 25 kWp+, buying closer to the panel maker is where the per-kWp scale discount actually appears.",
+  "t": "25 kWp+ પર, પેનલ ઉત્પાદકની વધુ નજીકથી ખરીદવાથી જ ખરેખર પ્રતિ kWp મોટા પાયાનું ડિસ્કાઉન્ટ મળે છે."
+ },
+ {
+  "id": "09f9130b87",
+  "en": "Scale pricing",
+  "t": "મોટા પાયાના ભાવ"
+ },
+ {
+  "id": "0ec4ed09b6",
+  "en": "Direct supply",
+  "t": "સીધો સપ્લાય"
+ },
+ {
+  "id": "21fc4dbf3d",
+  "en": "Where larger systems get genuinely cheaper per watt",
+  "t": "જ્યાં મોટી સિસ્ટમ ખરેખર પ્રતિ વોટ સસ્તી પડે છે"
+ },
+ {
+  "id": "9864447d71",
+  "en": "OPEX / RESCO provider",
+  "t": "OPEX / RESCO પ્રોવાઇડર"
+ },
+ {
+  "id": "aa47aea0ba",
+  "en": "They fund and own the system; you buy the power at a fixed rate below grid tariff. Zero upfront cost.",
+  "t": "તેઓ સિસ્ટમમાં રોકાણ કરે છે અને તેના માલિક રહે છે; તમે ગ્રિડ ટેરિફ કરતાં ઓછા નિશ્ચિત દરે વીજળી ખરીદો છો. શરૂઆતમાં શૂન્ય ખર્ચ."
+ },
+ {
+  "id": "f43db14de8",
+  "en": "Zero capex",
+  "t": "શૂન્ય મૂડી ખર્ચ"
+ },
+ {
+  "id": "6d57890207",
+  "en": "RESCO model",
+  "t": "RESCO મોડલ"
+ },
+ {
+  "id": "056518729e",
+  "en": "Compare this: no upfront outlay, but you forgo the asset and the upside",
+  "t": "આની સરખામણી કરો: શરૂઆતમાં કોઈ ખર્ચ નહીં, પણ તમે સંપત્તિ અને તેનો વધારાનો ફાયદો ગુમાવો છો"
+ },
+ {
+  "id": "210be508cc",
+  "en": "Rooftop solar financing",
+  "t": "રૂફટોપ સોલર માટે ધિરાણ"
+ },
+ {
+  "id": "0962058faa",
+  "en": "Many banks offer solar loans linked to home loans at competitive rates over long tenures.",
+  "t": "ઘણી બેન્કો હોમ લોન સાથે જોડાયેલી સોલર લોન સ્પર્ધાત્મક દરે લાંબી મુદત માટે આપે છે."
+ },
+ {
+  "id": "22b32fcf22",
+  "en": "Financing",
+  "t": "ધિરાણ"
+ },
+ {
+  "id": "88a3332b0c",
+  "en": "Long tenure",
+  "t": "લાંબી મુદત"
+ },
+ {
+  "id": "3c0366f079",
+  "en": "If the loan rate is below your yield, financing improves return on your own capital",
+  "t": "જો લોનનો દર તમારા વળતર કરતાં ઓછો હોય, તો ધિરાણથી તમારી પોતાની મૂડી પરનું વળતર વધે છે"
+ },
+ {
+  "id": "b1769143b8",
+  "en": "Is the inverter grid-tied with anti-islanding certification?",
+  "t": "શું ઇન્વર્ટર ગ્રિડ-ટાઇડ છે અને તેની પાસે એન્ટિ-આઇલેન્ડિંગ પ્રમાણપત્ર છે?"
+ },
+ {
+  "id": "a04809f127",
+  "en": "Who files the PM Surya Ghar subsidy application — you or me?",
+  "t": "PM સૂર્ય ઘર સબસિડીની અરજી કોણ કરશે — તમે કે હું?"
+ },
+ {
+  "id": "088c30580d",
+  "en": "What is the net metering approval timeline with my DISCOM?",
+  "t": "મારી DISCOM સાથે નેટ મીટરિંગની મંજૂરીમાં કેટલો સમય લાગશે?"
+ },
+ {
+  "id": "7ac058ba05",
+  "en": "Is the bi-directional meter cost included?",
+  "t": "શું બાય-ડાયરેક્શનલ મીટરનો ખર્ચ સામેલ છે?"
+ },
+ {
+  "id": "7bac7ec9e5",
+  "en": "Panel warranty vs performance warranty — what are both?",
+  "t": "પેનલ વોરંટી અને પર્ફોર્મન્સ વોરંટી — બંને શું છે?"
+ },
+ {
+  "id": "6cde2fdd79",
+  "en": "Is there a written O&amp;M contract for the first 5 years?",
+  "t": "શું પહેલાં 5 વર્ષ માટે લેખિત O&amp;M કોન્ટ્રાક્ટ છે?"
+ },
+ {
+  "id": "a6ddd8b5aa",
+  "en": "What happens to my system during a power cut?",
+  "t": "પાવર કટ દરમિયાન મારી સિસ્ટમનું શું થાય?"
+ },
+ {
+  "id": "7951e418e7",
+  "en": "What is the exact battery chemistry, capacity, and depth-of-discharge?",
+  "t": "બેટરીનો ચોક્કસ પ્રકાર, ક્ષમતા અને ડેપ્થ-ઓફ-ડિસ્ચાર્જ શું છે?"
+ },
+ {
+  "id": "df75256482",
+  "en": "What is the written battery warranty period and replacement cost?",
+  "t": "બેટરીની લેખિત વોરંટી કેટલા સમયની છે અને તેને બદલવાનો ખર્ચ કેટલો?"
+ },
+ {
+  "id": "62d56d426b",
+  "en": "How many days of autonomy is this sized for?",
+  "t": "આ સિસ્ટમ ઓટોનોમીના કેટલા દિવસો માટે બનાવી છે?"
+ },
+ {
+  "id": "453efe8697",
+  "en": "Is the inverter pure sine wave? What is its surge rating?",
+  "t": "શું ઇન્વર્ટર પ્યોર સાઇન વેવ છે? તેનું સર્જ રેટિંગ શું છે?"
+ },
+ {
+  "id": "e1d09a8366",
+  "en": "What happens if I have 3 consecutive cloudy days?",
+  "t": "જો સતત 3 દિવસ વાદળછાયા રહે તો શું થાય?"
+ },
+ {
+  "id": "3dd1ae3579",
+  "en": "Is there a charge controller? MPPT or PWM?",
+  "t": "શું ચાર્જ કંટ્રોલર છે? MPPT કે PWM?"
+ },
+ {
+  "id": "7dcffd8d3c",
+  "en": "Total cost of ownership over 15 years including battery replacement?",
+  "t": "બેટરી બદલવાના ખર્ચ સહિત 15 વર્ષનો માલિકીનો કુલ ખર્ચ કેટલો?"
+ },
+ {
+  "id": "a0b658e1f6",
+  "en": "What is my sanctioned load, and what system size does my DISCOM permit against it?",
+  "t": "મારો સેંક્શન્ડ લોડ કેટલો છે, અને તેની સામે મારી DISCOM કેટલી સાઇઝની સિસ્ટમની મંજૂરી આપે છે?"
+ },
+ {
+  "id": "d62a40f151",
+  "en": "Does my DISCOM pay cash for exported units, or only credit them against future bills?",
+  "t": "શું મારી DISCOM એક્સપોર્ટ કરેલા યુનિટ માટે રોકડ ચૂકવે છે, કે ફક્ત ભવિષ્યનાં બિલોમાં ક્રેડિટ આપે છે?"
+ },
+ {
+  "id": "1e40c67263",
+  "en": "Do unused export credits expire at year-end? Many DISCOMs zero them out each March.",
+  "t": "શું વપરાયા વગરની એક્સપોર્ટ ક્રેડિટ વર્ષના અંતે રદ થઈ જાય છે? ઘણી DISCOM દર માર્ચમાં તેને શૂન્ય કરી દે છે."
+ },
+ {
+  "id": "92da6f6e7a",
+  "en": "Is a connection upgrade needed, and what does it cost?",
+  "t": "શું કનેક્શન અપગ્રેડ કરવાની જરૂર છે, અને તેનો ખર્ચ કેટલો?"
+ },
+ {
+  "id": "02b953bc79",
+  "en": "Will you file the net metering application, or is that on me?",
+  "t": "નેટ મીટરિંગની અરજી તમે કરશો, કે તે મારે કરવાની છે?"
+ },
+ {
+  "id": "e73df190f8",
+  "en": "For commercial: can I claim 40% accelerated depreciation in year one?",
+  "t": "કોમર્શિયલ માટે: શું હું પહેલા વર્ષે 40% એક્સિલરેટેડ ડેપ્રિસિયેશનનો લાભ લઈ શકું?"
+ },
+ {
+  "id": "2c838aa987",
+  "en": "What is the guaranteed generation, and is there a performance guarantee clause?",
+  "t": "ગેરંટીવાળું ઉત્પાદન કેટલું છે, અને શું પર્ફોર્મન્સ ગેરંટીની કલમ છે?"
+ },
+ {
+  "id": "70ff51e180",
+  "en": "Is the structure engineered for my roof's load-bearing capacity?",
+  "t": "શું સ્ટ્રક્ચર મારી છતની વજન ઝીલવાની ક્ષમતા પ્રમાણે ડિઝાઇન કરેલું છે?"
+ },
+ {
+  "id": "789aeb9aa2",
+  "en": "Configure your space →",
+  "t": "તમારી જગ્યા ગોઠવો →"
+ },
+ {
+  "id": "87a843dad4",
+  "en": "Configure your system →",
+  "t": "તમારી સિસ્ટમ ગોઠવો →"
+ },
+ {
+  "id": "b0b5e36ba6",
+  "en": "Configure your surplus space",
+  "t": "તમારી વધારાની જગ્યા ગોઠવો"
+ },
+ {
+  "id": "8b383847b1",
+  "en": "Configure your off-grid system",
+  "t": "તમારી ઓફ-ગ્રિડ સિસ્ટમ ગોઠવો"
+ },
+ {
+  "id": "a06a25d2e7",
+  "en": "Configure your on-grid system",
+  "t": "તમારી ઓન-ગ્રિડ સિસ્ટમ ગોઠવો"
+ },
+ {
+  "id": "114ad7b76e",
+  "en": " units/month</strong> → <strong>",
+  "t": " યુનિટ/મહિનો</strong> → <strong>"
+ },
+ {
+  "id": "85cdc10477",
+  "en": " kWh/day</strong> average at ₹",
+  "t": " kWh/દિવસ</strong> સરેરાશ, દર ₹"
+ },
+ {
+  "id": "7be90a5645",
+  "en": "Enter your bill or units to estimate daily load.",
+  "t": "રોજના લોડનો અંદાજ કાઢવા તમારું બિલ કે યુનિટ દાખલ કરો."
+ },
+ {
+  "id": "19ed1d4fa4",
+  "en": "Available land (acres)",
+  "t": "ઉપલબ્ધ જમીન (એકર)"
+ },
+ {
+  "id": "f852f774b9",
+  "en": "Available shadow-free area (sq ft)",
+  "t": "છાંયા વગરની ઉપલબ્ધ જગ્યા (sq ft)"
+ },
+ {
+  "id": "63c8a18391",
+  "en": "High",
+  "t": "વધુ પાવર"
+ },
+ {
+  "id": "4d4f9006f3",
+  "en": ",1)\">+</button></div>\n      <div class=\"ap-fld\"><span class=\"ap-fld-l\">Hrs/day</span><input type=\"number\" class=\"ap-in\" min=\"0\" max=\"24\" step=\"0.5\" value=\"",
+  "t": ",1)\">+</button></div>\n      <div class=\"ap-fld\"><span class=\"ap-fld-l\">કલાક/દિવસ</span><input type=\"number\" class=\"ap-in\" min=\"0\" max=\"24\" step=\"0.5\" value=\""
+ },
+ {
+  "id": "d8959b3f4d",
+  "en": "].h=parseFloat(this.value)||0;calcAll()\"></div>\n      <div class=\"ap-fld\"><span class=\"ap-fld-l\">Watts ✎</span><input type=\"number\" class=\"ap-in\" min=\"1\" max=\"20000\" value=\"",
+  "t": "].h=parseFloat(this.value)||0;calcAll()\"></div>\n      <div class=\"ap-fld\"><span class=\"ap-fld-l\">વોટ ✎</span><input type=\"number\" class=\"ap-in\" min=\"1\" max=\"20000\" value=\""
+ },
+ {
+  "id": "fa60e06565",
+  "en": "Appliance name:",
+  "t": "ઉપકરણનું નામ:"
+ },
+ {
+  "id": "e2a1d48c1f",
+  "en": "Custom appliance",
+  "t": "પોતાનું ઉપકરણ"
+ },
+ {
+  "id": "c0f1ac6089",
+  "en": "Wattage (W):",
+  "t": "વોટેજ (W):"
+ },
+ {
+  "id": "cea8c88208",
+  "en": "Daily usage (hours):",
+  "t": "રોજનો વપરાશ (કલાક):"
+ }
+]

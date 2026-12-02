@@ -1,0 +1,302 @@
+[
+ {
+  "id": "2b91f78b39",
+  "en": "Delhi-NCR with high tariffs — strong payback.",
+  "t": "ऊंचे टैरिफ वाला दिल्ली-NCR — लागत जल्दी वसूल होती है।"
+ },
+ {
+  "id": "d5c4590aaa",
+  "en": "NCR region — same irradiance as Delhi.",
+  "t": "NCR क्षेत्र — दिल्ली जितनी ही धूप।"
+ },
+ {
+  "id": "4f84f000e3",
+  "en": "Highest domestic tariff in India — excellent payback.",
+  "t": "भारत में सबसे ऊंचा घरेलू टैरिफ — लागत बहुत जल्दी वसूल।"
+ },
+ {
+  "id": "c42f8a9c18",
+  "en": "Good sunshine with strong state incentives.",
+  "t": "अच्छी धूप और राज्य के मज़बूत प्रोत्साहन।"
+ },
+ {
+  "id": "4d05474c26",
+  "en": "Vidarbha and Marathwada are exceptional.",
+  "t": "विदर्भ और मराठवाड़ा में धूप बेहतरीन है।"
+ },
+ {
+  "id": "f71261d93b",
+  "en": "Good solar but monsoon months dip significantly.",
+  "t": "सोलर के लिए अच्छा, लेकिन मानसून के महीनों में उत्पादन काफी गिर जाता है।"
+ },
+ {
+  "id": "5acc7ef98e",
+  "en": "Among the best irradiance in Maharashtra.",
+  "t": "महाराष्ट्र में सबसे अच्छी धूप वाले इलाकों में से एक।"
+ },
+ {
+  "id": "66fae88279",
+  "en": "Bangalore and interior Karnataka excel.",
+  "t": "बेंगलुरु और अंदरूनी कर्नाटक में धूप बेहतरीन है।"
+ },
+ {
+  "id": "11f9d28625",
+  "en": "One of India's best zones, high buyback rate.",
+  "t": "भारत के सबसे अच्छे सोलर क्षेत्रों में से एक, बायबैक दर ऊंची।"
+ },
+ {
+  "id": "7173b80a10",
+  "en": "Excellent irradiance year-round.",
+  "t": "पूरे साल बेहतरीन धूप।"
+ },
+ {
+  "id": "db4438875b",
+  "en": "Strong sunshine especially in summer.",
+  "t": "खासकर गर्मियों में तेज़ धूप।"
+ },
+ {
+  "id": "3239a595c9",
+  "en": "Moderate-High Zone",
+  "t": "मध्यम-उच्च ज़ोन"
+ },
+ {
+  "id": "35f9efa802",
+  "en": "Strong solar but monsoon (Oct–Dec) reduces output.",
+  "t": "सोलर अच्छा, लेकिन मानसून (अक्टूबर–दिसंबर) में उत्पादन घटता है।"
+ },
+ {
+  "id": "12a9dde9f2",
+  "en": "Two monsoon seasons reduce annual hours.",
+  "t": "दो मानसून मौसमों से साल भर के धूप के घंटे घटते हैं।"
+ },
+ {
+  "id": "38a3994d5b",
+  "en": "Moderate Solar Zone",
+  "t": "मध्यम सोलर ज़ोन"
+ },
+ {
+  "id": "49ecb5ab84",
+  "en": "Two monsoons. Battery backup recommended.",
+  "t": "दो मानसून। बैटरी बैकअप की सलाह दी जाती है।"
+ },
+ {
+  "id": "647cf2076d",
+  "en": "Moderate irradiance, significant monsoon losses.",
+  "t": "मध्यम धूप, मानसून में काफी नुकसान।"
+ },
+ {
+  "id": "d3e0e2d7b1",
+  "en": "Monsoon significantly reduces output.",
+  "t": "मानसून में उत्पादन काफी घट जाता है।"
+ },
+ {
+  "id": "468491da52",
+  "en": "Good irradiance, large rooftop market.",
+  "t": "अच्छी धूप, रूफटॉप सोलर का बड़ा बाज़ार।"
+ },
+ {
+  "id": "5c5ec58df2",
+  "en": "Central UP sees good solar potential.",
+  "t": "मध्य उत्तर प्रदेश में सोलर की अच्छी संभावना है।"
+ },
+ {
+  "id": "ffdc65b175",
+  "en": "Average Solar Zone",
+  "t": "औसत सोलर ज़ोन"
+ },
+ {
+  "id": "253e67841d",
+  "en": "India averages 4.5–5.5 peak sun hours.",
+  "t": "भारत में औसतन 4.5–5.5 पीक सन ऑवर मिलते हैं।"
+ },
+ {
+  "id": "57d2069ad7",
+  "en": "Blue-tinted budget option. Lowest cost per watt but needs the most space.",
+  "t": "नीले रंग का बजट विकल्प। प्रति वॉट सबसे सस्ता, लेकिन सबसे ज़्यादा जगह चाहिए।"
+ },
+ {
+  "id": "efede3cf89",
+  "en": "Cheapest upfront",
+  "t": "शुरुआती लागत सबसे कम"
+ },
+ {
+  "id": "3ef92cd69d",
+  "en": "Largest area, lower heat tolerance",
+  "t": "सबसे ज़्यादा जगह, गर्मी सहने की क्षमता कम"
+ },
+ {
+  "id": "277177dc0c",
+  "en": "Mono PERC",
+  "t": "Mono PERC"
+ },
+ {
+  "id": "7ffac00f85",
+  "en": "Black cells, current industry standard. Best balance of cost and efficiency.",
+  "t": "काले सेल, आज का इंडस्ट्री स्टैंडर्ड। लागत और दक्षता का सबसे अच्छा संतुलन।"
+ },
+ {
+  "id": "c2511c1932",
+  "en": "Best value, widely available",
+  "t": "पैसे के हिसाब से सबसे अच्छा, आसानी से उपलब्ध"
+ },
+ {
+  "id": "1523caa4fe",
+  "en": "Slightly costlier than poly",
+  "t": "पॉली से थोड़ा महंगा"
+ },
+ {
+  "id": "9596da5368",
+  "en": "TOPCon N-Type",
+  "t": "TOPCon N-Type"
+ },
+ {
+  "id": "ae9db3f8e6",
+  "en": "Newer N-type cells. Better low-light and high-temp performance, slower degradation.",
+  "t": "नए N-type सेल। कम रोशनी और ज़्यादा तापमान में बेहतर प्रदर्शन, क्षरण धीमा।"
+ },
+ {
+  "id": "fbe6e1c476",
+  "en": "30-yr warranty, low degradation",
+  "t": "30 साल की वारंटी, कम क्षरण"
+ },
+ {
+  "id": "053ed9a8e0",
+  "en": "~20% costlier than mono",
+  "t": "मोनो से ~20% महंगा"
+ },
+ {
+  "id": "6a3d64af99",
+  "en": "Bifacial HJT",
+  "t": "Bifacial HJT"
+ },
+ {
+  "id": "c9ea35e529",
+  "en": "Generates from both faces. Needs elevated mounting or reflective ground to benefit.",
+  "t": "दोनों सतहों से बिजली बनाता है। फ़ायदा तभी है जब माउंटिंग ऊंची हो या नीचे की ज़मीन रोशनी परावर्तित करे।"
+ },
+ {
+  "id": "f5de5b32ca",
+  "en": "Up to +12% yield on ground mount",
+  "t": "ग्राउंड माउंट पर +12% तक ज़्यादा उत्पादन"
+ },
+ {
+  "id": "e1c529f1a7",
+  "en": "Highest cost, needs clearance",
+  "t": "सबसे महंगा, नीचे खाली जगह चाहिए"
+ },
+ {
+  "id": "69bdde8cd5",
+  "en": "Lead-acid tubular",
+  "t": "लेड-एसिड ट्यूबलर"
+ },
+ {
+  "id": "ccf62e4aad",
+  "en": "Lithium LFP",
+  "t": "लिथियम LFP"
+ },
+ {
+  "id": "6fa9d70e7d",
+  "en": "Lithium premium",
+  "t": "लिथियम प्रीमियम"
+ },
+ {
+  "id": "686c7a8068",
+  "en": "Air conditioner (1.5T)",
+  "t": "एयर कंडीशनर (1.5 टन)"
+ },
+ {
+  "id": "ad7d6df920",
+  "en": "EV charger (home AC, 3.3kW)",
+  "t": "EV चार्जर (घर का AC, 3.3kW)"
+ },
+ {
+  "id": "8abb998cbd",
+  "en": "Ceiling fans",
+  "t": "छत के पंखे"
+ },
+ {
+  "id": "ea0054903e",
+  "en": "LED lights",
+  "t": "LED लाइटें"
+ },
+ {
+  "id": "51a7b3aed9",
+  "en": "Washing machine",
+  "t": "वॉशिंग मशीन"
+ },
+ {
+  "id": "4001022466",
+  "en": "Geyser / water heater",
+  "t": "गीज़र / वॉटर हीटर"
+ },
+ {
+  "id": "03ea64edbe",
+  "en": "Microwave / OTG",
+  "t": "माइक्रोवेव / OTG"
+ },
+ {
+  "id": "36ca7c18aa",
+  "en": "Laptop / computer",
+  "t": "लैपटॉप / कंप्यूटर"
+ },
+ {
+  "id": "8ade36aef3",
+  "en": "Water pump (0.5 HP)",
+  "t": "पानी का पंप (0.5 HP)"
+ },
+ {
+  "id": "c22a2f7d97",
+  "en": "Induction cooktop",
+  "t": "इंडक्शन चूल्हा"
+ },
+ {
+  "id": "eec4192b45",
+  "en": "Spare rooftop",
+  "t": "खाली छत"
+ },
+ {
+  "id": "1c511c55fa",
+  "en": "sq ft",
+  "t": "sq ft"
+ },
+ {
+  "id": "3deb0d8bd8",
+  "en": "Typical Indian terrace: 800–1,500 sq ft usable after water tanks and stairwell.",
+  "t": "आम भारतीय छत: पानी की टंकियों और सीढ़ी के बाद 800–1,500 sq ft इस्तेमाल लायक।"
+ },
+ {
+  "id": "c1641097f3",
+  "en": "Residential connection. PM Surya Ghar: max ₹78,000 for any system 3 kWp or larger.",
+  "t": "घरेलू कनेक्शन। पीएम सूर्य घर: 3 kWp या उससे बड़े किसी भी सिस्टम पर अधिकतम ₹78,000।"
+ },
+ {
+  "id": "bfa7d5707a",
+  "en": "Commercial roof",
+  "t": "कमर्शियल छत"
+ },
+ {
+  "id": "7e03668b80",
+  "en": "Warehouse or factory shed. Measure only unshaded, load-bearing roof.",
+  "t": "गोदाम या फ़ैक्ट्री शेड। सिर्फ़ छाया-मुक्त और भार सह सकने वाली छत ही नापें।"
+ },
+ {
+  "id": "0f8aded461",
+  "en": "Commercial tariff. No residential subsidy, but 40% accelerated depreciation in year 1 if you have business income.",
+  "t": "कमर्शियल टैरिफ। घरेलू सब्सिडी नहीं मिलती, लेकिन अगर आपकी कारोबारी आय है तो साल 1 में 40% एक्सेलरेटेड डेप्रिसिएशन मिलता है।"
+ },
+ {
+  "id": "2b3a7ee68e",
+  "en": "Small ground mount",
+  "t": "छोटा ग्राउंड माउंट"
+ },
+ {
+  "id": "a97f1d0f4b",
+  "en": "1 acre ≈ 43,560 sq ft. Ground mount needs ~1.4× rooftop area due to row spacing.",
+  "t": "1 एकड़ ≈ 43,560 sq ft। पंक्तियों के बीच दूरी के कारण ग्राउंड माउंट को छत से ~1.4× जगह चाहिए।"
+ },
+ {
+  "id": "880e3e101a",
+  "en": "Requires land conversion to non-agricultural use and full DISCOM connectivity application. Budget 4–8 months for approvals.",
+  "t": "ज़मीन को गैर-कृषि उपयोग में बदलवाना और DISCOM में पूरा कनेक्टिविटी आवेदन ज़रूरी है। मंज़ूरियों के लिए 4–8 महीने मानकर चलें।"
+ }
+]

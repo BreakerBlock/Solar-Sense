@@ -1,0 +1,302 @@
+[
+ {
+  "id": "dd96e4aae7",
+  "en": "What is an On-Grid system?",
+  "t": "ఆన్-గ్రిడ్ సిస్టమ్ అంటే ఏమిటి?"
+ },
+ {
+  "id": "39d8a22dc0",
+  "en": "Most common choice for Indian homes · subsidy eligible",
+  "t": "భారతీయ ఇళ్లలో అత్యంత సాధారణ ఎంపిక · సబ్సిడీకి అర్హం"
+ },
+ {
+  "id": "816f8eaeb0",
+  "en": "An <strong>on-grid (grid-tied)</strong> system connects your panels directly to the utility grid through a bi-directional meter. There are no batteries. When your panels produce more than you consume, the excess flows back to the grid and your meter runs backwards.",
+  "t": "<strong>ఆన్-గ్రిడ్ (గ్రిడ్-టైడ్)</strong> సిస్టమ్ మీ ప్యానెల్స్‌ను బై-డైరెక్షనల్ మీటర్ ద్వారా నేరుగా యుటిలిటీ గ్రిడ్‌కు కలుపుతుంది. బ్యాటరీలు ఉండవు. మీ ప్యానెల్స్ మీరు వాడేదానికంటే ఎక్కువ ఉత్పత్తి చేసినప్పుడు, మిగులు గ్రిడ్‌కు తిరిగి వెళ్తుంది, మీ మీటర్ వెనక్కి తిరుగుతుంది."
+ },
+ {
+  "id": "9aa4802eba",
+  "en": "<strong>How the money works:</strong> Under net metering you're billed only on <em>net</em> consumption. Generate 400 units, use 300, and you pay for zero while carrying a 100-unit credit. Some states pay cash for surplus at a buyback rate (₹2–3.5/kWh); others only offset your bill.",
+  "t": "<strong>డబ్బు లెక్క ఇలా:</strong> నెట్ మీటరింగ్‌లో మీకు <em>నికర</em> వినియోగంపై మాత్రమే బిల్లు వస్తుంది. 400 యూనిట్లు ఉత్పత్తి చేసి, 300 వాడితే, మీరు ఏమీ చెల్లించరు, పైగా 100 యూనిట్ల క్రెడిట్ మిగులుతుంది. కొన్ని రాష్ట్రాలు మిగులుకు బైబ్యాక్ రేట్‌తో (₹2–3.5/kWh) నగదు చెల్లిస్తాయి; మరికొన్ని మీ బిల్లులో మాత్రమే సర్దుబాటు చేస్తాయి."
+ },
+ {
+  "id": "96753325c9",
+  "en": "<strong>Where it wins:</strong>",
+  "t": "<strong>ఎక్కడ లాభం:</strong>"
+ },
+ {
+  "id": "4b54f80265",
+  "en": "Cheapest per kWp — no battery, which is 40–50% of an off-grid system",
+  "t": "kWp కు అత్యంత చౌక — బ్యాటరీ లేదు, ఇది ఆఫ్-గ్రిడ్ సిస్టమ్ ఖర్చులో 40–50%"
+ },
+ {
+  "id": "9b07c82d2f",
+  "en": "Only configuration eligible for the <strong>PM Surya Ghar subsidy</strong> (up to ₹78,000)",
+  "t": "<strong>పీఎం సూర్య ఘర్ సబ్సిడీ</strong>కి (₹78,000 వరకు) అర్హమైన ఏకైక కాన్ఫిగరేషన్"
+ },
+ {
+  "id": "e343833167",
+  "en": "Lowest maintenance — no battery replacement every 5–8 years",
+  "t": "అత్యంత తక్కువ మెయింటెనెన్స్ — ప్రతి 5–8 సంవత్సరాలకు బ్యాటరీ మార్చాల్సిన పని లేదు"
+ },
+ {
+  "id": "13064ffab7",
+  "en": "Payback typically 3–5 years in high-tariff states",
+  "t": "ఎక్కువ టారిఫ్ ఉన్న రాష్ట్రాల్లో పేబ్యాక్ సాధారణంగా 3–5 సంవత్సరాలు"
+ },
+ {
+  "id": "46a789a794",
+  "en": "<strong>The catch:</strong> During a grid outage an on-grid inverter <em>shuts down automatically</em> — even in bright sunlight. This is mandatory anti-islanding safety so linemen repairing the grid aren't electrocuted by your exported power. If you have 4+ hour daily outages, that's a real problem.",
+  "t": "<strong>ఇబ్బంది:</strong> గ్రిడ్ కరెంట్ పోయినప్పుడు ఆన్-గ్రిడ్ ఇన్వర్టర్ <em>ఆటోమేటిక్‌గా ఆగిపోతుంది</em> — మంచి ఎండలో కూడా. గ్రిడ్ రిపేర్ చేసే లైన్‌మెన్‌కు మీరు ఎక్స్‌పోర్ట్ చేసే కరెంట్‌తో షాక్ తగలకుండా ఇది తప్పనిసరి యాంటీ-ఐలాండింగ్ భద్రత. మీకు రోజూ 4+ గంటలు కరెంట్ పోతుంటే, అది నిజమైన సమస్య."
+ },
+ {
+  "id": "7877b9e578",
+  "en": "<strong>Best for:</strong> Urban and semi-urban homes with reliable grid supply and high bills. Under 2 hours of daily outage? This is almost always right.",
+  "t": "<strong>ఎవరికి ఉత్తమం:</strong> నమ్మదగిన గ్రిడ్ సరఫరా, ఎక్కువ బిల్లులు ఉన్న నగర, పట్టణ ఇళ్లు. రోజుకు 2 గంటల కంటే తక్కువ కరెంట్ కోతా? అయితే దాదాపు ఎప్పుడూ ఇదే సరైనది."
+ },
+ {
+  "id": "6c481a81d0",
+  "en": "What is an Off-Grid system?",
+  "t": "ఆఫ్-గ్రిడ్ సిస్టమ్ అంటే ఏమిటి?"
+ },
+ {
+  "id": "33cacab450",
+  "en": "Full independence · battery storage · no subsidy",
+  "t": "పూర్తి స్వతంత్రం · బ్యాటరీ స్టోరేజ్ · సబ్సిడీ లేదు"
+ },
+ {
+  "id": "5bf199959d",
+  "en": "An <strong>off-grid</strong> system is self-contained. Panels charge a battery bank during the day; the battery powers your home at night and through outages. You're either not connected to the DISCOM at all, or you keep the connection purely as backup.",
+  "t": "<strong>ఆఫ్-గ్రిడ్</strong> సిస్టమ్ స్వయం సమృద్ధమైనది. పగటిపూట ప్యానెల్స్ బ్యాటరీ బ్యాంక్‌ను ఛార్జ్ చేస్తాయి; రాత్రి, కరెంట్ కోతల సమయంలో బ్యాటరీ మీ ఇంటికి కరెంట్ ఇస్తుంది. మీరు DISCOM కు అసలు కనెక్ట్ అయి ఉండరు, లేదా కనెక్షన్‌ను కేవలం బ్యాకప్‌గా ఉంచుకుంటారు."
+ },
+ {
+  "id": "f82b708f95",
+  "en": "<strong>How the money works:</strong> You're not selling anything. Your return is the electricity bill you avoid entirely, plus the diesel generator you stop running. In areas with 6+ hours of daily load-shedding, DG fuel savings alone often justify the system.",
+  "t": "<strong>డబ్బు లెక్క ఇలా:</strong> మీరు ఏమీ అమ్మడం లేదు. మీ రాబడి అంటే పూర్తిగా తప్పించుకున్న కరెంట్ బిల్లు, అలాగే ఇక నడపాల్సిన అవసరం లేని డీజిల్ జనరేటర్. రోజుకు 6+ గంటల లోడ్-షెడ్డింగ్ ఉన్న ప్రాంతాల్లో, DG ఇంధన పొదుపు ఒక్కటే తరచుగా సిస్టమ్ ఖర్చును సమర్థిస్తుంది."
+ },
+ {
+  "id": "d567d08e57",
+  "en": "Works through blackouts — the single biggest reason people go off-grid",
+  "t": "బ్లాక్‌అవుట్‌ల సమయంలోనూ పనిచేస్తుంది — ప్రజలు ఆఫ్-గ్రిడ్‌కు వెళ్లడానికి అతిపెద్ద కారణం ఇదే"
+ },
+ {
+  "id": "2f1a2f55d4",
+  "en": "No DISCOM paperwork, no net metering application, no approval wait",
+  "t": "DISCOM పేపర్‌వర్క్ లేదు, నెట్ మీటరింగ్ దరఖాస్తు లేదు, అనుమతి కోసం ఎదురుచూపు లేదు"
+ },
+ {
+  "id": "f95fc23b7e",
+  "en": "Essential for remote sites: farmhouses, hill stations, telecom towers",
+  "t": "దూర ప్రాంతాలకు తప్పనిసరి: ఫామ్‌హౌస్‌లు, హిల్ స్టేషన్లు, టెలికాం టవర్లు"
+ },
+ {
+  "id": "6680433e2d",
+  "en": "Replaces diesel generators, which now cost roughly ₹24–32 per unit in fuel alone",
+  "t": "డీజిల్ జనరేటర్ల స్థానాన్ని తీసుకుంటుంది; వాటికి ఇప్పుడు ఇంధనానికే యూనిట్‌కు సుమారు ₹24–32 ఖర్చవుతోంది"
+ },
+ {
+  "id": "bafecee944",
+  "en": "<strong>The catch:</strong> Batteries are expensive and they die. Lead-acid lasts 4–6 years; lithium (LFP) lasts 10–15 but costs 2.5× upfront. Budget for a full replacement in year 6 with lead-acid. There is also <strong>no PM Surya Ghar subsidy</strong> for off-grid residential — the scheme requires grid connection and net metering.",
+  "t": "<strong>ఇబ్బంది:</strong> బ్యాటరీలు ఖరీదైనవి, అవి పాడైపోతాయి. లెడ్-యాసిడ్ 4–6 సంవత్సరాలు ఉంటుంది; లిథియం (LFP) 10–15 సంవత్సరాలు ఉంటుంది కానీ మొదట్లో 2.5× ఖర్చవుతుంది. లెడ్-యాసిడ్ అయితే 6వ సంవత్సరంలో పూర్తిగా మార్చడానికి బడ్జెట్ పెట్టుకోండి. అలాగే ఆఫ్-గ్రిడ్ రెసిడెన్షియల్‌కు <strong>పీఎం సూర్య ఘర్ సబ్సిడీ లేదు</strong> — ఈ పథకానికి గ్రిడ్ కనెక్షన్, నెట్ మీటరింగ్ తప్పనిసరి."
+ },
+ {
+  "id": "234130ab29",
+  "en": "<strong>Sizing is different:</strong> You size for your worst day, not your average. Two consecutive cloudy days with no grid means the battery carries the whole load. Off-grid systems run 30–50% oversized versus on-grid.",
+  "t": "<strong>సైజింగ్ వేరుగా ఉంటుంది:</strong> మీరు సగటు రోజు కోసం కాదు, అత్యంత చెడ్డ రోజు కోసం సైజు నిర్ణయిస్తారు. వరుసగా రెండు మబ్బు రోజులు, గ్రిడ్ లేకపోతే మొత్తం లోడ్ బ్యాటరీనే మోయాలి. ఆఫ్-గ్రిడ్ సిస్టమ్‌లు ఆన్-గ్రిడ్‌తో పోలిస్తే 30–50% పెద్దవిగా ఉంటాయి."
+ },
+ {
+  "id": "82465d2c64",
+  "en": "<strong>Best for:</strong> Rural homes, farmhouses, 4+ hours of daily outage, or anyone who cannot tolerate a power cut.",
+  "t": "<strong>ఎవరికి ఉత్తమం:</strong> గ్రామీణ ఇళ్లు, ఫామ్‌హౌస్‌లు, రోజుకు 4+ గంటలు కరెంట్ పోయే చోట్లు, లేదా కరెంట్ కోతను అస్సలు భరించలేని ఎవరైనా."
+ },
+ {
+  "id": "6b01293022",
+  "en": "What about Hybrid systems?",
+  "t": "హైబ్రిడ్ సిస్టమ్‌ల సంగతేంటి?"
+ },
+ {
+  "id": "84c63c6930",
+  "en": "Best of both · partial subsidy in some states",
+  "t": "రెండింటిలో ఉత్తమమైనది · కొన్ని రాష్ట్రాల్లో పాక్షిక సబ్సిడీ"
+ },
+ {
+  "id": "40b8d042ae",
+  "en": "A <strong>hybrid</strong> system is grid-tied <em>with</em> a battery. It exports surplus like on-grid, but keeps a small battery (2–5 kWh) to run essential loads during outages — lights, fans, fridge, router.",
+  "t": "<strong>హైబ్రిడ్</strong> సిస్టమ్ అంటే బ్యాటరీ<em>తో కూడిన</em> గ్రిడ్-టైడ్ సిస్టమ్. ఇది ఆన్-గ్రిడ్ లాగా మిగులును ఎక్స్‌పోర్ట్ చేస్తుంది, కానీ కరెంట్ పోయినప్పుడు ముఖ్యమైన లోడ్‌లను — లైట్లు, ఫ్యాన్లు, ఫ్రిజ్, రౌటర్ — నడపడానికి చిన్న బ్యాటరీని (2–5 kWh) ఉంచుకుంటుంది."
+ },
+ {
+  "id": "893948c14c",
+  "en": "The battery is deliberately undersized. You aren't trying to run the AC through a 6-hour cut; you're keeping the fridge cold and the lights on. That keeps cost far below true off-grid.",
+  "t": "బ్యాటరీని కావాలనే చిన్నగా ఉంచుతారు. 6 గంటల కరెంట్ కోతలో AC నడపాలని కాదు; ఫ్రిజ్ చల్లగా, లైట్లు వెలుగుతూ ఉండాలని మాత్రమే. అందుకే ఖర్చు పూర్తి ఆఫ్-గ్రిడ్ కంటే చాలా తక్కువ."
+ },
+ {
+  "id": "e012c7eaeb",
+  "en": "<strong>Subsidy nuance:</strong> Several DISCOMs let the <em>solar portion</em> claim PM Surya Ghar subsidy as long as export capability and a net meter are installed. The battery is never subsidised. Rules vary — confirm before assuming.",
+  "t": "<strong>సబ్సిడీలో సూక్ష్మం:</strong> ఎక్స్‌పోర్ట్ సామర్థ్యం, నెట్ మీటర్ ఇన్‌స్టాల్ చేసి ఉంటే, చాలా DISCOM లు <em>సోలార్ భాగానికి</em> పీఎం సూర్య ఘర్ సబ్సిడీ క్లెయిమ్ చేయడానికి అనుమతిస్తాయి. బ్యాటరీకి ఎప్పుడూ సబ్సిడీ రాదు. నియమాలు మారుతుంటాయి — ఊహించే ముందు నిర్ధారించుకోండి."
+ },
+ {
+  "id": "e3b85b7415",
+  "en": "<strong>Best for:</strong> Urban homes with occasional but disruptive outages, home offices, medical equipment. Costs roughly 1.5–1.7× an equivalent on-grid system.",
+  "t": "<strong>ఎవరికి ఉత్తమం:</strong> అప్పుడప్పుడు అయినా ఇబ్బంది పెట్టే కరెంట్ కోతలున్న నగర ఇళ్లు, హోమ్ ఆఫీసులు, వైద్య పరికరాలు. సమానమైన ఆన్-గ్రిడ్ సిస్టమ్ కంటే సుమారు 1.5–1.7× ఖర్చవుతుంది."
+ },
+ {
+  "id": "cda99bb8e9",
+  "en": "Configure this by choosing <strong>On-Grid</strong> and enabling battery backup in Step 2.",
+  "t": "దీన్ని కాన్ఫిగర్ చేయడానికి <strong>ఆన్-గ్రిడ్</strong> ఎంచుకుని, స్టెప్ 2లో బ్యాటరీ బ్యాకప్‌ను ఆన్ చేయండి."
+ },
+ {
+  "id": "b44e822c55",
+  "en": "Earning from surplus space",
+  "t": "ఖాళీ స్థలం నుండి ఆదాయం"
+ },
+ {
+  "id": "1e589613e4",
+  "en": "Spare terrace, warehouse roof, or a plot of land",
+  "t": "ఖాళీ టెర్రస్, గోడౌన్ రూఫ్ లేదా ఒక భూమి ప్లాట్"
+ },
+ {
+  "id": "9d1c236642",
+  "en": "This is for people who have <strong>more space than they need power</strong>. A big terrace, a warehouse roof, a shed, half an acre of unused land behind the house. Instead of sizing solar to your own bill, you fill the space and sell the surplus.",
+  "t": "ఇది <strong>తమకు కావలసిన కరెంట్ కంటే ఎక్కువ స్థలం ఉన్నవారి</strong> కోసం. పెద్ద టెర్రస్, గోడౌన్ రూఫ్, షెడ్, ఇంటి వెనుక వాడని అర ఎకరం భూమి. మీ సొంత బిల్లుకు తగ్గట్టు సోలార్ సైజు పెట్టకుండా, స్థలం నిండా పెట్టి మిగులును అమ్ముతారు."
+ },
+ {
+  "id": "c112469da8",
+  "en": "<strong>The core idea:</strong> Your own consumption might need 3 kWp. But you have room for 12 kWp. Those extra 9 kWp generate power you'll never use — so it goes to the grid, and the DISCOM pays you for it.",
+  "t": "<strong>ముఖ్య ఆలోచన:</strong> మీ సొంత వినియోగానికి 3 kWp సరిపోవచ్చు. కానీ మీ దగ్గర 12 kWp కి స్థలం ఉంది. ఆ అదనపు 9 kWp మీరు ఎప్పటికీ వాడని కరెంట్ ఉత్పత్తి చేస్తాయి — అది గ్రిడ్‌కు వెళ్తుంది, దానికి DISCOM మీకు చెల్లిస్తుంది."
+ },
+ {
+  "id": "ba614987b2",
+  "en": "<strong>What you actually earn:</strong> Self-consumed units are worth your full tariff (₹5–7.5/kWh) because you avoid buying them. Exported units earn the buyback rate (₹2–3.5/kWh), which is always lower. So the economics are strongest when you use as much as you can and sell the remainder.",
+  "t": "<strong>మీకు నిజంగా ఎంత వస్తుంది:</strong> సొంతంగా వాడిన యూనిట్లు మీ పూర్తి టారిఫ్ (₹5–7.5/kWh) విలువ చేస్తాయి, ఎందుకంటే వాటిని కొనాల్సిన అవసరం ఉండదు. ఎక్స్‌పోర్ట్ చేసిన యూనిట్లకు బైబ్యాక్ రేట్ (₹2–3.5/kWh) వస్తుంది, ఇది ఎప్పుడూ తక్కువే. కాబట్టి మీరు వీలైనంత ఎక్కువ వాడుకుని, మిగిలినది అమ్మినప్పుడే లాభం ఎక్కువ."
+ },
+ {
+  "id": "ebb7d9ec94",
+  "en": "<strong>Three practical scales:</strong>",
+  "t": "<strong>మూడు ఆచరణాత్మక స్థాయిలు:</strong>"
+ },
+ {
+  "id": "2d1e3ceb46",
+  "en": "<strong>Spare rooftop (500–1,500 sq ft):</strong> 5–15 kWp. Still residential. PM Surya Ghar: max ₹78,000 central subsidy regardless of size. Same installer and paperwork as a standard home system.",
+  "t": "<strong>ఖాళీ రూఫ్ (500–1,500 sq ft):</strong> 5–15 kWp. ఇంకా రెసిడెన్షియల్‌గానే. పీఎం సూర్య ఘర్: సైజు ఎంతైనా గరిష్ఠంగా ₹78,000 కేంద్ర సబ్సిడీ. సాధారణ ఇంటి సిస్టమ్‌కు ఉండే అదే ఇన్‌స్టాలర్, అదే పేపర్‌వర్క్."
+ },
+ {
+  "id": "ff2955124e",
+  "en": "<strong>Warehouse / commercial roof (2,000–10,000 sq ft):</strong> 20–100 kWp. Crosses into commercial net metering. No residential subsidy, but accelerated depreciation gives a tax benefit if you have business income. A shop or small office on a 3–10 kW connection can use this mode too: enter your sanctioned load and set the export cap to 100%. <a href=\"guides/commercial-rooftop-solar.html#shops-small-offices\">See 3–10 kW shop sizes, costs and payback</a>.",
+  "t": "<strong>గోడౌన్ / కమర్షియల్ రూఫ్ (2,000–10,000 sq ft):</strong> 20–100 kWp. ఇది కమర్షియల్ నెట్ మీటరింగ్ కిందకు వస్తుంది. రెసిడెన్షియల్ సబ్సిడీ లేదు, కానీ మీకు వ్యాపార ఆదాయం ఉంటే యాక్సిలరేటెడ్ డిప్రిసియేషన్ ద్వారా పన్ను ప్రయోజనం వస్తుంది. 3–10 kW కనెక్షన్ ఉన్న షాప్ లేదా చిన్న ఆఫీస్ కూడా ఈ మోడ్ వాడవచ్చు: మీ సాంక్షన్డ్ లోడ్ నమోదు చేసి, ఎక్స్‌పోర్ట్ క్యాప్‌ను 100% కు సెట్ చేయండి. <a href=\"guides/commercial-rooftop-solar.html#shops-small-offices\">3–10 kW షాప్ సైజులు, ఖర్చులు, పేబ్యాక్ చూడండి</a>."
+ },
+ {
+  "id": "b2903a1513",
+  "en": "<strong>Small ground mount (0.25–2 acres):</strong> 50–400 kWp. Needs land conversion and a proper DISCOM application. This is where it becomes a genuine business rather than a bill-offset.",
+  "t": "<strong>చిన్న గ్రౌండ్ మౌంట్ (0.25–2 ఎకరాలు):</strong> 50–400 kWp. భూమి మార్పిడి (ల్యాండ్ కన్వర్షన్), సరైన DISCOM దరఖాస్తు అవసరం. ఇక్కడ ఇది బిల్లు తగ్గించుకోవడం కాకుండా నిజమైన వ్యాపారంగా మారుతుంది."
+ },
+ {
+  "id": "0eae9f5b6f",
+  "en": "<strong>The three real constraints:</strong>",
+  "t": "<strong>మూడు అసలైన పరిమితులు:</strong>"
+ },
+ {
+  "id": "5b2ab922fb",
+  "en": "<strong>Sanctioned load cap.</strong> Under the national rules, net metering is allowed up to your sanctioned load (and at most 500 kW), and most states follow that; a few DISCOMs set their own limits. If your connection is 5 kW, you may not be allowed to install 15 kWp without upgrading the connection. <em>Check this first — it kills more projects than cost does.</em>",
+  "t": "<strong>సాంక్షన్డ్ లోడ్ పరిమితి.</strong> జాతీయ నియమాల ప్రకారం, నెట్ మీటరింగ్ మీ సాంక్షన్డ్ లోడ్ వరకు (గరిష్ఠంగా 500 kW) అనుమతించబడుతుంది, చాలా రాష్ట్రాలు దీన్నే పాటిస్తాయి; కొన్ని DISCOM లు సొంత పరిమితులు పెడతాయి. మీ కనెక్షన్ 5 kW అయితే, కనెక్షన్ అప్‌గ్రేడ్ చేయకుండా 15 kWp ఇన్‌స్టాల్ చేయడానికి అనుమతి రాకపోవచ్చు. <em>ముందు దీన్ని చెక్ చేయండి — ఖర్చు కంటే ఇదే ఎక్కువ ప్రాజెక్టులను ఆపేస్తుంది.</em>"
+ },
+ {
+  "id": "9e3f60674e",
+  "en": "<strong>Subsidy ceiling.</strong> PM Surya Ghar is capped at ₹78,000 for any system 3 kW or larger — installing a bigger system gives no additional central subsidy.",
+  "t": "<strong>సబ్సిడీ గరిష్ఠ పరిమితి.</strong> 3 kW లేదా అంతకంటే పెద్ద ఏ సిస్టమ్‌కైనా పీఎం సూర్య ఘర్ ₹78,000 కే పరిమితం — పెద్ద సిస్టమ్ పెట్టినా అదనపు కేంద్ర సబ్సిడీ రాదు."
+ },
+ {
+  "id": "73d9191da3",
+  "en": "<strong>Buyback isn't cash everywhere.</strong> Some DISCOMs credit units against future bills rather than paying cash. If you export far more than you consume, those credits may expire unused at year-end.",
+  "t": "<strong>బైబ్యాక్ అన్నిచోట్లా నగదు కాదు.</strong> కొన్ని DISCOM లు నగదు ఇవ్వకుండా యూనిట్లను భవిష్యత్ బిల్లులకు క్రెడిట్ చేస్తాయి. మీరు వాడేదానికంటే చాలా ఎక్కువ ఎక్స్‌పోర్ట్ చేస్తే, ఆ క్రెడిట్‌లు సంవత్సరాంతంలో వాడకుండానే ముగిసిపోవచ్చు."
+ },
+ {
+  "id": "ab083f134f",
+  "en": "<strong>Realistic returns:</strong> A 10 kWp rooftop in Delhi (₹7/kWh) on a home using about 600 units a month self-uses about 47% of its output and, in this calculator, returns about 16% in the first year and pays back in about 6.3 years. Push self-consumption higher (run the AC, charge an EV during the day) and it improves sharply; export most of it and the yield falls towards 10–13%. <a href=\"guides/surplus-space.html\">Worked tables for 5–20 kW and 10 states</a>.",
+  "t": "<strong>వాస్తవిక రాబడి:</strong> నెలకు సుమారు 600 యూనిట్లు వాడే ఇంటిపై ఢిల్లీలో (₹7/kWh) 10 kWp రూఫ్‌టాప్ తన ఉత్పత్తిలో సుమారు 47% సొంతంగా వాడుకుంటుంది, ఈ కాలిక్యులేటర్ ప్రకారం మొదటి సంవత్సరంలో సుమారు 16% రాబడి ఇచ్చి, సుమారు 6.3 సంవత్సరాల్లో పేబ్యాక్ అవుతుంది. సొంత వినియోగాన్ని పెంచితే (పగటిపూట AC నడపడం, EV ఛార్జ్ చేయడం) ఇది బాగా మెరుగవుతుంది; ఎక్కువ భాగం ఎక్స్‌పోర్ట్ చేస్తే యీల్డ్ 10–13% వైపు పడిపోతుంది. <a href=\"guides/surplus-space.html\">5–20 kW, 10 రాష్ట్రాల కోసం లెక్కించిన పట్టికలు</a>."
+ },
+ {
+  "id": "f290ccb296",
+  "en": "<strong>Best for:</strong> Homeowners with large terraces, small businesses with warehouse roofs, or anyone sitting on an idle plot near an existing electricity connection.",
+  "t": "<strong>ఎవరికి ఉత్తమం:</strong> పెద్ద టెర్రస్‌లు ఉన్న ఇంటి యజమానులు, గోడౌన్ రూఫ్‌లు ఉన్న చిన్న వ్యాపారాలు, లేదా ఇప్పటికే ఉన్న విద్యుత్ కనెక్షన్ దగ్గర ఖాళీ ప్లాట్ ఉన్న ఎవరైనా."
+ },
+ {
+  "id": "b3cc369bee",
+  "en": "Side-by-side comparison",
+  "t": "పక్కపక్కన పోలిక"
+ },
+ {
+  "id": "c8455ac655",
+  "en": "All figures for a typical residential setup, 2025 prices.",
+  "t": "అన్ని సంఖ్యలు సాధారణ రెసిడెన్షియల్ సెటప్‌కు, 2025 ధరలతో."
+ },
+ {
+  "id": "14ae0793a8",
+  "en": "Surplus Space",
+  "t": "ఖాళీ స్థలం"
+ },
+ {
+  "id": "bacac6d3cc",
+  "en": "Sized to",
+  "t": "సైజు దేని ఆధారంగా"
+ },
+ {
+  "id": "7d9fa1359d",
+  "en": "Your consumption",
+  "t": "మీ వినియోగం"
+ },
+ {
+  "id": "2e885a6729",
+  "en": "Your worst day",
+  "t": "మీ అత్యంత చెడ్డ రోజు"
+ },
+ {
+  "id": "7787299a40",
+  "en": "Your available space",
+  "t": "మీకు అందుబాటులో ఉన్న స్థలం"
+ },
+ {
+  "id": "eb919c65b3",
+  "en": "Battery required",
+  "t": "బ్యాటరీ అవసరమా"
+ },
+ {
+  "id": "1f8441ab64",
+  "en": "No",
+  "t": "లేదు"
+ },
+ {
+  "id": "ef3ae3d2de",
+  "en": "Yes",
+  "t": "అవును"
+ },
+ {
+  "id": "269f007d46",
+  "en": "Cost per kWp",
+  "t": "kWp కు ఖర్చు"
+ },
+ {
+  "id": "c4eac6f628",
+  "en": "₹50–65k <small>(scale discount)</small>",
+  "t": "₹50–65k <small>(స్కేల్ డిస్కౌంట్)</small>"
+ },
+ {
+  "id": "57cbf97ffc",
+  "en": "PM Surya Ghar subsidy",
+  "t": "పీఎం సూర్య ఘర్ సబ్సిడీ"
+ },
+ {
+  "id": "a04292274e",
+  "en": "✓ Max ₹78,000",
+  "t": "✓ గరిష్ఠం ₹78,000"
+ },
+ {
+  "id": "39a67ebde8",
+  "en": "✗ Not eligible",
+  "t": "✗ అర్హత లేదు"
+ },
+ {
+  "id": "177a025cae",
+  "en": "✓ Max ₹78,000 (≥3kWp)",
+  "t": "✓ గరిష్ఠం ₹78,000 (≥3kWp)"
+ }
+]

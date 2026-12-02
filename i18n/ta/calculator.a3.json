@@ -1,0 +1,302 @@
+[
+ {
+  "id": "6d5a3988b6",
+  "en": "✓ Primary income",
+  "t": "✓ முதன்மை வருமானம்"
+ },
+ {
+  "id": "aba394dfcc",
+  "en": "Typical payback",
+  "t": "வழக்கமான முதலீடு திரும்பும் காலம்"
+ },
+ {
+  "id": "5dd5f012be",
+  "en": "3–5 yrs",
+  "t": "3–5 ஆண்டுகள்"
+ },
+ {
+  "id": "013e24d9ff",
+  "en": "6–9 yrs",
+  "t": "6–9 ஆண்டுகள்"
+ },
+ {
+  "id": "e07369b41b",
+  "en": "5–7 yrs",
+  "t": "5–7 ஆண்டுகள்"
+ },
+ {
+  "id": "0d77b0f858",
+  "en": "Maintenance",
+  "t": "பராமரிப்பு"
+ },
+ {
+  "id": "a63c970d79",
+  "en": "Low",
+  "t": "குறைவு"
+ },
+ {
+  "id": "93f54012b0",
+  "en": "Medium <small>(battery swap yr 6)</small>",
+  "t": "நடுத்தரம் <small>(6-ஆம் ஆண்டில் பேட்டரி மாற்றம்)</small>"
+ },
+ {
+  "id": "6a148d9baf",
+  "en": "Low–Medium",
+  "t": "குறைவு–நடுத்தரம்"
+ },
+ {
+  "id": "4d039aa35d",
+  "en": "DISCOM approval",
+  "t": "DISCOM ஒப்புதல்"
+ },
+ {
+  "id": "4da5a5601d",
+  "en": "Required",
+  "t": "தேவை"
+ },
+ {
+  "id": "ae6d49f902",
+  "en": "Not needed",
+  "t": "தேவையில்லை"
+ },
+ {
+  "id": "d927104f16",
+  "en": "Required + load check",
+  "t": "தேவை + சுமை சரிபார்ப்பு"
+ },
+ {
+  "id": "e5e7944846",
+  "en": "Main constraint",
+  "t": "முக்கியக் கட்டுப்பாடு"
+ },
+ {
+  "id": "8636123d1a",
+  "en": "Your bill size",
+  "t": "உங்கள் பில் அளவு"
+ },
+ {
+  "id": "13e683c43f",
+  "en": "Battery cost",
+  "t": "பேட்டரி செலவு"
+ },
+ {
+  "id": "e937fe174d",
+  "en": "Sanctioned load cap",
+  "t": "அனுமதிக்கப்பட்ட சுமை வரம்பு"
+ },
+ {
+  "id": "bb97a1d65e",
+  "en": "Best for",
+  "t": "யாருக்கு ஏற்றது"
+ },
+ {
+  "id": "ca800ab47f",
+  "en": "Urban homes, stable grid",
+  "t": "நகர்ப்புற வீடுகள், நிலையான கிரிட்"
+ },
+ {
+  "id": "4df69a44c9",
+  "en": "Rural, outage-prone",
+  "t": "கிராமப்புறம், அடிக்கடி மின்தடை"
+ },
+ {
+  "id": "617b133c60",
+  "en": "Big terraces, sheds, plots",
+  "t": "பெரிய மொட்டை மாடிகள், ஷெட்கள், நிலங்கள்"
+ },
+ {
+  "id": "4a0c3d9ef6",
+  "en": "Select a purchase type to continue →",
+  "t": "தொடர ஒரு வாங்கும் வகையைத் தேர்ந்தெடுங்கள் →"
+ },
+ {
+  "id": "b01590926c",
+  "en": "Step Two",
+  "t": "படி இரண்டு"
+ },
+ {
+  "id": "cb622c91df",
+  "en": "Configure your system",
+  "t": "உங்கள் சிஸ்டத்தை அமையுங்கள்"
+ },
+ {
+  "id": "aa55d72d43",
+  "en": "Location &amp; tariff",
+  "t": "இடம் &amp; மின் கட்டணம்"
+ },
+ {
+  "id": "d248ad75f2",
+  "en": "State",
+  "t": "மாநிலம்"
+ },
+ {
+  "id": "1f6547fdd4",
+  "en": "Select state…",
+  "t": "மாநிலத்தைத் தேர்ந்தெடுங்கள்…"
+ },
+ {
+  "id": "563c5f272f",
+  "en": "Electricity tariff (₹/kWh)",
+  "t": "மின் கட்டணம் (₹/kWh)"
+ },
+ {
+  "id": "ec1e1d2059",
+  "en": "Export / buyback rate (₹/kWh)",
+  "t": "ஏற்றுமதி / திரும்ப வாங்கும் விலை (₹/kWh)"
+ },
+ {
+  "id": "72cab59ede",
+  "en": "Sanctioned load (kW) <span style=\"font-weight:400;color:var(--tx3)\">from your bill</span>",
+  "t": "அனுமதிக்கப்பட்ட சுமை (kW) <span style=\"font-weight:400;color:var(--tx3)\">உங்கள் பில்லில் உள்ளது</span>"
+ },
+ {
+  "id": "94e9302cff",
+  "en": "How would you like to calculate?",
+  "t": "எப்படிக் கணக்கிட விரும்புகிறீர்கள்?"
+ },
+ {
+  "id": "57b2858788",
+  "en": "⚙️ By Appliances",
+  "t": "⚙️ சாதனங்கள் மூலம்"
+ },
+ {
+  "id": "a63c0d7a0f",
+  "en": "List what you own. Most accurate for sizing.",
+  "t": "உங்களிடம் உள்ளவற்றைப் பட்டியலிடுங்கள். அளவிட மிகத் துல்லியமானது."
+ },
+ {
+  "id": "df3c727cda",
+  "en": "₹ By Monthly Bill",
+  "t": "₹ மாத பில் மூலம்"
+ },
+ {
+  "id": "5419fb71d1",
+  "en": "Enter your average bill amount or units.",
+  "t": "உங்கள் சராசரி பில் தொகை அல்லது யூனிட்களை உள்ளிடுங்கள்."
+ },
+ {
+  "id": "a71f7be5be",
+  "en": "Average monthly bill (₹)",
+  "t": "சராசரி மாத பில் (₹)"
+ },
+ {
+  "id": "6b983d0079",
+  "en": "— or — monthly units (kWh)",
+  "t": "— அல்லது — மாத யூனிட்கள் (kWh)"
+ },
+ {
+  "id": "103783724f",
+  "en": "Enter your bill or units to estimate daily load.",
+  "t": "தினசரி சுமையைக் கணக்கிட உங்கள் பில் அல்லது யூனிட்களை உள்ளிடுங்கள்."
+ },
+ {
+  "id": "ff45b5b1d7",
+  "en": "Your appliances",
+  "t": "உங்கள் சாதனங்கள்"
+ },
+ {
+  "id": "2ad4dc42e3",
+  "en": "Set quantity, daily hours, and wattage. Click ✕ to skip any item.",
+  "t": "எண்ணிக்கை, தினசரி மணி நேரம், வாட்ஸ் ஆகியவற்றை அமையுங்கள். எதையாவது தவிர்க்க ✕ அழுத்துங்கள்."
+ },
+ {
+  "id": "f4a0ec594f",
+  "en": "✎ Watts column is editable",
+  "t": "✎ வாட்ஸ் நெடுவரிசையைத் திருத்தலாம்"
+ },
+ {
+  "id": "94022cc376",
+  "en": "Appliance",
+  "t": "சாதனம்"
+ },
+ {
+  "id": "ea7900b9d2",
+  "en": "Qty",
+  "t": "எண்ணிக்கை"
+ },
+ {
+  "id": "c17177b746",
+  "en": "Hrs/day",
+  "t": "மணி/நாள்"
+ },
+ {
+  "id": "f806ce7e53",
+  "en": "Watts ✎",
+  "t": "வாட்ஸ் ✎"
+ },
+ {
+  "id": "57b477d2f4",
+  "en": "Off",
+  "t": "அணை"
+ },
+ {
+  "id": "a05f5be0e0",
+  "en": "+ Add custom appliance",
+  "t": "+ உங்கள் சாதனத்தைச் சேர்க்கவும்"
+ },
+ {
+  "id": "a967d73a4c",
+  "en": "Options",
+  "t": "விருப்பங்கள்"
+ },
+ {
+  "id": "332119d118",
+  "en": "Exclude high-powered appliances",
+  "t": "அதிக மின்சாரம் எடுக்கும் சாதனங்களைத் தவிர்க்கவும்"
+ },
+ {
+  "id": "3dc1e1c37f",
+  "en": "ACs, geysers, OTG, EV charger — let the grid handle these",
+  "t": "AC, கீசர், OTG, EV சார்ஜர் — இவற்றை கிரிட் கவனித்துக்கொள்ளட்டும்"
+ },
+ {
+  "id": "30763ba447",
+  "en": "Add battery backup (hybrid)",
+  "t": "பேட்டரி பேக்கப் சேர்க்கவும் (ஹைப்ரிட்)"
+ },
+ {
+  "id": "c25faaa26c",
+  "en": "Keeps essentials running during outages. Adds ~60% to cost.",
+  "t": "மின்தடையின்போது அத்தியாவசியங்களை இயக்கும். செலவில் ~60% கூடும்."
+ },
+ {
+  "id": "be119e90a3",
+  "en": "Off-grid battery sizing",
+  "t": "ஆஃப்-கிரிட் பேட்டரி அளவு"
+ },
+ {
+  "id": "710296831d",
+  "en": "Days of autonomy",
+  "t": "தன்னிறைவு நாட்கள்"
+ },
+ {
+  "id": "188ad04334",
+  "en": "1 day — minimum, sunny climates",
+  "t": "1 நாள் — குறைந்தபட்சம், வெயில் அதிகமான பகுதிகள்"
+ },
+ {
+  "id": "08ecfbd1fd",
+  "en": "1.5 days — recommended",
+  "t": "1.5 நாள் — பரிந்துரைக்கப்படுகிறது"
+ },
+ {
+  "id": "004ce4621c",
+  "en": "2 days — monsoon-safe",
+  "t": "2 நாள் — மழைக்காலத்துக்குப் பாதுகாப்பு"
+ },
+ {
+  "id": "2aa1a3e7e7",
+  "en": "3 days — remote / critical",
+  "t": "3 நாள் — தொலைதூர / முக்கியத் தேவை"
+ },
+ {
+  "id": "3a9b87b874",
+  "en": "Battery chemistry",
+  "t": "பேட்டரி வகை"
+ },
+ {
+  "id": "c86e694f53",
+  "en": "Lead-acid tubular — ₹12k/kWh, 5 yr life",
+  "t": "லெட்-ஆசிட் டியூபுலர் — ₹12k/kWh, 5 ஆண்டு ஆயுள்"
+ }
+]

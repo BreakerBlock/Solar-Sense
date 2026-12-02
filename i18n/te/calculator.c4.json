@@ -1,0 +1,302 @@
+[
+ {
+  "id": "1e40c67263",
+  "en": "Do unused export credits expire at year-end? Many DISCOMs zero them out each March.",
+  "t": "వాడని ఎక్స్‌పోర్ట్ క్రెడిట్‌లు సంవత్సరాంతంలో ముగిసిపోతాయా? చాలా DISCOM లు ప్రతి మార్చిలో వాటిని సున్నా చేస్తాయి."
+ },
+ {
+  "id": "92da6f6e7a",
+  "en": "Is a connection upgrade needed, and what does it cost?",
+  "t": "కనెక్షన్ అప్‌గ్రేడ్ అవసరమా, దానికి ఎంత ఖర్చవుతుంది?"
+ },
+ {
+  "id": "02b953bc79",
+  "en": "Will you file the net metering application, or is that on me?",
+  "t": "నెట్ మీటరింగ్ దరఖాస్తు మీరు ఫైల్ చేస్తారా, లేక నేనే చేయాలా?"
+ },
+ {
+  "id": "e73df190f8",
+  "en": "For commercial: can I claim 40% accelerated depreciation in year one?",
+  "t": "కమర్షియల్ కోసం: మొదటి సంవత్సరంలో 40% యాక్సిలరేటెడ్ డిప్రిసియేషన్ క్లెయిమ్ చేయవచ్చా?"
+ },
+ {
+  "id": "2c838aa987",
+  "en": "What is the guaranteed generation, and is there a performance guarantee clause?",
+  "t": "గ్యారంటీ ఇచ్చే ఉత్పత్తి ఎంత, పర్ఫార్మెన్స్ గ్యారంటీ క్లాజ్ ఉందా?"
+ },
+ {
+  "id": "70ff51e180",
+  "en": "Is the structure engineered for my roof's load-bearing capacity?",
+  "t": "స్ట్రక్చర్‌ను నా రూఫ్ బరువు మోసే సామర్థ్యానికి తగ్గట్టు ఇంజనీర్ చేశారా?"
+ },
+ {
+  "id": "789aeb9aa2",
+  "en": "Configure your space →",
+  "t": "మీ స్థలాన్ని కాన్ఫిగర్ చేయండి →"
+ },
+ {
+  "id": "87a843dad4",
+  "en": "Configure your system →",
+  "t": "మీ సిస్టమ్‌ను కాన్ఫిగర్ చేయండి →"
+ },
+ {
+  "id": "b0b5e36ba6",
+  "en": "Configure your surplus space",
+  "t": "మీ ఖాళీ స్థలాన్ని కాన్ఫిగర్ చేయండి"
+ },
+ {
+  "id": "8b383847b1",
+  "en": "Configure your off-grid system",
+  "t": "మీ ఆఫ్-గ్రిడ్ సిస్టమ్‌ను కాన్ఫిగర్ చేయండి"
+ },
+ {
+  "id": "a06a25d2e7",
+  "en": "Configure your on-grid system",
+  "t": "మీ ఆన్-గ్రిడ్ సిస్టమ్‌ను కాన్ఫిగర్ చేయండి"
+ },
+ {
+  "id": "114ad7b76e",
+  "en": " units/month</strong> → <strong>",
+  "t": " యూనిట్లు/నెల</strong> → <strong>"
+ },
+ {
+  "id": "85cdc10477",
+  "en": " kWh/day</strong> average at ₹",
+  "t": " kWh/రోజు</strong> సగటు, టారిఫ్ ₹"
+ },
+ {
+  "id": "7be90a5645",
+  "en": "Enter your bill or units to estimate daily load.",
+  "t": "రోజువారీ లోడ్ అంచనా కోసం మీ బిల్లు లేదా యూనిట్లు నమోదు చేయండి."
+ },
+ {
+  "id": "19ed1d4fa4",
+  "en": "Available land (acres)",
+  "t": "అందుబాటులో ఉన్న భూమి (ఎకరాలు)"
+ },
+ {
+  "id": "f852f774b9",
+  "en": "Available shadow-free area (sq ft)",
+  "t": "అందుబాటులో ఉన్న నీడ లేని స్థలం (sq ft)"
+ },
+ {
+  "id": "63c8a18391",
+  "en": "High",
+  "t": "ఎక్కువ"
+ },
+ {
+  "id": "4d4f9006f3",
+  "en": ",1)\">+</button></div>\n      <div class=\"ap-fld\"><span class=\"ap-fld-l\">Hrs/day</span><input type=\"number\" class=\"ap-in\" min=\"0\" max=\"24\" step=\"0.5\" value=\"",
+  "t": ",1)\">+</button></div>\n      <div class=\"ap-fld\"><span class=\"ap-fld-l\">గంటలు/రోజు</span><input type=\"number\" class=\"ap-in\" min=\"0\" max=\"24\" step=\"0.5\" value=\""
+ },
+ {
+  "id": "d8959b3f4d",
+  "en": "].h=parseFloat(this.value)||0;calcAll()\"></div>\n      <div class=\"ap-fld\"><span class=\"ap-fld-l\">Watts ✎</span><input type=\"number\" class=\"ap-in\" min=\"1\" max=\"20000\" value=\"",
+  "t": "].h=parseFloat(this.value)||0;calcAll()\"></div>\n      <div class=\"ap-fld\"><span class=\"ap-fld-l\">వాట్స్ ✎</span><input type=\"number\" class=\"ap-in\" min=\"1\" max=\"20000\" value=\""
+ },
+ {
+  "id": "fa60e06565",
+  "en": "Appliance name:",
+  "t": "ఉపకరణం పేరు:"
+ },
+ {
+  "id": "e2a1d48c1f",
+  "en": "Custom appliance",
+  "t": "సొంత ఉపకరణం"
+ },
+ {
+  "id": "c0f1ac6089",
+  "en": "Wattage (W):",
+  "t": "వాటేజ్ (W):"
+ },
+ {
+  "id": "cea8c88208",
+  "en": "Daily usage (hours):",
+  "t": "రోజువారీ వాడకం (గంటలు):"
+ },
+ {
+  "id": "9648dfe8d7",
+  "en": "Base",
+  "t": "బేస్"
+ },
+ {
+  "id": "419f55e3d2",
+  "en": "y</b></span><span>Degr: <b>",
+  "t": " ఏళ్లు</b></span><span>డీగ్రేడేషన్: <b>"
+ },
+ {
+  "id": "1f976dbcd1",
+  "en": " peak sun hours/day. ",
+  "t": " పీక్ సన్ అవర్స్/రోజు. "
+ },
+ {
+  "id": "7f9e140650",
+  "en": "Electricity tariff (₹/kWh) <span style=\"color:var(--green);font-size:10px\">← auto</span>",
+  "t": "విద్యుత్ టారిఫ్ (₹/kWh) <span style=\"color:var(--green);font-size:10px\">← ఆటో</span>"
+ },
+ {
+  "id": "86812fa016",
+  "en": "Export / buyback rate (₹/kWh) <span style=\"color:var(--green);font-size:10px\">← auto</span>",
+  "t": "ఎక్స్‌పోర్ట్ / బైబ్యాక్ రేట్ (₹/kWh) <span style=\"color:var(--green);font-size:10px\">← ఆటో</span>"
+ },
+ {
+  "id": "d00f74ea7c",
+  "en": "/kWh domestic · Buyback ₹",
+  "t": "/kWh గృహ టారిఫ్ · బైబ్యాక్ ₹"
+ },
+ {
+  "id": "51a13da7ad",
+  "en": "/kWh · DISCOM: ",
+  "t": "/kWh · DISCOM: "
+ },
+ {
+  "id": "51f7339b0c",
+  "en": "Export / buyback rate (₹/kWh) <span style=\"color:var(--amber);font-size:10px\">← edited</span>",
+  "t": "ఎక్స్‌పోర్ట్ / బైబ్యాక్ రేట్ (₹/kWh) <span style=\"color:var(--amber);font-size:10px\">← మార్చారు</span>"
+ },
+ {
+  "id": "a64a129649",
+  "en": " Cr",
+  "t": " కోట్లు"
+ },
+ {
+  "id": "7cab90b412",
+  "en": " (capped by your load)",
+  "t": " (మీ లోడ్‌కు పరిమితం)"
+ },
+ {
+  "id": "8274c51c4b",
+  "en": " acres",
+  "t": " ఎకరాలు"
+ },
+ {
+  "id": "3b5afeee5f",
+  "en": " sq ft",
+  "t": " sq ft"
+ },
+ {
+  "id": "8a910674a2",
+  "en": "</strong> at ",
+  "t": "</strong>, "
+ },
+ {
+  "id": "88e6712879",
+  "en": "% efficiency fits about <strong>",
+  "t": "% ఎఫిషియెన్సీ వద్ద సుమారు <strong>"
+ },
+ {
+  "id": "025dd28f03",
+  "en": " kWp</strong>",
+  "t": " kWp</strong>"
+ },
+ {
+  "id": "6fe9d0f5b0",
+  "en": " (ground mount needs 1.4× the area of rooftop due to row spacing)",
+  "t": " (వరుసల మధ్య ఖాళీ వల్ల గ్రౌండ్ మౌంట్‌కు రూఫ్‌టాప్ కంటే 1.4× స్థలం కావాలి)"
+ },
+ {
+  "id": "5e4a2649a3",
+  "en": ". That generates roughly <strong>",
+  "t": " సరిపోతుంది. దీని నుండి సుమారు <strong>"
+ },
+ {
+  "id": "3a5f75cccb",
+  "en": " kWh/year</strong> — against your own use of ",
+  "t": " kWh/సంవత్సరం</strong> ఉత్పత్తి వస్తుంది — మీ సొంత వినియోగం "
+ },
+ {
+  "id": "cc905852a5",
+  "en": " kWh.",
+  "t": " kWh."
+ },
+ {
+  "id": "7f45158c5c",
+  "en": "<div class=\"info i-a\"><strong>Your sanctioned load is the binding constraint.</strong> Your space fits ",
+  "t": "<div class=\"info i-a\"><strong>మీ సాంక్షన్డ్ లోడే అసలు పరిమితి.</strong> మీ స్థలంలో "
+ },
+ {
+  "id": "49c737ec6b",
+  "en": " kWp, but at ",
+  "t": " kWp సరిపోతుంది, కానీ "
+ },
+ {
+  "id": "6c55252cfd",
+  "en": " kW sanctioned load and a ",
+  "t": " kW సాంక్షన్డ్ లోడ్, "
+ },
+ {
+  "id": "f936c981b7",
+  "en": "% cap, your DISCOM will only permit <strong>",
+  "t": "% పరిమితితో మీ DISCOM కేవలం <strong>"
+ },
+ {
+  "id": "b9a681f90c",
+  "en": " kWp</strong>. To use the full roof you would need to apply for a load enhancement — usually a ₹5,000–25,000 fee plus a revised connection agreement. <em>Verify this with your DISCOM before buying panels.</em></div>",
+  "t": " kWp</strong> మాత్రమే అనుమతిస్తుంది. పూర్తి రూఫ్ వాడాలంటే లోడ్ పెంపు కోసం దరఖాస్తు చేయాలి — సాధారణంగా ₹5,000–25,000 ఫీజు, దానితో పాటు సవరించిన కనెక్షన్ ఒప్పందం. <em>ప్యానెల్స్ కొనే ముందు దీన్ని మీ DISCOM తో నిర్ధారించుకోండి.</em></div>"
+ },
+ {
+  "id": "2a0e17d0cd",
+  "en": "<div class=\"info i-g\"><strong>Within limits.</strong> Your ",
+  "t": "<div class=\"info i-g\"><strong>పరిమితిలోనే ఉంది.</strong> మీ "
+ },
+ {
+  "id": "a4d75e7dac",
+  "en": " kWp system sits under the ",
+  "t": " kWp సిస్టమ్ "
+ },
+ {
+  "id": "6fe4ad8be6",
+  "en": " kWp your ",
+  "t": " kWp పరిమితి లోపలే ఉంది — మీ "
+ },
+ {
+  "id": "6eb7c6e5b5",
+  "en": " kW connection permits at a ",
+  "t": " kW కనెక్షన్‌కు "
+ },
+ {
+  "id": "6802784d14",
+  "en": "% cap. No load enhancement needed.</div>",
+  "t": "% పరిమితి వద్ద అనుమతించేది అంతే. లోడ్ పెంపు అవసరం లేదు.</div>"
+ },
+ {
+  "id": "dc3bc0f452",
+  "en": "<strong>You can't consume more than you use.</strong> Your daily load of ",
+  "t": "<strong>మీ లోడ్‌కు మించి సొంతంగా వాడలేరు.</strong> మీ రోజువారీ లోడ్ "
+ },
+ {
+  "id": "e028f86eba",
+  "en": " kWh caps self-consumption at ",
+  "t": " kWh కాబట్టి సొంత వినియోగం "
+ },
+ {
+  "id": "da03a95f26",
+  "en": "% of a ",
+  "t": "% వద్దే ఆగిపోతుంది — ఇది "
+ },
+ {
+  "id": "a93738df15",
+  "en": " kWp system's output. The other ",
+  "t": " kWp సిస్టమ్ ఉత్పత్తిలో వాటా. మిగిలిన "
+ },
+ {
+  "id": "e987444905",
+  "en": "% must be exported at ₹",
+  "t": "% ను ₹"
+ },
+ {
+  "id": "7fa39c28bc",
+  "en": "/kWh — worth ",
+  "t": "/kWh కు ఎక్స్‌పోర్ట్ చేయాల్సిందే — సొంతంగా వాడే యూనిట్ కంటే దీని విలువ "
+ },
+ {
+  "id": "e2ca719b46",
+  "en": "% less than a unit you consume yourself. <em>Shifting loads to daytime (EV charging, water heating, AC pre-cooling) is the single highest-return change you can make.</em>",
+  "t": "% తక్కువ. <em>లోడ్‌లను పగటిపూటకు మార్చడం (EV ఛార్జింగ్, నీళ్లు వేడి చేయడం, AC ప్రీ-కూలింగ్) మీరు చేయగల అత్యధిక రాబడి ఇచ్చే ఏకైక మార్పు.</em>"
+ },
+ {
+  "id": "715f02ecf2",
+  "en": "Every unit you consume yourself saves ₹",
+  "t": "మీరు సొంతంగా వాడే ప్రతి యూనిట్ ₹"
+ }
+]

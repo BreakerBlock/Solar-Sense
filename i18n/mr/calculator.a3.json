@@ -1,0 +1,302 @@
+[
+ {
+  "id": "8d77e102a4",
+  "en": "✓ Full backup",
+  "t": "✓ पूर्ण बॅकअप"
+ },
+ {
+  "id": "9aa9dfd630",
+  "en": "Sell power back",
+  "t": "वीज परत विकणे"
+ },
+ {
+  "id": "9f06d44fbc",
+  "en": "✓ Small surplus",
+  "t": "✓ थोडी जास्तीची वीज"
+ },
+ {
+  "id": "fc225e2a2f",
+  "en": "✗ No export",
+  "t": "✗ एक्सपोर्ट नाही"
+ },
+ {
+  "id": "6d5a3988b6",
+  "en": "✓ Primary income",
+  "t": "✓ मुख्य उत्पन्न"
+ },
+ {
+  "id": "aba394dfcc",
+  "en": "Typical payback",
+  "t": "सामान्य पेबॅक"
+ },
+ {
+  "id": "5dd5f012be",
+  "en": "3–5 yrs",
+  "t": "3–5 वर्षे"
+ },
+ {
+  "id": "013e24d9ff",
+  "en": "6–9 yrs",
+  "t": "6–9 वर्षे"
+ },
+ {
+  "id": "e07369b41b",
+  "en": "5–7 yrs",
+  "t": "5–7 वर्षे"
+ },
+ {
+  "id": "0d77b0f858",
+  "en": "Maintenance",
+  "t": "देखभाल"
+ },
+ {
+  "id": "a63c970d79",
+  "en": "Low",
+  "t": "कमी"
+ },
+ {
+  "id": "93f54012b0",
+  "en": "Medium <small>(battery swap yr 6)</small>",
+  "t": "मध्यम <small>(वर्ष 6 मध्ये बॅटरी बदल)</small>"
+ },
+ {
+  "id": "6a148d9baf",
+  "en": "Low–Medium",
+  "t": "कमी–मध्यम"
+ },
+ {
+  "id": "4d039aa35d",
+  "en": "DISCOM approval",
+  "t": "DISCOM मंजुरी"
+ },
+ {
+  "id": "4da5a5601d",
+  "en": "Required",
+  "t": "आवश्यक"
+ },
+ {
+  "id": "ae6d49f902",
+  "en": "Not needed",
+  "t": "गरज नाही"
+ },
+ {
+  "id": "d927104f16",
+  "en": "Required + load check",
+  "t": "आवश्यक + लोड तपासणी"
+ },
+ {
+  "id": "e5e7944846",
+  "en": "Main constraint",
+  "t": "मुख्य मर्यादा"
+ },
+ {
+  "id": "8636123d1a",
+  "en": "Your bill size",
+  "t": "तुमच्या बिलाचा आकार"
+ },
+ {
+  "id": "13e683c43f",
+  "en": "Battery cost",
+  "t": "बॅटरीचा खर्च"
+ },
+ {
+  "id": "e937fe174d",
+  "en": "Sanctioned load cap",
+  "t": "मंजूर लोडची मर्यादा"
+ },
+ {
+  "id": "bb97a1d65e",
+  "en": "Best for",
+  "t": "कोणासाठी उत्तम"
+ },
+ {
+  "id": "ca800ab47f",
+  "en": "Urban homes, stable grid",
+  "t": "शहरी घरे, स्थिर ग्रिड"
+ },
+ {
+  "id": "4df69a44c9",
+  "en": "Rural, outage-prone",
+  "t": "ग्रामीण, वारंवार वीज जाणारे भाग"
+ },
+ {
+  "id": "617b133c60",
+  "en": "Big terraces, sheds, plots",
+  "t": "मोठ्या टेरेस, शेड, प्लॉट"
+ },
+ {
+  "id": "4a0c3d9ef6",
+  "en": "Select a purchase type to continue →",
+  "t": "पुढे जाण्यासाठी खरेदीचा प्रकार निवडा →"
+ },
+ {
+  "id": "b01590926c",
+  "en": "Step Two",
+  "t": "दुसरी पायरी"
+ },
+ {
+  "id": "cb622c91df",
+  "en": "Configure your system",
+  "t": "तुमची सिस्टम कॉन्फिगर करा"
+ },
+ {
+  "id": "aa55d72d43",
+  "en": "Location &amp; tariff",
+  "t": "ठिकाण &amp; वीज दर"
+ },
+ {
+  "id": "d248ad75f2",
+  "en": "State",
+  "t": "राज्य"
+ },
+ {
+  "id": "1f6547fdd4",
+  "en": "Select state…",
+  "t": "राज्य निवडा…"
+ },
+ {
+  "id": "563c5f272f",
+  "en": "Electricity tariff (₹/kWh)",
+  "t": "वीज दर (₹/kWh)"
+ },
+ {
+  "id": "ec1e1d2059",
+  "en": "Export / buyback rate (₹/kWh)",
+  "t": "एक्सपोर्ट / बायबॅक दर (₹/kWh)"
+ },
+ {
+  "id": "72cab59ede",
+  "en": "Sanctioned load (kW) <span style=\"font-weight:400;color:var(--tx3)\">from your bill</span>",
+  "t": "मंजूर लोड (kW) <span style=\"font-weight:400;color:var(--tx3)\">तुमच्या बिलावरून</span>"
+ },
+ {
+  "id": "94e9302cff",
+  "en": "How would you like to calculate?",
+  "t": "तुम्हाला कसे गणित करायचे आहे?"
+ },
+ {
+  "id": "57b2858788",
+  "en": "⚙️ By Appliances",
+  "t": "⚙️ उपकरणांनुसार"
+ },
+ {
+  "id": "a63c0d7a0f",
+  "en": "List what you own. Most accurate for sizing.",
+  "t": "तुमच्याकडील उपकरणांची यादी करा. आकार ठरवण्यासाठी सर्वात अचूक."
+ },
+ {
+  "id": "df3c727cda",
+  "en": "₹ By Monthly Bill",
+  "t": "₹ मासिक बिलानुसार"
+ },
+ {
+  "id": "5419fb71d1",
+  "en": "Enter your average bill amount or units.",
+  "t": "तुमच्या बिलाची सरासरी रक्कम किंवा युनिट टाका."
+ },
+ {
+  "id": "a71f7be5be",
+  "en": "Average monthly bill (₹)",
+  "t": "सरासरी मासिक बिल (₹)"
+ },
+ {
+  "id": "6b983d0079",
+  "en": "— or — monthly units (kWh)",
+  "t": "— किंवा — मासिक युनिट (kWh)"
+ },
+ {
+  "id": "103783724f",
+  "en": "Enter your bill or units to estimate daily load.",
+  "t": "दैनंदिन लोडचा अंदाज घेण्यासाठी तुमचे बिल किंवा युनिट टाका."
+ },
+ {
+  "id": "ff45b5b1d7",
+  "en": "Your appliances",
+  "t": "तुमची उपकरणे"
+ },
+ {
+  "id": "2ad4dc42e3",
+  "en": "Set quantity, daily hours, and wattage. Click ✕ to skip any item.",
+  "t": "संख्या, रोजचे तास आणि वॅटेज ठरवा. एखादे उपकरण वगळण्यासाठी ✕ वर क्लिक करा."
+ },
+ {
+  "id": "f4a0ec594f",
+  "en": "✎ Watts column is editable",
+  "t": "✎ वॅट कॉलम बदलता येतो"
+ },
+ {
+  "id": "94022cc376",
+  "en": "Appliance",
+  "t": "उपकरण"
+ },
+ {
+  "id": "ea7900b9d2",
+  "en": "Qty",
+  "t": "संख्या"
+ },
+ {
+  "id": "c17177b746",
+  "en": "Hrs/day",
+  "t": "तास/दिवस"
+ },
+ {
+  "id": "f806ce7e53",
+  "en": "Watts ✎",
+  "t": "वॅट ✎"
+ },
+ {
+  "id": "57b477d2f4",
+  "en": "Off",
+  "t": "बंद"
+ },
+ {
+  "id": "a05f5be0e0",
+  "en": "+ Add custom appliance",
+  "t": "+ स्वतःचे उपकरण जोडा"
+ },
+ {
+  "id": "a967d73a4c",
+  "en": "Options",
+  "t": "पर्याय"
+ },
+ {
+  "id": "332119d118",
+  "en": "Exclude high-powered appliances",
+  "t": "जास्त वीज खाणारी उपकरणे वगळा"
+ },
+ {
+  "id": "3dc1e1c37f",
+  "en": "ACs, geysers, OTG, EV charger — let the grid handle these",
+  "t": "AC, गीझर, OTG, EV चार्जर — हे ग्रिडवर सोडा"
+ },
+ {
+  "id": "30763ba447",
+  "en": "Add battery backup (hybrid)",
+  "t": "बॅटरी बॅकअप जोडा (हायब्रिड)"
+ },
+ {
+  "id": "c25faaa26c",
+  "en": "Keeps essentials running during outages. Adds ~60% to cost.",
+  "t": "वीज गेल्यावर आवश्यक उपकरणे चालू ठेवते. खर्चात ~60% वाढ."
+ },
+ {
+  "id": "be119e90a3",
+  "en": "Off-grid battery sizing",
+  "t": "ऑफ-ग्रिड बॅटरीचा आकार"
+ },
+ {
+  "id": "710296831d",
+  "en": "Days of autonomy",
+  "t": "स्वावलंबनाचे दिवस"
+ },
+ {
+  "id": "188ad04334",
+  "en": "1 day — minimum, sunny climates",
+  "t": "1 दिवस — किमान, भरपूर उन्हाचे हवामान"
+ },
+ {
+  "id": "08ecfbd1fd",
+  "en": "1.5 days — recommended",
+  "t": "1.5 दिवस — शिफारस केलेले"
+ }
+]

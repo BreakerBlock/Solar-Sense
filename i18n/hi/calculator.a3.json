@@ -1,0 +1,302 @@
+[
+ {
+  "id": "e07369b41b",
+  "en": "5–7 yrs",
+  "t": "5–7 साल"
+ },
+ {
+  "id": "0d77b0f858",
+  "en": "Maintenance",
+  "t": "मेंटेनेंस"
+ },
+ {
+  "id": "a63c970d79",
+  "en": "Low",
+  "t": "कम"
+ },
+ {
+  "id": "93f54012b0",
+  "en": "Medium <small>(battery swap yr 6)</small>",
+  "t": "मध्यम <small>(साल 6 में बैटरी बदलें)</small>"
+ },
+ {
+  "id": "6a148d9baf",
+  "en": "Low–Medium",
+  "t": "कम–मध्यम"
+ },
+ {
+  "id": "4d039aa35d",
+  "en": "DISCOM approval",
+  "t": "DISCOM मंज़ूरी"
+ },
+ {
+  "id": "4da5a5601d",
+  "en": "Required",
+  "t": "ज़रूरी"
+ },
+ {
+  "id": "ae6d49f902",
+  "en": "Not needed",
+  "t": "ज़रूरत नहीं"
+ },
+ {
+  "id": "d927104f16",
+  "en": "Required + load check",
+  "t": "ज़रूरी + लोड जाँच"
+ },
+ {
+  "id": "e5e7944846",
+  "en": "Main constraint",
+  "t": "मुख्य रुकावट"
+ },
+ {
+  "id": "8636123d1a",
+  "en": "Your bill size",
+  "t": "आपके बिल का आकार"
+ },
+ {
+  "id": "13e683c43f",
+  "en": "Battery cost",
+  "t": "बैटरी की लागत"
+ },
+ {
+  "id": "e937fe174d",
+  "en": "Sanctioned load cap",
+  "t": "स्वीकृत लोड की सीमा"
+ },
+ {
+  "id": "bb97a1d65e",
+  "en": "Best for",
+  "t": "किसके लिए सही"
+ },
+ {
+  "id": "ca800ab47f",
+  "en": "Urban homes, stable grid",
+  "t": "शहरी घर, स्थिर ग्रिड"
+ },
+ {
+  "id": "4df69a44c9",
+  "en": "Rural, outage-prone",
+  "t": "ग्रामीण, ज़्यादा बिजली कटौती वाले"
+ },
+ {
+  "id": "617b133c60",
+  "en": "Big terraces, sheds, plots",
+  "t": "बड़े टैरेस, शेड, प्लॉट"
+ },
+ {
+  "id": "4a0c3d9ef6",
+  "en": "Select a purchase type to continue →",
+  "t": "आगे बढ़ने के लिए खरीद का प्रकार चुनें →"
+ },
+ {
+  "id": "b01590926c",
+  "en": "Step Two",
+  "t": "दूसरा स्टेप"
+ },
+ {
+  "id": "cb622c91df",
+  "en": "Configure your system",
+  "t": "अपना सिस्टम सेट करें"
+ },
+ {
+  "id": "aa55d72d43",
+  "en": "Location &amp; tariff",
+  "t": "जगह और टैरिफ"
+ },
+ {
+  "id": "d248ad75f2",
+  "en": "State",
+  "t": "राज्य"
+ },
+ {
+  "id": "1f6547fdd4",
+  "en": "Select state…",
+  "t": "राज्य चुनें…"
+ },
+ {
+  "id": "563c5f272f",
+  "en": "Electricity tariff (₹/kWh)",
+  "t": "बिजली टैरिफ (₹/kWh)"
+ },
+ {
+  "id": "ec1e1d2059",
+  "en": "Export / buyback rate (₹/kWh)",
+  "t": "एक्सपोर्ट / बायबैक रेट (₹/kWh)"
+ },
+ {
+  "id": "72cab59ede",
+  "en": "Sanctioned load (kW) <span style=\"font-weight:400;color:var(--tx3)\">from your bill</span>",
+  "t": "स्वीकृत लोड (kW) <span style=\"font-weight:400;color:var(--tx3)\">अपने बिल से</span>"
+ },
+ {
+  "id": "94e9302cff",
+  "en": "How would you like to calculate?",
+  "t": "आप किस तरह हिसाब लगाना चाहेंगे?"
+ },
+ {
+  "id": "57b2858788",
+  "en": "⚙️ By Appliances",
+  "t": "⚙️ उपकरणों से"
+ },
+ {
+  "id": "a63c0d7a0f",
+  "en": "List what you own. Most accurate for sizing.",
+  "t": "जो उपकरण हैं उनकी सूची बनाएँ। साइज़ के लिए सबसे सटीक।"
+ },
+ {
+  "id": "df3c727cda",
+  "en": "₹ By Monthly Bill",
+  "t": "₹ मासिक बिल से"
+ },
+ {
+  "id": "5419fb71d1",
+  "en": "Enter your average bill amount or units.",
+  "t": "अपने औसत बिल की रकम या यूनिट डालें।"
+ },
+ {
+  "id": "a71f7be5be",
+  "en": "Average monthly bill (₹)",
+  "t": "औसत मासिक बिल (₹)"
+ },
+ {
+  "id": "6b983d0079",
+  "en": "— or — monthly units (kWh)",
+  "t": "— या — मासिक यूनिट (kWh)"
+ },
+ {
+  "id": "103783724f",
+  "en": "Enter your bill or units to estimate daily load.",
+  "t": "रोज़ का लोड जानने के लिए अपना बिल या यूनिट डालें।"
+ },
+ {
+  "id": "ff45b5b1d7",
+  "en": "Your appliances",
+  "t": "आपके उपकरण"
+ },
+ {
+  "id": "2ad4dc42e3",
+  "en": "Set quantity, daily hours, and wattage. Click ✕ to skip any item.",
+  "t": "संख्या, रोज़ के घंटे और वॉट सेट करें। किसी उपकरण को छोड़ने के लिए ✕ पर क्लिक करें।"
+ },
+ {
+  "id": "f4a0ec594f",
+  "en": "✎ Watts column is editable",
+  "t": "✎ वॉट वाला कॉलम बदला जा सकता है"
+ },
+ {
+  "id": "94022cc376",
+  "en": "Appliance",
+  "t": "उपकरण"
+ },
+ {
+  "id": "ea7900b9d2",
+  "en": "Qty",
+  "t": "संख्या"
+ },
+ {
+  "id": "c17177b746",
+  "en": "Hrs/day",
+  "t": "घंटे/दिन"
+ },
+ {
+  "id": "f806ce7e53",
+  "en": "Watts ✎",
+  "t": "वॉट ✎"
+ },
+ {
+  "id": "57b477d2f4",
+  "en": "Off",
+  "t": "बंद"
+ },
+ {
+  "id": "a05f5be0e0",
+  "en": "+ Add custom appliance",
+  "t": "+ अपना उपकरण जोड़ें"
+ },
+ {
+  "id": "a967d73a4c",
+  "en": "Options",
+  "t": "विकल्प"
+ },
+ {
+  "id": "332119d118",
+  "en": "Exclude high-powered appliances",
+  "t": "ज़्यादा बिजली वाले उपकरण हटाएँ"
+ },
+ {
+  "id": "3dc1e1c37f",
+  "en": "ACs, geysers, OTG, EV charger — let the grid handle these",
+  "t": "AC, गीज़र, OTG, EV चार्जर — इन्हें ग्रिड से चलने दें"
+ },
+ {
+  "id": "30763ba447",
+  "en": "Add battery backup (hybrid)",
+  "t": "बैटरी बैकअप जोड़ें (हाइब्रिड)"
+ },
+ {
+  "id": "c25faaa26c",
+  "en": "Keeps essentials running during outages. Adds ~60% to cost.",
+  "t": "बिजली कटौती में ज़रूरी चीज़ें चलती रहती हैं। लागत ~60% बढ़ जाती है।"
+ },
+ {
+  "id": "be119e90a3",
+  "en": "Off-grid battery sizing",
+  "t": "ऑफ-ग्रिड बैटरी का साइज़"
+ },
+ {
+  "id": "710296831d",
+  "en": "Days of autonomy",
+  "t": "ऑटोनॉमी के दिन (बिना धूप बैकअप)"
+ },
+ {
+  "id": "188ad04334",
+  "en": "1 day — minimum, sunny climates",
+  "t": "1 दिन — न्यूनतम, धूप वाले इलाके"
+ },
+ {
+  "id": "08ecfbd1fd",
+  "en": "1.5 days — recommended",
+  "t": "1.5 दिन — सुझाया गया"
+ },
+ {
+  "id": "004ce4621c",
+  "en": "2 days — monsoon-safe",
+  "t": "2 दिन — मानसून में सुरक्षित"
+ },
+ {
+  "id": "2aa1a3e7e7",
+  "en": "3 days — remote / critical",
+  "t": "3 दिन — दूर-दराज़ / बेहद ज़रूरी"
+ },
+ {
+  "id": "3a9b87b874",
+  "en": "Battery chemistry",
+  "t": "बैटरी का प्रकार"
+ },
+ {
+  "id": "c86e694f53",
+  "en": "Lead-acid tubular — ₹12k/kWh, 5 yr life",
+  "t": "लेड-एसिड ट्यूबुलर — ₹12k/kWh, 5 साल की उम्र"
+ },
+ {
+  "id": "d6030814f4",
+  "en": "Lithium LFP — ₹28k/kWh, 12 yr life",
+  "t": "लिथियम LFP — ₹28k/kWh, 12 साल की उम्र"
+ },
+ {
+  "id": "96dabb8a46",
+  "en": "Lithium premium — ₹38k/kWh, 15 yr life",
+  "t": "लिथियम प्रीमियम — ₹38k/kWh, 15 साल की उम्र"
+ },
+ {
+  "id": "4be4e551a7",
+  "en": "<strong>Why autonomy matters:</strong> Off-grid systems must survive consecutive cloudy days with zero grid backup. 1.5 days is the practical minimum for most of India; monsoon-heavy regions like Kerala and coastal Karnataka should use 2–3 days.",
+  "t": "<strong>ऑटोनॉमी क्यों ज़रूरी है:</strong> ऑफ-ग्रिड सिस्टम को ग्रिड बैकअप के बिना लगातार बादल वाले दिन झेलने होते हैं। भारत के ज़्यादातर हिस्सों के लिए 1.5 दिन व्यावहारिक न्यूनतम है; केरल और तटीय कर्नाटक जैसे भारी मानसून वाले इलाकों में 2–3 दिन रखें।"
+ },
+ {
+  "id": "cea65f5b7b",
+  "en": "What kind of space do you have?",
+  "t": "आपके पास किस तरह की जगह है?"
+ }
+]

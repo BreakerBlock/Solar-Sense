@@ -1,0 +1,277 @@
+[
+ {
+  "id": "dc51637e36",
+  "en": "Annual benefit",
+  "t": "ஆண்டு நன்மை"
+ },
+ {
+  "id": "020d88a697",
+  "en": "bill + diesel saved",
+  "t": "பில் + டீசல் சேமிப்பு"
+ },
+ {
+  "id": "53e0caf7bd",
+  "en": "bill saved + export",
+  "t": "பில் சேமிப்பு + ஏற்றுமதி"
+ },
+ {
+  "id": "931fa13b47",
+  "en": "Payback period",
+  "t": "முதலீடு திரும்பும் காலம்"
+ },
+ {
+  "id": "03860c4dfb",
+  "en": "25-yr net benefit",
+  "t": "25 ஆண்டு நிகர நன்மை"
+ },
+ {
+  "id": "4ef1671fa0",
+  "en": "after battery swaps",
+  "t": "பேட்டரி மாற்றங்களுக்குப் பின்"
+ },
+ {
+  "id": "260b46d038",
+  "en": "\n    <div style=\"display:flex;justify-content:space-between;font-size:11.5px;color:var(--tx3);margin-bottom:4px\"><span>Grid bill avoided</span><span style=\"font-weight:700;color:var(--green-dk)\">₹",
+  "t": "\n    <div style=\"display:flex;justify-content:space-between;font-size:11.5px;color:var(--tx3);margin-bottom:4px\"><span>தவிர்க்கப்பட்ட கிரிட் பில்</span><span style=\"font-weight:700;color:var(--green-dk)\">₹"
+ },
+ {
+  "id": "24123d787c",
+  "en": "%;background:var(--green)\"></div></div>\n    <div style=\"display:flex;justify-content:space-between;font-size:11.5px;color:var(--tx3);margin:7px 0 4px\"><span>Diesel generator fuel avoided</span><span style=\"font-weight:700;color:var(--amber)\">₹",
+  "t": "%;background:var(--green)\"></div></div>\n    <div style=\"display:flex;justify-content:space-between;font-size:11.5px;color:var(--tx3);margin:7px 0 4px\"><span>தவிர்க்கப்பட்ட டீசல் ஜெனரேட்டர் எரிபொருள்</span><span style=\"font-weight:700;color:var(--amber)\">₹"
+ },
+ {
+  "id": "bb8fbc08c5",
+  "en": "\n    <div style=\"display:flex;justify-content:space-between;font-size:11.5px;color:var(--tx3);margin-bottom:4px\"><span>Self-consumed (",
+  "t": "\n    <div style=\"display:flex;justify-content:space-between;font-size:11.5px;color:var(--tx3);margin-bottom:4px\"><span>சுய பயன்பாடு ("
+ },
+ {
+  "id": "6a714b7e48",
+  "en": " kWh</span><span style=\"font-weight:700;color:var(--green-dk)\">₹",
+  "t": " kWh</span><span style=\"font-weight:700;color:var(--green-dk)\">₹"
+ },
+ {
+  "id": "8215bedec7",
+  "en": "%;background:var(--green)\"></div></div>\n    <div style=\"display:flex;justify-content:space-between;font-size:11.5px;color:var(--tx3);margin:7px 0 4px\"><span>Exported (",
+  "t": "%;background:var(--green)\"></div></div>\n    <div style=\"display:flex;justify-content:space-between;font-size:11.5px;color:var(--tx3);margin:7px 0 4px\"><span>ஏற்றுமதி ("
+ },
+ {
+  "id": "354db82fc2",
+  "en": " kWh</span><span style=\"font-weight:700;color:var(--amber)\">₹",
+  "t": " kWh</span><span style=\"font-weight:700;color:var(--amber)\">₹"
+ },
+ {
+  "id": "88096db26a",
+  "en": "/yr @ ₹",
+  "t": "/ஆண்டு @ ₹"
+ },
+ {
+  "id": "a1ebeb871c",
+  "en": "<strong>Off-grid economics:</strong> Payback of ",
+  "t": "<strong>ஆஃப்-கிரிட் பொருளாதாரம்:</strong> "
+ },
+ {
+  "id": "bb9f715aed",
+  "en": " years assumes you were running a diesel generator for ~30% of your load at ₹18/unit. Without DG displacement, payback stretches to about ",
+  "t": " ஆண்டுகளில் முதலீடு திரும்பும் என்ற கணக்கு, உங்கள் லோடில் ~30%-க்கு ₹18/யூனிட் செலவில் டீசல் ஜெனரேட்டர் இயக்கி வந்தீர்கள் என்று கருதுகிறது. டீசல் ஜெனரேட்டர் செலவு மிச்சத்தைக் கணக்கில் கொள்ளாவிட்டால், முதலீடு திரும்பும் காலம் சுமார் "
+ },
+ {
+  "id": "f0d0418dda",
+  "en": " years. The real value is <em>uninterrupted power</em>, which is hard to price.",
+  "t": " ஆண்டுகள் வரை நீளும். உண்மையான மதிப்பு <em>தடையில்லா மின்சாரம்</em> — அதற்கு விலை நிர்ணயிப்பது கடினம்."
+ },
+ {
+  "id": "9d04cc64eb",
+  "en": "<strong>How this works:</strong> You consume ",
+  "t": "<strong>இது எப்படி வேலை செய்கிறது:</strong> உற்பத்தியில் "
+ },
+ {
+  "id": "0b5d7d4959",
+  "en": "% of generation directly, offsetting ₹",
+  "t": "%-ஐ நீங்கள் நேரடியாகப் பயன்படுத்துகிறீர்கள், இது யூனிட்டுக்கு ₹"
+ },
+ {
+  "id": "4633f40af8",
+  "en": "/unit. The surplus ",
+  "t": " மிச்சப்படுத்துகிறது. மீதமுள்ள "
+ },
+ {
+  "id": "0c34f6876f",
+  "en": " kWh earns ₹",
+  "t": " kWh-க்கு யூனிட்டுக்கு ₹"
+ },
+ {
+  "id": "9e1c01e4e5",
+  "en": "/unit. Self-consumption is always worth more — run heavy loads during daylight.",
+  "t": " கிடைக்கும். சுய பயன்பாடே எப்போதும் அதிக மதிப்புடையது — அதிக மின்சாரம் எடுக்கும் சாதனங்களைப் பகலில் இயக்குங்கள்."
+ },
+ {
+  "id": "5c7a3fdcd4",
+  "en": "Daily generation",
+  "t": "தினசரி உற்பத்தி"
+ },
+ {
+  "id": "23c88b3f92",
+  "en": "kWh/day avg",
+  "t": "kWh/நாள் சராசரி"
+ },
+ {
+  "id": "5b3e004e2e",
+  "en": "Annual generation",
+  "t": "ஆண்டு உற்பத்தி"
+ },
+ {
+  "id": "6e8768cc52",
+  "en": "Solar covers",
+  "t": "சோலார் ஈடுசெய்வது"
+ },
+ {
+  "id": "2afc53d5c7",
+  "en": "of your consumption",
+  "t": "உங்கள் நுகர்வில்"
+ },
+ {
+  "id": "31a38a1c2d",
+  "en": "Earning from your ",
+  "t": "வருமானம்: உங்கள் "
+ },
+ {
+  "id": "aed83b74d8",
+  "en": " kWp",
+  "t": " kWp"
+ },
+ {
+  "id": "21dda28c14",
+  "en": " · load-capped",
+  "t": " · லோடு வரம்பு"
+ },
+ {
+  "id": "cd90df913f",
+  "en": "after subsidy/depreciation",
+  "t": "சப்சிடி/தேய்மானத்துக்குப் பின்"
+ },
+ {
+  "id": "c3a4c2c187",
+  "en": "Annual earnings",
+  "t": "ஆண்டு வருமானம்"
+ },
+ {
+  "id": "d2f67dc7a3",
+  "en": "saved + sold",
+  "t": "சேமிப்பு + விற்பனை"
+ },
+ {
+  "id": "c086424e85",
+  "en": "Simple payback",
+  "t": "எளிய முதலீடு திரும்பும் காலம்"
+ },
+ {
+  "id": "21483b37a6",
+  "en": "Annual yield",
+  "t": "ஆண்டு வருவாய் விகிதம்"
+ },
+ {
+  "id": "9dbf6c7926",
+  "en": "on net cost",
+  "t": "நிகரச் செலவின் மீது"
+ },
+ {
+  "id": "7a1dfac641",
+  "en": " panels</small></div><div class=\"cb-v\">",
+  "t": " பேனல்கள்</small></div><div class=\"cb-v\">"
+ },
+ {
+  "id": "537b90f42e",
+  "en": "Three-phase string inverter",
+  "t": "த்ரீ-ஃபேஸ் ஸ்ட்ரிங் இன்வெர்ட்டர்"
+ },
+ {
+  "id": "c4db7dfda0",
+  "en": "Single-phase grid-tied inverter",
+  "t": "சிங்கிள்-ஃபேஸ் கிரிட்-டைடு இன்வெர்ட்டர்"
+ },
+ {
+  "id": "aa3d2b8075",
+  "en": "</div></div>\n  <div class=\"cb-row\"><div class=\"cb-k\">Mounting structure<small>",
+  "t": "</div></div>\n  <div class=\"cb-row\"><div class=\"cb-k\">மவுண்டிங் ஸ்ட்ரக்சர்<small>"
+ },
+ {
+  "id": "6391b99c37",
+  "en": "Ground-mount galvanised frames, concrete footings",
+  "t": "தரை மவுண்ட் கால்வனைஸ்டு ஃப்ரேம்கள், கான்கிரீட் அடித்தளங்கள்"
+ },
+ {
+  "id": "9ec431a0ef",
+  "en": "Elevated roof structure, wind-rated",
+  "t": "உயர்த்தப்பட்ட கூரை ஸ்ட்ரக்சர், காற்றைத் தாங்கும் தரம்"
+ },
+ {
+  "id": "ffb6a616d8",
+  "en": "</div></div>\n  <div class=\"cb-row\"><div class=\"cb-k\">Balance of system<small>Cabling, DC/AC boxes, earthing, protection</small></div><div class=\"cb-v\">",
+  "t": "</div></div>\n  <div class=\"cb-row\"><div class=\"cb-k\">பேலன்ஸ் ஆஃப் சிஸ்டம்<small>கேபிளிங், DC/AC பெட்டிகள், எர்த்திங், பாதுகாப்பு</small></div><div class=\"cb-v\">"
+ },
+ {
+  "id": "35e9ae085e",
+  "en": "<div class=\"cb-row\"><div class=\"cb-k\">Civil works<small>Levelling, fencing, foundations, access</small></div><div class=\"cb-v\">",
+  "t": "<div class=\"cb-row\"><div class=\"cb-k\">சிவில் பணிகள்<small>சமன் செய்தல், வேலி, அடித்தளம், வழிப்பாதை</small></div><div class=\"cb-v\">"
+ },
+ {
+  "id": "7fc999158b",
+  "en": "<div class=\"cb-row\"><div class=\"cb-k\">Installation &amp; commissioning<small>Labour, testing, DISCOM liaison</small></div><div class=\"cb-v\">",
+  "t": "<div class=\"cb-row\"><div class=\"cb-k\">இன்ஸ்டாலேஷன் &amp; கமிஷனிங்<small>கூலி, சோதனை, DISCOM ஒருங்கிணைப்பு</small></div><div class=\"cb-v\">"
+ },
+ {
+  "id": "2585884394",
+  "en": "</div></div>\n  <div class=\"cb-row\"><div class=\"cb-k\">Net meter<small>",
+  "t": "</div></div>\n  <div class=\"cb-row\"><div class=\"cb-k\">நெட் மீட்டர்<small>"
+ },
+ {
+  "id": "0107d17e93",
+  "en": "Three-phase bi-directional",
+  "t": "த்ரீ-ஃபேஸ் பை-டைரக்ஷனல்"
+ },
+ {
+  "id": "e651c0cd30",
+  "en": "Single-phase bi-directional",
+  "t": "சிங்கிள்-ஃபேஸ் பை-டைரக்ஷனல்"
+ },
+ {
+  "id": "a572ca73eb",
+  "en": "</div></div>\n  <div class=\"cb-row\" style=\"border-top:1px solid var(--bd);margin-top:4px;padding-top:11px\"><div class=\"cb-k\"><strong>Gross cost</strong><small>₹",
+  "t": "</div></div>\n  <div class=\"cb-row\" style=\"border-top:1px solid var(--bd);margin-top:4px;padding-top:11px\"><div class=\"cb-k\"><strong>மொத்தச் செலவு</strong><small>₹"
+ },
+ {
+  "id": "e5ff923cfa",
+  "en": " — includes scale discount",
+  "t": " — பெரிய அளவுத் தள்ளுபடி உட்பட"
+ },
+ {
+  "id": "3bdc2870a3",
+  "en": "<div class=\"cb-row sub\"><div class=\"cb-k\">Less: PM Surya Ghar subsidy<small>Hard cap ₹78,000 — same for any system 3 kWp+</small></div><div class=\"cb-v\">− ",
+  "t": "<div class=\"cb-row sub\"><div class=\"cb-k\">கழிவு: PM Surya Ghar சப்சிடி<small>அதிகபட்ச வரம்பு ₹78,000 — 3 kWp+ எந்த சிஸ்டத்துக்கும் ஒரே தொகை</small></div><div class=\"cb-v\">− "
+ },
+ {
+  "id": "d56f50daf5",
+  "en": "<div class=\"cb-row sub\"><div class=\"cb-k\">Less: Accelerated depreciation<small>40% of asset written off in year 1 @ 30% tax — only if you have business income</small></div><div class=\"cb-v\">− ",
+  "t": "<div class=\"cb-row sub\"><div class=\"cb-k\">கழிவு: விரைவுத் தேய்மானம்<small>ஆண்டு 1-இல் சொத்தின் 40% தள்ளுபடி @ 30% வரி — வணிக வருமானம் இருந்தால் மட்டும்</small></div><div class=\"cb-v\">− "
+ },
+ {
+  "id": "79d8e324b9",
+  "en": "<div class=\"info i-a\" style=\"margin-top:14px\">No subsidy applies at this scale or connection type.</div>",
+  "t": "<div class=\"info i-a\" style=\"margin-top:14px\">இந்த அளவுக்கோ இந்த இணைப்பு வகைக்கோ எந்தச் சப்சிடியும் பொருந்தாது.</div>"
+ },
+ {
+  "id": "b0c818b741",
+  "en": "\n  <div style=\"display:flex;justify-content:space-between;font-size:11.5px;color:var(--tx3);margin-bottom:4px\">\n    <span>Self-consumed (",
+  "t": "\n  <div style=\"display:flex;justify-content:space-between;font-size:11.5px;color:var(--tx3);margin-bottom:4px\">\n    <span>சுய பயன்பாடு ("
+ },
+ {
+  "id": "6e7069d151",
+  "en": " kWh @ ₹",
+  "t": " kWh @ ₹"
+ },
+ {
+  "id": "2ed777e60a",
+  "en": "%;background:var(--green)\"></div></div>\n  <div style=\"display:flex;justify-content:space-between;font-size:11.5px;color:var(--tx3);margin:7px 0 4px\">\n    <span>Exported (",
+  "t": "%;background:var(--green)\"></div></div>\n  <div style=\"display:flex;justify-content:space-between;font-size:11.5px;color:var(--tx3);margin:7px 0 4px\">\n    <span>ஏற்றுமதி ("
+ }
+]

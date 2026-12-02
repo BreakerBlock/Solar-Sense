@@ -1,0 +1,302 @@
+[
+ {
+  "id": "3deb0d8bd8",
+  "en": "Typical Indian terrace: 800–1,500 sq ft usable after water tanks and stairwell.",
+  "t": "સામાન્ય ભારતીય અગાસી: પાણીની ટાંકી અને દાદરા પછી 800–1,500 sq ft વાપરી શકાય તેવી જગ્યા."
+ },
+ {
+  "id": "c1641097f3",
+  "en": "Residential connection. PM Surya Ghar: max ₹78,000 for any system 3 kWp or larger.",
+  "t": "રહેણાંક કનેક્શન. PM સૂર્ય ઘર: 3 kWp કે તેથી મોટી કોઈપણ સિસ્ટમ માટે મહત્તમ ₹78,000."
+ },
+ {
+  "id": "bfa7d5707a",
+  "en": "Commercial roof",
+  "t": "કોમર્શિયલ છત"
+ },
+ {
+  "id": "7e03668b80",
+  "en": "Warehouse or factory shed. Measure only unshaded, load-bearing roof.",
+  "t": "ગોડાઉન કે ફેક્ટરી શેડ. ફક્ત છાંયા વગરની, વજન ઝીલી શકે તેવી છત માપો."
+ },
+ {
+  "id": "0f8aded461",
+  "en": "Commercial tariff. No residential subsidy, but 40% accelerated depreciation in year 1 if you have business income.",
+  "t": "કોમર્શિયલ ટેરિફ. રહેણાંક સબસિડી નહીં, પણ જો તમારી વ્યવસાયિક આવક હોય તો વર્ષ 1 માં 40% એક્સિલરેટેડ ડેપ્રિસિયેશન."
+ },
+ {
+  "id": "2b3a7ee68e",
+  "en": "Small ground mount",
+  "t": "નાની ગ્રાઉન્ડ માઉન્ટ સિસ્ટમ"
+ },
+ {
+  "id": "a97f1d0f4b",
+  "en": "1 acre ≈ 43,560 sq ft. Ground mount needs ~1.4× rooftop area due to row spacing.",
+  "t": "1 એકર ≈ 43,560 sq ft. હરોળ વચ્ચેના અંતરને કારણે ગ્રાઉન્ડ માઉન્ટને રૂફટોપ કરતાં ~1.4× જગ્યા જોઈએ."
+ },
+ {
+  "id": "880e3e101a",
+  "en": "Requires land conversion to non-agricultural use and full DISCOM connectivity application. Budget 4–8 months for approvals.",
+  "t": "જમીનનું બિન-ખેતી ઉપયોગમાં રૂપાંતર અને DISCOMમાં કનેક્ટિવિટીની પૂરી અરજી જરૂરી છે. મંજૂરીઓ માટે 4–8 મહિના ગણો."
+ },
+ {
+  "id": "fdb8b561da",
+  "en": "MNRE-empanelled installer",
+  "t": "MNRE-એમ્પેનલ્ડ ઇન્સ્ટોલર"
+ },
+ {
+  "id": "e69cbb0a79",
+  "en": "MNRE and your state nodal agency publish a list of vendors approved to install subsidised rooftop solar. Only these vendors can process your PM Surya Ghar claim.",
+  "t": "MNRE અને તમારા રાજ્યની નોડલ એજન્સી સબસિડીવાળું રૂફટોપ સોલર લગાવવા માટે માન્ય વેન્ડરોની યાદી પ્રકાશિત કરે છે. ફક્ત આ વેન્ડરો જ તમારો PM સૂર્ય ઘર ક્લેમ આગળ વધારી શકે છે."
+ },
+ {
+  "id": "6bf4c77b44",
+  "en": "Subsidy eligible",
+  "t": "સબસિડી માટે પાત્ર"
+ },
+ {
+  "id": "5f0192ae2f",
+  "en": "State certified",
+  "t": "રાજ્ય પ્રમાણિત"
+ },
+ {
+  "id": "ba373878b6",
+  "en": "Start here — subsidy is only payable if your installer is on the approved list",
+  "t": "અહીંથી શરૂ કરો — સબસિડી ત્યારે જ મળે જ્યારે તમારો ઇન્સ્ટોલર માન્ય યાદીમાં હોય"
+ },
+ {
+  "id": "5bbb058b5b",
+  "en": "Manufacturer with in-house install",
+  "t": "પોતે ઇન્સ્ટોલ કરતા ઉત્પાદક"
+ },
+ {
+  "id": "ed470fed91",
+  "en": "Panel makers who also install give you a single warranty chain — one party is accountable for both hardware and workmanship.",
+  "t": "જે પેનલ ઉત્પાદકો ઇન્સ્ટોલ પણ કરે છે તે તમને એક જ વોરંટી સાંકળ આપે છે — હાર્ડવેર અને કારીગરી બંને માટે એક જ પક્ષ જવાબદાર."
+ },
+ {
+  "id": "e73da7cd23",
+  "en": "Single warranty",
+  "t": "એક જ વોરંટી"
+ },
+ {
+  "id": "f4eb1d2837",
+  "en": "Accountable",
+  "t": "જવાબદાર"
+ },
+ {
+  "id": "c4af8d43a0",
+  "en": "Fewer finger-pointing disputes if something underperforms",
+  "t": "કંઈક ઓછું કામ કરે તો એકબીજા પર દોષ ઢોળવાના ઓછા વિવાદ"
+ },
+ {
+  "id": "cc29b90461",
+  "en": "National EPC contractor",
+  "t": "રાષ્ટ્રીય EPC કોન્ટ્રાક્ટર"
+ },
+ {
+  "id": "275adbab94",
+  "en": "Large turnkey providers who handle design, install, paperwork, and multi-year O&amp;M across states.",
+  "t": "ડિઝાઇન, ઇન્સ્ટોલેશન, કાગળો અને અનેક રાજ્યોમાં ઘણાં વર્ષોનું O&amp;M સંભાળતા મોટા ટર્નકી પ્રોવાઇડર."
+ },
+ {
+  "id": "82befe49c1",
+  "en": "Turnkey",
+  "t": "ટર્નકી"
+ },
+ {
+  "id": "32b1c09572",
+  "en": "O&amp;M included",
+  "t": "O&amp;M સામેલ"
+ },
+ {
+  "id": "2c71d8fda9",
+  "en": "Costs more, but strongest for warranty support and service reach",
+  "t": "મોંઘું, પણ વોરંટી સપોર્ટ અને સર્વિસની પહોંચમાં સૌથી મજબૂત"
+ },
+ {
+  "id": "8af605bbb3",
+  "en": "Quote-comparison platform",
+  "t": "ક્વોટ સરખામણી પ્લેટફોર્મ"
+ },
+ {
+  "id": "b53d8e9021",
+  "en": "Online marketplaces that collect competing bids from several local installers in your area.",
+  "t": "તમારા વિસ્તારના ઘણા સ્થાનિક ઇન્સ્ટોલરો પાસેથી સ્પર્ધાત્મક બિડ એકઠી કરતાં ઓનલાઇન માર્કેટપ્લેસ."
+ },
+ {
+  "id": "e0152305ea",
+  "en": "Price discovery",
+  "t": "ભાવની જાણકારી"
+ },
+ {
+  "id": "b9d8a7835c",
+  "en": "Multiple bids",
+  "t": "ઘણી બિડ"
+ },
+ {
+  "id": "7be4de0580",
+  "en": "Best for fast, transparent price comparison in metros",
+  "t": "મેટ્રો શહેરોમાં ઝડપી, પારદર્શક ભાવ સરખામણી માટે શ્રેષ્ઠ"
+ },
+ {
+  "id": "aacbd8abd6",
+  "en": "Local certified installer",
+  "t": "સ્થાનિક પ્રમાણિત ઇન્સ્ટોલર"
+ },
+ {
+  "id": "0955644fee",
+  "en": "Independent regional installers, often 15–25% cheaper. Verify certification and check completed installations nearby.",
+  "t": "સ્વતંત્ર પ્રાદેશિક ઇન્સ્ટોલરો, ઘણી વાર 15–25% સસ્તા. પ્રમાણપત્ર ચકાસો અને નજીકમાં પૂરાં થયેલાં ઇન્સ્ટોલેશન જુઓ."
+ },
+ {
+  "id": "4b1cfc7f9b",
+  "en": "Lowest cost",
+  "t": "સૌથી ઓછો ખર્ચ"
+ },
+ {
+  "id": "fe0b0d9e68",
+  "en": "Local service",
+  "t": "સ્થાનિક સર્વિસ"
+ },
+ {
+  "id": "f852ad5681",
+  "en": "Cheapest option — but vet their track record and warranty terms carefully",
+  "t": "સૌથી સસ્તો વિકલ્પ — પણ તેમનો ટ્રેક રેકોર્ડ અને વોરંટીની શરતો ધ્યાનથી તપાસો"
+ },
+ {
+  "id": "53d6e321ad",
+  "en": "Battery-system specialist",
+  "t": "બેટરી સિસ્ટમ નિષ્ણાત"
+ },
+ {
+  "id": "3fe36a9422",
+  "en": "Vendors whose core expertise is storage, not just panels. Off-grid lives or dies on correct battery sizing and quality.",
+  "t": "જે વેન્ડરોની મુખ્ય નિપુણતા ફક્ત પેનલ નહીં, સ્ટોરેજ છે. ઓફ-ગ્રિડની સફળતા બેટરીની સાચી સાઇઝ અને ગુણવત્તા પર જ ટકે છે."
+ },
+ {
+  "id": "367bcc7671",
+  "en": "Battery specialist",
+  "t": "બેટરી નિષ્ણાત"
+ },
+ {
+  "id": "811a6b7c36",
+  "en": "Correct sizing",
+  "t": "સાચી સાઇઝ"
+ },
+ {
+  "id": "258bbaa6e6",
+  "en": "The most important choice off-grid — get the battery bank right",
+  "t": "ઓફ-ગ્રિડમાં સૌથી મહત્ત્વની પસંદગી — બેટરી બેન્ક બરાબર પસંદ કરો"
+ },
+ {
+  "id": "e3fbfc7817",
+  "en": "Battery manufacturer (direct)",
+  "t": "બેટરી ઉત્પાદક (સીધું)"
+ },
+ {
+  "id": "e41c47e5a0",
+  "en": "Buying the battery through its maker gives you a direct warranty — critical when the bank fails in year 5.",
+  "t": "બેટરી તેના ઉત્પાદક પાસેથી ખરીદવાથી સીધી વોરંટી મળે છે — 5મા વર્ષે બેન્ક ખરાબ થાય ત્યારે આ ખૂબ જરૂરી છે."
+ },
+ {
+  "id": "9fae3238c6",
+  "en": "Direct warranty",
+  "t": "સીધી વોરંટી"
+ },
+ {
+  "id": "81548dec20",
+  "en": "OEM backed",
+  "t": "OEMનો ટેકો"
+ },
+ {
+  "id": "285d6debb0",
+  "en": "Direct battery warranty matters more than any other single factor",
+  "t": "બેટરીની સીધી વોરંટી બીજા કોઈપણ એક પરિબળ કરતાં વધુ મહત્ત્વની છે"
+ },
+ {
+  "id": "51f441a949",
+  "en": "Local installer with service network",
+  "t": "સર્વિસ નેટવર્કવાળો સ્થાનિક ઇન્સ્ટોલર"
+ },
+ {
+  "id": "e553190137",
+  "en": "For remote or rural sites, a vendor who can physically reach you for service beats a distant national brand.",
+  "t": "દૂરનાં કે ગ્રામીણ સ્થળો માટે, સર્વિસ માટે રૂબરૂ પહોંચી શકે તેવો વેન્ડર દૂરની રાષ્ટ્રીય બ્રાન્ડ કરતાં વધુ સારો છે."
+ },
+ {
+  "id": "c91583f82b",
+  "en": "Serviceable",
+  "t": "સર્વિસ મળી શકે"
+ },
+ {
+  "id": "8f913029aa",
+  "en": "Local presence",
+  "t": "સ્થાનિક હાજરી"
+ },
+ {
+  "id": "9decbc2ab5",
+  "en": "Off-grid needs hands-on maintenance — proximity is a real advantage",
+  "t": "ઓફ-ગ્રિડમાં જાતે જાળવણી જોઈએ — નજીક હોવું ખરેખર ફાયદો છે"
+ },
+ {
+  "id": "e309c0a1f1",
+  "en": "MNRE channel partner",
+  "t": "MNRE ચેનલ પાર્ટનર"
+ },
+ {
+  "id": "95a80d5473",
+  "en": "State-certified installers, often 20–30% cheaper than national brands. Insist on a written battery warranty.",
+  "t": "રાજ્ય પ્રમાણિત ઇન્સ્ટોલરો, ઘણી વાર રાષ્ટ્રીય બ્રાન્ડ કરતાં 20–30% સસ્તા. બેટરીની લેખિત વોરંટી માટે આગ્રહ રાખો."
+ },
+ {
+  "id": "1a7edb2564",
+  "en": "Lower cost",
+  "t": "ઓછો ખર્ચ"
+ },
+ {
+  "id": "ab3b5fda48",
+  "en": "Cheaper, but get every warranty term in writing",
+  "t": "સસ્તું, પણ વોરંટીની દરેક શરત લેખિતમાં લો"
+ },
+ {
+  "id": "fcb4a47331",
+  "en": "Institutional / hybrid specialist",
+  "t": "સંસ્થાકીય / હાઇબ્રિડ નિષ્ણાત"
+ },
+ {
+  "id": "70e0257dee",
+  "en": "For farmhouses, schools, or telecom sites, vendors experienced with larger hybrid installations.",
+  "t": "ફાર્મહાઉસ, શાળાઓ કે ટેલિકોમ સાઇટ માટે, મોટાં હાઇબ્રિડ ઇન્સ્ટોલેશનનો અનુભવ ધરાવતા વેન્ડરો."
+ },
+ {
+  "id": "4a209a7fc7",
+  "en": "Institutional",
+  "t": "સંસ્થાકીય"
+ },
+ {
+  "id": "7f459f83f1",
+  "en": "Hybrid ready",
+  "t": "હાઇબ્રિડ માટે તૈયાર"
+ },
+ {
+  "id": "3e0eb45bc6",
+  "en": "Suited to bigger or mission-critical off-grid sites",
+  "t": "મોટી કે અત્યંત મહત્ત્વની ઓફ-ગ્રિડ સાઇટ માટે યોગ્ય"
+ },
+ {
+  "id": "31d0cfa154",
+  "en": "Your DISCOM — first call",
+  "t": "તમારી DISCOM — પહેલો ફોન"
+ },
+ {
+  "id": "94719677ae",
+  "en": "Confirm your sanctioned load, the export cap, and whether buyback is paid in cash or credited against future bills.",
+  "t": "તમારો સેંક્શન્ડ લોડ, એક્સપોર્ટ મર્યાદા, અને બાયબેક રોકડમાં મળે છે કે ભવિષ્યનાં બિલોમાં ક્રેડિટ થાય છે તેની ખાતરી કરો."
+ },
+ {
+  "id": "e07f6acd29",
+  "en": "Mandatory first step",
+  "t": "ફરજિયાત પહેલું પગલું"
+ }
+]

@@ -1,0 +1,302 @@
+[
+ {
+  "id": "70ff51e180",
+  "en": "Is the structure engineered for my roof's load-bearing capacity?",
+  "t": "ಸ್ಟ್ರಕ್ಚರ್ ಅನ್ನು ನನ್ನ ಛಾವಣಿಯ ಭಾರ ಹೊರುವ ಸಾಮರ್ಥ್ಯಕ್ಕೆ ತಕ್ಕಂತೆ ವಿನ್ಯಾಸ ಮಾಡಲಾಗಿದೆಯೇ?"
+ },
+ {
+  "id": "789aeb9aa2",
+  "en": "Configure your space →",
+  "t": "ನಿಮ್ಮ ಜಾಗ ಕಾನ್ಫಿಗರ್ ಮಾಡಿ →"
+ },
+ {
+  "id": "87a843dad4",
+  "en": "Configure your system →",
+  "t": "ನಿಮ್ಮ ಸಿಸ್ಟಮ್ ಕಾನ್ಫಿಗರ್ ಮಾಡಿ →"
+ },
+ {
+  "id": "b0b5e36ba6",
+  "en": "Configure your surplus space",
+  "t": "ನಿಮ್ಮ ಹೆಚ್ಚುವರಿ ಜಾಗ ಕಾನ್ಫಿಗರ್ ಮಾಡಿ"
+ },
+ {
+  "id": "8b383847b1",
+  "en": "Configure your off-grid system",
+  "t": "ನಿಮ್ಮ ಆಫ್-ಗ್ರಿಡ್ ಸಿಸ್ಟಮ್ ಕಾನ್ಫಿಗರ್ ಮಾಡಿ"
+ },
+ {
+  "id": "a06a25d2e7",
+  "en": "Configure your on-grid system",
+  "t": "ನಿಮ್ಮ ಆನ್-ಗ್ರಿಡ್ ಸಿಸ್ಟಮ್ ಕಾನ್ಫಿಗರ್ ಮಾಡಿ"
+ },
+ {
+  "id": "114ad7b76e",
+  "en": " units/month</strong> → <strong>",
+  "t": " ಯೂನಿಟ್/ತಿಂಗಳು</strong> → <strong>"
+ },
+ {
+  "id": "85cdc10477",
+  "en": " kWh/day</strong> average at ₹",
+  "t": " kWh/ದಿನ</strong> ಸರಾಸರಿ, ದರ ₹"
+ },
+ {
+  "id": "7be90a5645",
+  "en": "Enter your bill or units to estimate daily load.",
+  "t": "ದೈನಂದಿನ ಲೋಡ್ ಅಂದಾಜು ಮಾಡಲು ನಿಮ್ಮ ಬಿಲ್ ಅಥವಾ ಯೂನಿಟ್ ನಮೂದಿಸಿ."
+ },
+ {
+  "id": "19ed1d4fa4",
+  "en": "Available land (acres)",
+  "t": "ಲಭ್ಯವಿರುವ ಜಮೀನು (ಎಕರೆ)"
+ },
+ {
+  "id": "f852f774b9",
+  "en": "Available shadow-free area (sq ft)",
+  "t": "ಲಭ್ಯವಿರುವ ನೆರಳಿಲ್ಲದ ಜಾಗ (sq ft)"
+ },
+ {
+  "id": "63c8a18391",
+  "en": "High",
+  "t": "ಹೆಚ್ಚು ಲೋಡ್"
+ },
+ {
+  "id": "4d4f9006f3",
+  "en": ",1)\">+</button></div>\n      <div class=\"ap-fld\"><span class=\"ap-fld-l\">Hrs/day</span><input type=\"number\" class=\"ap-in\" min=\"0\" max=\"24\" step=\"0.5\" value=\"",
+  "t": ",1)\">+</button></div>\n      <div class=\"ap-fld\"><span class=\"ap-fld-l\">ಗಂಟೆ/ದಿನ</span><input type=\"number\" class=\"ap-in\" min=\"0\" max=\"24\" step=\"0.5\" value=\""
+ },
+ {
+  "id": "d8959b3f4d",
+  "en": "].h=parseFloat(this.value)||0;calcAll()\"></div>\n      <div class=\"ap-fld\"><span class=\"ap-fld-l\">Watts ✎</span><input type=\"number\" class=\"ap-in\" min=\"1\" max=\"20000\" value=\"",
+  "t": "].h=parseFloat(this.value)||0;calcAll()\"></div>\n      <div class=\"ap-fld\"><span class=\"ap-fld-l\">ವ್ಯಾಟ್ಸ್ ✎</span><input type=\"number\" class=\"ap-in\" min=\"1\" max=\"20000\" value=\""
+ },
+ {
+  "id": "fa60e06565",
+  "en": "Appliance name:",
+  "t": "ಉಪಕರಣದ ಹೆಸರು:"
+ },
+ {
+  "id": "e2a1d48c1f",
+  "en": "Custom appliance",
+  "t": "ನಿಮ್ಮದೇ ಉಪಕರಣ"
+ },
+ {
+  "id": "c0f1ac6089",
+  "en": "Wattage (W):",
+  "t": "ವ್ಯಾಟೇಜ್ (W):"
+ },
+ {
+  "id": "cea8c88208",
+  "en": "Daily usage (hours):",
+  "t": "ದಿನದ ಬಳಕೆ (ಗಂಟೆಗಳು):"
+ },
+ {
+  "id": "9648dfe8d7",
+  "en": "Base",
+  "t": "ಮೂಲ"
+ },
+ {
+  "id": "419f55e3d2",
+  "en": "y</b></span><span>Degr: <b>",
+  "t": "ವರ್ಷ</b></span><span>ಕ್ಷೀಣತೆ: <b>"
+ },
+ {
+  "id": "1f976dbcd1",
+  "en": " peak sun hours/day. ",
+  "t": " ಪೀಕ್ ಸನ್ ಅವರ್‌ಗಳು/ದಿನ. "
+ },
+ {
+  "id": "7f9e140650",
+  "en": "Electricity tariff (₹/kWh) <span style=\"color:var(--green);font-size:10px\">← auto</span>",
+  "t": "ವಿದ್ಯುತ್ ದರ (₹/kWh) <span style=\"color:var(--green);font-size:10px\">← ಸ್ವಯಂ</span>"
+ },
+ {
+  "id": "86812fa016",
+  "en": "Export / buyback rate (₹/kWh) <span style=\"color:var(--green);font-size:10px\">← auto</span>",
+  "t": "ಎಕ್ಸ್‌ಪೋರ್ಟ್ / ಬೈಬ್ಯಾಕ್ ದರ (₹/kWh) <span style=\"color:var(--green);font-size:10px\">← ಸ್ವಯಂ</span>"
+ },
+ {
+  "id": "d00f74ea7c",
+  "en": "/kWh domestic · Buyback ₹",
+  "t": "/kWh ಗೃಹ ಬಳಕೆ · ಬೈಬ್ಯಾಕ್ ₹"
+ },
+ {
+  "id": "51a13da7ad",
+  "en": "/kWh · DISCOM: ",
+  "t": "/kWh · DISCOM: "
+ },
+ {
+  "id": "51f7339b0c",
+  "en": "Export / buyback rate (₹/kWh) <span style=\"color:var(--amber);font-size:10px\">← edited</span>",
+  "t": "ಎಕ್ಸ್‌ಪೋರ್ಟ್ / ಬೈಬ್ಯಾಕ್ ದರ (₹/kWh) <span style=\"color:var(--amber);font-size:10px\">← ಬದಲಾಯಿಸಲಾಗಿದೆ</span>"
+ },
+ {
+  "id": "a64a129649",
+  "en": " Cr",
+  "t": " ಕೋಟಿ"
+ },
+ {
+  "id": "7cab90b412",
+  "en": " (capped by your load)",
+  "t": " (ನಿಮ್ಮ ಲೋಡ್‌ನಿಂದ ಸೀಮಿತ)"
+ },
+ {
+  "id": "8274c51c4b",
+  "en": " acres",
+  "t": " ಎಕರೆ"
+ },
+ {
+  "id": "3b5afeee5f",
+  "en": " sq ft",
+  "t": " sq ft"
+ },
+ {
+  "id": "8a910674a2",
+  "en": "</strong> at ",
+  "t": "</strong>, "
+ },
+ {
+  "id": "88e6712879",
+  "en": "% efficiency fits about <strong>",
+  "t": "% ದಕ್ಷತೆಯೊಂದಿಗೆ ಇದರಲ್ಲಿ ಸುಮಾರು <strong>"
+ },
+ {
+  "id": "025dd28f03",
+  "en": " kWp</strong>",
+  "t": " kWp</strong> ಹಿಡಿಸುತ್ತದೆ"
+ },
+ {
+  "id": "6fe9d0f5b0",
+  "en": " (ground mount needs 1.4× the area of rooftop due to row spacing)",
+  "t": " (ಸಾಲುಗಳ ನಡುವಿನ ಅಂತರದಿಂದಾಗಿ ಗ್ರೌಂಡ್ ಮೌಂಟ್‌ಗೆ ರೂಫ್‌ಟಾಪ್‌ಗಿಂತ 1.4× ಜಾಗ ಬೇಕು)"
+ },
+ {
+  "id": "5e4a2649a3",
+  "en": ". That generates roughly <strong>",
+  "t": ". ಇದು ಸುಮಾರು <strong>"
+ },
+ {
+  "id": "3a5f75cccb",
+  "en": " kWh/year</strong> — against your own use of ",
+  "t": " kWh/ವರ್ಷ</strong> ಉತ್ಪಾದಿಸುತ್ತದೆ — ನಿಮ್ಮ ಸ್ವಂತ ಬಳಕೆ "
+ },
+ {
+  "id": "cc905852a5",
+  "en": " kWh.",
+  "t": " kWh ಇರುವಾಗ."
+ },
+ {
+  "id": "7f45158c5c",
+  "en": "<div class=\"info i-a\"><strong>Your sanctioned load is the binding constraint.</strong> Your space fits ",
+  "t": "<div class=\"info i-a\"><strong>ನಿಮ್ಮ ಮಂಜೂರಾದ ಲೋಡ್ ಇಲ್ಲಿ ನಿಜವಾದ ನಿರ್ಬಂಧ.</strong> ನಿಮ್ಮ ಜಾಗದಲ್ಲಿ "
+ },
+ {
+  "id": "49c737ec6b",
+  "en": " kWp, but at ",
+  "t": " kWp ಹಿಡಿಸುತ್ತದೆ, ಆದರೆ "
+ },
+ {
+  "id": "6c55252cfd",
+  "en": " kW sanctioned load and a ",
+  "t": " kW ಮಂಜೂರಾದ ಲೋಡ್ ಮತ್ತು "
+ },
+ {
+  "id": "f936c981b7",
+  "en": "% cap, your DISCOM will only permit <strong>",
+  "t": "% ಮಿತಿಯಲ್ಲಿ ನಿಮ್ಮ DISCOM <strong>"
+ },
+ {
+  "id": "b9a681f90c",
+  "en": " kWp</strong>. To use the full roof you would need to apply for a load enhancement — usually a ₹5,000–25,000 fee plus a revised connection agreement. <em>Verify this with your DISCOM before buying panels.</em></div>",
+  "t": " kWp</strong> ಗೆ ಮಾತ್ರ ಅನುಮತಿ ನೀಡುತ್ತದೆ. ಪೂರ್ಣ ಛಾವಣಿ ಬಳಸಲು ನೀವು ಲೋಡ್ ಹೆಚ್ಚಳಕ್ಕೆ ಅರ್ಜಿ ಸಲ್ಲಿಸಬೇಕು — ಸಾಮಾನ್ಯವಾಗಿ ₹5,000–25,000 ಶುಲ್ಕ ಮತ್ತು ಪರಿಷ್ಕೃತ ಸಂಪರ್ಕ ಒಪ್ಪಂದ. <em>ಪ್ಯಾನೆಲ್ ಖರೀದಿಸುವ ಮೊದಲು ಇದನ್ನು ನಿಮ್ಮ DISCOM ಜೊತೆ ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ.</em></div>"
+ },
+ {
+  "id": "2a0e17d0cd",
+  "en": "<div class=\"info i-g\"><strong>Within limits.</strong> Your ",
+  "t": "<div class=\"info i-g\"><strong>ಮಿತಿಯೊಳಗಿದೆ.</strong> ನಿಮ್ಮ "
+ },
+ {
+  "id": "a4d75e7dac",
+  "en": " kWp system sits under the ",
+  "t": " kWp ಸಿಸ್ಟಮ್, "
+ },
+ {
+  "id": "6fe4ad8be6",
+  "en": " kWp your ",
+  "t": " kWp ಮಿತಿಗಿಂತ ಕಡಿಮೆ ಇದೆ — ಈ ಮಿತಿಯನ್ನು ನಿಮ್ಮ "
+ },
+ {
+  "id": "6eb7c6e5b5",
+  "en": " kW connection permits at a ",
+  "t": " kW ಸಂಪರ್ಕಕ್ಕೆ "
+ },
+ {
+  "id": "6802784d14",
+  "en": "% cap. No load enhancement needed.</div>",
+  "t": "% ಮಿತಿಯಲ್ಲಿ ಅನುಮತಿಸಲಾಗಿದೆ. ಲೋಡ್ ಹೆಚ್ಚಳದ ಅಗತ್ಯವಿಲ್ಲ.</div>"
+ },
+ {
+  "id": "dc3bc0f452",
+  "en": "<strong>You can't consume more than you use.</strong> Your daily load of ",
+  "t": "<strong>ನಿಮ್ಮ ಬಳಕೆಗಿಂತ ಹೆಚ್ಚನ್ನು ನೀವೇ ಬಳಸಲು ಸಾಧ್ಯವಿಲ್ಲ.</strong> ನಿಮ್ಮ ದೈನಂದಿನ ಲೋಡ್ "
+ },
+ {
+  "id": "e028f86eba",
+  "en": " kWh caps self-consumption at ",
+  "t": " kWh ಇರುವುದರಿಂದ, ಸ್ವಂತ ಬಳಕೆ ಗರಿಷ್ಠ "
+ },
+ {
+  "id": "da03a95f26",
+  "en": "% of a ",
+  "t": "% ಗೆ ಸೀಮಿತವಾಗುತ್ತದೆ — ಅಂದರೆ "
+ },
+ {
+  "id": "a93738df15",
+  "en": " kWp system's output. The other ",
+  "t": " kWp ಸಿಸ್ಟಮ್‌ನ ಉತ್ಪಾದನೆಯ ಅಷ್ಟು ಭಾಗ ಮಾತ್ರ. ಉಳಿದ "
+ },
+ {
+  "id": "e987444905",
+  "en": "% must be exported at ₹",
+  "t": "% ಅನ್ನು ₹"
+ },
+ {
+  "id": "7fa39c28bc",
+  "en": "/kWh — worth ",
+  "t": "/kWh ದರದಲ್ಲಿ ಎಕ್ಸ್‌ಪೋರ್ಟ್ ಮಾಡಬೇಕು — ಇದು ನೀವೇ ಬಳಸುವ ಯೂನಿಟ್‌ಗಿಂತ "
+ },
+ {
+  "id": "e2ca719b46",
+  "en": "% less than a unit you consume yourself. <em>Shifting loads to daytime (EV charging, water heating, AC pre-cooling) is the single highest-return change you can make.</em>",
+  "t": "% ಕಡಿಮೆ ಮೌಲ್ಯದ್ದು. <em>ಲೋಡ್‌ಗಳನ್ನು ಹಗಲಿಗೆ ಬದಲಾಯಿಸುವುದು (EV ಚಾರ್ಜಿಂಗ್, ನೀರು ಬಿಸಿ ಮಾಡುವುದು, ಸಂಜೆಗೆ ಮೊದಲೇ AC ಯಿಂದ ಮನೆ ತಂಪು ಮಾಡುವುದು) ನೀವು ಮಾಡಬಹುದಾದ ಅತಿ ಹೆಚ್ಚು ಲಾಭದ ಏಕೈಕ ಬದಲಾವಣೆ.</em>"
+ },
+ {
+  "id": "715f02ecf2",
+  "en": "Every unit you consume yourself saves ₹",
+  "t": "ನೀವೇ ಬಳಸುವ ಪ್ರತಿ ಯೂನಿಟ್ ₹"
+ },
+ {
+  "id": "f2f95a5c51",
+  "en": ". Every unit exported earns only ₹",
+  "t": " ಉಳಿಸುತ್ತದೆ. ಎಕ್ಸ್‌ಪೋರ್ಟ್ ಮಾಡುವ ಪ್ರತಿ ಯೂನಿಟ್ ಕೇವಲ ₹"
+ },
+ {
+  "id": "30ba9413b3",
+  "en": " — that's <strong>",
+  "t": " ಗಳಿಸುತ್ತದೆ — ಅಂದರೆ <strong>"
+ },
+ {
+  "id": "3409746eac",
+  "en": "% less</strong>. Raising self-consumption is worth more than adding panels.",
+  "t": "% ಕಡಿಮೆ</strong>. ಪ್ಯಾನೆಲ್ ಸೇರಿಸುವುದಕ್ಕಿಂತ ಸ್ವಂತ ಬಳಕೆ ಹೆಚ್ಚಿಸುವುದು ಹೆಚ್ಚು ಲಾಭದಾಯಕ."
+ },
+ {
+  "id": "fd24f5d423",
+  "en": "Capacity from your space",
+  "t": "ನಿಮ್ಮ ಜಾಗದಿಂದ ಸಾಮರ್ಥ್ಯ"
+ },
+ {
+  "id": "f4c45eb395",
+  "en": " kWp</span>",
+  "t": " kWp</span>"
+ }
+]

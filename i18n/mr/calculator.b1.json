@@ -1,0 +1,277 @@
+[
+ {
+  "id": "49ecb5ab84",
+  "en": "Two monsoons. Battery backup recommended.",
+  "t": "दोन पावसाळे. बॅटरी बॅकअपची शिफारस केली जाते."
+ },
+ {
+  "id": "647cf2076d",
+  "en": "Moderate irradiance, significant monsoon losses.",
+  "t": "मध्यम सूर्यप्रकाश, पावसाळ्यात उत्पादनात मोठी घट."
+ },
+ {
+  "id": "d3e0e2d7b1",
+  "en": "Monsoon significantly reduces output.",
+  "t": "पावसाळ्यात उत्पादन लक्षणीयरीत्या कमी होते."
+ },
+ {
+  "id": "468491da52",
+  "en": "Good irradiance, large rooftop market.",
+  "t": "चांगला सूर्यप्रकाश, रूफटॉप सोलरची मोठी बाजारपेठ."
+ },
+ {
+  "id": "5c5ec58df2",
+  "en": "Central UP sees good solar potential.",
+  "t": "मध्य उत्तर प्रदेशात सोलरची चांगली क्षमता आहे."
+ },
+ {
+  "id": "ffdc65b175",
+  "en": "Average Solar Zone",
+  "t": "सरासरी सोलर झोन"
+ },
+ {
+  "id": "253e67841d",
+  "en": "India averages 4.5–5.5 peak sun hours.",
+  "t": "भारतात दररोज सरासरी 4.5–5.5 पीक सन तास मिळतात."
+ },
+ {
+  "id": "19f68ce1c3",
+  "en": "Polycrystalline",
+  "t": "पॉलीक्रिस्टलाइन"
+ },
+ {
+  "id": "57d2069ad7",
+  "en": "Blue-tinted budget option. Lowest cost per watt but needs the most space.",
+  "t": "निळसर रंगाचा बजेट पर्याय. प्रति वॉट सर्वात कमी खर्च, पण सर्वाधिक जागा लागते."
+ },
+ {
+  "id": "efede3cf89",
+  "en": "Cheapest upfront",
+  "t": "सुरुवातीचा खर्च सर्वात कमी"
+ },
+ {
+  "id": "3ef92cd69d",
+  "en": "Largest area, lower heat tolerance",
+  "t": "सर्वाधिक जागा लागते, उष्णता कमी सहन करतो"
+ },
+ {
+  "id": "277177dc0c",
+  "en": "Mono PERC",
+  "t": "Mono PERC"
+ },
+ {
+  "id": "7ffac00f85",
+  "en": "Black cells, current industry standard. Best balance of cost and efficiency.",
+  "t": "काळे सेल, सध्याचा इंडस्ट्री स्टँडर्ड. खर्च आणि कार्यक्षमतेचा सर्वोत्तम समतोल."
+ },
+ {
+  "id": "c2511c1932",
+  "en": "Best value, widely available",
+  "t": "पैशाचे सर्वोत्तम मूल्य, सहज उपलब्ध"
+ },
+ {
+  "id": "1523caa4fe",
+  "en": "Slightly costlier than poly",
+  "t": "पॉलीपेक्षा थोडा महाग"
+ },
+ {
+  "id": "9596da5368",
+  "en": "TOPCon N-Type",
+  "t": "TOPCon N-Type"
+ },
+ {
+  "id": "ae9db3f8e6",
+  "en": "Newer N-type cells. Better low-light and high-temp performance, slower degradation.",
+  "t": "नवीन N-type सेल. कमी प्रकाशात आणि जास्त तापमानात चांगली कामगिरी, डिग्रेडेशन कमी वेगाने."
+ },
+ {
+  "id": "fbe6e1c476",
+  "en": "30-yr warranty, low degradation",
+  "t": "30 वर्षांची वॉरंटी, कमी डिग्रेडेशन"
+ },
+ {
+  "id": "053ed9a8e0",
+  "en": "~20% costlier than mono",
+  "t": "मोनोपेक्षा ~20% महाग"
+ },
+ {
+  "id": "6a3d64af99",
+  "en": "Bifacial HJT",
+  "t": "बायफेशियल HJT"
+ },
+ {
+  "id": "c9ea35e529",
+  "en": "Generates from both faces. Needs elevated mounting or reflective ground to benefit.",
+  "t": "दोन्ही बाजूंनी वीज निर्माण करतो. फायदा मिळवण्यासाठी उंचावर माउंटिंग किंवा प्रकाश परावर्तित करणारी जमीन लागते."
+ },
+ {
+  "id": "f5de5b32ca",
+  "en": "Up to +12% yield on ground mount",
+  "t": "ग्राउंड माउंटवर +12% पर्यंत जास्त उत्पादन"
+ },
+ {
+  "id": "e1c529f1a7",
+  "en": "Highest cost, needs clearance",
+  "t": "सर्वाधिक खर्च, खाली मोकळी जागा लागते"
+ },
+ {
+  "id": "69bdde8cd5",
+  "en": "Lead-acid tubular",
+  "t": "लेड-ॲसिड ट्युब्युलर"
+ },
+ {
+  "id": "ccf62e4aad",
+  "en": "Lithium LFP",
+  "t": "लिथियम LFP"
+ },
+ {
+  "id": "6fa9d70e7d",
+  "en": "Lithium premium",
+  "t": "लिथियम प्रीमियम"
+ },
+ {
+  "id": "686c7a8068",
+  "en": "Air conditioner (1.5T)",
+  "t": "एअर कंडिशनर (1.5 टन)"
+ },
+ {
+  "id": "ad7d6df920",
+  "en": "EV charger (home AC, 3.3kW)",
+  "t": "EV चार्जर (घरगुती AC, 3.3kW)"
+ },
+ {
+  "id": "c04b97dce3",
+  "en": "Refrigerator",
+  "t": "फ्रिज"
+ },
+ {
+  "id": "8abb998cbd",
+  "en": "Ceiling fans",
+  "t": "सीलिंग फॅन"
+ },
+ {
+  "id": "ea0054903e",
+  "en": "LED lights",
+  "t": "LED दिवे"
+ },
+ {
+  "id": "51a7b3aed9",
+  "en": "Washing machine",
+  "t": "वॉशिंग मशीन"
+ },
+ {
+  "id": "537e2eca5e",
+  "en": "Television",
+  "t": "टीव्ही"
+ },
+ {
+  "id": "4001022466",
+  "en": "Geyser / water heater",
+  "t": "गीझर / वॉटर हीटर"
+ },
+ {
+  "id": "03ea64edbe",
+  "en": "Microwave / OTG",
+  "t": "मायक्रोवेव्ह / OTG"
+ },
+ {
+  "id": "36ca7c18aa",
+  "en": "Laptop / computer",
+  "t": "लॅपटॉप / कॉम्प्युटर"
+ },
+ {
+  "id": "8ade36aef3",
+  "en": "Water pump (0.5 HP)",
+  "t": "पाण्याचा पंप (0.5 HP)"
+ },
+ {
+  "id": "c22a2f7d97",
+  "en": "Induction cooktop",
+  "t": "इंडक्शन कुकटॉप"
+ },
+ {
+  "id": "eec4192b45",
+  "en": "Spare rooftop",
+  "t": "रिकामे छत"
+ },
+ {
+  "id": "1c511c55fa",
+  "en": "sq ft",
+  "t": "sq ft"
+ },
+ {
+  "id": "3deb0d8bd8",
+  "en": "Typical Indian terrace: 800–1,500 sq ft usable after water tanks and stairwell.",
+  "t": "सामान्य भारतीय गच्चीवर पाण्याच्या टाक्या आणि जिन्याची जागा वगळून 800–1,500 sq ft जागा वापरता येते."
+ },
+ {
+  "id": "c1641097f3",
+  "en": "Residential connection. PM Surya Ghar: max ₹78,000 for any system 3 kWp or larger.",
+  "t": "निवासी कनेक्शन. PM सूर्य घर: 3 kWp किंवा त्याहून मोठ्या कोणत्याही सिस्टमसाठी कमाल ₹78,000."
+ },
+ {
+  "id": "bfa7d5707a",
+  "en": "Commercial roof",
+  "t": "व्यावसायिक छत"
+ },
+ {
+  "id": "7e03668b80",
+  "en": "Warehouse or factory shed. Measure only unshaded, load-bearing roof.",
+  "t": "गोदाम किंवा कारखान्याची शेड. फक्त सावली नसलेले आणि भार पेलू शकणारे छतच मोजा."
+ },
+ {
+  "id": "0f8aded461",
+  "en": "Commercial tariff. No residential subsidy, but 40% accelerated depreciation in year 1 if you have business income.",
+  "t": "व्यावसायिक वीज दर. निवासी सबसिडी मिळत नाही, पण तुमचे व्यावसायिक उत्पन्न असल्यास वर्ष 1 मध्ये 40% ॲक्सिलरेटेड डेप्रिसिएशन मिळते."
+ },
+ {
+  "id": "2b3a7ee68e",
+  "en": "Small ground mount",
+  "t": "लहान ग्राउंड माउंट"
+ },
+ {
+  "id": "a97f1d0f4b",
+  "en": "1 acre ≈ 43,560 sq ft. Ground mount needs ~1.4× rooftop area due to row spacing.",
+  "t": "1 एकर ≈ 43,560 sq ft. ओळींमधील अंतरामुळे ग्राउंड माउंटला रूफटॉपपेक्षा ~1.4× जागा लागते."
+ },
+ {
+  "id": "880e3e101a",
+  "en": "Requires land conversion to non-agricultural use and full DISCOM connectivity application. Budget 4–8 months for approvals.",
+  "t": "जमिनीचे बिगरशेती वापरासाठी रूपांतरण आणि DISCOM कडे पूर्ण कनेक्टिव्हिटी अर्ज आवश्यक आहे. मंजुरीसाठी 4–8 महिने धरून चला."
+ },
+ {
+  "id": "fdb8b561da",
+  "en": "MNRE-empanelled installer",
+  "t": "MNRE-एम्पॅनेल्ड इन्स्टॉलर"
+ },
+ {
+  "id": "e69cbb0a79",
+  "en": "MNRE and your state nodal agency publish a list of vendors approved to install subsidised rooftop solar. Only these vendors can process your PM Surya Ghar claim.",
+  "t": "MNRE आणि तुमच्या राज्याची नोडल एजन्सी सबसिडीवर रूफटॉप सोलर बसवण्यासाठी मान्यताप्राप्त व्हेंडरची यादी प्रसिद्ध करतात. फक्त हेच व्हेंडर तुमचा PM सूर्य घर क्लेम प्रोसेस करू शकतात."
+ },
+ {
+  "id": "6bf4c77b44",
+  "en": "Subsidy eligible",
+  "t": "सबसिडीसाठी पात्र"
+ },
+ {
+  "id": "5f0192ae2f",
+  "en": "State certified",
+  "t": "राज्य प्रमाणित"
+ },
+ {
+  "id": "ba373878b6",
+  "en": "Start here — subsidy is only payable if your installer is on the approved list",
+  "t": "इथून सुरुवात करा — तुमचा इन्स्टॉलर मान्यताप्राप्त यादीत असेल तरच सबसिडी मिळते"
+ },
+ {
+  "id": "5bbb058b5b",
+  "en": "Manufacturer with in-house install",
+  "t": "स्वतः इन्स्टॉलेशन करणारे उत्पादक"
+ },
+ {
+  "id": "ed470fed91",
+  "en": "Panel makers who also install give you a single warranty chain — one party is accountable for both hardware and workmanship.",
+  "t": "जे पॅनल उत्पादक इन्स्टॉलेशनही करतात ते एकच वॉरंटी साखळी देतात — हार्डवेअर आणि कामाचा दर्जा या दोन्हींसाठी एकच पक्ष जबाबदार असतो."
+ }
+]

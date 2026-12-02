@@ -1,0 +1,302 @@
+[
+ {
+  "id": "c4db7dfda0",
+  "en": "Single-phase grid-tied inverter",
+  "t": "सिंगल-फ़ेज़ ग्रिड-टाइड इन्वर्टर"
+ },
+ {
+  "id": "aa3d2b8075",
+  "en": "</div></div>\n  <div class=\"cb-row\"><div class=\"cb-k\">Mounting structure<small>",
+  "t": "</div></div>\n  <div class=\"cb-row\"><div class=\"cb-k\">माउंटिंग स्ट्रक्चर<small>"
+ },
+ {
+  "id": "6391b99c37",
+  "en": "Ground-mount galvanised frames, concrete footings",
+  "t": "ग्राउंड-माउंट गैल्वनाइज़्ड फ़्रेम, कंक्रीट की नींव"
+ },
+ {
+  "id": "9ec431a0ef",
+  "en": "Elevated roof structure, wind-rated",
+  "t": "ऊंचा रूफ़ स्ट्रक्चर, तेज़ हवा के लिए रेटेड"
+ },
+ {
+  "id": "ffb6a616d8",
+  "en": "</div></div>\n  <div class=\"cb-row\"><div class=\"cb-k\">Balance of system<small>Cabling, DC/AC boxes, earthing, protection</small></div><div class=\"cb-v\">",
+  "t": "</div></div>\n  <div class=\"cb-row\"><div class=\"cb-k\">बैलेंस ऑफ़ सिस्टम<small>केबलिंग, DC/AC बॉक्स, अर्थिंग, सुरक्षा उपकरण</small></div><div class=\"cb-v\">"
+ },
+ {
+  "id": "35e9ae085e",
+  "en": "<div class=\"cb-row\"><div class=\"cb-k\">Civil works<small>Levelling, fencing, foundations, access</small></div><div class=\"cb-v\">",
+  "t": "<div class=\"cb-row\"><div class=\"cb-k\">सिविल काम<small>ज़मीन समतल करना, बाड़, नींव, रास्ता</small></div><div class=\"cb-v\">"
+ },
+ {
+  "id": "7fc999158b",
+  "en": "<div class=\"cb-row\"><div class=\"cb-k\">Installation &amp; commissioning<small>Labour, testing, DISCOM liaison</small></div><div class=\"cb-v\">",
+  "t": "<div class=\"cb-row\"><div class=\"cb-k\">इंस्टॉलेशन &amp; कमीशनिंग<small>मज़दूरी, टेस्टिंग, DISCOM से तालमेल</small></div><div class=\"cb-v\">"
+ },
+ {
+  "id": "2585884394",
+  "en": "</div></div>\n  <div class=\"cb-row\"><div class=\"cb-k\">Net meter<small>",
+  "t": "</div></div>\n  <div class=\"cb-row\"><div class=\"cb-k\">नेट मीटर<small>"
+ },
+ {
+  "id": "0107d17e93",
+  "en": "Three-phase bi-directional",
+  "t": "थ्री-फ़ेज़ बाई-डायरेक्शनल"
+ },
+ {
+  "id": "e651c0cd30",
+  "en": "Single-phase bi-directional",
+  "t": "सिंगल-फ़ेज़ बाई-डायरेक्शनल"
+ },
+ {
+  "id": "a572ca73eb",
+  "en": "</div></div>\n  <div class=\"cb-row\" style=\"border-top:1px solid var(--bd);margin-top:4px;padding-top:11px\"><div class=\"cb-k\"><strong>Gross cost</strong><small>₹",
+  "t": "</div></div>\n  <div class=\"cb-row\" style=\"border-top:1px solid var(--bd);margin-top:4px;padding-top:11px\"><div class=\"cb-k\"><strong>कुल लागत</strong><small>₹"
+ },
+ {
+  "id": "e5ff923cfa",
+  "en": " — includes scale discount",
+  "t": " — स्केल डिस्काउंट शामिल"
+ },
+ {
+  "id": "3bdc2870a3",
+  "en": "<div class=\"cb-row sub\"><div class=\"cb-k\">Less: PM Surya Ghar subsidy<small>Hard cap ₹78,000 — same for any system 3 kWp+</small></div><div class=\"cb-v\">− ",
+  "t": "<div class=\"cb-row sub\"><div class=\"cb-k\">घटाएं: पीएम सूर्य घर सब्सिडी<small>अधिकतम सीमा ₹78,000 — 3 kWp+ के हर सिस्टम पर एक जैसी</small></div><div class=\"cb-v\">− "
+ },
+ {
+  "id": "d56f50daf5",
+  "en": "<div class=\"cb-row sub\"><div class=\"cb-k\">Less: Accelerated depreciation<small>40% of asset written off in year 1 @ 30% tax — only if you have business income</small></div><div class=\"cb-v\">− ",
+  "t": "<div class=\"cb-row sub\"><div class=\"cb-k\">घटाएं: एक्सेलरेटेड डेप्रिसिएशन<small>साल 1 में संपत्ति का 40% राइट-ऑफ़ @ 30% टैक्स — सिर्फ़ तभी, जब आपकी कारोबारी आय हो</small></div><div class=\"cb-v\">− "
+ },
+ {
+  "id": "79d8e324b9",
+  "en": "<div class=\"info i-a\" style=\"margin-top:14px\">No subsidy applies at this scale or connection type.</div>",
+  "t": "<div class=\"info i-a\" style=\"margin-top:14px\">इस स्केल या कनेक्शन टाइप पर कोई सब्सिडी लागू नहीं होती।</div>"
+ },
+ {
+  "id": "b0c818b741",
+  "en": "\n  <div style=\"display:flex;justify-content:space-between;font-size:11.5px;color:var(--tx3);margin-bottom:4px\">\n    <span>Self-consumed (",
+  "t": "\n  <div style=\"display:flex;justify-content:space-between;font-size:11.5px;color:var(--tx3);margin-bottom:4px\">\n    <span>खुद इस्तेमाल ("
+ },
+ {
+  "id": "6e7069d151",
+  "en": " kWh @ ₹",
+  "t": " kWh @ ₹"
+ },
+ {
+  "id": "2ed777e60a",
+  "en": "%;background:var(--green)\"></div></div>\n  <div style=\"display:flex;justify-content:space-between;font-size:11.5px;color:var(--tx3);margin:7px 0 4px\">\n    <span>Exported (",
+  "t": "%;background:var(--green)\"></div></div>\n  <div style=\"display:flex;justify-content:space-between;font-size:11.5px;color:var(--tx3);margin:7px 0 4px\">\n    <span>एक्सपोर्ट ("
+ },
+ {
+  "id": "b584e21c65",
+  "en": "From bill savings",
+  "t": "बिल की बचत से"
+ },
+ {
+  "id": "2e6e5c2dd4",
+  "en": "% of earnings",
+  "t": "% कमाई का"
+ },
+ {
+  "id": "680b9bd079",
+  "en": "From export",
+  "t": "एक्सपोर्ट से"
+ },
+ {
+  "id": "da49cd8a3e",
+  "en": "Blended rate",
+  "t": "औसत दर"
+ },
+ {
+  "id": "35332dc23c",
+  "en": "per kWh generated",
+  "t": "प्रति kWh उत्पादन"
+ },
+ {
+  "id": "c5fa073623",
+  "en": "<strong>The self-consumption gap:</strong> You export ",
+  "t": "<strong>खुद इस्तेमाल का अंतर:</strong> आप "
+ },
+ {
+  "id": "fb49506d62",
+  "en": " kWh at ₹",
+  "t": " kWh ₹"
+ },
+ {
+  "id": "f9afe87315",
+  "en": " that would be worth ₹",
+  "t": " पर एक्सपोर्ट करते हैं, जिनकी कीमत ₹"
+ },
+ {
+  "id": "c31069aab5",
+  "en": " if you used them. That gap costs you <strong>₹",
+  "t": " होती अगर आप उन्हें खुद इस्तेमाल करते। यह अंतर आपको <strong>₹"
+ },
+ {
+  "id": "b00af93150",
+  "en": "/year</strong>. Every 10 percentage points of self-consumption you can shift adds roughly <strong>₹",
+  "t": "/साल</strong> का पड़ता है। खुद इस्तेमाल को आप जितना बढ़ा सकें, उसमें हर 10 प्रतिशत अंक की बढ़ोतरी से लगभग <strong>₹"
+ },
+ {
+  "id": "1dd6142b4e",
+  "en": "/year</strong>. Practical moves: charge an EV during daylight, run the washing machine and dishwasher at noon, pre-cool the house before evening, heat water electrically instead of with gas.",
+  "t": "/साल</strong> और जुड़ते हैं। व्यावहारिक कदम: EV दिन में चार्ज करें, वॉशिंग मशीन और डिशवॉशर दोपहर में चलाएं, शाम से पहले घर ठंडा कर लें, पानी गैस के बजाय बिजली से गर्म करें।"
+ },
+ {
+  "id": "b30b9f28bc",
+  "en": "on ₹",
+  "t": "लागत ₹"
+ },
+ {
+  "id": "513dc6a99b",
+  "en": "Break-even year",
+  "t": "ब्रेक-ईवन साल"
+ },
+ {
+  "id": "2b65b5f845",
+  "en": "incl. O&M + escalation",
+  "t": "O&M + बढ़ोतरी सहित"
+ },
+ {
+  "id": "aee6e3b09b",
+  "en": "25-yr net",
+  "t": "25 साल शुद्ध"
+ },
+ {
+  "id": "0c2f4511b3",
+  "en": "after all costs",
+  "t": "सारे खर्चों के बाद"
+ },
+ {
+  "id": "6331c6357b",
+  "en": "<strong>Reading this:</strong> Your ",
+  "t": "<strong>इसे कैसे पढ़ें:</strong> आपकी "
+ },
+ {
+  "id": "4f80fb4f1b",
+  "en": "% annual yield is the return on the ₹",
+  "t": "% सालाना यील्ड, असल में खर्च किए गए ₹"
+ },
+ {
+  "id": "417c249f6e",
+  "en": " you actually spend. ",
+  "t": " पर मिलने वाला रिटर्न है। "
+ },
+ {
+  "id": "2d90ba92c4",
+  "en": "That comfortably beats a fixed deposit and most debt funds, and it is effectively tax-free since avoided electricity bills are not income.",
+  "t": "यह फ़िक्स्ड डिपॉज़िट और ज़्यादातर डेट फ़ंड से आराम से बेहतर है, और असल में टैक्स-फ़्री है क्योंकि बचे हुए बिजली बिल आय नहीं माने जाते।"
+ },
+ {
+  "id": "e49b03cc5b",
+  "en": "That is competitive with debt mutual funds, and it is effectively tax-free since avoided bills are not taxable income.",
+  "t": "यह डेट म्यूचुअल फ़ंड के बराबर है, और असल में टैक्स-फ़्री है क्योंकि बचे हुए बिल टैक्स योग्य आय नहीं हैं।"
+ },
+ {
+  "id": "74639ca56a",
+  "en": "That is modest — check whether your self-consumption assumption is realistic, or whether a smaller system sized closer to your own load would pay back faster.",
+  "t": "यह मामूली है — जांचें कि खुद इस्तेमाल का आपका अनुमान सही है या नहीं, या आपके अपने लोड के करीब साइज़ वाला छोटा सिस्टम जल्दी पैसा वसूल करेगा।"
+ },
+ {
+  "id": "018c404e84",
+  "en": " The yield improves every year as grid tariffs rise ~3% annually while your cost is fixed. ",
+  "t": " यील्ड हर साल बेहतर होती है, क्योंकि ग्रिड टैरिफ हर साल ~3% बढ़ते हैं जबकि आपकी लागत तय है। "
+ },
+ {
+  "id": "2d63d40354",
+  "en": "<br><br><strong>Note:</strong> Your system is capped by sanctioned load, not by space. Upgrading your connection could unlock ",
+  "t": "<br><br><strong>नोट:</strong> आपका सिस्टम जगह से नहीं, स्वीकृत लोड से सीमित है। कनेक्शन अपग्रेड करवाने से "
+ },
+ {
+  "id": "29635998d4",
+  "en": " kWp of additional capacity.",
+  "t": " kWp अतिरिक्त क्षमता मिल सकती है।"
+ },
+ {
+  "id": "6b43d5be42",
+  "en": "25-yr cumulative",
+  "t": "25 साल का कुल"
+ },
+ {
+  "id": "4ce4b2f88b",
+  "en": "net of O&M",
+  "t": "O&M घटाकर"
+ },
+ {
+  "id": "23cff176a7",
+  "en": "Lifetime generation",
+  "t": "पूरी अवधि का उत्पादन"
+ },
+ {
+  "id": "bba65b3bf3",
+  "en": "kWh over 25 yrs",
+  "t": "kWh, 25 साल में"
+ },
+ {
+  "id": "769bbfe4ec",
+  "en": "Effective cost",
+  "t": "असल लागत"
+ },
+ {
+  "id": "74882c46a8",
+  "en": "₹/kWh over life",
+  "t": "₹/kWh, पूरी अवधि में"
+ },
+ {
+  "id": "df1ad7347c",
+  "en": "Before anything else, <strong>call your DISCOM</strong> and confirm your sanctioned load and export cap. That single number determines your maximum legal system size — and it kills more projects than cost does.",
+  "t": "सबसे पहले, <strong>अपने DISCOM को कॉल करें</strong> और अपना स्वीकृत लोड और एक्सपोर्ट की सीमा पक्की करें। यही एक आंकड़ा आपके सिस्टम का अधिकतम कानूनी साइज़ तय करता है — और लागत से ज़्यादा प्रोजेक्ट इसी वजह से अटकते हैं।"
+ },
+ {
+  "id": "23592548a8",
+  "en": "Off-grid lives or dies on <strong>battery sizing</strong>, not panels. These are the kinds of vendors to shortlist — prioritise a strong local service network, since you'll need them when the bank misbehaves.",
+  "t": "ऑफ-ग्रिड की सफलता पैनल पर नहीं, <strong>बैटरी साइज़िंग</strong> पर टिकी है। ये वे वेंडर हैं जिन्हें शॉर्टलिस्ट करना चाहिए — मज़बूत स्थानीय सर्विस नेटवर्क को प्राथमिकता दें, क्योंकि बैंक में गड़बड़ी होने पर आपको उनकी ज़रूरत पड़ेगी।"
+ },
+ {
+  "id": "0f2dab9c36",
+  "en": "These are the categories of vendor to shortlist — all should handle PM Surya Ghar paperwork and net-metering registration with <strong>",
+  "t": "ये वेंडरों की वे श्रेणियां हैं जिन्हें शॉर्टलिस्ट करें — सभी को पीएम सूर्य घर का कागज़ी काम और <strong>"
+ },
+ {
+  "id": "f5ab7fd558",
+  "en": "your DISCOM",
+  "t": "आपके DISCOM"
+ },
+ {
+  "id": "d5f1a01b18",
+  "en": "</strong>. Specific company names are deliberately left out; use this to know what to look for, then compare local options.",
+  "t": "</strong> के साथ नेट-मीटरिंग रजिस्ट्रेशन संभालना चाहिए। कंपनियों के नाम जानबूझकर नहीं दिए गए हैं; इससे समझें कि क्या देखना है, फिर स्थानीय विकल्पों की तुलना करें।"
+ },
+ {
+  "id": "406402148b",
+  "en": "Please enter your name.",
+  "t": "कृपया अपना नाम डालें।"
+ },
+ {
+  "id": "3d14daa879",
+  "en": "Please enter a valid 10-digit Indian mobile number.",
+  "t": "कृपया सही 10 अंकों का भारतीय मोबाइल नंबर डालें।"
+ },
+ {
+  "id": "eea8aa8953",
+  "en": "Please enter a valid 6-digit pincode.",
+  "t": "कृपया सही 6 अंकों का पिनकोड डालें।"
+ },
+ {
+  "id": "de3fcb8438",
+  "en": "Please tick the consent box so installers can contact you.",
+  "t": "कृपया सहमति वाला बॉक्स टिक करें, ताकि इंस्टॉलर आपसे संपर्क कर सकें।"
+ },
+ {
+  "id": "28415ea7bd",
+  "en": "Submitting…",
+  "t": "भेजा जा रहा है…"
+ },
+ {
+  "id": "afa41b521f",
+  "en": "bad status",
+  "t": "गलत स्टेटस"
+ }
+]

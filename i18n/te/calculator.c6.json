@@ -1,0 +1,302 @@
+[
+ {
+  "id": "6d8b71c76a",
+  "en": "<div class=\"cb-row\"><div class=\"cb-k\">Battery bank<small>",
+  "t": "<div class=\"cb-row\"><div class=\"cb-k\">బ్యాటరీ బ్యాంక్<small>"
+ },
+ {
+  "id": "07a173a38a",
+  "en": " kWh · ",
+  "t": " kWh · "
+ },
+ {
+  "id": "810077260f",
+  "en": "yr life · ",
+  "t": " ఏళ్ల జీవితకాలం · "
+ },
+ {
+  "id": "cee7d1a566",
+  "en": "% DoD</small></div><div class=\"cb-v\">",
+  "t": "% DoD</small></div><div class=\"cb-v\">"
+ },
+ {
+  "id": "eeeed30255",
+  "en": "<div class=\"cb-row\"><div class=\"cb-k\">Mounting structure<small>Galvanised steel, wind-rated</small></div><div class=\"cb-v\">",
+  "t": "<div class=\"cb-row\"><div class=\"cb-k\">మౌంటింగ్ స్ట్రక్చర్<small>గాల్వనైజ్డ్ స్టీల్, గాలిని తట్టుకునే రేటింగ్</small></div><div class=\"cb-v\">"
+ },
+ {
+  "id": "c91ea003c0",
+  "en": "</div></div>\n  <div class=\"cb-row\"><div class=\"cb-k\">Balance of system<small>Cables, DC/AC boxes, earthing, lightning arrestor</small></div><div class=\"cb-v\">",
+  "t": "</div></div>\n  <div class=\"cb-row\"><div class=\"cb-k\">బ్యాలెన్స్ ఆఫ్ సిస్టమ్<small>కేబుల్స్, DC/AC బాక్స్‌లు, ఎర్తింగ్, లైట్నింగ్ అరెస్టర్</small></div><div class=\"cb-v\">"
+ },
+ {
+  "id": "bd7b04a9eb",
+  "en": "</div></div>\n  <div class=\"cb-row\"><div class=\"cb-k\">Installation &amp; commissioning<small>Labour, testing, handover</small></div><div class=\"cb-v\">",
+  "t": "</div></div>\n  <div class=\"cb-row\"><div class=\"cb-k\">ఇన్‌స్టాలేషన్ &amp; కమిషనింగ్<small>లేబర్, టెస్టింగ్, అప్పగింత</small></div><div class=\"cb-v\">"
+ },
+ {
+  "id": "d412de7b92",
+  "en": "<div class=\"cb-row\"><div class=\"cb-k\">Bi-directional meter<small>Required for net metering</small></div><div class=\"cb-v\">",
+  "t": "<div class=\"cb-row\"><div class=\"cb-k\">బై-డైరెక్షనల్ మీటర్<small>నెట్ మీటరింగ్‌కు అవసరం</small></div><div class=\"cb-v\">"
+ },
+ {
+  "id": "d856661dd5",
+  "en": "<div class=\"cb-row\" style=\"border-top:1px solid var(--bd);margin-top:4px;padding-top:11px\"><div class=\"cb-k\"><strong>Gross system cost</strong></div><div class=\"cb-v\">",
+  "t": "<div class=\"cb-row\" style=\"border-top:1px solid var(--bd);margin-top:4px;padding-top:11px\"><div class=\"cb-k\"><strong>మొత్తం సిస్టమ్ ఖర్చు</strong></div><div class=\"cb-v\">"
+ },
+ {
+  "id": "2f5871bef1",
+  "en": "<div class=\"cb-row sub\"><div class=\"cb-k\">Less: PM Surya Ghar subsidy<small>Credited post-commissioning</small></div><div class=\"cb-v\">− ",
+  "t": "<div class=\"cb-row sub\"><div class=\"cb-k\">తగ్గింపు: పీఎం సూర్య ఘర్ సబ్సిడీ<small>కమిషనింగ్ తర్వాత జమ అవుతుంది</small></div><div class=\"cb-v\">− "
+ },
+ {
+  "id": "716b20309e",
+  "en": "<div class=\"cb-row total\"><div class=\"cb-k\">Net cost to you</div><div class=\"cb-v\">",
+  "t": "<div class=\"cb-row total\"><div class=\"cb-k\">మీకు నికర ఖర్చు</div><div class=\"cb-v\">"
+ },
+ {
+  "id": "3b7d12ed7a",
+  "en": "<div class=\"info i-a\" style=\"margin-top:14px\"><strong>Lifetime battery cost:</strong> Your ",
+  "t": "<div class=\"info i-a\" style=\"margin-top:14px\"><strong>జీవితకాల బ్యాటరీ ఖర్చు:</strong> మీ "
+ },
+ {
+  "id": "a7b7c99e2f",
+  "en": " bank lasts ~",
+  "t": " బ్యాంక్ ~"
+ },
+ {
+  "id": "229540e37e",
+  "en": " years. Over 25 years you'll replace it <strong>",
+  "t": " సంవత్సరాలు ఉంటుంది. 25 సంవత్సరాల్లో మీరు దాన్ని <strong>"
+ },
+ {
+  "id": "92a44175ca",
+  "en": " times",
+  "t": " సార్లు"
+ },
+ {
+  "id": "2c77b1d8c5",
+  "en": " time",
+  "t": " సారి"
+ },
+ {
+  "id": "953c3b8e4b",
+  "en": "</strong>, adding roughly <strong>",
+  "t": "</strong> మార్చాలి, దీని వల్ల సుమారు <strong>"
+ },
+ {
+  "id": "fb029f9e57",
+  "en": "</strong> in today's money.</div>",
+  "t": "</strong> అదనంగా ఖర్చవుతుంది, నేటి డబ్బు విలువలో.</div>"
+ },
+ {
+  "id": "dc51637e36",
+  "en": "Annual benefit",
+  "t": "వార్షిక ప్రయోజనం"
+ },
+ {
+  "id": "020d88a697",
+  "en": "bill + diesel saved",
+  "t": "బిల్లు + డీజిల్ ఆదా"
+ },
+ {
+  "id": "53e0caf7bd",
+  "en": "bill saved + export",
+  "t": "బిల్లు ఆదా + ఎక్స్‌పోర్ట్"
+ },
+ {
+  "id": "931fa13b47",
+  "en": "Payback period",
+  "t": "పేబ్యాక్ వ్యవధి"
+ },
+ {
+  "id": "03860c4dfb",
+  "en": "25-yr net benefit",
+  "t": "25 ఏళ్ల నికర ప్రయోజనం"
+ },
+ {
+  "id": "4ef1671fa0",
+  "en": "after battery swaps",
+  "t": "బ్యాటరీ మార్పుల తర్వాత"
+ },
+ {
+  "id": "260b46d038",
+  "en": "\n    <div style=\"display:flex;justify-content:space-between;font-size:11.5px;color:var(--tx3);margin-bottom:4px\"><span>Grid bill avoided</span><span style=\"font-weight:700;color:var(--green-dk)\">₹",
+  "t": "\n    <div style=\"display:flex;justify-content:space-between;font-size:11.5px;color:var(--tx3);margin-bottom:4px\"><span>తప్పిన గ్రిడ్ బిల్లు</span><span style=\"font-weight:700;color:var(--green-dk)\">₹"
+ },
+ {
+  "id": "24123d787c",
+  "en": "%;background:var(--green)\"></div></div>\n    <div style=\"display:flex;justify-content:space-between;font-size:11.5px;color:var(--tx3);margin:7px 0 4px\"><span>Diesel generator fuel avoided</span><span style=\"font-weight:700;color:var(--amber)\">₹",
+  "t": "%;background:var(--green)\"></div></div>\n    <div style=\"display:flex;justify-content:space-between;font-size:11.5px;color:var(--tx3);margin:7px 0 4px\"><span>తప్పిన డీజిల్ జనరేటర్ ఇంధనం</span><span style=\"font-weight:700;color:var(--amber)\">₹"
+ },
+ {
+  "id": "bb8fbc08c5",
+  "en": "\n    <div style=\"display:flex;justify-content:space-between;font-size:11.5px;color:var(--tx3);margin-bottom:4px\"><span>Self-consumed (",
+  "t": "\n    <div style=\"display:flex;justify-content:space-between;font-size:11.5px;color:var(--tx3);margin-bottom:4px\"><span>సొంత వినియోగం ("
+ },
+ {
+  "id": "6a714b7e48",
+  "en": " kWh</span><span style=\"font-weight:700;color:var(--green-dk)\">₹",
+  "t": " kWh</span><span style=\"font-weight:700;color:var(--green-dk)\">₹"
+ },
+ {
+  "id": "8215bedec7",
+  "en": "%;background:var(--green)\"></div></div>\n    <div style=\"display:flex;justify-content:space-between;font-size:11.5px;color:var(--tx3);margin:7px 0 4px\"><span>Exported (",
+  "t": "%;background:var(--green)\"></div></div>\n    <div style=\"display:flex;justify-content:space-between;font-size:11.5px;color:var(--tx3);margin:7px 0 4px\"><span>ఎక్స్‌పోర్ట్ ("
+ },
+ {
+  "id": "354db82fc2",
+  "en": " kWh</span><span style=\"font-weight:700;color:var(--amber)\">₹",
+  "t": " kWh</span><span style=\"font-weight:700;color:var(--amber)\">₹"
+ },
+ {
+  "id": "88096db26a",
+  "en": "/yr @ ₹",
+  "t": "/సం. @ ₹"
+ },
+ {
+  "id": "a1ebeb871c",
+  "en": "<strong>Off-grid economics:</strong> Payback of ",
+  "t": "<strong>ఆఫ్-గ్రిడ్ ఆర్థిక లెక్క:</strong> "
+ },
+ {
+  "id": "bb9f715aed",
+  "en": " years assumes you were running a diesel generator for ~30% of your load at ₹18/unit. Without DG displacement, payback stretches to about ",
+  "t": " సంవత్సరాల పేబ్యాక్, మీరు మీ లోడ్‌లో ~30% కోసం యూనిట్‌కు ₹18 ఖర్చుతో డీజిల్ జనరేటర్ నడుపుతున్నారని ఊహిస్తుంది. DG వాడకం తగ్గకపోతే, పేబ్యాక్ సుమారు "
+ },
+ {
+  "id": "f0d0418dda",
+  "en": " years. The real value is <em>uninterrupted power</em>, which is hard to price.",
+  "t": " సంవత్సరాలకు పెరుగుతుంది. అసలు విలువ <em>నిరంతర కరెంట్</em>, దానికి ధర కట్టడం కష్టం."
+ },
+ {
+  "id": "9d04cc64eb",
+  "en": "<strong>How this works:</strong> You consume ",
+  "t": "<strong>ఇది ఎలా పనిచేస్తుంది:</strong> మీరు ఉత్పత్తిలో "
+ },
+ {
+  "id": "0b5d7d4959",
+  "en": "% of generation directly, offsetting ₹",
+  "t": "% ను నేరుగా వాడుకుంటారు, దీంతో ₹"
+ },
+ {
+  "id": "4633f40af8",
+  "en": "/unit. The surplus ",
+  "t": "/యూనిట్ ఆదా అవుతుంది. మిగులు "
+ },
+ {
+  "id": "0c34f6876f",
+  "en": " kWh earns ₹",
+  "t": " kWh కు ₹"
+ },
+ {
+  "id": "9e1c01e4e5",
+  "en": "/unit. Self-consumption is always worth more — run heavy loads during daylight.",
+  "t": "/యూనిట్ వస్తుంది. సొంత వినియోగం ఎప్పుడూ ఎక్కువ విలువైనది — ఎక్కువ పవర్ లోడ్‌లను పగటిపూట నడపండి."
+ },
+ {
+  "id": "5c7a3fdcd4",
+  "en": "Daily generation",
+  "t": "రోజువారీ ఉత్పత్తి"
+ },
+ {
+  "id": "23c88b3f92",
+  "en": "kWh/day avg",
+  "t": "kWh/రోజు సగటు"
+ },
+ {
+  "id": "5b3e004e2e",
+  "en": "Annual generation",
+  "t": "వార్షిక ఉత్పత్తి"
+ },
+ {
+  "id": "6e8768cc52",
+  "en": "Solar covers",
+  "t": "సోలార్ కవరేజ్"
+ },
+ {
+  "id": "2afc53d5c7",
+  "en": "of your consumption",
+  "t": "మీ వినియోగంలో"
+ },
+ {
+  "id": "31a38a1c2d",
+  "en": "Earning from your ",
+  "t": "ఆదాయం: మీ "
+ },
+ {
+  "id": "aed83b74d8",
+  "en": " kWp",
+  "t": " kWp"
+ },
+ {
+  "id": "21dda28c14",
+  "en": " · load-capped",
+  "t": " · లోడ్‌కు పరిమితం"
+ },
+ {
+  "id": "cd90df913f",
+  "en": "after subsidy/depreciation",
+  "t": "సబ్సిడీ/డిప్రిసియేషన్ తర్వాత"
+ },
+ {
+  "id": "c3a4c2c187",
+  "en": "Annual earnings",
+  "t": "వార్షిక ఆదాయం"
+ },
+ {
+  "id": "d2f67dc7a3",
+  "en": "saved + sold",
+  "t": "ఆదా + అమ్మకం"
+ },
+ {
+  "id": "c086424e85",
+  "en": "Simple payback",
+  "t": "సింపుల్ పేబ్యాక్"
+ },
+ {
+  "id": "21483b37a6",
+  "en": "Annual yield",
+  "t": "వార్షిక యీల్డ్"
+ },
+ {
+  "id": "9dbf6c7926",
+  "en": "on net cost",
+  "t": "నికర ఖర్చుపై"
+ },
+ {
+  "id": "7a1dfac641",
+  "en": " panels</small></div><div class=\"cb-v\">",
+  "t": " ప్యానెల్స్</small></div><div class=\"cb-v\">"
+ },
+ {
+  "id": "537b90f42e",
+  "en": "Three-phase string inverter",
+  "t": "త్రీ-ఫేజ్ స్ట్రింగ్ ఇన్వర్టర్"
+ },
+ {
+  "id": "c4db7dfda0",
+  "en": "Single-phase grid-tied inverter",
+  "t": "సింగిల్-ఫేజ్ గ్రిడ్-టైడ్ ఇన్వర్టర్"
+ },
+ {
+  "id": "aa3d2b8075",
+  "en": "</div></div>\n  <div class=\"cb-row\"><div class=\"cb-k\">Mounting structure<small>",
+  "t": "</div></div>\n  <div class=\"cb-row\"><div class=\"cb-k\">మౌంటింగ్ స్ట్రక్చర్<small>"
+ },
+ {
+  "id": "6391b99c37",
+  "en": "Ground-mount galvanised frames, concrete footings",
+  "t": "గ్రౌండ్-మౌంట్ గాల్వనైజ్డ్ ఫ్రేమ్‌లు, కాంక్రీట్ పునాదులు"
+ },
+ {
+  "id": "9ec431a0ef",
+  "en": "Elevated roof structure, wind-rated",
+  "t": "ఎత్తైన రూఫ్ స్ట్రక్చర్, గాలిని తట్టుకునే రేటింగ్"
+ },
+ {
+  "id": "ffb6a616d8",
+  "en": "</div></div>\n  <div class=\"cb-row\"><div class=\"cb-k\">Balance of system<small>Cabling, DC/AC boxes, earthing, protection</small></div><div class=\"cb-v\">",
+  "t": "</div></div>\n  <div class=\"cb-row\"><div class=\"cb-k\">బ్యాలెన్స్ ఆఫ్ సిస్టమ్<small>కేబులింగ్, DC/AC బాక్స్‌లు, ఎర్తింగ్, ప్రొటెక్షన్</small></div><div class=\"cb-v\">"
+ }
+]

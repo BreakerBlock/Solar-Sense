@@ -1,0 +1,302 @@
+[
+ {
+  "id": "0d82b3ddf0",
+  "en": "Where",
+  "t": "ક્યાં"
+ },
+ {
+  "id": "bb331c5f3b",
+  "en": "Any other state or UT",
+  "t": "બીજું કોઈપણ રાજ્ય કે કેન્દ્રશાસિત પ્રદેશ"
+ },
+ {
+  "id": "accba16917",
+  "en": "Special category state (North-East, hill states, islands)",
+  "t": "સ્પેશિયલ કેટેગરી રાજ્ય (ઉત્તર-પૂર્વ, પહાડી રાજ્યો, ટાપુઓ)"
+ },
+ {
+  "id": "969ff033ac",
+  "en": "Homes in the society",
+  "t": "સોસાયટીમાં ઘરો"
+ },
+ {
+  "id": "051cd18b97",
+  "en": "Central subsidy: <span class=\"big\">₹78,000</span><br>₹30,000 × 2 kW + ₹18,000 for the 3rd kW; the cap is reached at 3 kW.",
+  "t": "કેન્દ્રની સબસિડી: <span class=\"big\">₹78,000</span><br>₹30,000 × 2 kW + 3જા kW માટે ₹18,000; 3 kW પર મર્યાદા પૂરી થાય છે."
+ },
+ {
+  "id": "7be9b6a94f",
+  "en": "This is the central subsidy only. State top-ups (Delhi, Uttar Pradesh and others, <a href=\"#state-top-ups\">below</a>) are paid on top, and the subsidy is paid only for a grid-connected system with DCR panels installed by a registered vendor. For the system's cost, savings and payback, use the <a href=\"calculator.html\">rooftop solar calculator</a>; it applies the general-state home rates.",
+  "t": "આ ફક્ત કેન્દ્રની સબસિડી છે. રાજ્યની ટોપ-અપ સબસિડી (દિલ્હી, ઉત્તર પ્રદેશ અને બીજાં, <a href=\"#state-top-ups\">નીચે</a>) તેના ઉપરાંત મળે છે, અને સબસિડી ફક્ત રજિસ્ટર્ડ વેન્ડરે DCR પેનલ સાથે લગાવેલી ગ્રિડ સાથે જોડાયેલી સિસ્ટમ માટે જ મળે છે. સિસ્ટમના ખર્ચ, બચત અને પેબેક માટે <a href=\"calculator.html\">રૂફટોપ સોલર કેલ્ક્યુલેટર</a> વાપરો; તે સામાન્ય રાજ્યોના ઘર માટેના દરો લાગુ કરે છે."
+ },
+ {
+  "id": "0c066f00fd",
+  "en": "Working",
+  "t": "ગણતરી"
+ },
+ {
+  "id": "6e68aca5a8",
+  "en": "Subsidy per kW",
+  "t": "પ્રતિ kW સબસિડી"
+ },
+ {
+  "id": "338de043f4",
+  "en": "1.5 kW",
+  "t": "1.5 kW"
+ },
+ {
+  "id": "209bc7331d",
+  "en": "2.5 kW",
+  "t": "2.5 kW"
+ },
+ {
+  "id": "7c26be8e29",
+  "en": "2.7 kW",
+  "t": "2.7 kW"
+ },
+ {
+  "id": "fe07e1b1d6",
+  "en": "Capped",
+  "t": "મર્યાદિત"
+ },
+ {
+  "id": "459bfc648a",
+  "en": "10 kW",
+  "t": "10 kW"
+ },
+ {
+  "id": "e379574ca9",
+  "en": "The last column is the useful one. Support per kilowatt is highest up to 2 kW and falls quickly beyond 3 kW, so the subsidy covers a large share of a small system and only a small share of a big one. That doesn't mean you should stop at 3 kW: size the system to your electricity use, because unused capacity only earns your DISCOM's lower buyback rate. The <a href=\"calculator.html\">rooftop solar calculator</a> sizes the system from your bill or appliances, applies the subsidy above, and shows your net cost and payback using your <a href=\"tariffs/index.html\">state's electricity tariff</a>. Because of these slabs, payback is shortest for homes using about 300–400 units a month; the <a href=\"guides/solar-payback-roi.html#payback-by-units\">solar payback and ROI guide</a> shows it by monthly units and by state.",
+  "t": "છેલ્લું કૉલમ સૌથી ઉપયોગી છે. પ્રતિ કિલોવોટ સહાય 2 kW સુધી સૌથી વધુ છે અને 3 kW પછી ઝડપથી ઘટે છે, તેથી સબસિડી નાની સિસ્ટમના ખર્ચનો મોટો ભાગ અને મોટી સિસ્ટમના ખર્ચનો નાનો ભાગ જ આવરી લે છે. તેનો અર્થ એ નથી કે તમારે 3 kW પર અટકી જવું જોઈએ: સિસ્ટમની સાઇઝ તમારા વીજળી વપરાશ પ્રમાણે નક્કી કરો, કારણ કે ન વપરાયેલી ક્ષમતાથી ફક્ત તમારી DISCOMનો ઓછો બાયબેક રેટ મળે છે. <a href=\"calculator.html\">રૂફટોપ સોલર કેલ્ક્યુલેટર</a> તમારા બિલ કે ઉપકરણો પરથી સિસ્ટમની સાઇઝ નક્કી કરે છે, ઉપરની સબસિડી લાગુ કરે છે અને <a href=\"tariffs/index.html\">તમારા રાજ્યના વીજળી ટેરિફ</a> સાથે તમારો ચોખ્ખો ખર્ચ અને પેબેક બતાવે છે. આ સ્લેબને કારણે, મહિને લગભગ 300–400 યુનિટ વાપરતાં ઘરો માટે પેબેક સૌથી ટૂંકું છે; <a href=\"guides/solar-payback-roi.html#payback-by-units\">સોલર પેબેક અને ROI માર્ગદર્શિકા</a> તે માસિક યુનિટ અને રાજ્ય પ્રમાણે બતાવે છે."
+ },
+ {
+  "id": "51f38b852f",
+  "en": "Higher subsidy in special category states (North-East and hill states)",
+  "t": "સ્પેશિયલ કેટેગરી રાજ્યોમાં વધુ સબસિડી (ઉત્તર-પૂર્વ અને પહાડી રાજ્યો)"
+ },
+ {
+  "id": "00650bf71b",
+  "en": "PM Surya Ghar pays 10% more in its <strong>special category states and UTs</strong>: Uttarakhand, Himachal Pradesh, Jammu &amp; Kashmir, Ladakh, the North-Eastern states including Sikkim, Andaman &amp; Nicobar Islands and Lakshadweep. There a home gets <strong>₹33,000 per kW</strong> for the first 2 kW and <strong>₹19,800</strong> for the third kW, and a housing society or RWA gets ₹19,800 per kW for common facilities instead of ₹18,000. The same pro-rata rule applies:",
+  "t": "PM સૂર્ય ઘર તેનાં <strong>સ્પેશિયલ કેટેગરી રાજ્યો અને કેન્દ્રશાસિત પ્રદેશો</strong>માં 10% વધુ ચૂકવે છે: ઉત્તરાખંડ, હિમાચલ પ્રદેશ, જમ્મુ &amp; કાશ્મીર, લદ્દાખ, સિક્કિમ સહિત ઉત્તર-પૂર્વનાં રાજ્યો, આંદામાન &amp; નિકોબાર ટાપુઓ અને લક્ષદ્વીપ. ત્યાં ઘરને પહેલા 2 kW માટે <strong>પ્રતિ kW ₹33,000</strong> અને ત્રીજા kW માટે <strong>₹19,800</strong> મળે છે, અને હાઉસિંગ સોસાયટી કે RWAને કોમન સુવિધાઓ માટે ₹18,000ને બદલે પ્રતિ kW ₹19,800 મળે છે. પ્રમાણસરનો એ જ નિયમ લાગુ પડે છે:"
+ },
+ {
+  "id": "7be5bff598",
+  "en": "General states",
+  "t": "સામાન્ય રાજ્યો"
+ },
+ {
+  "id": "33b92726c4",
+  "en": "Special category states",
+  "t": "સ્પેશિયલ કેટેગરી રાજ્યો"
+ },
+ {
+  "id": "dd576ea3de",
+  "en": "Difference",
+  "t": "તફાવત"
+ },
+ {
+  "id": "b6ee0880e9",
+  "en": "3 kW or more",
+  "t": "3 kW કે તેથી વધુ"
+ },
+ {
+  "id": "7aa7b2ff81",
+  "en": "The calculator applies the general rates in every state, so for homes in <a href=\"tariffs/assam.html\">Assam</a>, <a href=\"tariffs/himachal-pradesh.html\">Himachal Pradesh</a> and <a href=\"tariffs/uttarakhand.html\">Uttarakhand</a> (the special category states it covers) its subsidy is up to ₹7,800 lower than you will actually get, and its net cost and payback slightly pessimistic. Rates are from MNRE's PM Surya Ghar operational guidelines (CFA table and the list of special category states).",
+  "t": "કેલ્ક્યુલેટર દરેક રાજ્યમાં સામાન્ય દરો લાગુ કરે છે, તેથી <a href=\"tariffs/assam.html\">આસામ</a>, <a href=\"tariffs/himachal-pradesh.html\">હિમાચલ પ્રદેશ</a> અને <a href=\"tariffs/uttarakhand.html\">ઉત્તરાખંડ</a> (તે આવરી લે છે તે સ્પેશિયલ કેટેગરી રાજ્યો)નાં ઘરો માટે તેની સબસિડી તમને ખરેખર મળશે તેના કરતાં ₹7,800 સુધી ઓછી છે, અને તેનો ચોખ્ખો ખર્ચ અને પેબેક વાસ્તવ કરતાં થોડાં વધારે દેખાય છે. દરો MNREની PM સૂર્ય ઘર ઓપરેશનલ માર્ગદર્શિકા (CFA કોષ્ટક અને સ્પેશિયલ કેટેગરી રાજ્યોની યાદી) પરથી લીધા છે."
+ },
+ {
+  "id": "21d942adee",
+  "en": "Remember the subsidy is paid after commissioning, so you (or your loan) cover the full cost first; our <a href=\"guides/solar-loan-emi.html\">solar loan and EMI guide</a> shows how to put the subsidy towards the loan when it arrives. State top-ups, where they exist, are added separately and are not included in the calculator's figure.",
+  "t": "યાદ રાખો કે સબસિડી કમિશનિંગ પછી ચૂકવાય છે, તેથી પહેલાં પૂરો ખર્ચ તમારે (કે તમારી લોને) ભોગવવો પડે છે; અમારી <a href=\"guides/solar-loan-emi.html\">સોલર લોન અને EMI માર્ગદર્શિકા</a> બતાવે છે કે સબસિડી આવે ત્યારે તેને લોનમાં કેવી રીતે વાપરવી. રાજ્યની ટોપ-અપ સબસિડી, જ્યાં હોય ત્યાં, અલગથી ઉમેરાય છે અને કેલ્ક્યુલેટરના આંકડામાં સામેલ નથી."
+ },
+ {
+  "id": "c30fcf6acc",
+  "en": "State solar subsidy top-ups (November 2026)",
+  "t": "રાજ્યની સોલર ટોપ-અપ સબસિડી (નવેમ્બર 2026)"
+ },
+ {
+  "id": "cc90f2f2b6",
+  "en": "A few states pay their own subsidy on top of the central PM Surya Ghar amount. These are separate state schemes with their own rules, budgets and deadlines, and our <a href=\"calculator.html\">solar subsidy calculator</a> does not add them, so if you live in one of these states your net cost can be lower than the calculator shows. The table lists the top-ups we could confirm from the state's notification or from more than one independent news report.",
+  "t": "થોડાં રાજ્યો કેન્દ્રની PM સૂર્ય ઘર રકમ ઉપરાંત પોતાની સબસિડી આપે છે. આ પોતાના નિયમો, બજેટ અને સમયમર્યાદાવાળી અલગ રાજ્ય યોજનાઓ છે, અને અમારું <a href=\"calculator.html\">સોલર સબસિડી કેલ્ક્યુલેટર</a> તેને ઉમેરતું નથી, તેથી જો તમે આમાંના કોઈ રાજ્યમાં રહેતા હો તો તમારો ચોખ્ખો ખર્ચ કેલ્ક્યુલેટર બતાવે તેના કરતાં ઓછો હોઈ શકે. કોષ્ટકમાં એ જ ટોપ-અપ છે જેની અમે રાજ્યના જાહેરનામા પરથી કે એકથી વધુ સ્વતંત્ર સમાચાર અહેવાલો પરથી ખાતરી કરી શક્યા."
+ },
+ {
+  "id": "d248ad75f2",
+  "en": "State",
+  "t": "રાજ્ય"
+ },
+ {
+  "id": "10a3292434",
+  "en": "State top-up",
+  "t": "રાજ્યની ટોપ-અપ"
+ },
+ {
+  "id": "3063fe8d20",
+  "en": "Who qualifies",
+  "t": "કોણ પાત્ર છે"
+ },
+ {
+  "id": "e06981e1f6",
+  "en": "Status",
+  "t": "સ્થિતિ"
+ },
+ {
+  "id": "6c350f25c6",
+  "en": "<a href=\"tariffs/delhi.html\">Delhi</a>",
+  "t": "<a href=\"tariffs/delhi.html\">દિલ્હી</a>"
+ },
+ {
+  "id": "1edffe5854",
+  "en": "Up to ₹26,000 per kW, capped at ₹78,000 (the 3 kW amount)",
+  "t": "પ્રતિ kW ₹26,000 સુધી, મહત્તમ ₹78,000 (3 kWની રકમ)"
+ },
+ {
+  "id": "8fab461f15",
+  "en": "Residential consumers. Homes averaging up to 400 units a month can get a system of up to 3 kW at no cost through the government's utility-led route",
+  "t": "રહેણાંક ગ્રાહકો. મહિને સરેરાશ 400 યુનિટ સુધી વાપરતાં ઘરો સરકારના યુટિલિટી-સંચાલિત માર્ગે 3 kW સુધીની સિસ્ટમ વિના ખર્ચે મેળવી શકે છે"
+ },
+ {
+  "id": "5486cb4dc6",
+  "en": "Second amendment to the Delhi Solar Energy Policy, approved by the Cabinet in September 2026 and notified on 17 September 2026 (replaced the earlier ₹10,000 per kW, ₹30,000 cap)",
+  "t": "દિલ્હી સોલર એનર્જી પોલિસીમાં બીજો સુધારો, સપ્ટેમ્બર 2026માં કેબિનેટ દ્વારા મંજૂર અને 17 સપ્ટેમ્બર 2026ના રોજ જાહેર (અગાઉના પ્રતિ kW ₹10,000, મહત્તમ ₹30,000ની જગ્યાએ)"
+ },
+ {
+  "id": "1d7633a9e9",
+  "en": "<a href=\"tariffs/uttar-pradesh.html\">Uttar Pradesh</a>",
+  "t": "<a href=\"tariffs/uttar-pradesh.html\">ઉત્તર પ્રદેશ</a>"
+ },
+ {
+  "id": "c2b90c3d82",
+  "en": "₹15,000 per kW, capped at ₹30,000",
+  "t": "પ્રતિ kW ₹15,000, મહત્તમ ₹30,000"
+ },
+ {
+  "id": "73148589ab",
+  "en": "Residential, net-metered homes installing through a UPNEDA-empanelled vendor",
+  "t": "UPNEDA-એમ્પેનલ્ડ વેન્ડર દ્વારા સિસ્ટમ લગાવતાં, નેટ મીટરવાળાં રહેણાંક ઘરો"
+ },
+ {
+  "id": "f0886b9f44",
+  "en": "Paid by UPNEDA from the state budget, which can run out before the central scheme does",
+  "t": "UPNEDA દ્વારા રાજ્યના બજેટમાંથી ચૂકવાય છે, જે કેન્દ્રની યોજના પહેલાં ખૂટી શકે છે"
+ },
+ {
+  "id": "bb07864a72",
+  "en": "<a href=\"tariffs/gujarat.html\">Gujarat</a>",
+  "t": "<a href=\"tariffs/gujarat.html\">ગુજરાત</a>"
+ },
+ {
+  "id": "496f2d1f87",
+  "en": "The balance of the benchmark cost after the central subsidy, so the household pays only 10% (5% for SC/ST households)",
+  "t": "કેન્દ્રની સબસિડી પછી બેન્ચમાર્ક ખર્ચની બાકીની રકમ, જેથી ઘરને ફક્ત 10% (SC/ST ઘરો માટે 5%) ચૂકવવાના થાય"
+ },
+ {
+  "id": "6f4488e4e3",
+  "en": "Residential systems up to 2.18 kW commissioned on or after 22 October 2026; no further capacity can be added for 3 years",
+  "t": "22 ઓક્ટોબર 2026 કે ત્યાર પછી કમિશન થયેલી 2.18 kW સુધીની રહેણાંક સિસ્ટમ; 3 વર્ષ સુધી વધુ ક્ષમતા ઉમેરી શકાતી નથી"
+ },
+ {
+  "id": "012d87a562",
+  "en": "Approved by the state Cabinet on 21 October 2026; paid through the DISCOMs, with GUVNL as the nodal agency",
+  "t": "21 ઓક્ટોબર 2026ના રોજ રાજ્ય કેબિનેટ દ્વારા મંજૂર; DISCOM મારફતે ચૂકવાય છે, GUVNL નોડલ એજન્સી છે"
+ },
+ {
+  "id": "568dc29d7b",
+  "en": "<a href=\"tariffs/maharashtra.html\">Maharashtra</a>",
+  "t": "<a href=\"tariffs/maharashtra.html\">મહારાષ્ટ્ર</a>"
+ },
+ {
+  "id": "32b770a042",
+  "en": "₹17,500 (BPL), ₹15,000 (SC/ST) or ₹10,000 (other eligible homes) for a 1 kW system",
+  "t": "1 kW સિસ્ટમ માટે ₹17,500 (BPL), ₹15,000 (SC/ST) કે ₹10,000 (બીજાં પાત્ર ઘરો)"
+ },
+ {
+  "id": "a5a0751b48",
+  "en": "Homes using under 100 units a month (SMART scheme, run by MSEDCL); no state top-up above 100 units",
+  "t": "મહિને 100 યુનિટથી ઓછો વપરાશ ધરાવતાં ઘરો (SMART યોજના, MSEDCL દ્વારા સંચાલિત); 100 યુનિટથી વધુ પર રાજ્યની કોઈ ટોપ-અપ નહીં"
+ },
+ {
+  "id": "86230931cb",
+  "en": "Launched October 2025",
+  "t": "ઓક્ટોબર 2025માં શરૂ"
+ },
+ {
+  "id": "5b9ce12de9",
+  "en": "<a href=\"tariffs/rajasthan.html\">Rajasthan</a>",
+  "t": "<a href=\"tariffs/rajasthan.html\">રાજસ્થાન</a>"
+ },
+ {
+  "id": "77485f3448",
+  "en": "₹17,000, one time",
+  "t": "₹17,000, એક વખત"
+ },
+ {
+  "id": "6462538544",
+  "en": "Households registered under the Chief Minister's 150-unit free electricity scheme that install rooftop solar under PM Surya Ghar",
+  "t": "મુખ્યમંત્રીની 150 યુનિટ મફત વીજળી યોજના હેઠળ નોંધાયેલાં ઘરો, જે PM સૂર્ય ઘર હેઠળ રૂફટોપ સોલર લગાવે"
+ },
+ {
+  "id": "b4581bb5e0",
+  "en": "First payments to consumers reported in December 2025",
+  "t": "ગ્રાહકોને પહેલી ચૂકવણી ડિસેમ્બર 2025માં થયાના અહેવાલ"
+ },
+ {
+  "id": "fe86a3582a",
+  "en": "How the amounts stack up, using the central slabs above:",
+  "t": "ઉપરના કેન્દ્રના સ્લેબ વાપરીને રકમ કેવી રીતે ઉમેરાય છે:"
+ },
+ {
+  "id": "1613976396",
+  "en": "<strong>Uttar Pradesh:</strong> 1 kW gets ₹30,000 + ₹15,000 = <strong>₹45,000</strong>; 2 kW gets ₹60,000 + ₹30,000 = <strong>₹90,000</strong>; 3 kW or more gets ₹78,000 + ₹30,000 = <strong>₹1,08,000</strong>.",
+  "t": "<strong>ઉત્તર પ્રદેશ:</strong> 1 kWને ₹30,000 + ₹15,000 = <strong>₹45,000</strong> મળે છે; 2 kWને ₹60,000 + ₹30,000 = <strong>₹90,000</strong>; 3 kW કે તેથી વધુને ₹78,000 + ₹30,000 = <strong>₹1,08,000</strong>."
+ },
+ {
+  "id": "efd35477de",
+  "en": "<strong>Delhi:</strong> a 3 kW system can get up to ₹78,000 central + ₹78,000 state = <strong>₹1,56,000</strong>, and a 2 kW system up to ₹60,000 + ₹52,000 = ₹1,12,000. The state share is limited to the system's cost minus the central subsidy, so the two together never exceed what the system costs. On the free route the subsidies go towards the system rather than to your bank account.",
+  "t": "<strong>દિલ્હી:</strong> 3 kW સિસ્ટમને ₹78,000 કેન્દ્ર + ₹78,000 રાજ્ય = <strong>₹1,56,000</strong> સુધી મળી શકે છે, અને 2 kW સિસ્ટમને ₹60,000 + ₹52,000 = ₹1,12,000 સુધી. રાજ્યનો હિસ્સો સિસ્ટમના ખર્ચમાંથી કેન્દ્રની સબસિડી બાદ કરતાં જે રહે તેટલો જ મર્યાદિત છે, તેથી બંને મળીને ક્યારેય સિસ્ટમના ખર્ચથી વધતાં નથી. મફત માર્ગમાં સબસિડી તમારા બેન્ક ખાતામાં નહીં, પણ સિસ્ટમના ખર્ચમાં જાય છે."
+ },
+ {
+  "id": "cb963d0ccb",
+  "en": "<strong>Maharashtra (SMART):</strong> on a 1 kW system benchmarked at about ₹50,000, the central ₹30,000 plus the state share leaves a BPL household paying about ₹2,500, an SC/ST household about ₹5,000 and other eligible homes about ₹10,000.",
+  "t": "<strong>મહારાષ્ટ્ર (SMART):</strong> લગભગ ₹50,000ના બેન્ચમાર્ક ખર્ચવાળી 1 kW સિસ્ટમ પર, કેન્દ્રના ₹30,000 અને રાજ્યના હિસ્સા પછી BPL ઘરે લગભગ ₹2,500, SC/ST ઘરે લગભગ ₹5,000 અને બીજાં પાત્ર ઘરોએ લગભગ ₹10,000 ચૂકવવાના રહે છે."
+ },
+ {
+  "id": "4669127a37",
+  "en": "<strong>Rajasthan:</strong> the ₹17,000 is added to the central subsidy for your size. Some websites quote ₹95,000 for a 1.1 kW system by adding ₹78,000; the central subsidy for 1.1 kW is ₹33,000, so the total is about ₹50,000.",
+  "t": "<strong>રાજસ્થાન:</strong> ₹17,000 તમારી સાઇઝ માટેની કેન્દ્રની સબસિડીમાં ઉમેરાય છે. કેટલીક વેબસાઇટ ₹78,000 ઉમેરીને 1.1 kW સિસ્ટમ માટે ₹95,000 બતાવે છે; 1.1 kW માટે કેન્દ્રની સબસિડી ₹33,000 છે, તેથી કુલ લગભગ ₹50,000 થાય છે."
+ },
+ {
+  "id": "c498e5d2b0",
+  "en": "<strong>Other states:</strong> some websites list top-ups for Odisha, Bihar, Haryana (low-income households) and a few others, but we could not confirm the amounts from more than one reliable source, so they are not in the table. Ask your DISCOM or state nodal agency when you apply, and check the date of anything you read: Delhi's and Gujarat's schemes changed in September and October 2026.",
+  "t": "<strong>બીજાં રાજ્યો:</strong> કેટલીક વેબસાઇટ ઓડિશા, બિહાર, હરિયાણા (ઓછી આવકવાળાં ઘરો) અને બીજાં થોડાં રાજ્યો માટે ટોપ-અપ બતાવે છે, પણ અમે એકથી વધુ ભરોસાપાત્ર સ્રોત પરથી રકમની ખાતરી કરી શક્યા નથી, તેથી તે કોષ્ટકમાં નથી. અરજી કરો ત્યારે તમારી DISCOM કે રાજ્યની નોડલ એજન્સીને પૂછો, અને તમે જે વાંચો તેની તારીખ તપાસો: દિલ્હી અને ગુજરાતની યોજનાઓ સપ્ટેમ્બર અને ઓક્ટોબર 2026માં બદલાઈ છે."
+ },
+ {
+  "id": "d68c54d5a5",
+  "en": "Who is eligible",
+  "t": "કોણ પાત્ર છે"
+ },
+ {
+  "id": "b1bb4de2ff",
+  "en": "You must be a <strong style=\"color:#191b17\">residential</strong> electricity consumer — not commercial or industrial",
+  "t": "તમે <strong style=\"color:#191b17\">રહેણાંક</strong> વીજ ગ્રાહક હોવા જોઈએ — કોમર્શિયલ કે ઔદ્યોગિક નહીં"
+ },
+ {
+  "id": "b13ae32a9d",
+  "en": "You must <strong style=\"color:#191b17\">own the roof</strong>, or have clear rights to install on it",
+  "t": "<strong style=\"color:#191b17\">છત તમારી માલિકીની</strong> હોવી જોઈએ, અથવા તેના પર સિસ્ટમ લગાવવાનો સ્પષ્ટ અધિકાર હોવો જોઈએ"
+ },
+ {
+  "id": "32766819b6",
+  "en": "The system must be <strong style=\"color:#191b17\">grid-connected with net metering</strong> — off-grid does not qualify (see <a href=\"guides/on-grid.html\">how on-grid solar works</a>; a <a href=\"guides/hybrid.html\">hybrid system</a> qualifies for the solar part, never the battery)",
+  "t": "સિસ્ટમ <strong style=\"color:#191b17\">નેટ મીટરિંગ સાથે ગ્રિડ સાથે જોડાયેલી</strong> હોવી જોઈએ — ઓફ-ગ્રિડ પાત્ર નથી (જુઓ <a href=\"guides/on-grid.html\">ઓન-ગ્રિડ સોલર કેવી રીતે કામ કરે છે</a>; <a href=\"guides/hybrid.html\">હાઇબ્રિડ સિસ્ટમ</a> સોલર ભાગ માટે પાત્ર છે, બેટરી માટે ક્યારેય નહીં)"
+ },
+ {
+  "id": "fcbddfddf2",
+  "en": "Panels must be <strong style=\"color:#191b17\">DCR</strong> (domestic content requirement: made with Indian cells) and on MNRE's <strong style=\"color:#191b17\">ALMM</strong> (Approved List of Models and Manufacturers) — non-DCR panels make the system ineligible; your installer handles this, and <a href=\"guides/panel-types.html\">solar panel types compared</a> lists DCR vs non-DCR prices per watt",
+  "t": "પેનલ <strong style=\"color:#191b17\">DCR</strong> (ડોમેસ્ટિક કન્ટેન્ટ રિક્વાયરમેન્ટ: ભારતીય સેલથી બનેલી) હોવી જોઈએ અને MNREની <strong style=\"color:#191b17\">ALMM</strong> (Approved List of Models and Manufacturers) યાદીમાં હોવી જોઈએ — non-DCR પેનલથી સિસ્ટમ અપાત્ર બને છે; આ તમારો ઇન્સ્ટોલર સંભાળે છે, અને <a href=\"guides/panel-types.html\">સોલર પેનલના પ્રકારોની સરખામણી</a> DCR અને non-DCR પેનલના પ્રતિ વોટ ભાવ બતાવે છે"
+ },
+ {
+  "id": "296d1be535",
+  "en": "You apply through the <strong style=\"color:#191b17\">national portal</strong> (pmsuryaghar.gov.in) using a DISCOM-registered vendor",
+  "t": "તમે DISCOM-રજિસ્ટર્ડ વેન્ડર દ્વારા <strong style=\"color:#191b17\">રાષ્ટ્રીય પોર્ટલ</strong> (pmsuryaghar.gov.in) પર અરજી કરો છો"
+ }
+]

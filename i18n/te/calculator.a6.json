@@ -1,0 +1,227 @@
+[
+ {
+  "id": "57186a1303",
+  "en": "How many kW of solar do I need for a ₹3,000 monthly electricity bill?",
+  "t": "నెలకు ₹3,000 కరెంట్ బిల్లుకు నాకు ఎన్ని kW సోలార్ కావాలి?"
+ },
+ {
+  "id": "b815dba45c",
+  "en": "At ₹7 per unit, a ₹3,000 bill is about 430 units a month, or 14.3 kWh a day. Divided by Delhi's 5.5 peak sun hours, that is a <strong>2.6–2.7 kW</strong> system (2.6 kW if you enter the rupee amount, 2.7 kW if you enter 430 units, because the result is rounded up to the next 0.1 kW). In a lower-sunshine state with 4.5 hours, it is closer to 3.2 kW. As a rule of thumb, at 5 peak sun hours the calculator sizes about 1 kW for every 150 units of monthly use. Enter your own bill above for your state's figure.",
+  "t": "యూనిట్‌కు ₹7 చొప్పున, ₹3,000 బిల్లు అంటే నెలకు సుమారు 430 యూనిట్లు, లేదా రోజుకు 14.3 kWh. దీన్ని ఢిల్లీ యొక్క 5.5 పీక్ సన్ అవర్స్‌తో భాగిస్తే, <strong>2.6–2.7 kW</strong> సిస్టమ్ వస్తుంది (రూపాయల మొత్తం ఇస్తే 2.6 kW, 430 యూనిట్లు ఇస్తే 2.7 kW, ఎందుకంటే ఫలితం తర్వాతి 0.1 kW కు పైకి రౌండ్ అవుతుంది). 4.5 గంటల తక్కువ ఎండ ఉన్న రాష్ట్రంలో ఇది సుమారు 3.2 kW అవుతుంది. స్థూలంగా, 5 పీక్ సన్ అవర్స్ వద్ద కాలిక్యులేటర్ నెలవారీ వినియోగంలో ప్రతి 150 యూనిట్లకు సుమారు 1 kW సైజు సూచిస్తుంది. మీ రాష్ట్రానికి సంబంధించిన సంఖ్య కోసం పైన మీ సొంత బిల్లును నమోదు చేయండి."
+ },
+ {
+  "id": "b7e24810c1",
+  "en": "How much does a 3 kW rooftop solar system cost after subsidy?",
+  "t": "సబ్సిడీ తర్వాత 3 kW రూఫ్‌టాప్ సోలార్ సిస్టమ్ ఖర్చు ఎంత?"
+ },
+ {
+  "id": "baed0412cc",
+  "en": "Using the calculator's benchmark rates, a 3 kW on-grid system costs about <strong>₹2.0–2.1 lakh</strong> before subsidy with polycrystalline or Mono PERC panels, including the net meter. After the ₹78,000 PM Surya Ghar subsidy, you pay roughly <strong>₹1.25–1.32 lakh</strong>. Quotes typically vary 15–25% by city and installer, and premium panels cost more.",
+  "t": "కాలిక్యులేటర్ బెంచ్‌మార్క్ రేట్ల ప్రకారం, పాలీక్రిస్టలైన్ లేదా Mono PERC ప్యానెల్స్‌తో 3 kW ఆన్-గ్రిడ్ సిస్టమ్ ఖర్చు, నెట్ మీటర్‌తో కలిపి, సబ్సిడీకి ముందు సుమారు <strong>₹2.0–2.1 లక్షలు</strong>. ₹78,000 పీఎం సూర్య ఘర్ సబ్సిడీ తర్వాత మీరు సుమారు <strong>₹1.25–1.32 లక్షలు</strong> చెల్లిస్తారు. నగరం, ఇన్‌స్టాలర్‌ను బట్టి కోట్‌లు సాధారణంగా 15–25% మారుతాయి, ప్రీమియం ప్యానెల్స్ ఖర్చు ఎక్కువ."
+ },
+ {
+  "id": "8fb1f36deb",
+  "en": "What is the payback period for rooftop solar in India?",
+  "t": "భారతదేశంలో రూఫ్‌టాప్ సోలార్ పేబ్యాక్ వ్యవధి ఎంత?"
+ },
+ {
+  "id": "73f5c3b181",
+  "en": "For most homes on grid-connected solar, it is roughly 4–8 years in most states, and up to about 10 years where tariffs are low. For example, the Delhi household above, with a 2.7 kW system costing ₹1.17 lakh after a ₹72,600 subsidy, generates about 4,200 units a year. It saves around ₹24,000 a year in bill savings and export credit, a payback of about <strong>4.8 years</strong>. Higher tariffs, more daytime use and sunnier states all shorten payback. Panels are usually warrantied for 25–30 years, so most of their life is free electricity. The <a href=\"guides/solar-payback-roi.html\">solar payback and ROI guide</a> shows payback and the yearly return by monthly units and by state, and the 25-year savings.",
+  "t": "గ్రిడ్‌కు కనెక్ట్ అయిన సోలార్ ఉన్న చాలా ఇళ్లకు, చాలా రాష్ట్రాల్లో ఇది సుమారు 4–8 సంవత్సరాలు, టారిఫ్ తక్కువగా ఉన్న చోట సుమారు 10 సంవత్సరాల వరకు. ఉదాహరణకు, పైన చెప్పిన ఢిల్లీ ఇల్లు, ₹72,600 సబ్సిడీ తర్వాత ₹1.17 లక్షలు ఖర్చయ్యే 2.7 kW సిస్టమ్‌తో, సంవత్సరానికి సుమారు 4,200 యూనిట్లు ఉత్పత్తి చేస్తుంది. బిల్లు పొదుపు మరియు ఎక్స్‌పోర్ట్ క్రెడిట్ ద్వారా సంవత్సరానికి సుమారు ₹24,000 ఆదా అవుతుంది, అంటే పేబ్యాక్ సుమారు <strong>4.8 సంవత్సరాలు</strong>. ఎక్కువ టారిఫ్, పగటిపూట ఎక్కువ వినియోగం, ఎక్కువ ఎండ ఉన్న రాష్ట్రాలు — ఇవన్నీ పేబ్యాక్‌ను తగ్గిస్తాయి. ప్యానెల్స్‌కు సాధారణంగా 25–30 సంవత్సరాల వారంటీ ఉంటుంది, కాబట్టి వాటి జీవితకాలంలో ఎక్కువ భాగం ఉచిత విద్యుత్తే. <a href=\"guides/solar-payback-roi.html\">సోలార్ పేబ్యాక్ మరియు ROI గైడ్</a> నెలవారీ యూనిట్లు మరియు రాష్ట్రం వారీగా పేబ్యాక్, వార్షిక రాబడి, 25 సంవత్సరాల పొదుపును చూపిస్తుంది."
+ },
+ {
+  "id": "03d2d304b1",
+  "en": "Does the PM Surya Ghar subsidy apply to off-grid or commercial solar?",
+  "t": "పీఎం సూర్య ఘర్ సబ్సిడీ ఆఫ్-గ్రిడ్ లేదా కమర్షియల్ సోలార్‌కు వర్తిస్తుందా?"
+ },
+ {
+  "id": "dd68ef8856",
+  "en": "No. The PM Surya Ghar subsidy is for grid-connected rooftop systems on residential connections, installed through a vendor registered on the national portal. Off-grid battery systems and commercial or industrial connections are not eligible, so the calculator shows ₹0 subsidy for them. Businesses can instead claim accelerated depreciation.",
+  "t": "లేదు. పీఎం సూర్య ఘర్ సబ్సిడీ రెసిడెన్షియల్ కనెక్షన్లపై, జాతీయ పోర్టల్‌లో నమోదైన వెండర్ ద్వారా ఇన్‌స్టాల్ చేసిన గ్రిడ్-కనెక్టెడ్ రూఫ్‌టాప్ సిస్టమ్‌లకు మాత్రమే. ఆఫ్-గ్రిడ్ బ్యాటరీ సిస్టమ్‌లు, కమర్షియల్ లేదా ఇండస్ట్రియల్ కనెక్షన్లు అర్హం కావు, అందుకే కాలిక్యులేటర్ వాటికి ₹0 సబ్సిడీ చూపిస్తుంది. వ్యాపారాలు దానికి బదులుగా యాక్సిలరేటెడ్ డిప్రిసియేషన్ క్లెయిమ్ చేయవచ్చు."
+ },
+ {
+  "id": "65c2827ba7",
+  "en": "Can I use this solar calculator for my state?",
+  "t": "ఈ సోలార్ కాలిక్యులేటర్‌ను నా రాష్ట్రం కోసం ఉపయోగించవచ్చా?"
+ },
+ {
+  "id": "bd41271b96",
+  "en": "Yes. Choose your state in step 2 and the calculator fills in that state's domestic tariff and solar buyback rate, and uses its peak sun hours, which run from 4.5 a day in Kerala and West Bengal to 6.5 in Rajasthan. You can overwrite the tariff and buyback rate with the figures on your own bill. The same 300 units a month needs about <strong>1.6 kW</strong> of solar in Rajasthan but <strong>2.3 kW</strong> in Kerala, and a 3 kW system pays back in about 4.5 years in Rajasthan against 9.3 years in Goa, where power is cheapest. Each <a href=\"#more\">state page</a> links to this calculator with the state already selected, and the <a href=\"tariffs/index.html#payback-by-state\">state payback table</a> compares all 22.",
+  "t": "అవును. స్టెప్ 2లో మీ రాష్ట్రాన్ని ఎంచుకుంటే, కాలిక్యులేటర్ ఆ రాష్ట్ర గృహ టారిఫ్, సోలార్ బైబ్యాక్ రేట్‌ను నింపుతుంది, అలాగే దాని పీక్ సన్ అవర్స్‌ను ఉపయోగిస్తుంది — ఇవి కేరళ, పశ్చిమ బెంగాల్‌లో రోజుకు 4.5 నుండి రాజస్థాన్‌లో 6.5 వరకు ఉంటాయి. టారిఫ్, బైబ్యాక్ రేట్‌ను మీ సొంత బిల్లులోని సంఖ్యలతో మార్చుకోవచ్చు. నెలకు అదే 300 యూనిట్లకు రాజస్థాన్‌లో సుమారు <strong>1.6 kW</strong> సోలార్ సరిపోతుంది, కానీ కేరళలో <strong>2.3 kW</strong> కావాలి; 3 kW సిస్టమ్ రాజస్థాన్‌లో సుమారు 4.5 సంవత్సరాల్లో పేబ్యాక్ అవుతుంది, కరెంట్ అత్యంత చౌకగా ఉన్న గోవాలో 9.3 సంవత్సరాలు పడుతుంది. ప్రతి <a href=\"#more\">రాష్ట్ర పేజీ</a> ఆ రాష్ట్రం ముందే ఎంచుకున్న ఈ కాలిక్యులేటర్‌కు లింక్ ఇస్తుంది, <a href=\"tariffs/index.html#payback-by-state\">రాష్ట్రాల పేబ్యాక్ పట్టిక</a> మొత్తం 22 రాష్ట్రాలను పోలుస్తుంది."
+ },
+ {
+  "id": "3614c3fb74",
+  "en": "Does the calculator include state solar subsidies?",
+  "t": "కాలిక్యులేటర్‌లో రాష్ట్ర సోలార్ సబ్సిడీలు కలిపి ఉన్నాయా?"
+ },
+ {
+  "id": "c8e0ae882c",
+  "en": "No. It applies only the central PM Surya Ghar subsidy: ₹30,000 per kW for the first 2 kW and ₹18,000 for the third, up to ₹78,000 for a home. <a href=\"subsidy.html#state-top-ups\">State top-ups</a>, which Delhi, Uttar Pradesh, Gujarat, Maharashtra and Rajasthan pay to some homes, are not added, so your net cost and payback there can be lower than shown. In <a href=\"subsidy.html#special-category\">special category states</a> such as Assam, Himachal Pradesh and Uttarakhand the central subsidy is 10% higher, up to ₹85,800, but the calculator uses the general rate in every state. The <a href=\"subsidy.html#quick-subsidy-calculator\">quick solar subsidy calculator</a> works out the central amount for any size and for special category states.",
+  "t": "లేదు. ఇది కేంద్ర పీఎం సూర్య ఘర్ సబ్సిడీని మాత్రమే వర్తింపజేస్తుంది: మొదటి 2 kW కు kW కు ₹30,000, మూడో kW కు ₹18,000, ఒక ఇంటికి ₹78,000 వరకు. ఢిల్లీ, ఉత్తర ప్రదేశ్, గుజరాత్, మహారాష్ట్ర, రాజస్థాన్ కొన్ని ఇళ్లకు ఇచ్చే <a href=\"subsidy.html#state-top-ups\">రాష్ట్ర టాప్-అప్‌లు</a> కలపబడవు, కాబట్టి అక్కడ మీ నికర ఖర్చు, పేబ్యాక్ చూపిన దానికంటే తక్కువగా ఉండవచ్చు. అస్సాం, హిమాచల్ ప్రదేశ్, ఉత్తరాఖండ్ వంటి <a href=\"subsidy.html#special-category\">ప్రత్యేక కేటగిరీ రాష్ట్రాల్లో</a> కేంద్ర సబ్సిడీ 10% ఎక్కువ, ₹85,800 వరకు, కానీ కాలిక్యులేటర్ ప్రతి రాష్ట్రంలో సాధారణ రేటునే ఉపయోగిస్తుంది. <a href=\"subsidy.html#quick-subsidy-calculator\">క్విక్ సోలార్ సబ్సిడీ కాలిక్యులేటర్</a> ఏ సైజుకైనా, ప్రత్యేక కేటగిరీ రాష్ట్రాలకూ కేంద్ర మొత్తాన్ని లెక్కిస్తుంది."
+ },
+ {
+  "id": "648ebf6d81",
+  "en": "Why is exporting solar power worth less than using it?",
+  "t": "సోలార్ కరెంట్‌ను ఎక్స్‌పోర్ట్ చేయడం కంటే సొంతంగా వాడుకోవడం ఎందుకు ఎక్కువ విలువైనది?"
+ },
+ {
+  "id": "d0f86a65c7",
+  "en": "Under net metering, your DISCOM credits exported units at a buyback rate that is usually ₹2–3.5 per unit, well below the ₹4–7.5 you pay for grid power. Every unit you use yourself is worth your full tariff. That is why shifting loads such as washing, water heating or EV charging to daytime often improves returns more than adding panels.",
+  "t": "నెట్ మీటరింగ్‌లో, మీ DISCOM ఎక్స్‌పోర్ట్ చేసిన యూనిట్లకు సాధారణంగా యూనిట్‌కు ₹2–3.5 బైబ్యాక్ రేట్‌తో క్రెడిట్ ఇస్తుంది, ఇది గ్రిడ్ కరెంట్‌కు మీరు చెల్లించే ₹4–7.5 కంటే చాలా తక్కువ. మీరు సొంతంగా వాడుకునే ప్రతి యూనిట్ విలువ మీ పూర్తి టారిఫ్‌కు సమానం. అందుకే బట్టలు ఉతకడం, నీళ్లు వేడి చేయడం లేదా EV ఛార్జింగ్ వంటి లోడ్‌లను పగటిపూటకు మార్చడం తరచుగా ఎక్కువ ప్యానెల్స్ పెట్టడం కంటే రాబడిని ఎక్కువగా పెంచుతుంది."
+ },
+ {
+  "id": "a2600109fb",
+  "en": "How much roof space do I need for solar panels?",
+  "t": "సోలార్ ప్యానెల్స్ కోసం నాకు ఎంత రూఫ్ స్థలం కావాలి?"
+ },
+ {
+  "id": "faf41d75ff",
+  "en": "The panels themselves take about 55 sq ft per kW with Mono PERC (about 50 sq ft with TOPCon, 67 sq ft with polycrystalline). Including walkways and spacing to avoid shading, plan for roughly 80–100 sq ft of shadow-free roof per kW. A typical 3 kW home system therefore needs about 240–300 sq ft.",
+  "t": "ప్యానెల్స్ మాత్రమే Mono PERC తో kW కు సుమారు 55 sq ft తీసుకుంటాయి (TOPCon తో సుమారు 50 sq ft, పాలీక్రిస్టలైన్‌తో 67 sq ft). నడిచే దారులు, నీడ పడకుండా ఉండే ఖాళీతో కలిపి, kW కు సుమారు 80–100 sq ft నీడ లేని రూఫ్ ప్లాన్ చేయండి. కాబట్టి సాధారణ 3 kW ఇంటి సిస్టమ్‌కు సుమారు 240–300 sq ft అవసరం."
+ },
+ {
+  "id": "d60afe7e43",
+  "en": "How accurate is this solar panel cost calculator?",
+  "t": "ఈ సోలార్ ప్యానెల్ ఖర్చు కాలిక్యులేటర్ ఎంత ఖచ్చితమైనది?"
+ },
+ {
+  "id": "e93d27d216",
+  "en": "It is designed for a realistic first estimate, not a binding quote. Sizing and generation use state-level sunshine data and a standard loss factor, while costs use national benchmark rates. Your actual quote depends on roof type, cable runs, panel and inverter brand, and local DISCOM charges. Use the estimate to judge whether quotes are in the right range.",
+  "t": "ఇది వాస్తవికమైన తొలి అంచనా కోసం రూపొందించబడింది, కట్టుబడి ఉండే కోట్ కాదు. సైజు, ఉత్పత్తి లెక్కలు రాష్ట్ర స్థాయి ఎండ డేటా, ప్రామాణిక లాస్ ఫ్యాక్టర్‌ను ఉపయోగిస్తాయి; ఖర్చులు జాతీయ బెంచ్‌మార్క్ రేట్లను ఉపయోగిస్తాయి. మీ అసలు కోట్ రూఫ్ రకం, కేబుల్ పొడవు, ప్యానెల్ మరియు ఇన్వర్టర్ బ్రాండ్, స్థానిక DISCOM ఛార్జీలపై ఆధారపడి ఉంటుంది. కోట్‌లు సరైన పరిధిలో ఉన్నాయో లేదో అంచనా వేయడానికి ఈ అంచనాను ఉపయోగించండి."
+ },
+ {
+  "id": "90687d8ccb",
+  "en": "More solar guides and state calculators",
+  "t": "మరిన్ని సోలార్ గైడ్‌లు, రాష్ట్ర కాలిక్యులేటర్లు"
+ },
+ {
+  "id": "c2ae527c93",
+  "en": "<a href=\"guides/solar-panel-cost.html\">Solar panel cost in India (2026)</a>: price per kW and a 1–10 kW price list after subsidy",
+  "t": "<a href=\"guides/solar-panel-cost.html\">భారతదేశంలో సోలార్ ప్యానెల్ ఖర్చు (2026)</a>: kW కు ధర, సబ్సిడీ తర్వాత 1–10 kW ధరల జాబితా"
+ },
+ {
+  "id": "7ca760f7aa",
+  "en": "<a href=\"guides/how-many-solar-panels.html\">How many solar panels do I need?</a>: units to kW, panel count and roof space",
+  "t": "<a href=\"guides/how-many-solar-panels.html\">నాకు ఎన్ని సోలార్ ప్యానెల్స్ కావాలి?</a>: యూనిట్ల నుండి kW, ప్యానెల్స్ సంఖ్య, రూఫ్ స్థలం"
+ },
+ {
+  "id": "5e913f353c",
+  "en": "<a href=\"guides/solar-for-units-per-month.html\">Solar for 200, 300 or 500 units a month</a>: size, cost after subsidy, saving and payback by monthly units",
+  "t": "<a href=\"guides/solar-for-units-per-month.html\">నెలకు 200, 300 లేదా 500 యూనిట్లకు సోలార్</a>: నెలవారీ యూనిట్ల వారీగా సైజు, సబ్సిడీ తర్వాత ఖర్చు, పొదుపు, పేబ్యాక్"
+ },
+ {
+  "id": "3a8ff80a4d",
+  "en": "<a href=\"guides/solar-for-2bhk-3bhk-home.html\">Solar for a 2 BHK or 3 BHK home</a>: typical units, kW and cost after subsidy by home size",
+  "t": "<a href=\"guides/solar-for-2bhk-3bhk-home.html\">2 BHK లేదా 3 BHK ఇంటికి సోలార్</a>: ఇంటి సైజు వారీగా సాధారణ యూనిట్లు, kW, సబ్సిడీ తర్వాత ఖర్చు"
+ },
+ {
+  "id": "f4e4f206f7",
+  "en": "<a href=\"guides/solar-for-ev-charging.html\">Solar for EV charging at home</a>: units an electric car uses and how many kW to add",
+  "t": "<a href=\"guides/solar-for-ev-charging.html\">ఇంట్లో EV ఛార్జింగ్ కోసం సోలార్</a>: ఎలక్ట్రిక్ కారు వాడే యూనిట్లు, ఎన్ని kW కలపాలి"
+ },
+ {
+  "id": "e232223388",
+  "en": "<a href=\"guides/3kw-vs-5kw-solar.html\">3 kW vs 5 kW solar</a>: which size suits your bill, cost after subsidy and payback",
+  "t": "<a href=\"guides/3kw-vs-5kw-solar.html\">3 kW vs 5 kW సోలార్</a>: మీ బిల్లుకు ఏ సైజు సరిపోతుంది, సబ్సిడీ తర్వాత ఖర్చు, పేబ్యాక్"
+ },
+ {
+  "id": "d7152f54d9",
+  "en": "<a href=\"guides/5kw-solar-system.html\">5 kW solar system</a>: price, units per day and payback in every state for homes using 675–975 units a month",
+  "t": "<a href=\"guides/5kw-solar-system.html\">5 kW సోలార్ సిస్టమ్</a>: నెలకు 675–975 యూనిట్లు వాడే ఇళ్ల కోసం ధర, రోజుకు యూనిట్లు, ప్రతి రాష్ట్రంలో పేబ్యాక్"
+ },
+ {
+  "id": "bd86c7ed03",
+  "en": "<a href=\"guides/1kw-2kw-solar-system.html\">1 kW and 2 kW solar system</a>: price, subsidy and payback for homes using 135–390 units a month",
+  "t": "<a href=\"guides/1kw-2kw-solar-system.html\">1 kW మరియు 2 kW సోలార్ సిస్టమ్</a>: నెలకు 135–390 యూనిట్లు వాడే ఇళ్ల కోసం ధర, సబ్సిడీ, పేబ్యాక్"
+ },
+ {
+  "id": "d258c03924",
+  "en": "<a href=\"guides/10kw-solar-system.html\">10 kW solar system for home</a>: price, units per day and payback for large homes",
+  "t": "<a href=\"guides/10kw-solar-system.html\">ఇంటి కోసం 10 kW సోలార్ సిస్టమ్</a>: పెద్ద ఇళ్ల కోసం ధర, రోజుకు యూనిట్లు, పేబ్యాక్"
+ },
+ {
+  "id": "d39ad19feb",
+  "en": "<a href=\"guides/solar-generation-per-kw.html\">Solar generation per kW</a>: units per day and year in every state",
+  "t": "<a href=\"guides/solar-generation-per-kw.html\">kW కు సోలార్ ఉత్పత్తి</a>: ప్రతి రాష్ట్రంలో రోజుకు, సంవత్సరానికి యూనిట్లు"
+ },
+ {
+  "id": "ef2f5a14e6",
+  "en": "<a href=\"guides/solar-loan-emi.html\">Solar loan and EMI</a>: PM Surya Ghar loan terms and EMI vs monthly savings",
+  "t": "<a href=\"guides/solar-loan-emi.html\">సోలార్ లోన్ మరియు EMI</a>: పీఎం సూర్య ఘర్ లోన్ నిబంధనలు, EMI vs నెలవారీ పొదుపు"
+ },
+ {
+  "id": "302e853287",
+  "en": "<a href=\"guides/solar-payback-roi.html\">Solar payback period and ROI</a>: is solar worth it, payback by monthly units and state, and 25-year savings",
+  "t": "<a href=\"guides/solar-payback-roi.html\">సోలార్ పేబ్యాక్ వ్యవధి మరియు ROI</a>: సోలార్ విలువైనదేనా, నెలవారీ యూనిట్లు, రాష్ట్రం వారీగా పేబ్యాక్, 25 ఏళ్ల పొదుపు"
+ },
+ {
+  "id": "42b77f521f",
+  "en": "<a href=\"guides/solar-panel-maintenance.html\">Solar panel cleaning and maintenance</a>: how often to clean, what dust costs in units and rupees, and PM Surya Ghar's 5-year O&amp;M",
+  "t": "<a href=\"guides/solar-panel-maintenance.html\">సోలార్ ప్యానెల్ క్లీనింగ్ మరియు మెయింటెనెన్స్</a>: ఎంత తరచుగా శుభ్రం చేయాలి, దుమ్ము వల్ల యూనిట్లు, రూపాయల్లో ఎంత నష్టం, పీఎం సూర్య ఘర్ 5 ఏళ్ల O&amp;M"
+ },
+ {
+  "id": "9a65dc57bd",
+  "en": "<a href=\"guides/solar-for-ac.html\">Solar for AC and appliances</a>: how many kW a 1.5 ton AC needs",
+  "t": "<a href=\"guides/solar-for-ac.html\">AC మరియు ఉపకరణాల కోసం సోలార్</a>: 1.5 టన్ AC కి ఎన్ని kW కావాలి"
+ },
+ {
+  "id": "fd44488140",
+  "en": "<a href=\"guides/on-grid.html\">On-grid solar system</a>: price and payback by monthly units and state, and how to get connected",
+  "t": "<a href=\"guides/on-grid.html\">ఆన్-గ్రిడ్ సోలార్ సిస్టమ్</a>: నెలవారీ యూనిట్లు, రాష్ట్రం వారీగా ధర, పేబ్యాక్, కనెక్షన్ ఎలా పొందాలి"
+ },
+ {
+  "id": "d4ba27bbcb",
+  "en": "<a href=\"guides/panel-types.html\">Solar panel types</a>: Mono PERC vs TOPCon vs bifacial, price per watt and roof space",
+  "t": "<a href=\"guides/panel-types.html\">సోలార్ ప్యానెల్ రకాలు</a>: Mono PERC vs TOPCon vs బైఫేషియల్, వాట్‌కు ధర, రూఫ్ స్థలం"
+ },
+ {
+  "id": "a79cd27344",
+  "en": "<a href=\"guides/off-grid.html\">Off-grid solar with batteries</a>: battery size for days of autonomy, cost and payback",
+  "t": "<a href=\"guides/off-grid.html\">బ్యాటరీలతో ఆఫ్-గ్రిడ్ సోలార్</a>: ఆటానమీ రోజులకు బ్యాటరీ సైజు, ఖర్చు, పేబ్యాక్"
+ },
+ {
+  "id": "3e323e505a",
+  "en": "<a href=\"guides/hybrid.html\">Hybrid solar with battery backup</a>: battery size for backup hours, cost and payback vs on-grid",
+  "t": "<a href=\"guides/hybrid.html\">బ్యాటరీ బ్యాకప్‌తో హైబ్రిడ్ సోలార్</a>: బ్యాకప్ గంటలకు బ్యాటరీ సైజు, ఖర్చు, ఆన్-గ్రిడ్‌తో పోలిస్తే పేబ్యాక్"
+ },
+ {
+  "id": "05c7124384",
+  "en": "<a href=\"guides/solar-inverter-size.html\">Solar inverter size</a>: what kW inverter your panels need, and sanctioned load limits",
+  "t": "<a href=\"guides/solar-inverter-size.html\">సోలార్ ఇన్వర్టర్ సైజు</a>: మీ ప్యానెల్స్‌కు ఎన్ని kW ఇన్వర్టర్ కావాలి, సాంక్షన్డ్ లోడ్ పరిమితులు"
+ },
+ {
+  "id": "b0f57030df",
+  "en": "<a href=\"guides/net-metering.html\">Net metering and solar buyback rate by state</a>: how exported units are credited and what they earn in 22 states",
+  "t": "<a href=\"guides/net-metering.html\">రాష్ట్రాల వారీగా నెట్ మీటరింగ్, సోలార్ బైబ్యాక్ రేట్</a>: 22 రాష్ట్రాల్లో ఎక్స్‌పోర్ట్ యూనిట్లకు క్రెడిట్ ఎలా వస్తుంది, వాటికి ఎంత వస్తుంది"
+ },
+ {
+  "id": "6cb070a94d",
+  "en": "<a href=\"guides/commercial-rooftop-solar.html\">Commercial rooftop solar for shops, offices and factories</a>: sizing, depreciation and payback for businesses",
+  "t": "<a href=\"guides/commercial-rooftop-solar.html\">షాపులు, ఆఫీసులు, ఫ్యాక్టరీల కోసం కమర్షియల్ రూఫ్‌టాప్ సోలార్</a>: వ్యాపారాల కోసం సైజింగ్, డిప్రిసియేషన్, పేబ్యాక్"
+ },
+ {
+  "id": "766e321a79",
+  "en": "<a href=\"guides/housing-society-solar.html\">Solar for housing societies</a>: the ₹18,000/kW RWA subsidy, sizing, cost and payback",
+  "t": "<a href=\"guides/housing-society-solar.html\">హౌసింగ్ సొసైటీల కోసం సోలార్</a>: ₹18,000/kW RWA సబ్సిడీ, సైజింగ్, ఖర్చు, పేబ్యాక్"
+ },
+ {
+  "id": "29a2ecbb3b",
+  "en": "<a href=\"guides/surplus-space.html\">Earn from surplus roof or land</a>: what a spare terrace or plot earns, and why bigger systems return less per rupee",
+  "t": "<a href=\"guides/surplus-space.html\">ఖాళీ రూఫ్ లేదా భూమి నుండి ఆదాయం</a>: ఖాళీ టెర్రస్ లేదా ప్లాట్ ఎంత సంపాదిస్తుంది, పెద్ద సిస్టమ్‌లు ప్రతి రూపాయికి ఎందుకు తక్కువ రాబడి ఇస్తాయి"
+ },
+ {
+  "id": "521ccbbe3d",
+  "en": "<a href=\"guides/solar-water-pump.html\">Solar water pump and PM-KUSUM</a>: pump subsidy status in 2026, size by HP and price",
+  "t": "<a href=\"guides/solar-water-pump.html\">సోలార్ వాటర్ పంప్ మరియు PM-KUSUM</a>: 2026లో పంప్ సబ్సిడీ స్థితి, HP వారీగా సైజు, ధర"
+ },
+ {
+  "id": "3b63e44f16",
+  "en": "<a href=\"guides/index.html\">All solar guides</a>",
+  "t": "<a href=\"guides/index.html\">అన్ని సోలార్ గైడ్‌లు</a>"
+ },
+ {
+  "id": "17edf42ec2",
+  "en": "Solar calculator by state",
+  "t": "రాష్ట్రాల వారీగా సోలార్ కాలిక్యులేటర్"
+ }
+]

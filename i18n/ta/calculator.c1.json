@@ -1,0 +1,247 @@
+[
+ {
+  "id": "04be7bb547",
+  "en": "Each 1 kW makes about 1,570 units a year here (about 131 a month) and needs roughly 55 sq ft of Mono PERC panels, so a 3 kW system covers about 166 sq ft and a 5 kW system about 276 sq ft before walkways. Payback is shortest at 2–3 kW because the subsidy stops growing at 3 kW; above that, every extra kW is paid for in full. In a state with cheaper power or fewer sun hours the cost is the same but payback is longer: a 3 kW system pays back in about 4.5 years in Rajasthan and 9.3 years in Goa (see the <a href=\"tariffs/index.html#payback-by-state\">payback table for all 22 states</a>). Delhi homes can pay less than shown, because Delhi adds its own <a href=\"subsidy.html#state-top-ups\">state top-up</a> that the calculator leaves out. Typical 2026 market quotes for 1–10 kW are compared with these estimates in the <a href=\"guides/solar-panel-cost.html\">solar panel cost guide</a>, and the <a href=\"guides/solar-payback-roi.html\">payback and ROI guide</a> shows how the return changes with your bill.",
+  "t": "இங்கே ஒவ்வொரு 1 kW-உம் ஆண்டுக்கு சுமார் 1,570 யூனிட் (மாதம் சுமார் 131) உற்பத்தி செய்கிறது; அதற்கு சுமார் 55 sq ft Mono PERC பேனல்கள் தேவை. எனவே நடைபாதைகளைச் சேர்க்காமல், 3 kW சிஸ்டம் சுமார் 166 sq ft, 5 kW சிஸ்டம் சுமார் 276 sq ft இடத்தை எடுக்கும். மானியம் 3 kW-இல் உயர்வது நின்றுவிடுவதால், 2–3 kW-இல் முதலீடு திரும்பும் காலம் மிகக் குறைவு; அதற்கு மேல் ஒவ்வொரு கூடுதல் kW-க்கும் முழு விலையையும் நீங்களே செலுத்த வேண்டும். மின்சாரம் மலிவான அல்லது சூரிய ஒளி நேரம் குறைவான மாநிலத்தில் செலவு அதேதான், ஆனால் முதலீடு திரும்ப அதிக காலம் ஆகும்: 3 kW சிஸ்டத்தின் முதலீடு ராஜஸ்தானில் சுமார் 4.5 ஆண்டுகளிலும், கோவாவில் 9.3 ஆண்டுகளிலும் திரும்பும் (<a href=\"tariffs/index.html#payback-by-state\">22 மாநிலங்களுக்குமான முதலீடு திரும்பும் கால அட்டவணையைப்</a> பாருங்கள்). டெல்லி வீடுகள் காட்டப்பட்டதைவிடக் குறைவாகச் செலுத்தலாம், ஏனெனில் கால்குலேட்டர் சேர்க்காத தனது சொந்த <a href=\"subsidy.html#state-top-ups\">மாநிலக் கூடுதல் மானியத்தை</a> டெல்லி வழங்குகிறது. 1–10 kW-க்கான வழக்கமான 2026 சந்தை விலைப்புள்ளிகள் இந்த மதிப்பீடுகளுடன் <a href=\"guides/solar-panel-cost.html\">சோலார் பேனல் விலை வழிகாட்டியில்</a> ஒப்பிடப்பட்டுள்ளன; உங்கள் மின் கட்டணத்துக்கு ஏற்ப வருமானம் எப்படி மாறுகிறது என்பதை <a href=\"guides/solar-payback-roi.html\">முதலீடு திரும்பும் காலம் மற்றும் ROI வழிகாட்டி</a> காட்டுகிறது."
+ },
+ {
+  "id": "a53b9ab985",
+  "en": "Solar calculator FAQ",
+  "t": "சோலார் கால்குலேட்டர்: அடிக்கடி கேட்கப்படும் கேள்விகள்"
+ },
+ {
+  "id": "57186a1303",
+  "en": "How many kW of solar do I need for a ₹3,000 monthly electricity bill?",
+  "t": "₹3,000 மாத மின் கட்டணத்துக்கு எத்தனை kW சோலார் தேவை?"
+ },
+ {
+  "id": "b815dba45c",
+  "en": "At ₹7 per unit, a ₹3,000 bill is about 430 units a month, or 14.3 kWh a day. Divided by Delhi's 5.5 peak sun hours, that is a <strong>2.6–2.7 kW</strong> system (2.6 kW if you enter the rupee amount, 2.7 kW if you enter 430 units, because the result is rounded up to the next 0.1 kW). In a lower-sunshine state with 4.5 hours, it is closer to 3.2 kW. As a rule of thumb, at 5 peak sun hours the calculator sizes about 1 kW for every 150 units of monthly use. Enter your own bill above for your state's figure.",
+  "t": "யூனிட்டுக்கு ₹7 என்றால், ₹3,000 கட்டணம் என்பது மாதம் சுமார் 430 யூனிட், அதாவது நாளுக்கு 14.3 kWh. இதை டெல்லியின் 5.5 உச்ச சூரிய ஒளி நேரத்தால் வகுத்தால், <strong>2.6–2.7 kW</strong> சிஸ்டம் வரும் (ரூபாய்த் தொகையை உள்ளிட்டால் 2.6 kW, 430 யூனிட் என உள்ளிட்டால் 2.7 kW; ஏனெனில் முடிவு அடுத்த 0.1 kW-க்கு மேல்நோக்கி முழுமையாக்கப்படுகிறது). 4.5 மணி நேரம் மட்டுமே வெயில் கிடைக்கும் மாநிலத்தில் இது சுமார் 3.2 kW ஆகும். பொதுவான கணக்காக, 5 உச்ச சூரிய ஒளி நேரத்தில், மாதப் பயன்பாட்டின் ஒவ்வொரு 150 யூனிட்டுக்கும் கால்குலேட்டர் சுமார் 1 kW அளவிடுகிறது. உங்கள் மாநிலத்துக்கான எண்ணிக்கையைப் பெற மேலே உங்கள் சொந்தக் கட்டணத்தை உள்ளிடுங்கள்."
+ },
+ {
+  "id": "b7e24810c1",
+  "en": "How much does a 3 kW rooftop solar system cost after subsidy?",
+  "t": "மானியத்துக்குப் பிறகு 3 kW ரூஃப்டாப் சோலார் சிஸ்டத்தின் விலை என்ன?"
+ },
+ {
+  "id": "baed0412cc",
+  "en": "Using the calculator's benchmark rates, a 3 kW on-grid system costs about <strong>₹2.0–2.1 lakh</strong> before subsidy with polycrystalline or Mono PERC panels, including the net meter. After the ₹78,000 PM Surya Ghar subsidy, you pay roughly <strong>₹1.25–1.32 lakh</strong>. Quotes typically vary 15–25% by city and installer, and premium panels cost more.",
+  "t": "கால்குலேட்டரின் அளவுகோல் விலைகளின்படி, பாலிகிரிஸ்டலைன் அல்லது Mono PERC பேனல்களுடன், நெட் மீட்டர் உட்பட, 3 kW ஆன்-கிரிட் சிஸ்டம் மானியத்துக்கு முன் சுமார் <strong>₹2.0–2.1 லட்சம்</strong> ஆகும். ₹78,000 PM Surya Ghar மானியத்துக்குப் பிறகு, நீங்கள் சுமார் <strong>₹1.25–1.32 லட்சம்</strong> செலுத்துவீர்கள். நகரம் மற்றும் நிறுவுநரைப் பொறுத்து விலைப்புள்ளிகள் பொதுவாக 15–25% மாறுபடும்; பிரீமியம் பேனல்களின் விலை அதிகம்."
+ },
+ {
+  "id": "8fb1f36deb",
+  "en": "What is the payback period for rooftop solar in India?",
+  "t": "இந்தியாவில் ரூஃப்டாப் சோலாருக்கு முதலீடு திரும்பும் காலம் எவ்வளவு?"
+ },
+ {
+  "id": "73f5c3b181",
+  "en": "For most homes on grid-connected solar, it is roughly 4–8 years in most states, and up to about 10 years where tariffs are low. For example, the Delhi household above, with a 2.7 kW system costing ₹1.17 lakh after a ₹72,600 subsidy, generates about 4,200 units a year. It saves around ₹24,000 a year in bill savings and export credit, a payback of about <strong>4.8 years</strong>. Higher tariffs, more daytime use and sunnier states all shorten payback. Panels are usually warrantied for 25–30 years, so most of their life is free electricity. The <a href=\"guides/solar-payback-roi.html\">solar payback and ROI guide</a> shows payback and the yearly return by monthly units and by state, and the 25-year savings.",
+  "t": "கிரிட்டுடன் இணைந்த சோலார் உள்ள பெரும்பாலான வீடுகளுக்கு, பெரும்பாலான மாநிலங்களில் இது சுமார் 4–8 ஆண்டுகள்; கட்டணம் குறைவான இடங்களில் சுமார் 10 ஆண்டுகள் வரை. உதாரணமாக, மேலே சொன்ன டெல்லி வீடு, ₹72,600 மானியத்துக்குப் பிறகு ₹1.17 லட்சம் செலவான 2.7 kW சிஸ்டத்துடன், ஆண்டுக்கு சுமார் 4,200 யூனிட் உற்பத்தி செய்கிறது. கட்டணச் சேமிப்பு மற்றும் ஏற்றுமதி வரவு மூலம் ஆண்டுக்கு சுமார் ₹24,000 சேமிக்கிறது; முதலீடு சுமார் <strong>4.8 ஆண்டுகளில்</strong> திரும்புகிறது. அதிக கட்டணம், பகலில் அதிகப் பயன்பாடு, அதிக வெயில் உள்ள மாநிலங்கள் ஆகிய அனைத்தும் இந்தக் காலத்தைக் குறைக்கின்றன. பேனல்களுக்கு பொதுவாக 25–30 ஆண்டு வாரண்டி உண்டு, எனவே அவற்றின் ஆயுளின் பெரும்பகுதி இலவச மின்சாரம். <a href=\"guides/solar-payback-roi.html\">சோலார் முதலீடு திரும்பும் காலம் மற்றும் ROI வழிகாட்டி</a>, மாத யூனிட் மற்றும் மாநில வாரியாக முதலீடு திரும்பும் காலம், ஆண்டு வருமானம் மற்றும் 25 ஆண்டுச் சேமிப்பைக் காட்டுகிறது."
+ },
+ {
+  "id": "03d2d304b1",
+  "en": "Does the PM Surya Ghar subsidy apply to off-grid or commercial solar?",
+  "t": "PM Surya Ghar மானியம் ஆஃப்-கிரிட் அல்லது வணிக சோலாருக்குப் பொருந்துமா?"
+ },
+ {
+  "id": "dd68ef8856",
+  "en": "No. The PM Surya Ghar subsidy is for grid-connected rooftop systems on residential connections, installed through a vendor registered on the national portal. Off-grid battery systems and commercial or industrial connections are not eligible, so the calculator shows ₹0 subsidy for them. Businesses can instead claim accelerated depreciation.",
+  "t": "இல்லை. PM Surya Ghar மானியம், தேசிய போர்ட்டலில் பதிவு செய்த விற்பனையாளர் மூலம் நிறுவப்படும், வீட்டு மின் இணைப்புகளில் உள்ள கிரிட்-இணைப்பு ரூஃப்டாப் சிஸ்டங்களுக்கு மட்டுமே. ஆஃப்-கிரிட் பேட்டரி சிஸ்டங்களும் வணிக அல்லது தொழில்துறை இணைப்புகளும் தகுதி பெறாது; எனவே அவற்றுக்கு கால்குலேட்டர் ₹0 மானியம் காட்டுகிறது. வணிக நிறுவனங்கள் அதற்குப் பதிலாக விரைவுத் தேய்மானம் (accelerated depreciation) கோரலாம்."
+ },
+ {
+  "id": "65c2827ba7",
+  "en": "Can I use this solar calculator for my state?",
+  "t": "இந்த சோலார் கால்குலேட்டரை என் மாநிலத்துக்குப் பயன்படுத்தலாமா?"
+ },
+ {
+  "id": "bd41271b96",
+  "en": "Yes. Choose your state in step 2 and the calculator fills in that state's domestic tariff and solar buyback rate, and uses its peak sun hours, which run from 4.5 a day in Kerala and West Bengal to 6.5 in Rajasthan. You can overwrite the tariff and buyback rate with the figures on your own bill. The same 300 units a month needs about <strong>1.6 kW</strong> of solar in Rajasthan but <strong>2.3 kW</strong> in Kerala, and a 3 kW system pays back in about 4.5 years in Rajasthan against 9.3 years in Goa, where power is cheapest. Each <a href=\"#more\">state page</a> links to this calculator with the state already selected, and the <a href=\"tariffs/index.html#payback-by-state\">state payback table</a> compares all 22.",
+  "t": "ஆம். படி 2-இல் உங்கள் மாநிலத்தைத் தேர்ந்தெடுத்தால், கால்குலேட்டர் அந்த மாநிலத்தின் வீட்டு மின் கட்டணம் மற்றும் சோலார் திரும்ப வாங்கும் விலையை நிரப்பி, அதன் உச்ச சூரிய ஒளி நேரத்தைப் பயன்படுத்துகிறது; இது கேரளா மற்றும் மேற்கு வங்கத்தில் நாளுக்கு 4.5 முதல் ராஜஸ்தானில் 6.5 வரை இருக்கும். கட்டணத்தையும் திரும்ப வாங்கும் விலையையும் உங்கள் சொந்த பில்லில் உள்ள எண்களால் மாற்றலாம். மாதம் அதே 300 யூனிட்டுக்கு ராஜஸ்தானில் சுமார் <strong>1.6 kW</strong> சோலார் போதும், ஆனால் கேரளாவில் <strong>2.3 kW</strong> தேவை; 3 kW சிஸ்டத்தின் முதலீடு ராஜஸ்தானில் சுமார் 4.5 ஆண்டுகளில் திரும்பும், மின்சாரம் மிக மலிவான கோவாவில் 9.3 ஆண்டுகள் ஆகும். ஒவ்வொரு <a href=\"#more\">மாநிலப் பக்கமும்</a> அந்த மாநிலம் ஏற்கெனவே தேர்ந்தெடுக்கப்பட்ட நிலையில் இந்தக் கால்குலேட்டருக்கு இணைப்பு தருகிறது; <a href=\"tariffs/index.html#payback-by-state\">மாநில முதலீடு திரும்பும் கால அட்டவணை</a> 22 மாநிலங்களையும் ஒப்பிடுகிறது."
+ },
+ {
+  "id": "3614c3fb74",
+  "en": "Does the calculator include state solar subsidies?",
+  "t": "கால்குலேட்டர் மாநில சோலார் மானியங்களைச் சேர்க்கிறதா?"
+ },
+ {
+  "id": "c8e0ae882c",
+  "en": "No. It applies only the central PM Surya Ghar subsidy: ₹30,000 per kW for the first 2 kW and ₹18,000 for the third, up to ₹78,000 for a home. <a href=\"subsidy.html#state-top-ups\">State top-ups</a>, which Delhi, Uttar Pradesh, Gujarat, Maharashtra and Rajasthan pay to some homes, are not added, so your net cost and payback there can be lower than shown. In <a href=\"subsidy.html#special-category\">special category states</a> such as Assam, Himachal Pradesh and Uttarakhand the central subsidy is 10% higher, up to ₹85,800, but the calculator uses the general rate in every state. The <a href=\"subsidy.html#quick-subsidy-calculator\">quick solar subsidy calculator</a> works out the central amount for any size and for special category states.",
+  "t": "இல்லை. இது மத்திய PM Surya Ghar மானியத்தை மட்டுமே கணக்கிடுகிறது: முதல் 2 kW-க்கு kW ஒன்றுக்கு ₹30,000, மூன்றாவது kW-க்கு ₹18,000, ஒரு வீட்டுக்கு ₹78,000 வரை. டெல்லி, உத்தரப் பிரதேசம், குஜராத், மகாராஷ்டிரா, ராஜஸ்தான் ஆகியவை சில வீடுகளுக்கு வழங்கும் <a href=\"subsidy.html#state-top-ups\">மாநிலக் கூடுதல் மானியங்கள்</a> சேர்க்கப்படவில்லை; எனவே அங்கு உங்கள் நிகரச் செலவும் முதலீடு திரும்பும் காலமும் காட்டப்பட்டதைவிடக் குறைவாக இருக்கலாம். அசாம், இமாச்சலப் பிரதேசம், உத்தராகண்ட் போன்ற <a href=\"subsidy.html#special-category\">சிறப்புப் பிரிவு மாநிலங்களில்</a> மத்திய மானியம் 10% அதிகம், ₹85,800 வரை; ஆனால் கால்குலேட்டர் எல்லா மாநிலங்களிலும் பொது விகிதத்தையே பயன்படுத்துகிறது. <a href=\"subsidy.html#quick-subsidy-calculator\">விரைவு சோலார் மானியக் கால்குலேட்டர்</a> எந்த அளவுக்கும், சிறப்புப் பிரிவு மாநிலங்களுக்கும் மத்திய மானியத் தொகையைக் கணக்கிடுகிறது."
+ },
+ {
+  "id": "648ebf6d81",
+  "en": "Why is exporting solar power worth less than using it?",
+  "t": "சோலார் மின்சாரத்தைப் பயன்படுத்துவதைவிட ஏற்றுமதி செய்வது ஏன் குறைவான மதிப்புடையது?"
+ },
+ {
+  "id": "d0f86a65c7",
+  "en": "Under net metering, your DISCOM credits exported units at a buyback rate that is usually ₹2–3.5 per unit, well below the ₹4–7.5 you pay for grid power. Every unit you use yourself is worth your full tariff. That is why shifting loads such as washing, water heating or EV charging to daytime often improves returns more than adding panels.",
+  "t": "நெட் மீட்டரிங்கின் கீழ், நீங்கள் ஏற்றுமதி செய்யும் யூனிட்களுக்கு உங்கள் DISCOM திரும்ப வாங்கும் விலையில் வரவு வைக்கிறது; இது பொதுவாக யூனிட்டுக்கு ₹2–3.5, கிரிட் மின்சாரத்துக்கு நீங்கள் செலுத்தும் ₹4–7.5-ஐவிட மிகக் குறைவு. நீங்களே பயன்படுத்தும் ஒவ்வொரு யூனிட்டும் உங்கள் முழுக் கட்டணத்துக்குச் சமம். அதனால்தான் துணி துவைத்தல், தண்ணீர் சூடாக்குதல், EV சார்ஜிங் போன்ற பயன்பாடுகளைப் பகலுக்கு மாற்றுவது, பெரும்பாலும் பேனல்களைச் சேர்ப்பதைவிட அதிக லாபம் தருகிறது."
+ },
+ {
+  "id": "a2600109fb",
+  "en": "How much roof space do I need for solar panels?",
+  "t": "சோலார் பேனல்களுக்கு எவ்வளவு கூரை இடம் தேவை?"
+ },
+ {
+  "id": "faf41d75ff",
+  "en": "The panels themselves take about 55 sq ft per kW with Mono PERC (about 50 sq ft with TOPCon, 67 sq ft with polycrystalline). Including walkways and spacing to avoid shading, plan for roughly 80–100 sq ft of shadow-free roof per kW. A typical 3 kW home system therefore needs about 240–300 sq ft.",
+  "t": "Mono PERC பேனல்களுக்கு kW ஒன்றுக்கு சுமார் 55 sq ft இடம் தேவை (TOPCon-க்கு சுமார் 50 sq ft, பாலிகிரிஸ்டலைனுக்கு 67 sq ft). நடைபாதைகள் மற்றும் நிழல் விழாமல் இருக்க இடைவெளி சேர்த்து, kW ஒன்றுக்கு சுமார் 80–100 sq ft நிழலற்ற கூரை இடம் திட்டமிடுங்கள். எனவே வழக்கமான 3 kW வீட்டு சிஸ்டத்துக்கு சுமார் 240–300 sq ft தேவை."
+ },
+ {
+  "id": "d60afe7e43",
+  "en": "How accurate is this solar panel cost calculator?",
+  "t": "இந்த சோலார் பேனல் விலைக் கால்குலேட்டர் எவ்வளவு துல்லியமானது?"
+ },
+ {
+  "id": "e93d27d216",
+  "en": "It is designed for a realistic first estimate, not a binding quote. Sizing and generation use state-level sunshine data and a standard loss factor, while costs use national benchmark rates. Your actual quote depends on roof type, cable runs, panel and inverter brand, and local DISCOM charges. Use the estimate to judge whether quotes are in the right range.",
+  "t": "இது ஒரு யதார்த்தமான முதல் மதிப்பீட்டுக்காக வடிவமைக்கப்பட்டது, உறுதியான விலைப்புள்ளி அல்ல. அளவும் உற்பத்தியும் மாநில அளவிலான வெயில் தரவு மற்றும் நிலையான இழப்புக் காரணியைப் பயன்படுத்துகின்றன; விலைகள் தேசிய அளவுகோல் விலைகளைப் பயன்படுத்துகின்றன. உங்கள் உண்மையான விலைப்புள்ளி கூரை வகை, கேபிள் நீளம், பேனல் மற்றும் இன்வர்ட்டர் பிராண்ட், உள்ளூர் DISCOM கட்டணங்களைப் பொறுத்தது. வரும் விலைப்புள்ளிகள் சரியான வரம்பில் உள்ளனவா என்று மதிப்பிட இந்த மதிப்பீட்டைப் பயன்படுத்துங்கள்."
+ },
+ {
+  "id": "90687d8ccb",
+  "en": "More solar guides and state calculators",
+  "t": "மேலும் சோலார் வழிகாட்டிகள் மற்றும் மாநிலக் கால்குலேட்டர்கள்"
+ },
+ {
+  "id": "c2ae527c93",
+  "en": "<a href=\"guides/solar-panel-cost.html\">Solar panel cost in India (2026)</a>: price per kW and a 1–10 kW price list after subsidy",
+  "t": "<a href=\"guides/solar-panel-cost.html\">இந்தியாவில் சோலார் பேனல் விலை (2026)</a>: ஒரு kW விலை மற்றும் மானியத்துக்குப் பிறகான 1–10 kW விலைப் பட்டியல்"
+ },
+ {
+  "id": "7ca760f7aa",
+  "en": "<a href=\"guides/how-many-solar-panels.html\">How many solar panels do I need?</a>: units to kW, panel count and roof space",
+  "t": "<a href=\"guides/how-many-solar-panels.html\">எனக்கு எத்தனை சோலார் பேனல்கள் தேவை?</a>: யூனிட்களிலிருந்து kW, பேனல் எண்ணிக்கை, கூரை இடம்"
+ },
+ {
+  "id": "5e913f353c",
+  "en": "<a href=\"guides/solar-for-units-per-month.html\">Solar for 200, 300 or 500 units a month</a>: size, cost after subsidy, saving and payback by monthly units",
+  "t": "<a href=\"guides/solar-for-units-per-month.html\">மாதம் 200, 300 அல்லது 500 யூனிட்களுக்கு சோலார்</a>: மாத யூனிட்கள் வாரியாக அளவு, மானியத்துக்குப் பிந்தைய செலவு, சேமிப்பு, முதலீடு திரும்பும் காலம்"
+ },
+ {
+  "id": "3a8ff80a4d",
+  "en": "<a href=\"guides/solar-for-2bhk-3bhk-home.html\">Solar for a 2 BHK or 3 BHK home</a>: typical units, kW and cost after subsidy by home size",
+  "t": "<a href=\"guides/solar-for-2bhk-3bhk-home.html\">2 BHK அல்லது 3 BHK வீட்டுக்கு சோலார்</a>: வீட்டு அளவுக்கு ஏற்ப வழக்கமான யூனிட்கள், kW, மானியத்துக்குப் பிந்தைய செலவு"
+ },
+ {
+  "id": "f4e4f206f7",
+  "en": "<a href=\"guides/solar-for-ev-charging.html\">Solar for EV charging at home</a>: units an electric car uses and how many kW to add",
+  "t": "<a href=\"guides/solar-for-ev-charging.html\">வீட்டில் EV சார்ஜிங்குக்கு சோலார்</a>: ஒரு மின்சார கார் பயன்படுத்தும் யூனிட்கள், கூடுதலாக எத்தனை kW சேர்க்க வேண்டும்"
+ },
+ {
+  "id": "e232223388",
+  "en": "<a href=\"guides/3kw-vs-5kw-solar.html\">3 kW vs 5 kW solar</a>: which size suits your bill, cost after subsidy and payback",
+  "t": "<a href=\"guides/3kw-vs-5kw-solar.html\">3 kW vs 5 kW சோலார்</a>: உங்கள் மின் கட்டணத்துக்கு எந்த அளவு பொருந்தும், மானியத்துக்குப் பிந்தைய செலவு, முதலீடு திரும்பும் காலம்"
+ },
+ {
+  "id": "d7152f54d9",
+  "en": "<a href=\"guides/5kw-solar-system.html\">5 kW solar system</a>: price, units per day and payback in every state for homes using 675–975 units a month",
+  "t": "<a href=\"guides/5kw-solar-system.html\">5 kW சோலார் சிஸ்டம்</a>: மாதம் 675–975 யூனிட் பயன்படுத்தும் வீடுகளுக்கு, ஒவ்வொரு மாநிலத்திலும் விலை, நாளுக்கு யூனிட்கள், முதலீடு திரும்பும் காலம்"
+ },
+ {
+  "id": "bd86c7ed03",
+  "en": "<a href=\"guides/1kw-2kw-solar-system.html\">1 kW and 2 kW solar system</a>: price, subsidy and payback for homes using 135–390 units a month",
+  "t": "<a href=\"guides/1kw-2kw-solar-system.html\">1 kW மற்றும் 2 kW சோலார் சிஸ்டம்</a>: மாதம் 135–390 யூனிட் பயன்படுத்தும் வீடுகளுக்கு விலை, மானியம், முதலீடு திரும்பும் காலம்"
+ },
+ {
+  "id": "d258c03924",
+  "en": "<a href=\"guides/10kw-solar-system.html\">10 kW solar system for home</a>: price, units per day and payback for large homes",
+  "t": "<a href=\"guides/10kw-solar-system.html\">வீட்டுக்கு 10 kW சோலார் சிஸ்டம்</a>: பெரிய வீடுகளுக்கு விலை, நாளுக்கு யூனிட்கள், முதலீடு திரும்பும் காலம்"
+ },
+ {
+  "id": "d39ad19feb",
+  "en": "<a href=\"guides/solar-generation-per-kw.html\">Solar generation per kW</a>: units per day and year in every state",
+  "t": "<a href=\"guides/solar-generation-per-kw.html\">ஒரு kW-க்கு சோலார் உற்பத்தி</a>: ஒவ்வொரு மாநிலத்திலும் நாளுக்கும் ஆண்டுக்கும் யூனிட்கள்"
+ },
+ {
+  "id": "ef2f5a14e6",
+  "en": "<a href=\"guides/solar-loan-emi.html\">Solar loan and EMI</a>: PM Surya Ghar loan terms and EMI vs monthly savings",
+  "t": "<a href=\"guides/solar-loan-emi.html\">சோலார் கடன் மற்றும் EMI</a>: PM Surya Ghar கடன் விதிமுறைகள், EMI vs மாதச் சேமிப்பு"
+ },
+ {
+  "id": "302e853287",
+  "en": "<a href=\"guides/solar-payback-roi.html\">Solar payback period and ROI</a>: is solar worth it, payback by monthly units and state, and 25-year savings",
+  "t": "<a href=\"guides/solar-payback-roi.html\">சோலார் முதலீடு திரும்பும் காலம் மற்றும் ROI</a>: சோலார் லாபகரமானதா, மாத யூனிட்கள் மற்றும் மாநில வாரியாக முதலீடு திரும்பும் காலம், 25 ஆண்டுச் சேமிப்பு"
+ },
+ {
+  "id": "42b77f521f",
+  "en": "<a href=\"guides/solar-panel-maintenance.html\">Solar panel cleaning and maintenance</a>: how often to clean, what dust costs in units and rupees, and PM Surya Ghar's 5-year O&amp;M",
+  "t": "<a href=\"guides/solar-panel-maintenance.html\">சோலார் பேனல் சுத்தம் மற்றும் பராமரிப்பு</a>: எவ்வளவு அடிக்கடி சுத்தம் செய்ய வேண்டும், தூசியால் யூனிட்களிலும் ரூபாயிலும் ஏற்படும் இழப்பு, PM Surya Ghar-இன் 5 ஆண்டு O&amp;M"
+ },
+ {
+  "id": "9a65dc57bd",
+  "en": "<a href=\"guides/solar-for-ac.html\">Solar for AC and appliances</a>: how many kW a 1.5 ton AC needs",
+  "t": "<a href=\"guides/solar-for-ac.html\">AC மற்றும் சாதனங்களுக்கு சோலார்</a>: 1.5 டன் AC-க்கு எத்தனை kW தேவை"
+ },
+ {
+  "id": "fd44488140",
+  "en": "<a href=\"guides/on-grid.html\">On-grid solar system</a>: price and payback by monthly units and state, and how to get connected",
+  "t": "<a href=\"guides/on-grid.html\">ஆன்-கிரிட் சோலார் சிஸ்டம்</a>: மாத யூனிட்கள் மற்றும் மாநில வாரியாக விலை, முதலீடு திரும்பும் காலம், இணைப்பு பெறுவது எப்படி"
+ },
+ {
+  "id": "d4ba27bbcb",
+  "en": "<a href=\"guides/panel-types.html\">Solar panel types</a>: Mono PERC vs TOPCon vs bifacial, price per watt and roof space",
+  "t": "<a href=\"guides/panel-types.html\">சோலார் பேனல் வகைகள்</a>: Mono PERC vs TOPCon vs பைஃபேஷியல், ஒரு வாட் விலை, கூரை இடம்"
+ },
+ {
+  "id": "a79cd27344",
+  "en": "<a href=\"guides/off-grid.html\">Off-grid solar with batteries</a>: battery size for days of autonomy, cost and payback",
+  "t": "<a href=\"guides/off-grid.html\">பேட்டரிகளுடன் ஆஃப்-கிரிட் சோலார்</a>: பேட்டரியிலேயே இயங்க வேண்டிய நாட்களுக்கு ஏற்ற பேட்டரி அளவு, செலவு, முதலீடு திரும்பும் காலம்"
+ },
+ {
+  "id": "3e323e505a",
+  "en": "<a href=\"guides/hybrid.html\">Hybrid solar with battery backup</a>: battery size for backup hours, cost and payback vs on-grid",
+  "t": "<a href=\"guides/hybrid.html\">பேட்டரி பேக்அப்புடன் ஹைப்ரிட் சோலார்</a>: பேக்அப் நேரத்துக்கு ஏற்ற பேட்டரி அளவு, செலவு, ஆன்-கிரிட்டுடன் ஒப்பிட்டு முதலீடு திரும்பும் காலம்"
+ },
+ {
+  "id": "05c7124384",
+  "en": "<a href=\"guides/solar-inverter-size.html\">Solar inverter size</a>: what kW inverter your panels need, and sanctioned load limits",
+  "t": "<a href=\"guides/solar-inverter-size.html\">சோலார் இன்வெர்ட்டர் அளவு</a>: உங்கள் பேனல்களுக்கு எத்தனை kW இன்வெர்ட்டர் தேவை, அனுமதிக்கப்பட்ட லோடு (sanctioned load) வரம்புகள்"
+ },
+ {
+  "id": "b0f57030df",
+  "en": "<a href=\"guides/net-metering.html\">Net metering and solar buyback rate by state</a>: how exported units are credited and what they earn in 22 states",
+  "t": "<a href=\"guides/net-metering.html\">நெட் மீட்டரிங் மற்றும் மாநில வாரியாக சோலார் திரும்ப வாங்கும் விலை</a>: ஏற்றுமதி யூனிட்களுக்கு எப்படி வரவு வைக்கப்படுகிறது, 22 மாநிலங்களில் அவற்றுக்கு என்ன வருமானம் கிடைக்கும்"
+ },
+ {
+  "id": "6cb070a94d",
+  "en": "<a href=\"guides/commercial-rooftop-solar.html\">Commercial rooftop solar for shops, offices and factories</a>: sizing, depreciation and payback for businesses",
+  "t": "<a href=\"guides/commercial-rooftop-solar.html\">கடைகள், அலுவலகங்கள், தொழிற்சாலைகளுக்கான வணிக ரூஃப்டாப் சோலார்</a>: வணிகங்களுக்கான அளவு, தேய்மானம், முதலீடு திரும்பும் காலம்"
+ },
+ {
+  "id": "766e321a79",
+  "en": "<a href=\"guides/housing-society-solar.html\">Solar for housing societies</a>: the ₹18,000/kW RWA subsidy, sizing, cost and payback",
+  "t": "<a href=\"guides/housing-society-solar.html\">அடுக்குமாடி குடியிருப்புச் சங்கங்களுக்கு சோலார்</a>: ₹18,000/kW RWA மானியம், அளவு, செலவு, முதலீடு திரும்பும் காலம்"
+ },
+ {
+  "id": "29a2ecbb3b",
+  "en": "<a href=\"guides/surplus-space.html\">Earn from surplus roof or land</a>: what a spare terrace or plot earns, and why bigger systems return less per rupee",
+  "t": "<a href=\"guides/surplus-space.html\">உபரி கூரை அல்லது நிலத்திலிருந்து வருமானம்</a>: காலியான மொட்டைமாடி அல்லது நிலம் எவ்வளவு சம்பாதிக்கும், பெரிய சிஸ்டங்கள் ஒவ்வொரு ரூபாய்க்கும் ஏன் குறைவான வருமானம் தருகின்றன"
+ },
+ {
+  "id": "521ccbbe3d",
+  "en": "<a href=\"guides/solar-water-pump.html\">Solar water pump and PM-KUSUM</a>: pump subsidy status in 2026, size by HP and price",
+  "t": "<a href=\"guides/solar-water-pump.html\">சோலார் தண்ணீர் பம்ப் மற்றும் PM-KUSUM</a>: 2026-இல் பம்ப் மானியத்தின் நிலை, HP வாரியாக அளவு, விலை"
+ },
+ {
+  "id": "3b63e44f16",
+  "en": "<a href=\"guides/index.html\">All solar guides</a>",
+  "t": "<a href=\"guides/index.html\">அனைத்து சோலார் வழிகாட்டிகளும்</a>"
+ },
+ {
+  "id": "17edf42ec2",
+  "en": "Solar calculator by state",
+  "t": "மாநில வாரியாக சோலார் கால்குலேட்டர்"
+ },
+ {
+  "id": "70571cabf9",
+  "en": "Each state page lists the domestic tariff, buyback rate, peak sun hours and typical payback, with a link that opens this calculator prefilled for that state.",
+  "t": "ஒவ்வொரு மாநிலப் பக்கமும் வீட்டு மின் கட்டணம், திரும்ப வாங்கும் விலை, உச்ச சூரிய ஒளி நேரம், வழக்கமான முதலீடு திரும்பும் காலம் ஆகியவற்றைப் பட்டியலிடுகிறது; அந்த மாநிலத்துக்கான விவரங்கள் முன்பே நிரப்பப்பட்ட நிலையில் இந்தக் கால்குலேட்டரைத் திறக்கும் இணைப்பும் அதில் உள்ளது."
+ },
+ {
+  "id": "3a98c614d3",
+  "en": "<a href=\"tariffs/andhra-pradesh.html\">Andhra Pradesh</a> · <a href=\"tariffs/assam.html\">Assam</a> · <a href=\"tariffs/bihar.html\">Bihar</a> · <a href=\"tariffs/chhattisgarh.html\">Chhattisgarh</a> · <a href=\"tariffs/delhi.html\">Delhi</a> · <a href=\"tariffs/goa.html\">Goa</a> · <a href=\"tariffs/gujarat.html\">Gujarat</a> · <a href=\"tariffs/haryana.html\">Haryana</a> · <a href=\"tariffs/himachal-pradesh.html\">Himachal Pradesh</a> · <a href=\"tariffs/jharkhand.html\">Jharkhand</a> · <a href=\"tariffs/karnataka.html\">Karnataka</a> · <a href=\"tariffs/kerala.html\">Kerala</a> · <a href=\"tariffs/madhya-pradesh.html\">Madhya Pradesh</a> · <a href=\"tariffs/maharashtra.html\">Maharashtra</a> · <a href=\"tariffs/odisha.html\">Odisha</a> · <a href=\"tariffs/punjab.html\">Punjab</a> · <a href=\"tariffs/rajasthan.html\">Rajasthan</a> · <a href=\"tariffs/tamil-nadu.html\">Tamil Nadu</a> · <a href=\"tariffs/telangana.html\">Telangana</a> · <a href=\"tariffs/uttar-pradesh.html\">Uttar Pradesh</a> · <a href=\"tariffs/uttarakhand.html\">Uttarakhand</a> · <a href=\"tariffs/west-bengal.html\">West Bengal</a>",
+  "t": "<a href=\"tariffs/andhra-pradesh.html\">ஆந்திரப் பிரதேசம்</a> · <a href=\"tariffs/assam.html\">அசாம்</a> · <a href=\"tariffs/bihar.html\">பீகார்</a> · <a href=\"tariffs/chhattisgarh.html\">சத்தீஸ்கர்</a> · <a href=\"tariffs/delhi.html\">டெல்லி</a> · <a href=\"tariffs/goa.html\">கோவா</a> · <a href=\"tariffs/gujarat.html\">குஜராத்</a> · <a href=\"tariffs/haryana.html\">ஹரியானா</a> · <a href=\"tariffs/himachal-pradesh.html\">இமாச்சலப் பிரதேசம்</a> · <a href=\"tariffs/jharkhand.html\">ஜார்க்கண்ட்</a> · <a href=\"tariffs/karnataka.html\">கர்நாடகா</a> · <a href=\"tariffs/kerala.html\">கேரளா</a> · <a href=\"tariffs/madhya-pradesh.html\">மத்தியப் பிரதேசம்</a> · <a href=\"tariffs/maharashtra.html\">மகாராஷ்டிரா</a> · <a href=\"tariffs/odisha.html\">ஒடிசா</a> · <a href=\"tariffs/punjab.html\">பஞ்சாப்</a> · <a href=\"tariffs/rajasthan.html\">ராஜஸ்தான்</a> · <a href=\"tariffs/tamil-nadu.html\">தமிழ்நாடு</a> · <a href=\"tariffs/telangana.html\">தெலங்கானா</a> · <a href=\"tariffs/uttar-pradesh.html\">உத்தரப் பிரதேசம்</a> · <a href=\"tariffs/uttarakhand.html\">உத்தராகண்ட்</a> · <a href=\"tariffs/west-bengal.html\">மேற்கு வங்கம்</a>"
+ }
+]

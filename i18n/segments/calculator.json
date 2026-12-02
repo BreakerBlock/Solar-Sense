@@ -1,0 +1,3802 @@
+[
+ {
+  "id": "c82943493d",
+  "kind": "html",
+  "en": "Solar Calculator India: Rooftop Solar Cost, Subsidy &amp; Payback | SolarSense"
+ },
+ {
+  "id": "51a636eb3b",
+  "kind": "attr",
+  "en": "Free solar calculator for India. Estimate rooftop solar system size, panel cost, PM Surya Ghar subsidy (up to ₹78,000), savings and payback for on-grid, off-grid or surplus-space solar using your state's tariff."
+ },
+ {
+  "id": "53e955f0ee",
+  "kind": "attr",
+  "en": "Solar Calculator India — Rooftop Solar Cost, Subsidy &amp; Payback"
+ },
+ {
+  "id": "26688d7a02",
+  "kind": "attr",
+  "en": "Size your rooftop solar system, estimate cost after PM Surya Ghar subsidy, and see your payback period with your state's electricity tariff. Free, no sign-up."
+ },
+ {
+  "id": "261f4fb02d",
+  "kind": "attr",
+  "en": "SolarSense India: free solar calculator for rooftop solar size, cost, subsidy and payback"
+ },
+ {
+  "id": "a803270566",
+  "kind": "attr",
+  "en": "Size your rooftop solar system, estimate cost after PM Surya Ghar subsidy, and see your payback period. Free, no sign-up."
+ },
+ {
+  "id": "b06ddf1951",
+  "kind": "ld",
+  "en": "SolarSense Solar Calculator India"
+ },
+ {
+  "id": "6f83be42da",
+  "kind": "ld",
+  "en": "Free rooftop solar calculator for India that estimates system size, installed cost, PM Surya Ghar subsidy, monthly savings and payback period for on-grid, off-grid and surplus-space solar using state electricity tariffs."
+ },
+ {
+  "id": "180859ac47",
+  "kind": "ld",
+  "en": "India"
+ },
+ {
+  "id": "5c3a6d22ec",
+  "kind": "ld",
+  "en": "Home"
+ },
+ {
+  "id": "caa6f824d9",
+  "kind": "ld",
+  "en": "Solar Calculator"
+ },
+ {
+  "id": "0c4930ecf2",
+  "kind": "ld",
+  "en": "How many kW of solar do I need for a ₹3,000 monthly electricity bill?"
+ },
+ {
+  "id": "9b6e046e84",
+  "kind": "ld",
+  "en": "At ₹7 per unit, a ₹3,000 bill is about 430 units a month, or 14.3 kWh a day. Divided by Delhi's 5.5 peak sun hours, that is a 2.6–2.7 kW system (2.6 kW if you enter the rupee amount, 2.7 kW if you enter 430 units, because the result is rounded up to the next 0.1 kW). In a lower-sunshine state with 4.5 hours, it is closer to 3.2 kW. As a rule of thumb, at 5 peak sun hours the calculator sizes about 1 kW for every 150 units of monthly use. Enter your own bill above for your state's figure."
+ },
+ {
+  "id": "c28b607ca0",
+  "kind": "ld",
+  "en": "How much does a 3 kW rooftop solar system cost after subsidy?"
+ },
+ {
+  "id": "3f29911e27",
+  "kind": "ld",
+  "en": "Using the calculator's benchmark rates, a 3 kW on-grid system costs about ₹2.0–2.1 lakh before subsidy with polycrystalline or Mono PERC panels, including the net meter. After the ₹78,000 PM Surya Ghar subsidy, you pay roughly ₹1.25–1.32 lakh. Quotes typically vary 15–25% by city and installer, and premium panels cost more."
+ },
+ {
+  "id": "d2335aa210",
+  "kind": "ld",
+  "en": "What is the payback period for rooftop solar in India?"
+ },
+ {
+  "id": "f02d36a453",
+  "kind": "ld",
+  "en": "For most homes on grid-connected solar, it is roughly 4–8 years in most states, and up to about 10 years where tariffs are low. For example, the Delhi household above, with a 2.7 kW system costing ₹1.17 lakh after a ₹72,600 subsidy, generates about 4,200 units a year. It saves around ₹24,000 a year in bill savings and export credit, a payback of about 4.8 years. Higher tariffs, more daytime use and sunnier states all shorten payback. Panels are usually warrantied for 25–30 years, so most of their life is free electricity. The solar payback and ROI guide shows payback and the yearly return by monthly units and by state, and the 25-year savings."
+ },
+ {
+  "id": "2d560fc78c",
+  "kind": "ld",
+  "en": "Does the PM Surya Ghar subsidy apply to off-grid or commercial solar?"
+ },
+ {
+  "id": "adcec1f104",
+  "kind": "ld",
+  "en": "No. The PM Surya Ghar subsidy is for grid-connected rooftop systems on residential connections, installed through a vendor registered on the national portal. Off-grid battery systems and commercial or industrial connections are not eligible, so the calculator shows ₹0 subsidy for them. Businesses can instead claim accelerated depreciation."
+ },
+ {
+  "id": "b29c320bb1",
+  "kind": "ld",
+  "en": "Can I use this solar calculator for my state?"
+ },
+ {
+  "id": "65d2819cb8",
+  "kind": "ld",
+  "en": "Yes. Choose your state in step 2 and the calculator fills in that state's domestic tariff and solar buyback rate, and uses its peak sun hours, which run from 4.5 a day in Kerala and West Bengal to 6.5 in Rajasthan. You can overwrite the tariff and buyback rate with the figures on your own bill. The same 300 units a month needs about 1.6 kW of solar in Rajasthan but 2.3 kW in Kerala, and a 3 kW system pays back in about 4.5 years in Rajasthan against 9.3 years in Goa, where power is cheapest. Each state page links to this calculator with the state already selected, and the state payback table compares all 22."
+ },
+ {
+  "id": "4c1ef98632",
+  "kind": "ld",
+  "en": "Does the calculator include state solar subsidies?"
+ },
+ {
+  "id": "82f7faa65f",
+  "kind": "ld",
+  "en": "No. It applies only the central PM Surya Ghar subsidy: ₹30,000 per kW for the first 2 kW and ₹18,000 for the third, up to ₹78,000 for a home. State top-ups, which Delhi, Uttar Pradesh, Gujarat, Maharashtra and Rajasthan pay to some homes, are not added, so your net cost and payback there can be lower than shown. In special category states such as Assam, Himachal Pradesh and Uttarakhand the central subsidy is 10% higher, up to ₹85,800, but the calculator uses the general rate in every state. The quick solar subsidy calculator works out the central amount for any size and for special category states."
+ },
+ {
+  "id": "4b946c9451",
+  "kind": "ld",
+  "en": "Why is exporting solar power worth less than using it?"
+ },
+ {
+  "id": "c7e65e9612",
+  "kind": "ld",
+  "en": "Under net metering, your DISCOM credits exported units at a buyback rate that is usually ₹2–3.5 per unit, well below the ₹4–7.5 you pay for grid power. Every unit you use yourself is worth your full tariff. That is why shifting loads such as washing, water heating or EV charging to daytime often improves returns more than adding panels."
+ },
+ {
+  "id": "b0604ab402",
+  "kind": "ld",
+  "en": "How much roof space do I need for solar panels?"
+ },
+ {
+  "id": "f9943650c9",
+  "kind": "ld",
+  "en": "The panels themselves take about 55 sq ft per kW with Mono PERC (about 50 sq ft with TOPCon, 67 sq ft with polycrystalline). Including walkways and spacing to avoid shading, plan for roughly 80–100 sq ft of shadow-free roof per kW. A typical 3 kW home system therefore needs about 240–300 sq ft."
+ },
+ {
+  "id": "f23040ebd7",
+  "kind": "ld",
+  "en": "How accurate is this solar panel cost calculator?"
+ },
+ {
+  "id": "e0eafaf7d4",
+  "kind": "ld",
+  "en": "It is designed for a realistic first estimate, not a binding quote. Sizing and generation use state-level sunshine data and a standard loss factor, while costs use national benchmark rates. Your actual quote depends on roof type, cable runs, panel and inverter brand, and local DISCOM charges. Use the estimate to judge whether quotes are in the right range."
+ },
+ {
+  "id": "67a6dc760e",
+  "kind": "attr",
+  "en": "SolarSense India"
+ },
+ {
+  "id": "3e19e73462",
+  "kind": "html",
+  "en": "Solar Calculator India: Rooftop Solar Cost, Subsidy &amp; Payback"
+ },
+ {
+  "id": "2210ae2d6e",
+  "kind": "html",
+  "en": "Estimate the right system size, installed cost after the <a href=\"subsidy.html\">PM Surya Ghar subsidy</a>, monthly savings and payback period for your home or business. Pick on-grid, off-grid or surplus-space solar below — the calculator uses your <a href=\"tariffs/index.html\">state's electricity tariff and buyback rate</a> and runs entirely in your browser."
+ },
+ {
+  "id": "a475e6ab59",
+  "kind": "html",
+  "en": "<span class=\"nn\">Step 1</span>Purchase type"
+ },
+ {
+  "id": "8d3920f7dc",
+  "kind": "html",
+  "en": "<span class=\"nn\">Step 2</span>Configure"
+ },
+ {
+  "id": "ac6d9e0e8b",
+  "kind": "html",
+  "en": "<span class=\"nn\">Step 3</span>Panels"
+ },
+ {
+  "id": "ed67f3e820",
+  "kind": "html",
+  "en": "<span class=\"nn\">Step 4</span>Results"
+ },
+ {
+  "id": "f9a980df0b",
+  "kind": "html",
+  "en": "<span class=\"nn\">Step 5</span>Vendor guide"
+ },
+ {
+  "id": "e528344e26",
+  "kind": "html",
+  "en": "Step One"
+ },
+ {
+  "id": "1d25bc2596",
+  "kind": "html",
+  "en": "What kind of solar setup do you want?"
+ },
+ {
+  "id": "b98be7f25e",
+  "kind": "html",
+  "en": "On-Grid"
+ },
+ {
+  "id": "ffb8ad8c62",
+  "kind": "html",
+  "en": "Stay connected to the grid. Cover your own bill, export the surplus, claim subsidy."
+ },
+ {
+  "id": "80562372ea",
+  "kind": "html",
+  "en": "<b>Cost:</b> ₹55–70k / kWp"
+ },
+ {
+  "id": "915eafe150",
+  "kind": "html",
+  "en": "<b>Subsidy:</b> ✓ Up to ₹78,000"
+ },
+ {
+  "id": "eff8a23d09",
+  "kind": "html",
+  "en": "<b>Backup:</b> ✗ None during outage"
+ },
+ {
+  "id": "530ea7854c",
+  "kind": "html",
+  "en": "Off-Grid"
+ },
+ {
+  "id": "37ad978646",
+  "kind": "html",
+  "en": "Fully independent with battery storage. Works through outages, no DISCOM needed."
+ },
+ {
+  "id": "3a2564afe8",
+  "kind": "html",
+  "en": "<b>Cost:</b> ₹95–140k / kWp"
+ },
+ {
+  "id": "9746ffb253",
+  "kind": "html",
+  "en": "<b>Subsidy:</b> ✗ Not eligible"
+ },
+ {
+  "id": "51526fcd7f",
+  "kind": "html",
+  "en": "<b>Backup:</b> ✓ Full autonomy"
+ },
+ {
+  "id": "4502c8738a",
+  "kind": "html",
+  "en": "Earn from Surplus Space"
+ },
+ {
+  "id": "c20bc2dd9c",
+  "kind": "html",
+  "en": "You have spare rooftop, terrace, or land. Oversize the system and sell what you don't use."
+ },
+ {
+  "id": "4847fa2958",
+  "kind": "html",
+  "en": "<b>Cost:</b> ₹50–65k / kWp"
+ },
+ {
+  "id": "2cf4931b0c",
+  "kind": "html",
+  "en": "<b>Start from:</b> 500 sq ft"
+ },
+ {
+  "id": "020a8cd72c",
+  "kind": "html",
+  "en": "<b>Return:</b> 10–16% yield"
+ },
+ {
+  "id": "57414fd701",
+  "kind": "html",
+  "en": "Not sure which? Read these first"
+ },
+ {
+  "id": "dd96e4aae7",
+  "kind": "html",
+  "en": "What is an On-Grid system?"
+ },
+ {
+  "id": "39d8a22dc0",
+  "kind": "html",
+  "en": "Most common choice for Indian homes · subsidy eligible"
+ },
+ {
+  "id": "816f8eaeb0",
+  "kind": "html",
+  "en": "An <strong>on-grid (grid-tied)</strong> system connects your panels directly to the utility grid through a bi-directional meter. There are no batteries. When your panels produce more than you consume, the excess flows back to the grid and your meter runs backwards."
+ },
+ {
+  "id": "9aa4802eba",
+  "kind": "html",
+  "en": "<strong>How the money works:</strong> Under net metering you're billed only on <em>net</em> consumption. Generate 400 units, use 300, and you pay for zero while carrying a 100-unit credit. Some states pay cash for surplus at a buyback rate (₹2–3.5/kWh); others only offset your bill."
+ },
+ {
+  "id": "96753325c9",
+  "kind": "html",
+  "en": "<strong>Where it wins:</strong>"
+ },
+ {
+  "id": "4b54f80265",
+  "kind": "html",
+  "en": "Cheapest per kWp — no battery, which is 40–50% of an off-grid system"
+ },
+ {
+  "id": "9b07c82d2f",
+  "kind": "html",
+  "en": "Only configuration eligible for the <strong>PM Surya Ghar subsidy</strong> (up to ₹78,000)"
+ },
+ {
+  "id": "e343833167",
+  "kind": "html",
+  "en": "Lowest maintenance — no battery replacement every 5–8 years"
+ },
+ {
+  "id": "13064ffab7",
+  "kind": "html",
+  "en": "Payback typically 3–5 years in high-tariff states"
+ },
+ {
+  "id": "46a789a794",
+  "kind": "html",
+  "en": "<strong>The catch:</strong> During a grid outage an on-grid inverter <em>shuts down automatically</em> — even in bright sunlight. This is mandatory anti-islanding safety so linemen repairing the grid aren't electrocuted by your exported power. If you have 4+ hour daily outages, that's a real problem."
+ },
+ {
+  "id": "7877b9e578",
+  "kind": "html",
+  "en": "<strong>Best for:</strong> Urban and semi-urban homes with reliable grid supply and high bills. Under 2 hours of daily outage? This is almost always right."
+ },
+ {
+  "id": "6c481a81d0",
+  "kind": "html",
+  "en": "What is an Off-Grid system?"
+ },
+ {
+  "id": "33cacab450",
+  "kind": "html",
+  "en": "Full independence · battery storage · no subsidy"
+ },
+ {
+  "id": "5bf199959d",
+  "kind": "html",
+  "en": "An <strong>off-grid</strong> system is self-contained. Panels charge a battery bank during the day; the battery powers your home at night and through outages. You're either not connected to the DISCOM at all, or you keep the connection purely as backup."
+ },
+ {
+  "id": "f82b708f95",
+  "kind": "html",
+  "en": "<strong>How the money works:</strong> You're not selling anything. Your return is the electricity bill you avoid entirely, plus the diesel generator you stop running. In areas with 6+ hours of daily load-shedding, DG fuel savings alone often justify the system."
+ },
+ {
+  "id": "d567d08e57",
+  "kind": "html",
+  "en": "Works through blackouts — the single biggest reason people go off-grid"
+ },
+ {
+  "id": "2f1a2f55d4",
+  "kind": "html",
+  "en": "No DISCOM paperwork, no net metering application, no approval wait"
+ },
+ {
+  "id": "f95fc23b7e",
+  "kind": "html",
+  "en": "Essential for remote sites: farmhouses, hill stations, telecom towers"
+ },
+ {
+  "id": "6680433e2d",
+  "kind": "html",
+  "en": "Replaces diesel generators, which now cost roughly ₹24–32 per unit in fuel alone"
+ },
+ {
+  "id": "bafecee944",
+  "kind": "html",
+  "en": "<strong>The catch:</strong> Batteries are expensive and they die. Lead-acid lasts 4–6 years; lithium (LFP) lasts 10–15 but costs 2.5× upfront. Budget for a full replacement in year 6 with lead-acid. There is also <strong>no PM Surya Ghar subsidy</strong> for off-grid residential — the scheme requires grid connection and net metering."
+ },
+ {
+  "id": "234130ab29",
+  "kind": "html",
+  "en": "<strong>Sizing is different:</strong> You size for your worst day, not your average. Two consecutive cloudy days with no grid means the battery carries the whole load. Off-grid systems run 30–50% oversized versus on-grid."
+ },
+ {
+  "id": "82465d2c64",
+  "kind": "html",
+  "en": "<strong>Best for:</strong> Rural homes, farmhouses, 4+ hours of daily outage, or anyone who cannot tolerate a power cut."
+ },
+ {
+  "id": "6b01293022",
+  "kind": "html",
+  "en": "What about Hybrid systems?"
+ },
+ {
+  "id": "84c63c6930",
+  "kind": "html",
+  "en": "Best of both · partial subsidy in some states"
+ },
+ {
+  "id": "40b8d042ae",
+  "kind": "html",
+  "en": "A <strong>hybrid</strong> system is grid-tied <em>with</em> a battery. It exports surplus like on-grid, but keeps a small battery (2–5 kWh) to run essential loads during outages — lights, fans, fridge, router."
+ },
+ {
+  "id": "893948c14c",
+  "kind": "html",
+  "en": "The battery is deliberately undersized. You aren't trying to run the AC through a 6-hour cut; you're keeping the fridge cold and the lights on. That keeps cost far below true off-grid."
+ },
+ {
+  "id": "e012c7eaeb",
+  "kind": "html",
+  "en": "<strong>Subsidy nuance:</strong> Several DISCOMs let the <em>solar portion</em> claim PM Surya Ghar subsidy as long as export capability and a net meter are installed. The battery is never subsidised. Rules vary — confirm before assuming."
+ },
+ {
+  "id": "e3b85b7415",
+  "kind": "html",
+  "en": "<strong>Best for:</strong> Urban homes with occasional but disruptive outages, home offices, medical equipment. Costs roughly 1.5–1.7× an equivalent on-grid system."
+ },
+ {
+  "id": "cda99bb8e9",
+  "kind": "html",
+  "en": "Configure this by choosing <strong>On-Grid</strong> and enabling battery backup in Step 2."
+ },
+ {
+  "id": "b44e822c55",
+  "kind": "html",
+  "en": "Earning from surplus space"
+ },
+ {
+  "id": "1e589613e4",
+  "kind": "html",
+  "en": "Spare terrace, warehouse roof, or a plot of land"
+ },
+ {
+  "id": "9d1c236642",
+  "kind": "html",
+  "en": "This is for people who have <strong>more space than they need power</strong>. A big terrace, a warehouse roof, a shed, half an acre of unused land behind the house. Instead of sizing solar to your own bill, you fill the space and sell the surplus."
+ },
+ {
+  "id": "c112469da8",
+  "kind": "html",
+  "en": "<strong>The core idea:</strong> Your own consumption might need 3 kWp. But you have room for 12 kWp. Those extra 9 kWp generate power you'll never use — so it goes to the grid, and the DISCOM pays you for it."
+ },
+ {
+  "id": "ba614987b2",
+  "kind": "html",
+  "en": "<strong>What you actually earn:</strong> Self-consumed units are worth your full tariff (₹5–7.5/kWh) because you avoid buying them. Exported units earn the buyback rate (₹2–3.5/kWh), which is always lower. So the economics are strongest when you use as much as you can and sell the remainder."
+ },
+ {
+  "id": "ebb7d9ec94",
+  "kind": "html",
+  "en": "<strong>Three practical scales:</strong>"
+ },
+ {
+  "id": "2d1e3ceb46",
+  "kind": "html",
+  "en": "<strong>Spare rooftop (500–1,500 sq ft):</strong> 5–15 kWp. Still residential. PM Surya Ghar: max ₹78,000 central subsidy regardless of size. Same installer and paperwork as a standard home system."
+ },
+ {
+  "id": "ff2955124e",
+  "kind": "html",
+  "en": "<strong>Warehouse / commercial roof (2,000–10,000 sq ft):</strong> 20–100 kWp. Crosses into commercial net metering. No residential subsidy, but accelerated depreciation gives a tax benefit if you have business income. A shop or small office on a 3–10 kW connection can use this mode too: enter your sanctioned load and set the export cap to 100%. <a href=\"guides/commercial-rooftop-solar.html#shops-small-offices\">See 3–10 kW shop sizes, costs and payback</a>."
+ },
+ {
+  "id": "b2903a1513",
+  "kind": "html",
+  "en": "<strong>Small ground mount (0.25–2 acres):</strong> 50–400 kWp. Needs land conversion and a proper DISCOM application. This is where it becomes a genuine business rather than a bill-offset."
+ },
+ {
+  "id": "0eae9f5b6f",
+  "kind": "html",
+  "en": "<strong>The three real constraints:</strong>"
+ },
+ {
+  "id": "5b2ab922fb",
+  "kind": "html",
+  "en": "<strong>Sanctioned load cap.</strong> Under the national rules, net metering is allowed up to your sanctioned load (and at most 500 kW), and most states follow that; a few DISCOMs set their own limits. If your connection is 5 kW, you may not be allowed to install 15 kWp without upgrading the connection. <em>Check this first — it kills more projects than cost does.</em>"
+ },
+ {
+  "id": "9e3f60674e",
+  "kind": "html",
+  "en": "<strong>Subsidy ceiling.</strong> PM Surya Ghar is capped at ₹78,000 for any system 3 kW or larger — installing a bigger system gives no additional central subsidy."
+ },
+ {
+  "id": "73d9191da3",
+  "kind": "html",
+  "en": "<strong>Buyback isn't cash everywhere.</strong> Some DISCOMs credit units against future bills rather than paying cash. If you export far more than you consume, those credits may expire unused at year-end."
+ },
+ {
+  "id": "ab083f134f",
+  "kind": "html",
+  "en": "<strong>Realistic returns:</strong> A 10 kWp rooftop in Delhi (₹7/kWh) on a home using about 600 units a month self-uses about 47% of its output and, in this calculator, returns about 16% in the first year and pays back in about 6.3 years. Push self-consumption higher (run the AC, charge an EV during the day) and it improves sharply; export most of it and the yield falls towards 10–13%. <a href=\"guides/surplus-space.html\">Worked tables for 5–20 kW and 10 states</a>."
+ },
+ {
+  "id": "f290ccb296",
+  "kind": "html",
+  "en": "<strong>Best for:</strong> Homeowners with large terraces, small businesses with warehouse roofs, or anyone sitting on an idle plot near an existing electricity connection."
+ },
+ {
+  "id": "b3cc369bee",
+  "kind": "html",
+  "en": "Side-by-side comparison"
+ },
+ {
+  "id": "c8455ac655",
+  "kind": "html",
+  "en": "All figures for a typical residential setup, 2025 prices."
+ },
+ {
+  "id": "14ae0793a8",
+  "kind": "html",
+  "en": "Surplus Space"
+ },
+ {
+  "id": "bacac6d3cc",
+  "kind": "html",
+  "en": "Sized to"
+ },
+ {
+  "id": "7d9fa1359d",
+  "kind": "html",
+  "en": "Your consumption"
+ },
+ {
+  "id": "2e885a6729",
+  "kind": "html",
+  "en": "Your worst day"
+ },
+ {
+  "id": "7787299a40",
+  "kind": "html",
+  "en": "Your available space"
+ },
+ {
+  "id": "eb919c65b3",
+  "kind": "html",
+  "en": "Battery required"
+ },
+ {
+  "id": "1f8441ab64",
+  "kind": "html",
+  "en": "No"
+ },
+ {
+  "id": "ef3ae3d2de",
+  "kind": "html",
+  "en": "Yes"
+ },
+ {
+  "id": "269f007d46",
+  "kind": "html",
+  "en": "Cost per kWp"
+ },
+ {
+  "id": "c4eac6f628",
+  "kind": "html",
+  "en": "₹50–65k <small>(scale discount)</small>"
+ },
+ {
+  "id": "57cbf97ffc",
+  "kind": "html",
+  "en": "PM Surya Ghar subsidy"
+ },
+ {
+  "id": "a04292274e",
+  "kind": "html",
+  "en": "✓ Max ₹78,000"
+ },
+ {
+  "id": "39a67ebde8",
+  "kind": "html",
+  "en": "✗ Not eligible"
+ },
+ {
+  "id": "177a025cae",
+  "kind": "html",
+  "en": "✓ Max ₹78,000 (≥3kWp)"
+ },
+ {
+  "id": "7e305f57ca",
+  "kind": "html",
+  "en": "Works during blackout"
+ },
+ {
+  "id": "c402c1214d",
+  "kind": "html",
+  "en": "✗ Auto shutdown"
+ },
+ {
+  "id": "8d77e102a4",
+  "kind": "html",
+  "en": "✓ Full backup"
+ },
+ {
+  "id": "9aa9dfd630",
+  "kind": "html",
+  "en": "Sell power back"
+ },
+ {
+  "id": "9f06d44fbc",
+  "kind": "html",
+  "en": "✓ Small surplus"
+ },
+ {
+  "id": "fc225e2a2f",
+  "kind": "html",
+  "en": "✗ No export"
+ },
+ {
+  "id": "6d5a3988b6",
+  "kind": "html",
+  "en": "✓ Primary income"
+ },
+ {
+  "id": "aba394dfcc",
+  "kind": "html",
+  "en": "Typical payback"
+ },
+ {
+  "id": "5dd5f012be",
+  "kind": "html",
+  "en": "3–5 yrs"
+ },
+ {
+  "id": "013e24d9ff",
+  "kind": "html",
+  "en": "6–9 yrs"
+ },
+ {
+  "id": "e07369b41b",
+  "kind": "html",
+  "en": "5–7 yrs"
+ },
+ {
+  "id": "0d77b0f858",
+  "kind": "html",
+  "en": "Maintenance"
+ },
+ {
+  "id": "a63c970d79",
+  "kind": "html",
+  "en": "Low"
+ },
+ {
+  "id": "93f54012b0",
+  "kind": "html",
+  "en": "Medium <small>(battery swap yr 6)</small>"
+ },
+ {
+  "id": "6a148d9baf",
+  "kind": "html",
+  "en": "Low–Medium"
+ },
+ {
+  "id": "4d039aa35d",
+  "kind": "html",
+  "en": "DISCOM approval"
+ },
+ {
+  "id": "4da5a5601d",
+  "kind": "html",
+  "en": "Required"
+ },
+ {
+  "id": "ae6d49f902",
+  "kind": "html",
+  "en": "Not needed"
+ },
+ {
+  "id": "d927104f16",
+  "kind": "html",
+  "en": "Required + load check"
+ },
+ {
+  "id": "e5e7944846",
+  "kind": "html",
+  "en": "Main constraint"
+ },
+ {
+  "id": "8636123d1a",
+  "kind": "html",
+  "en": "Your bill size"
+ },
+ {
+  "id": "13e683c43f",
+  "kind": "html",
+  "en": "Battery cost"
+ },
+ {
+  "id": "e937fe174d",
+  "kind": "html",
+  "en": "Sanctioned load cap"
+ },
+ {
+  "id": "bb97a1d65e",
+  "kind": "html",
+  "en": "Best for"
+ },
+ {
+  "id": "ca800ab47f",
+  "kind": "html",
+  "en": "Urban homes, stable grid"
+ },
+ {
+  "id": "4df69a44c9",
+  "kind": "html",
+  "en": "Rural, outage-prone"
+ },
+ {
+  "id": "617b133c60",
+  "kind": "html",
+  "en": "Big terraces, sheds, plots"
+ },
+ {
+  "id": "4a0c3d9ef6",
+  "kind": "html",
+  "en": "Select a purchase type to continue →"
+ },
+ {
+  "id": "b01590926c",
+  "kind": "html",
+  "en": "Step Two"
+ },
+ {
+  "id": "cb622c91df",
+  "kind": "html",
+  "en": "Configure your system"
+ },
+ {
+  "id": "aa55d72d43",
+  "kind": "html",
+  "en": "Location &amp; tariff"
+ },
+ {
+  "id": "d248ad75f2",
+  "kind": "html",
+  "en": "State"
+ },
+ {
+  "id": "1f6547fdd4",
+  "kind": "html",
+  "en": "Select state…"
+ },
+ {
+  "id": "563c5f272f",
+  "kind": "html",
+  "en": "Electricity tariff (₹/kWh)"
+ },
+ {
+  "id": "ec1e1d2059",
+  "kind": "html",
+  "en": "Export / buyback rate (₹/kWh)"
+ },
+ {
+  "id": "72cab59ede",
+  "kind": "html",
+  "en": "Sanctioned load (kW) <span style=\"font-weight:400;color:var(--tx3)\">from your bill</span>"
+ },
+ {
+  "id": "94e9302cff",
+  "kind": "html",
+  "en": "How would you like to calculate?"
+ },
+ {
+  "id": "57b2858788",
+  "kind": "html",
+  "en": "⚙️ By Appliances"
+ },
+ {
+  "id": "a63c0d7a0f",
+  "kind": "html",
+  "en": "List what you own. Most accurate for sizing."
+ },
+ {
+  "id": "df3c727cda",
+  "kind": "html",
+  "en": "₹ By Monthly Bill"
+ },
+ {
+  "id": "5419fb71d1",
+  "kind": "html",
+  "en": "Enter your average bill amount or units."
+ },
+ {
+  "id": "a71f7be5be",
+  "kind": "html",
+  "en": "Average monthly bill (₹)"
+ },
+ {
+  "id": "6b983d0079",
+  "kind": "html",
+  "en": "— or — monthly units (kWh)"
+ },
+ {
+  "id": "103783724f",
+  "kind": "html",
+  "en": "Enter your bill or units to estimate daily load."
+ },
+ {
+  "id": "ff45b5b1d7",
+  "kind": "html",
+  "en": "Your appliances"
+ },
+ {
+  "id": "2ad4dc42e3",
+  "kind": "html",
+  "en": "Set quantity, daily hours, and wattage. Click ✕ to skip any item."
+ },
+ {
+  "id": "f4a0ec594f",
+  "kind": "html",
+  "en": "✎ Watts column is editable"
+ },
+ {
+  "id": "94022cc376",
+  "kind": "html",
+  "en": "Appliance"
+ },
+ {
+  "id": "ea7900b9d2",
+  "kind": "html",
+  "en": "Qty"
+ },
+ {
+  "id": "c17177b746",
+  "kind": "html",
+  "en": "Hrs/day"
+ },
+ {
+  "id": "f806ce7e53",
+  "kind": "html",
+  "en": "Watts ✎"
+ },
+ {
+  "id": "57b477d2f4",
+  "kind": "html",
+  "en": "Off"
+ },
+ {
+  "id": "a05f5be0e0",
+  "kind": "html",
+  "en": "+ Add custom appliance"
+ },
+ {
+  "id": "a967d73a4c",
+  "kind": "html",
+  "en": "Options"
+ },
+ {
+  "id": "332119d118",
+  "kind": "html",
+  "en": "Exclude high-powered appliances"
+ },
+ {
+  "id": "3dc1e1c37f",
+  "kind": "html",
+  "en": "ACs, geysers, OTG, EV charger — let the grid handle these"
+ },
+ {
+  "id": "30763ba447",
+  "kind": "html",
+  "en": "Add battery backup (hybrid)"
+ },
+ {
+  "id": "c25faaa26c",
+  "kind": "html",
+  "en": "Keeps essentials running during outages. Adds ~60% to cost."
+ },
+ {
+  "id": "be119e90a3",
+  "kind": "html",
+  "en": "Off-grid battery sizing"
+ },
+ {
+  "id": "710296831d",
+  "kind": "html",
+  "en": "Days of autonomy"
+ },
+ {
+  "id": "188ad04334",
+  "kind": "html",
+  "en": "1 day — minimum, sunny climates"
+ },
+ {
+  "id": "08ecfbd1fd",
+  "kind": "html",
+  "en": "1.5 days — recommended"
+ },
+ {
+  "id": "004ce4621c",
+  "kind": "html",
+  "en": "2 days — monsoon-safe"
+ },
+ {
+  "id": "2aa1a3e7e7",
+  "kind": "html",
+  "en": "3 days — remote / critical"
+ },
+ {
+  "id": "3a9b87b874",
+  "kind": "html",
+  "en": "Battery chemistry"
+ },
+ {
+  "id": "c86e694f53",
+  "kind": "html",
+  "en": "Lead-acid tubular — ₹12k/kWh, 5 yr life"
+ },
+ {
+  "id": "d6030814f4",
+  "kind": "html",
+  "en": "Lithium LFP — ₹28k/kWh, 12 yr life"
+ },
+ {
+  "id": "96dabb8a46",
+  "kind": "html",
+  "en": "Lithium premium — ₹38k/kWh, 15 yr life"
+ },
+ {
+  "id": "4be4e551a7",
+  "kind": "html",
+  "en": "<strong>Why autonomy matters:</strong> Off-grid systems must survive consecutive cloudy days with zero grid backup. 1.5 days is the practical minimum for most of India; monsoon-heavy regions like Kerala and coastal Karnataka should use 2–3 days."
+ },
+ {
+  "id": "cea65f5b7b",
+  "kind": "html",
+  "en": "What kind of space do you have?"
+ },
+ {
+  "id": "80c02b504d",
+  "kind": "html",
+  "en": "🏠 Spare rooftop"
+ },
+ {
+  "id": "da4fba0a15",
+  "kind": "html",
+  "en": "500 – 1,500 sq ft · 5–15 kWp"
+ },
+ {
+  "id": "69da9691c9",
+  "kind": "html",
+  "en": "Large terrace on a home. Residential tariff. PM Surya Ghar subsidy: max ₹78,000."
+ },
+ {
+  "id": "3c7bb1cc3f",
+  "kind": "html",
+  "en": "🏢 Commercial roof"
+ },
+ {
+  "id": "d4200f2510",
+  "kind": "html",
+  "en": "2,000 – 10,000 sq ft · 20–100 kWp"
+ },
+ {
+  "id": "9a7429860b",
+  "kind": "html",
+  "en": "Warehouse, shop, factory shed. No subsidy, but accelerated depreciation."
+ },
+ {
+  "id": "7b1a286c3e",
+  "kind": "html",
+  "en": "🌾 Small ground mount"
+ },
+ {
+  "id": "05a456e2d4",
+  "kind": "html",
+  "en": "0.25 – 2 acres · 50–400 kWp"
+ },
+ {
+  "id": "f348cda038",
+  "kind": "html",
+  "en": "Idle plot. Needs land conversion + full DISCOM application."
+ },
+ {
+  "id": "35aecc35be",
+  "kind": "html",
+  "en": "Your space"
+ },
+ {
+  "id": "eb9dcd67b6",
+  "kind": "html",
+  "en": "Available shadow-free area (sq ft)"
+ },
+ {
+  "id": "aa3b9f8fbc",
+  "kind": "html",
+  "en": "Your own daily consumption (kWh)"
+ },
+ {
+  "id": "f9df96be60",
+  "kind": "html",
+  "en": "Monthly bill ÷ tariff ÷ 30. Units you consume are worth more than units you sell."
+ },
+ {
+  "id": "630eb0a44e",
+  "kind": "html",
+  "en": "Grid connection"
+ },
+ {
+  "id": "ca75b8c9ea",
+  "kind": "html",
+  "en": "Sanctioned load (kW) <span style=\"font-weight:400;color:var(--tx3)\">check your bill</span>"
+ },
+ {
+  "id": "4f2e418ab6",
+  "kind": "html",
+  "en": "State export cap (% of sanctioned load)"
+ },
+ {
+  "id": "ebb90f5530",
+  "kind": "html",
+  "en": "100% — conservative (most states)"
+ },
+ {
+  "id": "0095347d49",
+  "kind": "html",
+  "en": "150% — common allowance"
+ },
+ {
+  "id": "faa50085c8",
+  "kind": "html",
+  "en": "200% — liberal (select DISCOMs)"
+ },
+ {
+  "id": "f7e2fba2ba",
+  "kind": "html",
+  "en": "No cap — ground mount / open access"
+ },
+ {
+  "id": "7f2c69a9bc",
+  "kind": "html",
+  "en": "Self-consumption"
+ },
+ {
+  "id": "44940a62e6",
+  "kind": "html",
+  "en": "How much of your generation will you use yourself? <strong id=\"selfLbl\">—</strong>"
+ },
+ {
+  "id": "394129dc81",
+  "kind": "html",
+  "en": "Continue to panels →"
+ },
+ {
+  "id": "967c59bc1e",
+  "kind": "html",
+  "en": "← Back to purchase type"
+ },
+ {
+  "id": "1203d7cfa7",
+  "kind": "html",
+  "en": "Step Three"
+ },
+ {
+  "id": "f37b083a6e",
+  "kind": "html",
+  "en": "Choose your panel technology"
+ },
+ {
+  "id": "f736818885",
+  "kind": "html",
+  "en": "Panel type"
+ },
+ {
+  "id": "5afe171c97",
+  "kind": "html",
+  "en": "Higher efficiency means less area for the same output — matters most when space is tight."
+ },
+ {
+  "id": "770c671376",
+  "kind": "html",
+  "en": "Does it fit your roof?"
+ },
+ {
+  "id": "bea65c438c",
+  "kind": "html",
+  "en": "See results →"
+ },
+ {
+  "id": "428d0d2bfe",
+  "kind": "html",
+  "en": "← Back to configure"
+ },
+ {
+  "id": "03f8c075ba",
+  "kind": "html",
+  "en": "Step Four"
+ },
+ {
+  "id": "744c6ac1b3",
+  "kind": "html",
+  "en": "Your system"
+ },
+ {
+  "id": "5b30f7fcb8",
+  "kind": "html",
+  "en": "Cost breakdown"
+ },
+ {
+  "id": "95b4e8b0dc",
+  "kind": "html",
+  "en": "Itemised — every component and what it costs."
+ },
+ {
+  "id": "b3463ea226",
+  "kind": "html",
+  "en": "Savings &amp; payback"
+ },
+ {
+  "id": "51f66f8dcb",
+  "kind": "html",
+  "en": "Energy split"
+ },
+ {
+  "id": "8d57296ca4",
+  "kind": "html",
+  "en": "Generation pattern"
+ },
+ {
+  "id": "3d8f5a2015",
+  "kind": "html",
+  "en": "Monthly output based on your location's irradiance profile."
+ },
+ {
+  "id": "8e79470533",
+  "kind": "html",
+  "en": "Environmental impact"
+ },
+ {
+  "id": "b45de92a7b",
+  "kind": "html",
+  "en": "CO₂ emissions mitigated (25 yrs)"
+ },
+ {
+  "id": "ed0b22a283",
+  "kind": "html",
+  "en": "Trees planted equivalent"
+ },
+ {
+  "id": "5b7cefbcad",
+  "kind": "html",
+  "en": "Where your money comes from"
+ },
+ {
+  "id": "8edfef58c3",
+  "kind": "html",
+  "en": "Self-consumed units avoid your tariff. Exported units earn the buyback rate — always lower."
+ },
+ {
+  "id": "b91dfcc695",
+  "kind": "html",
+  "en": "Returns"
+ },
+ {
+  "id": "690a4e61f2",
+  "kind": "html",
+  "en": "25-year cumulative earnings"
+ },
+ {
+  "id": "b757e2736a",
+  "kind": "html",
+  "en": "Assumes panel degradation and 3% annual tariff escalation. Bar height = cumulative net position."
+ },
+ {
+  "id": "adc69cce50",
+  "kind": "html",
+  "en": "<span>Yr 1</span><span>Yr 13</span><span>Yr 25</span>"
+ },
+ {
+  "id": "dcc1c13da9",
+  "kind": "html",
+  "en": "CO₂ mitigated (25 yrs)"
+ },
+ {
+  "id": "512fce944b",
+  "kind": "html",
+  "en": "The computation is indicative in nature. Generation and financial savings may vary based on actual solar irradiation, panel efficiency, shading, and local grid conditions. Subsidy amounts are as per PM Surya Ghar Muft Bijli Yojana guidelines for residential consumers and are subject to change. Export caps and buyback rates vary by DISCOM. Consult a certified solar advisor for a precise assessment."
+ },
+ {
+  "id": "cfc3da3b65",
+  "kind": "html",
+  "en": "Optional"
+ },
+ {
+  "id": "c92191a841",
+  "kind": "html",
+  "en": "Want 3 free quotes from verified installers?"
+ },
+ {
+  "id": "6e4870296e",
+  "kind": "html",
+  "en": "We'll share your estimate with MNRE-empanelled installers in your area. They'll contact you with no-obligation quotes. Free, and entirely up to you."
+ },
+ {
+  "id": "bebf99b878",
+  "kind": "html",
+  "en": "Your name"
+ },
+ {
+  "id": "ac3a6c9b9c",
+  "kind": "attr",
+  "en": "Full name"
+ },
+ {
+  "id": "e49aa1d883",
+  "kind": "html",
+  "en": "Phone (WhatsApp)"
+ },
+ {
+  "id": "752ade8aac",
+  "kind": "attr",
+  "en": "10-digit mobile"
+ },
+ {
+  "id": "8b83f06ba3",
+  "kind": "html",
+  "en": "Pincode"
+ },
+ {
+  "id": "abf6df0bb8",
+  "kind": "attr",
+  "en": "6-digit pincode"
+ },
+ {
+  "id": "420d07db93",
+  "kind": "html",
+  "en": "<input type=\"checkbox\" id=\"ldConsent\">\n        <span>I agree to be contacted by solar installers about my estimate. I understand SolarSense will share my details with its installer partners. <a href=\"privacy.html\" target=\"_blank\" style=\"color:var(--green-dk)\">Privacy policy</a>.</span>"
+ },
+ {
+  "id": "70f438984d",
+  "kind": "html",
+  "en": "Get my free quotes →"
+ },
+ {
+  "id": "8a24d310a7",
+  "kind": "html",
+  "en": "🔒 Your details are only shared with installers you're matched to. No spam, no resale to third parties."
+ },
+ {
+  "id": "8e7026a7d7",
+  "kind": "html",
+  "en": "You're all set!"
+ },
+ {
+  "id": "b71762b4f7",
+  "kind": "html",
+  "en": "Verified installers in your area will reach out shortly with free quotes. In the meantime, here's what to look for in a good vendor →"
+ },
+ {
+  "id": "9b7102cfcf",
+  "kind": "html",
+  "en": "⬇ Download my report (PDF)"
+ },
+ {
+  "id": "b2526454ab",
+  "kind": "html",
+  "en": "See vendor guide →"
+ },
+ {
+  "id": "720212898e",
+  "kind": "html",
+  "en": "← Back to panels"
+ },
+ {
+  "id": "10e5d71d9e",
+  "kind": "html",
+  "en": "Step Five"
+ },
+ {
+  "id": "7d28b9f46c",
+  "kind": "html",
+  "en": "What kind of vendor to look for"
+ },
+ {
+  "id": "4acc54d091",
+  "kind": "html",
+  "en": "Your configuration"
+ },
+ {
+  "id": "417b7de730",
+  "kind": "html",
+  "en": "<a id=\"quoteCta\" href=\"#leadCard\" onclick=\"go(3);setTimeout(()=>document.getElementById('leadCard').scrollIntoView({behavior:'smooth'}),60);return false;\" style=\"display:block;text-align:center;background:linear-gradient(135deg,#1d9e75,#0f6e56);color:#fff;font-weight:700;font-size:15px;padding:15px 20px;border-radius:12px;text-decoration:none;margin-bottom:16px;box-shadow:0 4px 14px rgba(29,158,117,.25);cursor:pointer\">\n    ⚡ Get free quotes from verified installers →\n  </a>"
+ },
+ {
+  "id": "56b82d1570",
+  "kind": "html",
+  "en": "Questions to ask every vendor"
+ },
+ {
+  "id": "66a8dfab5b",
+  "kind": "html",
+  "en": "Get quotes from at least 3. Prices vary 15–25% across regions."
+ },
+ {
+  "id": "80e5cfa9f0",
+  "kind": "html",
+  "en": "← Back to results"
+ },
+ {
+  "id": "cb3d272017",
+  "kind": "html",
+  "en": "Start over"
+ },
+ {
+  "id": "94d0d4b5c8",
+  "kind": "html",
+  "en": "How this solar calculator works"
+ },
+ {
+  "id": "88e5707f83",
+  "kind": "html",
+  "en": "Every number above is worked out in your browser from a handful of transparent assumptions. Here is exactly what the rooftop solar calculator does with your inputs, so you can check it against any installer's quote."
+ },
+ {
+  "id": "ec5d90e5bd",
+  "kind": "html",
+  "en": "1. Your daily electricity use"
+ },
+ {
+  "id": "ee0ac66cb6",
+  "kind": "html",
+  "en": "In <strong>bill mode</strong>, monthly units are divided by 30 to get kWh per day. If you enter a rupee amount instead, it is first divided by your tariff (₹/kWh) to estimate units. In <strong>appliance mode</strong>, each appliance's watts × quantity × hours per day are added up and divided by 1,000. Appliances you exclude, or high-draw loads you switch off, are left out. The default AC entry (1,500 W for 8 hours) assumes it runs near full power; for a modern 5-star inverter AC about 1,000 W is closer — see <a href=\"guides/solar-for-ac.html\">how much solar you need for an AC</a>."
+ },
+ {
+  "id": "dd16fb39b3",
+  "kind": "html",
+  "en": "2. System size (kWp)"
+ },
+ {
+  "id": "2795e8428c",
+  "kind": "html",
+  "en": "System size = daily use ÷ peak sun hours for your state, rounded up to the next 0.1 kW (minimum 0.5 kW). Peak sun hours range from about 4.5 (Kerala, West Bengal) to 6.5 (Rajasthan); India averages 4.5–5.5. Off-grid systems are oversized by 35% to cover cloudy days and battery charging losses. For surplus space, size is set by your shadow-free area and panel efficiency instead, and capped by your sanctioned load × the DISCOM's permitted percentage."
+ },
+ {
+  "id": "2f9045b9b8",
+  "kind": "html",
+  "en": "3. Generation"
+ },
+ {
+  "id": "83515dffb7",
+  "kind": "html",
+  "en": "Daily generation = kWp × peak sun hours × 0.78. The 0.78 performance ratio accounts for real-world losses from heat, dust, wiring and the inverter. In practice, 1 kW of panels produces about 4 units a day, or roughly 1,400 units a year, at 5 peak sun hours (see <a href=\"guides/solar-generation-per-kw.html\">solar generation per kW by state</a>). Panel area is estimated as kWp × 100 ÷ panel efficiency (in m²), which works out to roughly 55 sq ft of panels per kW for Mono PERC. Leave extra room for walkways and shade-free spacing. For panel counts by monthly usage and state, see <a href=\"guides/how-many-solar-panels.html\">how many solar panels do I need</a>."
+ },
+ {
+  "id": "40a6302eae",
+  "kind": "html",
+  "en": "4. Cost"
+ },
+ {
+  "id": "a015ade26a",
+  "kind": "html",
+  "en": "Installed cost starts from benchmark rates of ₹65,000 per kW for on-grid and ₹52,000 per kW for off-grid (before batteries). These are split into panels (42%), inverter (18% on-grid, 22% off-grid), mounting structure (12%), balance of system such as cables and protection (14%) and installation labour (14%). Panel cost is then adjusted for the technology you choose (TOPCon +22%, bifacial HJT +38%, and so on; see <a href=\"guides/panel-types.html\">solar panel types compared</a> for 2026 market prices), and on-grid systems add ₹8,000 for the net meter. Batteries are priced per kWh of usable storage needed for your days of autonomy. Surplus-space projects use separate per-kW rates, with scale discounts above 25, 50 and 100 kW. Our <a href=\"guides/solar-panel-cost.html\">solar panel cost guide</a> compares these benchmarks with 2026 market quotes for 1–10 kW, and the <a href=\"#cost-by-size\">cost by system size</a> table below shows the calculator's own results for 1, 2, 3, 5 and 10 kW."
+ },
+ {
+  "id": "f75fd51eda",
+  "kind": "html",
+  "en": "5. Subsidy (PM Surya Ghar)"
+ },
+ {
+  "id": "4827ddb32a",
+  "kind": "html",
+  "en": "For residential on-grid systems, the solar subsidy calculator applies the central PM Surya Ghar Muft Bijli Yojana support: <strong>₹30,000 per kW for the first 2 kW, ₹18,000 for the third kW, capped at ₹78,000</strong> for any system of 3 kW or more. In the North-East and hill states (PM Surya Ghar's <a href=\"subsidy.html#special-category\">special category states</a>) the scheme pays 10% more, up to ₹85,800, but the calculator applies the general rates everywhere, so in Assam, Himachal Pradesh and Uttarakhand its subsidy can be up to ₹7,800 low. Off-grid systems and commercial connections receive no residential subsidy. Commercial roofs and ground mounts instead show the year-one tax benefit of 40% accelerated depreciation, assuming a 30% tax rate (our <a href=\"guides/commercial-rooftop-solar.html\">commercial rooftop solar guide</a> covers sizing, ToD tariffs and payback for businesses). See the <a href=\"subsidy.html\">PM Surya Ghar subsidy guide</a> for slab-by-slab examples, a <a href=\"subsidy.html#quick-subsidy-calculator\">quick subsidy calculator</a> (homes and housing societies, general and special category rates) and how to claim it."
+ },
+ {
+  "id": "ab8527a924",
+  "kind": "html",
+  "en": "6. Savings, export income and payback"
+ },
+ {
+  "id": "2908abee69",
+  "kind": "html",
+  "en": "On-grid, the calculator assumes you use 65% of what the panels produce, up to your own consumption, and export the rest. Units you use save your full tariff, while exported units earn only your DISCOM's buyback rate. Valuing every export at the buyback rate is cautious, because under <a href=\"guides/net-metering.html\">net metering</a> exports offset within a billing cycle are worth your full tariff. Tariff and buyback rate are both prefilled from <a href=\"tariffs/index.html\">state-wise electricity tariffs</a> and can be edited. Off-grid savings also include an allowance for generator diesel you no longer buy. Payback = net cost after subsidy ÷ first-year benefit. The surplus-space path also projects 25 years of cash flow with 3% annual tariff growth, panel degradation and 1% yearly maintenance."
+ },
+ {
+  "id": "2baf7e3b7f",
+  "kind": "html",
+  "en": "<strong>What it leaves out:</strong> <a href=\"subsidy.html#state-top-ups\">state top-up subsidies</a> (Delhi, Uttar Pradesh, Gujarat, Maharashtra and Rajasthan pay extra for some homes), loan interest (see the <a href=\"guides/solar-loan-emi.html\">solar loan EMI guide</a>), an inverter replacement during the panels' life and, for home systems, panel degradation (both covered in the <a href=\"guides/solar-payback-roi.html#25-year-savings\">solar payback and ROI guide</a>), roof repairs, and DISCOM fees beyond the meter. Treat the result as a well-informed starting point, compare at least three quotes, and read the <a href=\"guides/on-grid.html\">on-grid solar guide</a> or <a href=\"guides/off-grid.html\">off-grid solar guide</a> before you buy."
+ },
+ {
+  "id": "feceafea9d",
+  "kind": "html",
+  "en": "Rooftop solar cost by system size (calculator estimates)"
+ },
+ {
+  "id": "acf1605e23",
+  "kind": "html",
+  "en": "To see what the solar panel cost calculator gives for the common home sizes without entering anything, here are its on-grid results for a Delhi home (₹7/kWh tariff, ₹3.5/kWh buyback, 5.5 peak sun hours, Mono PERC panels), with each system sized to the monthly units it is meant to cover. The subsidy is the central PM Surya Ghar amount only."
+ },
+ {
+  "id": "37ba509b30",
+  "kind": "html",
+  "en": "System"
+ },
+ {
+  "id": "47e218615f",
+  "kind": "html",
+  "en": "Suits units a month"
+ },
+ {
+  "id": "954ad39813",
+  "kind": "html",
+  "en": "Cost before subsidy"
+ },
+ {
+  "id": "2c07585a43",
+  "kind": "html",
+  "en": "Subsidy"
+ },
+ {
+  "id": "98e128e6d5",
+  "kind": "html",
+  "en": "Cost after subsidy"
+ },
+ {
+  "id": "584afda967",
+  "kind": "html",
+  "en": "Payback"
+ },
+ {
+  "id": "af940617d2",
+  "kind": "html",
+  "en": "1 kW"
+ },
+ {
+  "id": "bf872ad04a",
+  "kind": "html",
+  "en": "5.0 yrs"
+ },
+ {
+  "id": "630abe3505",
+  "kind": "html",
+  "en": "2 kW"
+ },
+ {
+  "id": "a1aacb2498",
+  "kind": "html",
+  "en": "4.5 yrs"
+ },
+ {
+  "id": "7fb83f8b8e",
+  "kind": "html",
+  "en": "3 kW"
+ },
+ {
+  "id": "08578713be",
+  "kind": "html",
+  "en": "4.8 yrs"
+ },
+ {
+  "id": "ac41c67525",
+  "kind": "html",
+  "en": "5 kW"
+ },
+ {
+  "id": "b11450333c",
+  "kind": "html",
+  "en": "5.9 yrs"
+ },
+ {
+  "id": "459bfc648a",
+  "kind": "html",
+  "en": "10 kW"
+ },
+ {
+  "id": "80ff9e6ed6",
+  "kind": "html",
+  "en": "6.7 yrs"
+ },
+ {
+  "id": "04be7bb547",
+  "kind": "html",
+  "en": "Each 1 kW makes about 1,570 units a year here (about 131 a month) and needs roughly 55 sq ft of Mono PERC panels, so a 3 kW system covers about 166 sq ft and a 5 kW system about 276 sq ft before walkways. Payback is shortest at 2–3 kW because the subsidy stops growing at 3 kW; above that, every extra kW is paid for in full. In a state with cheaper power or fewer sun hours the cost is the same but payback is longer: a 3 kW system pays back in about 4.5 years in Rajasthan and 9.3 years in Goa (see the <a href=\"tariffs/index.html#payback-by-state\">payback table for all 22 states</a>). Delhi homes can pay less than shown, because Delhi adds its own <a href=\"subsidy.html#state-top-ups\">state top-up</a> that the calculator leaves out. Typical 2026 market quotes for 1–10 kW are compared with these estimates in the <a href=\"guides/solar-panel-cost.html\">solar panel cost guide</a>, and the <a href=\"guides/solar-payback-roi.html\">payback and ROI guide</a> shows how the return changes with your bill."
+ },
+ {
+  "id": "a53b9ab985",
+  "kind": "html",
+  "en": "Solar calculator FAQ"
+ },
+ {
+  "id": "57186a1303",
+  "kind": "html",
+  "en": "How many kW of solar do I need for a ₹3,000 monthly electricity bill?"
+ },
+ {
+  "id": "b815dba45c",
+  "kind": "html",
+  "en": "At ₹7 per unit, a ₹3,000 bill is about 430 units a month, or 14.3 kWh a day. Divided by Delhi's 5.5 peak sun hours, that is a <strong>2.6–2.7 kW</strong> system (2.6 kW if you enter the rupee amount, 2.7 kW if you enter 430 units, because the result is rounded up to the next 0.1 kW). In a lower-sunshine state with 4.5 hours, it is closer to 3.2 kW. As a rule of thumb, at 5 peak sun hours the calculator sizes about 1 kW for every 150 units of monthly use. Enter your own bill above for your state's figure."
+ },
+ {
+  "id": "b7e24810c1",
+  "kind": "html",
+  "en": "How much does a 3 kW rooftop solar system cost after subsidy?"
+ },
+ {
+  "id": "baed0412cc",
+  "kind": "html",
+  "en": "Using the calculator's benchmark rates, a 3 kW on-grid system costs about <strong>₹2.0–2.1 lakh</strong> before subsidy with polycrystalline or Mono PERC panels, including the net meter. After the ₹78,000 PM Surya Ghar subsidy, you pay roughly <strong>₹1.25–1.32 lakh</strong>. Quotes typically vary 15–25% by city and installer, and premium panels cost more."
+ },
+ {
+  "id": "8fb1f36deb",
+  "kind": "html",
+  "en": "What is the payback period for rooftop solar in India?"
+ },
+ {
+  "id": "73f5c3b181",
+  "kind": "html",
+  "en": "For most homes on grid-connected solar, it is roughly 4–8 years in most states, and up to about 10 years where tariffs are low. For example, the Delhi household above, with a 2.7 kW system costing ₹1.17 lakh after a ₹72,600 subsidy, generates about 4,200 units a year. It saves around ₹24,000 a year in bill savings and export credit, a payback of about <strong>4.8 years</strong>. Higher tariffs, more daytime use and sunnier states all shorten payback. Panels are usually warrantied for 25–30 years, so most of their life is free electricity. The <a href=\"guides/solar-payback-roi.html\">solar payback and ROI guide</a> shows payback and the yearly return by monthly units and by state, and the 25-year savings."
+ },
+ {
+  "id": "03d2d304b1",
+  "kind": "html",
+  "en": "Does the PM Surya Ghar subsidy apply to off-grid or commercial solar?"
+ },
+ {
+  "id": "dd68ef8856",
+  "kind": "html",
+  "en": "No. The PM Surya Ghar subsidy is for grid-connected rooftop systems on residential connections, installed through a vendor registered on the national portal. Off-grid battery systems and commercial or industrial connections are not eligible, so the calculator shows ₹0 subsidy for them. Businesses can instead claim accelerated depreciation."
+ },
+ {
+  "id": "65c2827ba7",
+  "kind": "html",
+  "en": "Can I use this solar calculator for my state?"
+ },
+ {
+  "id": "bd41271b96",
+  "kind": "html",
+  "en": "Yes. Choose your state in step 2 and the calculator fills in that state's domestic tariff and solar buyback rate, and uses its peak sun hours, which run from 4.5 a day in Kerala and West Bengal to 6.5 in Rajasthan. You can overwrite the tariff and buyback rate with the figures on your own bill. The same 300 units a month needs about <strong>1.6 kW</strong> of solar in Rajasthan but <strong>2.3 kW</strong> in Kerala, and a 3 kW system pays back in about 4.5 years in Rajasthan against 9.3 years in Goa, where power is cheapest. Each <a href=\"#more\">state page</a> links to this calculator with the state already selected, and the <a href=\"tariffs/index.html#payback-by-state\">state payback table</a> compares all 22."
+ },
+ {
+  "id": "3614c3fb74",
+  "kind": "html",
+  "en": "Does the calculator include state solar subsidies?"
+ },
+ {
+  "id": "c8e0ae882c",
+  "kind": "html",
+  "en": "No. It applies only the central PM Surya Ghar subsidy: ₹30,000 per kW for the first 2 kW and ₹18,000 for the third, up to ₹78,000 for a home. <a href=\"subsidy.html#state-top-ups\">State top-ups</a>, which Delhi, Uttar Pradesh, Gujarat, Maharashtra and Rajasthan pay to some homes, are not added, so your net cost and payback there can be lower than shown. In <a href=\"subsidy.html#special-category\">special category states</a> such as Assam, Himachal Pradesh and Uttarakhand the central subsidy is 10% higher, up to ₹85,800, but the calculator uses the general rate in every state. The <a href=\"subsidy.html#quick-subsidy-calculator\">quick solar subsidy calculator</a> works out the central amount for any size and for special category states."
+ },
+ {
+  "id": "648ebf6d81",
+  "kind": "html",
+  "en": "Why is exporting solar power worth less than using it?"
+ },
+ {
+  "id": "d0f86a65c7",
+  "kind": "html",
+  "en": "Under net metering, your DISCOM credits exported units at a buyback rate that is usually ₹2–3.5 per unit, well below the ₹4–7.5 you pay for grid power. Every unit you use yourself is worth your full tariff. That is why shifting loads such as washing, water heating or EV charging to daytime often improves returns more than adding panels."
+ },
+ {
+  "id": "a2600109fb",
+  "kind": "html",
+  "en": "How much roof space do I need for solar panels?"
+ },
+ {
+  "id": "faf41d75ff",
+  "kind": "html",
+  "en": "The panels themselves take about 55 sq ft per kW with Mono PERC (about 50 sq ft with TOPCon, 67 sq ft with polycrystalline). Including walkways and spacing to avoid shading, plan for roughly 80–100 sq ft of shadow-free roof per kW. A typical 3 kW home system therefore needs about 240–300 sq ft."
+ },
+ {
+  "id": "d60afe7e43",
+  "kind": "html",
+  "en": "How accurate is this solar panel cost calculator?"
+ },
+ {
+  "id": "e93d27d216",
+  "kind": "html",
+  "en": "It is designed for a realistic first estimate, not a binding quote. Sizing and generation use state-level sunshine data and a standard loss factor, while costs use national benchmark rates. Your actual quote depends on roof type, cable runs, panel and inverter brand, and local DISCOM charges. Use the estimate to judge whether quotes are in the right range."
+ },
+ {
+  "id": "90687d8ccb",
+  "kind": "html",
+  "en": "More solar guides and state calculators"
+ },
+ {
+  "id": "c2ae527c93",
+  "kind": "html",
+  "en": "<a href=\"guides/solar-panel-cost.html\">Solar panel cost in India (2026)</a>: price per kW and a 1–10 kW price list after subsidy"
+ },
+ {
+  "id": "7ca760f7aa",
+  "kind": "html",
+  "en": "<a href=\"guides/how-many-solar-panels.html\">How many solar panels do I need?</a>: units to kW, panel count and roof space"
+ },
+ {
+  "id": "5e913f353c",
+  "kind": "html",
+  "en": "<a href=\"guides/solar-for-units-per-month.html\">Solar for 200, 300 or 500 units a month</a>: size, cost after subsidy, saving and payback by monthly units"
+ },
+ {
+  "id": "3a8ff80a4d",
+  "kind": "html",
+  "en": "<a href=\"guides/solar-for-2bhk-3bhk-home.html\">Solar for a 2 BHK or 3 BHK home</a>: typical units, kW and cost after subsidy by home size"
+ },
+ {
+  "id": "f4e4f206f7",
+  "kind": "html",
+  "en": "<a href=\"guides/solar-for-ev-charging.html\">Solar for EV charging at home</a>: units an electric car uses and how many kW to add"
+ },
+ {
+  "id": "e232223388",
+  "kind": "html",
+  "en": "<a href=\"guides/3kw-vs-5kw-solar.html\">3 kW vs 5 kW solar</a>: which size suits your bill, cost after subsidy and payback"
+ },
+ {
+  "id": "d7152f54d9",
+  "kind": "html",
+  "en": "<a href=\"guides/5kw-solar-system.html\">5 kW solar system</a>: price, units per day and payback in every state for homes using 675–975 units a month"
+ },
+ {
+  "id": "bd86c7ed03",
+  "kind": "html",
+  "en": "<a href=\"guides/1kw-2kw-solar-system.html\">1 kW and 2 kW solar system</a>: price, subsidy and payback for homes using 135–390 units a month"
+ },
+ {
+  "id": "d258c03924",
+  "kind": "html",
+  "en": "<a href=\"guides/10kw-solar-system.html\">10 kW solar system for home</a>: price, units per day and payback for large homes"
+ },
+ {
+  "id": "d39ad19feb",
+  "kind": "html",
+  "en": "<a href=\"guides/solar-generation-per-kw.html\">Solar generation per kW</a>: units per day and year in every state"
+ },
+ {
+  "id": "ef2f5a14e6",
+  "kind": "html",
+  "en": "<a href=\"guides/solar-loan-emi.html\">Solar loan and EMI</a>: PM Surya Ghar loan terms and EMI vs monthly savings"
+ },
+ {
+  "id": "302e853287",
+  "kind": "html",
+  "en": "<a href=\"guides/solar-payback-roi.html\">Solar payback period and ROI</a>: is solar worth it, payback by monthly units and state, and 25-year savings"
+ },
+ {
+  "id": "42b77f521f",
+  "kind": "html",
+  "en": "<a href=\"guides/solar-panel-maintenance.html\">Solar panel cleaning and maintenance</a>: how often to clean, what dust costs in units and rupees, and PM Surya Ghar's 5-year O&amp;M"
+ },
+ {
+  "id": "9a65dc57bd",
+  "kind": "html",
+  "en": "<a href=\"guides/solar-for-ac.html\">Solar for AC and appliances</a>: how many kW a 1.5 ton AC needs"
+ },
+ {
+  "id": "fd44488140",
+  "kind": "html",
+  "en": "<a href=\"guides/on-grid.html\">On-grid solar system</a>: price and payback by monthly units and state, and how to get connected"
+ },
+ {
+  "id": "d4ba27bbcb",
+  "kind": "html",
+  "en": "<a href=\"guides/panel-types.html\">Solar panel types</a>: Mono PERC vs TOPCon vs bifacial, price per watt and roof space"
+ },
+ {
+  "id": "a79cd27344",
+  "kind": "html",
+  "en": "<a href=\"guides/off-grid.html\">Off-grid solar with batteries</a>: battery size for days of autonomy, cost and payback"
+ },
+ {
+  "id": "3e323e505a",
+  "kind": "html",
+  "en": "<a href=\"guides/hybrid.html\">Hybrid solar with battery backup</a>: battery size for backup hours, cost and payback vs on-grid"
+ },
+ {
+  "id": "05c7124384",
+  "kind": "html",
+  "en": "<a href=\"guides/solar-inverter-size.html\">Solar inverter size</a>: what kW inverter your panels need, and sanctioned load limits"
+ },
+ {
+  "id": "b0f57030df",
+  "kind": "html",
+  "en": "<a href=\"guides/net-metering.html\">Net metering and solar buyback rate by state</a>: how exported units are credited and what they earn in 22 states"
+ },
+ {
+  "id": "6cb070a94d",
+  "kind": "html",
+  "en": "<a href=\"guides/commercial-rooftop-solar.html\">Commercial rooftop solar for shops, offices and factories</a>: sizing, depreciation and payback for businesses"
+ },
+ {
+  "id": "766e321a79",
+  "kind": "html",
+  "en": "<a href=\"guides/housing-society-solar.html\">Solar for housing societies</a>: the ₹18,000/kW RWA subsidy, sizing, cost and payback"
+ },
+ {
+  "id": "29a2ecbb3b",
+  "kind": "html",
+  "en": "<a href=\"guides/surplus-space.html\">Earn from surplus roof or land</a>: what a spare terrace or plot earns, and why bigger systems return less per rupee"
+ },
+ {
+  "id": "521ccbbe3d",
+  "kind": "html",
+  "en": "<a href=\"guides/solar-water-pump.html\">Solar water pump and PM-KUSUM</a>: pump subsidy status in 2026, size by HP and price"
+ },
+ {
+  "id": "3b63e44f16",
+  "kind": "html",
+  "en": "<a href=\"guides/index.html\">All solar guides</a>"
+ },
+ {
+  "id": "17edf42ec2",
+  "kind": "html",
+  "en": "Solar calculator by state"
+ },
+ {
+  "id": "70571cabf9",
+  "kind": "html",
+  "en": "Each state page lists the domestic tariff, buyback rate, peak sun hours and typical payback, with a link that opens this calculator prefilled for that state."
+ },
+ {
+  "id": "3a98c614d3",
+  "kind": "html",
+  "en": "<a href=\"tariffs/andhra-pradesh.html\">Andhra Pradesh</a> · <a href=\"tariffs/assam.html\">Assam</a> · <a href=\"tariffs/bihar.html\">Bihar</a> · <a href=\"tariffs/chhattisgarh.html\">Chhattisgarh</a> · <a href=\"tariffs/delhi.html\">Delhi</a> · <a href=\"tariffs/goa.html\">Goa</a> · <a href=\"tariffs/gujarat.html\">Gujarat</a> · <a href=\"tariffs/haryana.html\">Haryana</a> · <a href=\"tariffs/himachal-pradesh.html\">Himachal Pradesh</a> · <a href=\"tariffs/jharkhand.html\">Jharkhand</a> · <a href=\"tariffs/karnataka.html\">Karnataka</a> · <a href=\"tariffs/kerala.html\">Kerala</a> · <a href=\"tariffs/madhya-pradesh.html\">Madhya Pradesh</a> · <a href=\"tariffs/maharashtra.html\">Maharashtra</a> · <a href=\"tariffs/odisha.html\">Odisha</a> · <a href=\"tariffs/punjab.html\">Punjab</a> · <a href=\"tariffs/rajasthan.html\">Rajasthan</a> · <a href=\"tariffs/tamil-nadu.html\">Tamil Nadu</a> · <a href=\"tariffs/telangana.html\">Telangana</a> · <a href=\"tariffs/uttar-pradesh.html\">Uttar Pradesh</a> · <a href=\"tariffs/uttarakhand.html\">Uttarakhand</a> · <a href=\"tariffs/west-bengal.html\">West Bengal</a>"
+ },
+ {
+  "id": "0e203c5cfa",
+  "kind": "js",
+  "en": "APEPDCL / APSPDCL"
+ },
+ {
+  "id": "5c02e37925",
+  "kind": "js",
+  "en": "NBPDCL / SBPDCL"
+ },
+ {
+  "id": "3857ce99fa",
+  "kind": "js",
+  "en": "BSES / Tata Power Delhi"
+ },
+ {
+  "id": "d50c78df8a",
+  "kind": "js",
+  "en": "Goa Electricity Dept."
+ },
+ {
+  "id": "5ca8e1168a",
+  "kind": "js",
+  "en": "DGVCL / MGVCL / PGVCL"
+ },
+ {
+  "id": "b33b6cc578",
+  "kind": "js",
+  "en": "DHBVN / UHBVN"
+ },
+ {
+  "id": "39d21566fe",
+  "kind": "js",
+  "en": "BESCOM / HESCOM"
+ },
+ {
+  "id": "7ac67a7778",
+  "kind": "js",
+  "en": "MPEZ / MPMKVVCL"
+ },
+ {
+  "id": "ea4c2b942c",
+  "kind": "js",
+  "en": "MSEDCL / Adani / Tata"
+ },
+ {
+  "id": "6395e82f14",
+  "kind": "js",
+  "en": "TPCODL / TPNODL"
+ },
+ {
+  "id": "613b4addc5",
+  "kind": "js",
+  "en": "AVVNL / JDVVNL / JVVNL"
+ },
+ {
+  "id": "ff8f9789c1",
+  "kind": "js",
+  "en": "TSNPDCL / TSSPDCL"
+ },
+ {
+  "id": "e5344df8f8",
+  "kind": "js",
+  "en": "PVVNL / DVVNL / MVVNL"
+ },
+ {
+  "id": "7a01da481e",
+  "kind": "js",
+  "en": "WBSEDCL / CESC"
+ },
+ {
+  "id": "f11defce8b",
+  "kind": "js",
+  "en": "Very High Solar Zone"
+ },
+ {
+  "id": "3d11a144b3",
+  "kind": "js",
+  "en": "India's highest irradiance — best ROI in the country."
+ },
+ {
+  "id": "360a7cd54a",
+  "kind": "js",
+  "en": "Jaipur sits in Rajasthan's prime solar belt."
+ },
+ {
+  "id": "d0ededcf9b",
+  "kind": "js",
+  "en": "High Solar Zone"
+ },
+ {
+  "id": "bf8ab044e6",
+  "kind": "js",
+  "en": "Consistent sunshine year-round."
+ },
+ {
+  "id": "5414e4e0e4",
+  "kind": "js",
+  "en": "Central Gujarat gets strong year-round sunshine."
+ },
+ {
+  "id": "58bd72962a",
+  "kind": "js",
+  "en": "Good Solar Zone"
+ },
+ {
+  "id": "44e75575e3",
+  "kind": "js",
+  "en": "Good irradiance with winter haze. Summers peak."
+ },
+ {
+  "id": "fc63a73bbb",
+  "kind": "js",
+  "en": "Delhi-NCR with the highest domestic tariff in India."
+ },
+ {
+  "id": "2b91f78b39",
+  "kind": "js",
+  "en": "Delhi-NCR with high tariffs — strong payback."
+ },
+ {
+  "id": "d5c4590aaa",
+  "kind": "js",
+  "en": "NCR region — same irradiance as Delhi."
+ },
+ {
+  "id": "4f84f000e3",
+  "kind": "js",
+  "en": "Highest domestic tariff in India — excellent payback."
+ },
+ {
+  "id": "c42f8a9c18",
+  "kind": "js",
+  "en": "Good sunshine with strong state incentives."
+ },
+ {
+  "id": "4d05474c26",
+  "kind": "js",
+  "en": "Vidarbha and Marathwada are exceptional."
+ },
+ {
+  "id": "f71261d93b",
+  "kind": "js",
+  "en": "Good solar but monsoon months dip significantly."
+ },
+ {
+  "id": "5acc7ef98e",
+  "kind": "js",
+  "en": "Among the best irradiance in Maharashtra."
+ },
+ {
+  "id": "66fae88279",
+  "kind": "js",
+  "en": "Bangalore and interior Karnataka excel."
+ },
+ {
+  "id": "11f9d28625",
+  "kind": "js",
+  "en": "One of India's best zones, high buyback rate."
+ },
+ {
+  "id": "7173b80a10",
+  "kind": "js",
+  "en": "Excellent irradiance year-round."
+ },
+ {
+  "id": "db4438875b",
+  "kind": "js",
+  "en": "Strong sunshine especially in summer."
+ },
+ {
+  "id": "3239a595c9",
+  "kind": "js",
+  "en": "Moderate-High Zone"
+ },
+ {
+  "id": "35f9efa802",
+  "kind": "js",
+  "en": "Strong solar but monsoon (Oct–Dec) reduces output."
+ },
+ {
+  "id": "12a9dde9f2",
+  "kind": "js",
+  "en": "Two monsoon seasons reduce annual hours."
+ },
+ {
+  "id": "38a3994d5b",
+  "kind": "js",
+  "en": "Moderate Solar Zone"
+ },
+ {
+  "id": "49ecb5ab84",
+  "kind": "js",
+  "en": "Two monsoons. Battery backup recommended."
+ },
+ {
+  "id": "647cf2076d",
+  "kind": "js",
+  "en": "Moderate irradiance, significant monsoon losses."
+ },
+ {
+  "id": "d3e0e2d7b1",
+  "kind": "js",
+  "en": "Monsoon significantly reduces output."
+ },
+ {
+  "id": "468491da52",
+  "kind": "js",
+  "en": "Good irradiance, large rooftop market."
+ },
+ {
+  "id": "5c5ec58df2",
+  "kind": "js",
+  "en": "Central UP sees good solar potential."
+ },
+ {
+  "id": "ffdc65b175",
+  "kind": "js",
+  "en": "Average Solar Zone"
+ },
+ {
+  "id": "253e67841d",
+  "kind": "js",
+  "en": "India averages 4.5–5.5 peak sun hours."
+ },
+ {
+  "id": "19f68ce1c3",
+  "kind": "js",
+  "en": "Polycrystalline"
+ },
+ {
+  "id": "57d2069ad7",
+  "kind": "js",
+  "en": "Blue-tinted budget option. Lowest cost per watt but needs the most space."
+ },
+ {
+  "id": "efede3cf89",
+  "kind": "js",
+  "en": "Cheapest upfront"
+ },
+ {
+  "id": "3ef92cd69d",
+  "kind": "js",
+  "en": "Largest area, lower heat tolerance"
+ },
+ {
+  "id": "277177dc0c",
+  "kind": "js",
+  "en": "Mono PERC"
+ },
+ {
+  "id": "7ffac00f85",
+  "kind": "js",
+  "en": "Black cells, current industry standard. Best balance of cost and efficiency."
+ },
+ {
+  "id": "c2511c1932",
+  "kind": "js",
+  "en": "Best value, widely available"
+ },
+ {
+  "id": "1523caa4fe",
+  "kind": "js",
+  "en": "Slightly costlier than poly"
+ },
+ {
+  "id": "9596da5368",
+  "kind": "js",
+  "en": "TOPCon N-Type"
+ },
+ {
+  "id": "ae9db3f8e6",
+  "kind": "js",
+  "en": "Newer N-type cells. Better low-light and high-temp performance, slower degradation."
+ },
+ {
+  "id": "fbe6e1c476",
+  "kind": "js",
+  "en": "30-yr warranty, low degradation"
+ },
+ {
+  "id": "053ed9a8e0",
+  "kind": "js",
+  "en": "~20% costlier than mono"
+ },
+ {
+  "id": "6a3d64af99",
+  "kind": "js",
+  "en": "Bifacial HJT"
+ },
+ {
+  "id": "c9ea35e529",
+  "kind": "js",
+  "en": "Generates from both faces. Needs elevated mounting or reflective ground to benefit."
+ },
+ {
+  "id": "f5de5b32ca",
+  "kind": "js",
+  "en": "Up to +12% yield on ground mount"
+ },
+ {
+  "id": "e1c529f1a7",
+  "kind": "js",
+  "en": "Highest cost, needs clearance"
+ },
+ {
+  "id": "69bdde8cd5",
+  "kind": "js",
+  "en": "Lead-acid tubular"
+ },
+ {
+  "id": "ccf62e4aad",
+  "kind": "js",
+  "en": "Lithium LFP"
+ },
+ {
+  "id": "6fa9d70e7d",
+  "kind": "js",
+  "en": "Lithium premium"
+ },
+ {
+  "id": "686c7a8068",
+  "kind": "js",
+  "en": "Air conditioner (1.5T)"
+ },
+ {
+  "id": "ad7d6df920",
+  "kind": "js",
+  "en": "EV charger (home AC, 3.3kW)"
+ },
+ {
+  "id": "c04b97dce3",
+  "kind": "js",
+  "en": "Refrigerator"
+ },
+ {
+  "id": "8abb998cbd",
+  "kind": "js",
+  "en": "Ceiling fans"
+ },
+ {
+  "id": "ea0054903e",
+  "kind": "js",
+  "en": "LED lights"
+ },
+ {
+  "id": "51a7b3aed9",
+  "kind": "js",
+  "en": "Washing machine"
+ },
+ {
+  "id": "537e2eca5e",
+  "kind": "js",
+  "en": "Television"
+ },
+ {
+  "id": "4001022466",
+  "kind": "js",
+  "en": "Geyser / water heater"
+ },
+ {
+  "id": "03ea64edbe",
+  "kind": "js",
+  "en": "Microwave / OTG"
+ },
+ {
+  "id": "36ca7c18aa",
+  "kind": "js",
+  "en": "Laptop / computer"
+ },
+ {
+  "id": "8ade36aef3",
+  "kind": "js",
+  "en": "Water pump (0.5 HP)"
+ },
+ {
+  "id": "c22a2f7d97",
+  "kind": "js",
+  "en": "Induction cooktop"
+ },
+ {
+  "id": "eec4192b45",
+  "kind": "js",
+  "en": "Spare rooftop"
+ },
+ {
+  "id": "1c511c55fa",
+  "kind": "js",
+  "en": "sq ft"
+ },
+ {
+  "id": "3deb0d8bd8",
+  "kind": "js",
+  "en": "Typical Indian terrace: 800–1,500 sq ft usable after water tanks and stairwell."
+ },
+ {
+  "id": "c1641097f3",
+  "kind": "js",
+  "en": "Residential connection. PM Surya Ghar: max ₹78,000 for any system 3 kWp or larger."
+ },
+ {
+  "id": "bfa7d5707a",
+  "kind": "js",
+  "en": "Commercial roof"
+ },
+ {
+  "id": "7e03668b80",
+  "kind": "js",
+  "en": "Warehouse or factory shed. Measure only unshaded, load-bearing roof."
+ },
+ {
+  "id": "0f8aded461",
+  "kind": "js",
+  "en": "Commercial tariff. No residential subsidy, but 40% accelerated depreciation in year 1 if you have business income."
+ },
+ {
+  "id": "2b3a7ee68e",
+  "kind": "js",
+  "en": "Small ground mount"
+ },
+ {
+  "id": "a97f1d0f4b",
+  "kind": "js",
+  "en": "1 acre ≈ 43,560 sq ft. Ground mount needs ~1.4× rooftop area due to row spacing."
+ },
+ {
+  "id": "880e3e101a",
+  "kind": "js",
+  "en": "Requires land conversion to non-agricultural use and full DISCOM connectivity application. Budget 4–8 months for approvals."
+ },
+ {
+  "id": "fdb8b561da",
+  "kind": "js",
+  "en": "MNRE-empanelled installer"
+ },
+ {
+  "id": "e69cbb0a79",
+  "kind": "js",
+  "en": "MNRE and your state nodal agency publish a list of vendors approved to install subsidised rooftop solar. Only these vendors can process your PM Surya Ghar claim."
+ },
+ {
+  "id": "6bf4c77b44",
+  "kind": "js",
+  "en": "Subsidy eligible"
+ },
+ {
+  "id": "5f0192ae2f",
+  "kind": "js",
+  "en": "State certified"
+ },
+ {
+  "id": "ba373878b6",
+  "kind": "js",
+  "en": "Start here — subsidy is only payable if your installer is on the approved list"
+ },
+ {
+  "id": "5bbb058b5b",
+  "kind": "js",
+  "en": "Manufacturer with in-house install"
+ },
+ {
+  "id": "ed470fed91",
+  "kind": "js",
+  "en": "Panel makers who also install give you a single warranty chain — one party is accountable for both hardware and workmanship."
+ },
+ {
+  "id": "e73da7cd23",
+  "kind": "js",
+  "en": "Single warranty"
+ },
+ {
+  "id": "f4eb1d2837",
+  "kind": "js",
+  "en": "Accountable"
+ },
+ {
+  "id": "c4af8d43a0",
+  "kind": "js",
+  "en": "Fewer finger-pointing disputes if something underperforms"
+ },
+ {
+  "id": "cc29b90461",
+  "kind": "js",
+  "en": "National EPC contractor"
+ },
+ {
+  "id": "275adbab94",
+  "kind": "js",
+  "en": "Large turnkey providers who handle design, install, paperwork, and multi-year O&amp;M across states."
+ },
+ {
+  "id": "82befe49c1",
+  "kind": "js",
+  "en": "Turnkey"
+ },
+ {
+  "id": "32b1c09572",
+  "kind": "js",
+  "en": "O&amp;M included"
+ },
+ {
+  "id": "2c71d8fda9",
+  "kind": "js",
+  "en": "Costs more, but strongest for warranty support and service reach"
+ },
+ {
+  "id": "8af605bbb3",
+  "kind": "js",
+  "en": "Quote-comparison platform"
+ },
+ {
+  "id": "b53d8e9021",
+  "kind": "js",
+  "en": "Online marketplaces that collect competing bids from several local installers in your area."
+ },
+ {
+  "id": "e0152305ea",
+  "kind": "js",
+  "en": "Price discovery"
+ },
+ {
+  "id": "b9d8a7835c",
+  "kind": "js",
+  "en": "Multiple bids"
+ },
+ {
+  "id": "7be4de0580",
+  "kind": "js",
+  "en": "Best for fast, transparent price comparison in metros"
+ },
+ {
+  "id": "aacbd8abd6",
+  "kind": "js",
+  "en": "Local certified installer"
+ },
+ {
+  "id": "0955644fee",
+  "kind": "js",
+  "en": "Independent regional installers, often 15–25% cheaper. Verify certification and check completed installations nearby."
+ },
+ {
+  "id": "4b1cfc7f9b",
+  "kind": "js",
+  "en": "Lowest cost"
+ },
+ {
+  "id": "fe0b0d9e68",
+  "kind": "js",
+  "en": "Local service"
+ },
+ {
+  "id": "f852ad5681",
+  "kind": "js",
+  "en": "Cheapest option — but vet their track record and warranty terms carefully"
+ },
+ {
+  "id": "53d6e321ad",
+  "kind": "js",
+  "en": "Battery-system specialist"
+ },
+ {
+  "id": "3fe36a9422",
+  "kind": "js",
+  "en": "Vendors whose core expertise is storage, not just panels. Off-grid lives or dies on correct battery sizing and quality."
+ },
+ {
+  "id": "367bcc7671",
+  "kind": "js",
+  "en": "Battery specialist"
+ },
+ {
+  "id": "811a6b7c36",
+  "kind": "js",
+  "en": "Correct sizing"
+ },
+ {
+  "id": "258bbaa6e6",
+  "kind": "js",
+  "en": "The most important choice off-grid — get the battery bank right"
+ },
+ {
+  "id": "e3fbfc7817",
+  "kind": "js",
+  "en": "Battery manufacturer (direct)"
+ },
+ {
+  "id": "e41c47e5a0",
+  "kind": "js",
+  "en": "Buying the battery through its maker gives you a direct warranty — critical when the bank fails in year 5."
+ },
+ {
+  "id": "9fae3238c6",
+  "kind": "js",
+  "en": "Direct warranty"
+ },
+ {
+  "id": "81548dec20",
+  "kind": "js",
+  "en": "OEM backed"
+ },
+ {
+  "id": "285d6debb0",
+  "kind": "js",
+  "en": "Direct battery warranty matters more than any other single factor"
+ },
+ {
+  "id": "51f441a949",
+  "kind": "js",
+  "en": "Local installer with service network"
+ },
+ {
+  "id": "e553190137",
+  "kind": "js",
+  "en": "For remote or rural sites, a vendor who can physically reach you for service beats a distant national brand."
+ },
+ {
+  "id": "c91583f82b",
+  "kind": "js",
+  "en": "Serviceable"
+ },
+ {
+  "id": "8f913029aa",
+  "kind": "js",
+  "en": "Local presence"
+ },
+ {
+  "id": "9decbc2ab5",
+  "kind": "js",
+  "en": "Off-grid needs hands-on maintenance — proximity is a real advantage"
+ },
+ {
+  "id": "e309c0a1f1",
+  "kind": "js",
+  "en": "MNRE channel partner"
+ },
+ {
+  "id": "95a80d5473",
+  "kind": "js",
+  "en": "State-certified installers, often 20–30% cheaper than national brands. Insist on a written battery warranty."
+ },
+ {
+  "id": "1a7edb2564",
+  "kind": "js",
+  "en": "Lower cost"
+ },
+ {
+  "id": "ab3b5fda48",
+  "kind": "js",
+  "en": "Cheaper, but get every warranty term in writing"
+ },
+ {
+  "id": "fcb4a47331",
+  "kind": "js",
+  "en": "Institutional / hybrid specialist"
+ },
+ {
+  "id": "70e0257dee",
+  "kind": "js",
+  "en": "For farmhouses, schools, or telecom sites, vendors experienced with larger hybrid installations."
+ },
+ {
+  "id": "4a209a7fc7",
+  "kind": "js",
+  "en": "Institutional"
+ },
+ {
+  "id": "7f459f83f1",
+  "kind": "js",
+  "en": "Hybrid ready"
+ },
+ {
+  "id": "3e0eb45bc6",
+  "kind": "js",
+  "en": "Suited to bigger or mission-critical off-grid sites"
+ },
+ {
+  "id": "31d0cfa154",
+  "kind": "js",
+  "en": "Your DISCOM — first call"
+ },
+ {
+  "id": "94719677ae",
+  "kind": "js",
+  "en": "Confirm your sanctioned load, the export cap, and whether buyback is paid in cash or credited against future bills."
+ },
+ {
+  "id": "e07f6acd29",
+  "kind": "js",
+  "en": "Mandatory first step"
+ },
+ {
+  "id": "0bb61fa638",
+  "kind": "js",
+  "en": "Free"
+ },
+ {
+  "id": "2bc4f1ca3e",
+  "kind": "js",
+  "en": "This determines your maximum legal system size — do it before getting any quotes"
+ },
+ {
+  "id": "89b80a2ee7",
+  "kind": "js",
+  "en": "Commercial-capable EPC"
+ },
+ {
+  "id": "750b3b281b",
+  "kind": "js",
+  "en": "For 20 kWp+, a contractor experienced with commercial rooftop who can be a single accountable party."
+ },
+ {
+  "id": "1e4b194239",
+  "kind": "js",
+  "en": "Commercial scale"
+ },
+ {
+  "id": "022593ebbd",
+  "kind": "js",
+  "en": "Worth it when the array is large enough to need proper engineering"
+ },
+ {
+  "id": "247192daca",
+  "kind": "js",
+  "en": "Manufacturer at scale"
+ },
+ {
+  "id": "3f40c3920b",
+  "kind": "js",
+  "en": "At 25 kWp+, buying closer to the panel maker is where the per-kWp scale discount actually appears."
+ },
+ {
+  "id": "09f9130b87",
+  "kind": "js",
+  "en": "Scale pricing"
+ },
+ {
+  "id": "0ec4ed09b6",
+  "kind": "js",
+  "en": "Direct supply"
+ },
+ {
+  "id": "21fc4dbf3d",
+  "kind": "js",
+  "en": "Where larger systems get genuinely cheaper per watt"
+ },
+ {
+  "id": "9864447d71",
+  "kind": "js",
+  "en": "OPEX / RESCO provider"
+ },
+ {
+  "id": "aa47aea0ba",
+  "kind": "js",
+  "en": "They fund and own the system; you buy the power at a fixed rate below grid tariff. Zero upfront cost."
+ },
+ {
+  "id": "f43db14de8",
+  "kind": "js",
+  "en": "Zero capex"
+ },
+ {
+  "id": "6d57890207",
+  "kind": "js",
+  "en": "RESCO model"
+ },
+ {
+  "id": "056518729e",
+  "kind": "js",
+  "en": "Compare this: no upfront outlay, but you forgo the asset and the upside"
+ },
+ {
+  "id": "210be508cc",
+  "kind": "js",
+  "en": "Rooftop solar financing"
+ },
+ {
+  "id": "0962058faa",
+  "kind": "js",
+  "en": "Many banks offer solar loans linked to home loans at competitive rates over long tenures."
+ },
+ {
+  "id": "22b32fcf22",
+  "kind": "js",
+  "en": "Financing"
+ },
+ {
+  "id": "88a3332b0c",
+  "kind": "js",
+  "en": "Long tenure"
+ },
+ {
+  "id": "3c0366f079",
+  "kind": "js",
+  "en": "If the loan rate is below your yield, financing improves return on your own capital"
+ },
+ {
+  "id": "b1769143b8",
+  "kind": "js",
+  "en": "Is the inverter grid-tied with anti-islanding certification?"
+ },
+ {
+  "id": "a04809f127",
+  "kind": "js",
+  "en": "Who files the PM Surya Ghar subsidy application — you or me?"
+ },
+ {
+  "id": "088c30580d",
+  "kind": "js",
+  "en": "What is the net metering approval timeline with my DISCOM?"
+ },
+ {
+  "id": "7ac058ba05",
+  "kind": "js",
+  "en": "Is the bi-directional meter cost included?"
+ },
+ {
+  "id": "7bac7ec9e5",
+  "kind": "js",
+  "en": "Panel warranty vs performance warranty — what are both?"
+ },
+ {
+  "id": "6cde2fdd79",
+  "kind": "js",
+  "en": "Is there a written O&amp;M contract for the first 5 years?"
+ },
+ {
+  "id": "a6ddd8b5aa",
+  "kind": "js",
+  "en": "What happens to my system during a power cut?"
+ },
+ {
+  "id": "7951e418e7",
+  "kind": "js",
+  "en": "What is the exact battery chemistry, capacity, and depth-of-discharge?"
+ },
+ {
+  "id": "df75256482",
+  "kind": "js",
+  "en": "What is the written battery warranty period and replacement cost?"
+ },
+ {
+  "id": "62d56d426b",
+  "kind": "js",
+  "en": "How many days of autonomy is this sized for?"
+ },
+ {
+  "id": "453efe8697",
+  "kind": "js",
+  "en": "Is the inverter pure sine wave? What is its surge rating?"
+ },
+ {
+  "id": "e1d09a8366",
+  "kind": "js",
+  "en": "What happens if I have 3 consecutive cloudy days?"
+ },
+ {
+  "id": "3dd1ae3579",
+  "kind": "js",
+  "en": "Is there a charge controller? MPPT or PWM?"
+ },
+ {
+  "id": "7dcffd8d3c",
+  "kind": "js",
+  "en": "Total cost of ownership over 15 years including battery replacement?"
+ },
+ {
+  "id": "a0b658e1f6",
+  "kind": "js",
+  "en": "What is my sanctioned load, and what system size does my DISCOM permit against it?"
+ },
+ {
+  "id": "d62a40f151",
+  "kind": "js",
+  "en": "Does my DISCOM pay cash for exported units, or only credit them against future bills?"
+ },
+ {
+  "id": "1e40c67263",
+  "kind": "js",
+  "en": "Do unused export credits expire at year-end? Many DISCOMs zero them out each March."
+ },
+ {
+  "id": "92da6f6e7a",
+  "kind": "js",
+  "en": "Is a connection upgrade needed, and what does it cost?"
+ },
+ {
+  "id": "02b953bc79",
+  "kind": "js",
+  "en": "Will you file the net metering application, or is that on me?"
+ },
+ {
+  "id": "e73df190f8",
+  "kind": "js",
+  "en": "For commercial: can I claim 40% accelerated depreciation in year one?"
+ },
+ {
+  "id": "2c838aa987",
+  "kind": "js",
+  "en": "What is the guaranteed generation, and is there a performance guarantee clause?"
+ },
+ {
+  "id": "70ff51e180",
+  "kind": "js",
+  "en": "Is the structure engineered for my roof's load-bearing capacity?"
+ },
+ {
+  "id": "789aeb9aa2",
+  "kind": "js",
+  "en": "Configure your space →"
+ },
+ {
+  "id": "87a843dad4",
+  "kind": "js",
+  "en": "Configure your system →"
+ },
+ {
+  "id": "b0b5e36ba6",
+  "kind": "js",
+  "en": "Configure your surplus space"
+ },
+ {
+  "id": "8b383847b1",
+  "kind": "js",
+  "en": "Configure your off-grid system"
+ },
+ {
+  "id": "a06a25d2e7",
+  "kind": "js",
+  "en": "Configure your on-grid system"
+ },
+ {
+  "id": "114ad7b76e",
+  "kind": "js",
+  "en": " units/month</strong> → <strong>"
+ },
+ {
+  "id": "85cdc10477",
+  "kind": "js",
+  "en": " kWh/day</strong> average at ₹"
+ },
+ {
+  "id": "7be90a5645",
+  "kind": "js",
+  "en": "Enter your bill or units to estimate daily load."
+ },
+ {
+  "id": "19ed1d4fa4",
+  "kind": "js",
+  "en": "Available land (acres)"
+ },
+ {
+  "id": "f852f774b9",
+  "kind": "js",
+  "en": "Available shadow-free area (sq ft)"
+ },
+ {
+  "id": "63c8a18391",
+  "kind": "js",
+  "en": "High"
+ },
+ {
+  "id": "4d4f9006f3",
+  "kind": "js",
+  "en": ",1)\">+</button></div>\n      <div class=\"ap-fld\"><span class=\"ap-fld-l\">Hrs/day</span><input type=\"number\" class=\"ap-in\" min=\"0\" max=\"24\" step=\"0.5\" value=\""
+ },
+ {
+  "id": "d8959b3f4d",
+  "kind": "js",
+  "en": "].h=parseFloat(this.value)||0;calcAll()\"></div>\n      <div class=\"ap-fld\"><span class=\"ap-fld-l\">Watts ✎</span><input type=\"number\" class=\"ap-in\" min=\"1\" max=\"20000\" value=\""
+ },
+ {
+  "id": "fa60e06565",
+  "kind": "js",
+  "en": "Appliance name:"
+ },
+ {
+  "id": "e2a1d48c1f",
+  "kind": "js",
+  "en": "Custom appliance"
+ },
+ {
+  "id": "c0f1ac6089",
+  "kind": "js",
+  "en": "Wattage (W):"
+ },
+ {
+  "id": "cea8c88208",
+  "kind": "js",
+  "en": "Daily usage (hours):"
+ },
+ {
+  "id": "9648dfe8d7",
+  "kind": "js",
+  "en": "Base"
+ },
+ {
+  "id": "419f55e3d2",
+  "kind": "js",
+  "en": "y</b></span><span>Degr: <b>"
+ },
+ {
+  "id": "1f976dbcd1",
+  "kind": "js",
+  "en": " peak sun hours/day. "
+ },
+ {
+  "id": "7f9e140650",
+  "kind": "js",
+  "en": "Electricity tariff (₹/kWh) <span style=\"color:var(--green);font-size:10px\">← auto</span>"
+ },
+ {
+  "id": "86812fa016",
+  "kind": "js",
+  "en": "Export / buyback rate (₹/kWh) <span style=\"color:var(--green);font-size:10px\">← auto</span>"
+ },
+ {
+  "id": "d00f74ea7c",
+  "kind": "js",
+  "en": "/kWh domestic · Buyback ₹"
+ },
+ {
+  "id": "51a13da7ad",
+  "kind": "js",
+  "en": "/kWh · DISCOM: "
+ },
+ {
+  "id": "51f7339b0c",
+  "kind": "js",
+  "en": "Export / buyback rate (₹/kWh) <span style=\"color:var(--amber);font-size:10px\">← edited</span>"
+ },
+ {
+  "id": "a64a129649",
+  "kind": "js",
+  "en": " Cr"
+ },
+ {
+  "id": "7cab90b412",
+  "kind": "js",
+  "en": " (capped by your load)"
+ },
+ {
+  "id": "8274c51c4b",
+  "kind": "js",
+  "en": " acres"
+ },
+ {
+  "id": "3b5afeee5f",
+  "kind": "js",
+  "en": " sq ft"
+ },
+ {
+  "id": "8a910674a2",
+  "kind": "js",
+  "en": "</strong> at "
+ },
+ {
+  "id": "88e6712879",
+  "kind": "js",
+  "en": "% efficiency fits about <strong>"
+ },
+ {
+  "id": "025dd28f03",
+  "kind": "js",
+  "en": " kWp</strong>"
+ },
+ {
+  "id": "6fe9d0f5b0",
+  "kind": "js",
+  "en": " (ground mount needs 1.4× the area of rooftop due to row spacing)"
+ },
+ {
+  "id": "5e4a2649a3",
+  "kind": "js",
+  "en": ". That generates roughly <strong>"
+ },
+ {
+  "id": "3a5f75cccb",
+  "kind": "js",
+  "en": " kWh/year</strong> — against your own use of "
+ },
+ {
+  "id": "cc905852a5",
+  "kind": "js",
+  "en": " kWh."
+ },
+ {
+  "id": "7f45158c5c",
+  "kind": "js",
+  "en": "<div class=\"info i-a\"><strong>Your sanctioned load is the binding constraint.</strong> Your space fits "
+ },
+ {
+  "id": "49c737ec6b",
+  "kind": "js",
+  "en": " kWp, but at "
+ },
+ {
+  "id": "6c55252cfd",
+  "kind": "js",
+  "en": " kW sanctioned load and a "
+ },
+ {
+  "id": "f936c981b7",
+  "kind": "js",
+  "en": "% cap, your DISCOM will only permit <strong>"
+ },
+ {
+  "id": "b9a681f90c",
+  "kind": "js",
+  "en": " kWp</strong>. To use the full roof you would need to apply for a load enhancement — usually a ₹5,000–25,000 fee plus a revised connection agreement. <em>Verify this with your DISCOM before buying panels.</em></div>"
+ },
+ {
+  "id": "2a0e17d0cd",
+  "kind": "js",
+  "en": "<div class=\"info i-g\"><strong>Within limits.</strong> Your "
+ },
+ {
+  "id": "a4d75e7dac",
+  "kind": "js",
+  "en": " kWp system sits under the "
+ },
+ {
+  "id": "6fe4ad8be6",
+  "kind": "js",
+  "en": " kWp your "
+ },
+ {
+  "id": "6eb7c6e5b5",
+  "kind": "js",
+  "en": " kW connection permits at a "
+ },
+ {
+  "id": "6802784d14",
+  "kind": "js",
+  "en": "% cap. No load enhancement needed.</div>"
+ },
+ {
+  "id": "dc3bc0f452",
+  "kind": "js",
+  "en": "<strong>You can't consume more than you use.</strong> Your daily load of "
+ },
+ {
+  "id": "e028f86eba",
+  "kind": "js",
+  "en": " kWh caps self-consumption at "
+ },
+ {
+  "id": "da03a95f26",
+  "kind": "js",
+  "en": "% of a "
+ },
+ {
+  "id": "a93738df15",
+  "kind": "js",
+  "en": " kWp system's output. The other "
+ },
+ {
+  "id": "e987444905",
+  "kind": "js",
+  "en": "% must be exported at ₹"
+ },
+ {
+  "id": "7fa39c28bc",
+  "kind": "js",
+  "en": "/kWh — worth "
+ },
+ {
+  "id": "e2ca719b46",
+  "kind": "js",
+  "en": "% less than a unit you consume yourself. <em>Shifting loads to daytime (EV charging, water heating, AC pre-cooling) is the single highest-return change you can make.</em>"
+ },
+ {
+  "id": "715f02ecf2",
+  "kind": "js",
+  "en": "Every unit you consume yourself saves ₹"
+ },
+ {
+  "id": "f2f95a5c51",
+  "kind": "js",
+  "en": ". Every unit exported earns only ₹"
+ },
+ {
+  "id": "30ba9413b3",
+  "kind": "js",
+  "en": " — that's <strong>"
+ },
+ {
+  "id": "3409746eac",
+  "kind": "js",
+  "en": "% less</strong>. Raising self-consumption is worth more than adding panels."
+ },
+ {
+  "id": "fd24f5d423",
+  "kind": "js",
+  "en": "Capacity from your space"
+ },
+ {
+  "id": "f4c45eb395",
+  "kind": "js",
+  "en": " kWp</span>"
+ },
+ {
+  "id": "13650ca373",
+  "kind": "js",
+  "en": "<span style=\"color:var(--amber)\">Space fits "
+ },
+ {
+  "id": "d0cfadbcb2",
+  "kind": "js",
+  "en": " kWp, but your sanctioned load caps you at "
+ },
+ {
+  "id": "b4abf2d932",
+  "kind": "js",
+  "en": " kWp.</span> Switching to "
+ },
+ {
+  "id": "dcc49f6fa3",
+  "kind": "js",
+  "en": " doesn't help — the limit is regulatory, not physical."
+ },
+ {
+  "id": "11fa509fc8",
+  "kind": "js",
+  "en": "Your "
+ },
+ {
+  "id": "a233deb00a",
+  "kind": "js",
+  "en": " supports the full "
+ },
+ {
+  "id": "80d2032c0d",
+  "kind": "js",
+  "en": " kWp with "
+ },
+ {
+  "id": "cc86d36f25",
+  "kind": "js",
+  "en": " panels — about "
+ },
+ {
+  "id": "078f0415e0",
+  "kind": "js",
+  "en": " panels."
+ },
+ {
+  "id": "f45bc7d3a1",
+  "kind": "js",
+  "en": "% efficiency: your "
+ },
+ {
+  "id": "fcc17e1e1c",
+  "kind": "js",
+  "en": " yields <strong>"
+ },
+ {
+  "id": "139a626adc",
+  "kind": "js",
+  "en": " kWp</strong>. A higher-efficiency panel packs more capacity into the same space — switch to TOPCon or Bifacial to raise output without expanding the site. Pro: "
+ },
+ {
+  "id": "0e943046a4",
+  "kind": "js",
+  "en": ". Con: "
+ },
+ {
+  "id": "95cc352d40",
+  "kind": "js",
+  "en": "Does it fit your roof?"
+ },
+ {
+  "id": "da532f9e3b",
+  "kind": "js",
+  "en": "<span style=\"color:var(--green-dk)\">✓ Fits — "
+ },
+ {
+  "id": "ae4dd78610",
+  "kind": "js",
+  "en": " of "
+ },
+ {
+  "id": "5c2d116cc3",
+  "kind": "js",
+  "en": " sq ft</span>"
+ },
+ {
+  "id": "f01a60e99f",
+  "kind": "js",
+  "en": "<span style=\"color:var(--red)\">✗ Short by "
+ },
+ {
+  "id": "2ee7abebb6",
+  "kind": "js",
+  "en": " kWp system needs "
+ },
+ {
+  "id": "a30ba34568",
+  "kind": "js",
+  "en": " sq ft. You have "
+ },
+ {
+  "id": "e4d0236c68",
+  "kind": "js",
+  "en": " sq ft to spare."
+ },
+ {
+  "id": "2fcece47e7",
+  "kind": "js",
+  "en": " <strong>That's enough for another "
+ },
+ {
+  "id": "5e7cd74a33",
+  "kind": "js",
+  "en": " kWp</strong> — consider the <em>Earn from Surplus Space</em> path instead."
+ },
+ {
+  "id": "b31eb248fe",
+  "kind": "js",
+  "en": "<span style=\"color:var(--red)\">Doesn't fit with "
+ },
+ {
+  "id": "2c12414466",
+  "kind": "js",
+  "en": ".</span> Switching to <strong>"
+ },
+ {
+  "id": "fe046c2108",
+  "kind": "js",
+  "en": "%) drops the requirement to "
+ },
+ {
+  "id": "ee69324c69",
+  "kind": "js",
+  "en": " sq ft, which fits. Costs "
+ },
+ {
+  "id": "aef5d32237",
+  "kind": "js",
+  "en": "% more per watt."
+ },
+ {
+  "id": "4bae4e8c9f",
+  "kind": "js",
+  "en": "<span style=\"color:var(--red)\">Doesn't fit even with the highest-efficiency panel.</span> You'll need to reduce load — turn off some appliances in Step 2 — or accept a smaller system that covers part of your consumption."
+ },
+ {
+  "id": "66f5da4a99",
+  "kind": "js",
+  "en": " kWp system needs <strong>"
+ },
+ {
+  "id": "8e3a3c2e6a",
+  "kind": "js",
+  "en": " sq ft</strong> ("
+ },
+ {
+  "id": "e5d5f024ab",
+  "kind": "js",
+  "en": " m²) — roughly <strong>"
+ },
+ {
+  "id": "9bee22beb8",
+  "kind": "js",
+  "en": " panels</strong>. Pro: "
+ },
+ {
+  "id": "d658188550",
+  "kind": "js",
+  "en": "Your off-grid system"
+ },
+ {
+  "id": "8dafbfc3ab",
+  "kind": "js",
+  "en": "Your hybrid system"
+ },
+ {
+  "id": "8c6fc15075",
+  "kind": "js",
+  "en": "Your on-grid system"
+ },
+ {
+  "id": "dbe1f3e45e",
+  "kind": "js",
+  "en": "Battery is the biggest line item. Note the year-"
+ },
+ {
+  "id": "601a3c3ce6",
+  "kind": "js",
+  "en": " replacement."
+ },
+ {
+  "id": "17488185d5",
+  "kind": "js",
+  "en": "Itemised — every component and what it costs."
+ },
+ {
+  "id": "a5a50b8cb9",
+  "kind": "js",
+  "en": "Daily load"
+ },
+ {
+  "id": "b2b833de55",
+  "kind": "js",
+  "en": "System size"
+ },
+ {
+  "id": "1294c3ae6d",
+  "kind": "js",
+  "en": " (35% oversized)"
+ },
+ {
+  "id": "bc8bf1636a",
+  "kind": "js",
+  "en": "Area needed"
+ },
+ {
+  "id": "1759076765",
+  "kind": "js",
+  "en": "Gross cost"
+ },
+ {
+  "id": "5e6cfcb881",
+  "kind": "js",
+  "en": "all hardware"
+ },
+ {
+  "id": "066cc347aa",
+  "kind": "js",
+  "en": "Subsidy"
+ },
+ {
+  "id": "1e5a11f45a",
+  "kind": "js",
+  "en": "not eligible off-grid"
+ },
+ {
+  "id": "3c6ae093ef",
+  "kind": "js",
+  "en": "PM Surya Ghar subsidy"
+ },
+ {
+  "id": "dcde140744",
+  "kind": "js",
+  "en": "govt. benefit"
+ },
+ {
+  "id": "5f04d48ea1",
+  "kind": "js",
+  "en": "Net cost"
+ },
+ {
+  "id": "4184a5a1fc",
+  "kind": "js",
+  "en": "you pay"
+ },
+ {
+  "id": "11609c007b",
+  "kind": "js",
+  "en": "<div class=\"cb-row\"><div class=\"cb-k\">Solar panels<small>"
+ },
+ {
+  "id": "53a2542bd1",
+  "kind": "js",
+  "en": "yr warranty</small></div><div class=\"cb-v\">"
+ },
+ {
+  "id": "e365338b7c",
+  "kind": "js",
+  "en": "Off-grid inverter with charge controller"
+ },
+ {
+  "id": "4f8d327171",
+  "kind": "js",
+  "en": "Grid-tied string inverter, anti-islanding"
+ },
+ {
+  "id": "6d8b71c76a",
+  "kind": "js",
+  "en": "<div class=\"cb-row\"><div class=\"cb-k\">Battery bank<small>"
+ },
+ {
+  "id": "07a173a38a",
+  "kind": "js",
+  "en": " kWh · "
+ },
+ {
+  "id": "810077260f",
+  "kind": "js",
+  "en": "yr life · "
+ },
+ {
+  "id": "cee7d1a566",
+  "kind": "js",
+  "en": "% DoD</small></div><div class=\"cb-v\">"
+ },
+ {
+  "id": "eeeed30255",
+  "kind": "js",
+  "en": "<div class=\"cb-row\"><div class=\"cb-k\">Mounting structure<small>Galvanised steel, wind-rated</small></div><div class=\"cb-v\">"
+ },
+ {
+  "id": "c91ea003c0",
+  "kind": "js",
+  "en": "</div></div>\n  <div class=\"cb-row\"><div class=\"cb-k\">Balance of system<small>Cables, DC/AC boxes, earthing, lightning arrestor</small></div><div class=\"cb-v\">"
+ },
+ {
+  "id": "bd7b04a9eb",
+  "kind": "js",
+  "en": "</div></div>\n  <div class=\"cb-row\"><div class=\"cb-k\">Installation &amp; commissioning<small>Labour, testing, handover</small></div><div class=\"cb-v\">"
+ },
+ {
+  "id": "d412de7b92",
+  "kind": "js",
+  "en": "<div class=\"cb-row\"><div class=\"cb-k\">Bi-directional meter<small>Required for net metering</small></div><div class=\"cb-v\">"
+ },
+ {
+  "id": "d856661dd5",
+  "kind": "js",
+  "en": "<div class=\"cb-row\" style=\"border-top:1px solid var(--bd);margin-top:4px;padding-top:11px\"><div class=\"cb-k\"><strong>Gross system cost</strong></div><div class=\"cb-v\">"
+ },
+ {
+  "id": "2f5871bef1",
+  "kind": "js",
+  "en": "<div class=\"cb-row sub\"><div class=\"cb-k\">Less: PM Surya Ghar subsidy<small>Credited post-commissioning</small></div><div class=\"cb-v\">− "
+ },
+ {
+  "id": "716b20309e",
+  "kind": "js",
+  "en": "<div class=\"cb-row total\"><div class=\"cb-k\">Net cost to you</div><div class=\"cb-v\">"
+ },
+ {
+  "id": "3b7d12ed7a",
+  "kind": "js",
+  "en": "<div class=\"info i-a\" style=\"margin-top:14px\"><strong>Lifetime battery cost:</strong> Your "
+ },
+ {
+  "id": "a7b7c99e2f",
+  "kind": "js",
+  "en": " bank lasts ~"
+ },
+ {
+  "id": "229540e37e",
+  "kind": "js",
+  "en": " years. Over 25 years you'll replace it <strong>"
+ },
+ {
+  "id": "92a44175ca",
+  "kind": "js",
+  "en": " times"
+ },
+ {
+  "id": "2c77b1d8c5",
+  "kind": "js",
+  "en": " time"
+ },
+ {
+  "id": "953c3b8e4b",
+  "kind": "js",
+  "en": "</strong>, adding roughly <strong>"
+ },
+ {
+  "id": "fb029f9e57",
+  "kind": "js",
+  "en": "</strong> in today's money.</div>"
+ },
+ {
+  "id": "dc51637e36",
+  "kind": "js",
+  "en": "Annual benefit"
+ },
+ {
+  "id": "020d88a697",
+  "kind": "js",
+  "en": "bill + diesel saved"
+ },
+ {
+  "id": "53e0caf7bd",
+  "kind": "js",
+  "en": "bill saved + export"
+ },
+ {
+  "id": "931fa13b47",
+  "kind": "js",
+  "en": "Payback period"
+ },
+ {
+  "id": "03860c4dfb",
+  "kind": "js",
+  "en": "25-yr net benefit"
+ },
+ {
+  "id": "4ef1671fa0",
+  "kind": "js",
+  "en": "after battery swaps"
+ },
+ {
+  "id": "260b46d038",
+  "kind": "js",
+  "en": "\n    <div style=\"display:flex;justify-content:space-between;font-size:11.5px;color:var(--tx3);margin-bottom:4px\"><span>Grid bill avoided</span><span style=\"font-weight:700;color:var(--green-dk)\">₹"
+ },
+ {
+  "id": "24123d787c",
+  "kind": "js",
+  "en": "%;background:var(--green)\"></div></div>\n    <div style=\"display:flex;justify-content:space-between;font-size:11.5px;color:var(--tx3);margin:7px 0 4px\"><span>Diesel generator fuel avoided</span><span style=\"font-weight:700;color:var(--amber)\">₹"
+ },
+ {
+  "id": "bb8fbc08c5",
+  "kind": "js",
+  "en": "\n    <div style=\"display:flex;justify-content:space-between;font-size:11.5px;color:var(--tx3);margin-bottom:4px\"><span>Self-consumed ("
+ },
+ {
+  "id": "6a714b7e48",
+  "kind": "js",
+  "en": " kWh</span><span style=\"font-weight:700;color:var(--green-dk)\">₹"
+ },
+ {
+  "id": "8215bedec7",
+  "kind": "js",
+  "en": "%;background:var(--green)\"></div></div>\n    <div style=\"display:flex;justify-content:space-between;font-size:11.5px;color:var(--tx3);margin:7px 0 4px\"><span>Exported ("
+ },
+ {
+  "id": "354db82fc2",
+  "kind": "js",
+  "en": " kWh</span><span style=\"font-weight:700;color:var(--amber)\">₹"
+ },
+ {
+  "id": "88096db26a",
+  "kind": "js",
+  "en": "/yr @ ₹"
+ },
+ {
+  "id": "a1ebeb871c",
+  "kind": "js",
+  "en": "<strong>Off-grid economics:</strong> Payback of "
+ },
+ {
+  "id": "bb9f715aed",
+  "kind": "js",
+  "en": " years assumes you were running a diesel generator for ~30% of your load at ₹18/unit. Without DG displacement, payback stretches to about "
+ },
+ {
+  "id": "f0d0418dda",
+  "kind": "js",
+  "en": " years. The real value is <em>uninterrupted power</em>, which is hard to price."
+ },
+ {
+  "id": "9d04cc64eb",
+  "kind": "js",
+  "en": "<strong>How this works:</strong> You consume "
+ },
+ {
+  "id": "0b5d7d4959",
+  "kind": "js",
+  "en": "% of generation directly, offsetting ₹"
+ },
+ {
+  "id": "4633f40af8",
+  "kind": "js",
+  "en": "/unit. The surplus "
+ },
+ {
+  "id": "0c34f6876f",
+  "kind": "js",
+  "en": " kWh earns ₹"
+ },
+ {
+  "id": "9e1c01e4e5",
+  "kind": "js",
+  "en": "/unit. Self-consumption is always worth more — run heavy loads during daylight."
+ },
+ {
+  "id": "5c7a3fdcd4",
+  "kind": "js",
+  "en": "Daily generation"
+ },
+ {
+  "id": "23c88b3f92",
+  "kind": "js",
+  "en": "kWh/day avg"
+ },
+ {
+  "id": "5b3e004e2e",
+  "kind": "js",
+  "en": "Annual generation"
+ },
+ {
+  "id": "6e8768cc52",
+  "kind": "js",
+  "en": "Solar covers"
+ },
+ {
+  "id": "2afc53d5c7",
+  "kind": "js",
+  "en": "of your consumption"
+ },
+ {
+  "id": "31a38a1c2d",
+  "kind": "js",
+  "en": "Earning from your "
+ },
+ {
+  "id": "aed83b74d8",
+  "kind": "js",
+  "en": " kWp"
+ },
+ {
+  "id": "21dda28c14",
+  "kind": "js",
+  "en": " · load-capped"
+ },
+ {
+  "id": "cd90df913f",
+  "kind": "js",
+  "en": "after subsidy/depreciation"
+ },
+ {
+  "id": "c3a4c2c187",
+  "kind": "js",
+  "en": "Annual earnings"
+ },
+ {
+  "id": "d2f67dc7a3",
+  "kind": "js",
+  "en": "saved + sold"
+ },
+ {
+  "id": "c086424e85",
+  "kind": "js",
+  "en": "Simple payback"
+ },
+ {
+  "id": "21483b37a6",
+  "kind": "js",
+  "en": "Annual yield"
+ },
+ {
+  "id": "9dbf6c7926",
+  "kind": "js",
+  "en": "on net cost"
+ },
+ {
+  "id": "7a1dfac641",
+  "kind": "js",
+  "en": " panels</small></div><div class=\"cb-v\">"
+ },
+ {
+  "id": "537b90f42e",
+  "kind": "js",
+  "en": "Three-phase string inverter"
+ },
+ {
+  "id": "c4db7dfda0",
+  "kind": "js",
+  "en": "Single-phase grid-tied inverter"
+ },
+ {
+  "id": "aa3d2b8075",
+  "kind": "js",
+  "en": "</div></div>\n  <div class=\"cb-row\"><div class=\"cb-k\">Mounting structure<small>"
+ },
+ {
+  "id": "6391b99c37",
+  "kind": "js",
+  "en": "Ground-mount galvanised frames, concrete footings"
+ },
+ {
+  "id": "9ec431a0ef",
+  "kind": "js",
+  "en": "Elevated roof structure, wind-rated"
+ },
+ {
+  "id": "ffb6a616d8",
+  "kind": "js",
+  "en": "</div></div>\n  <div class=\"cb-row\"><div class=\"cb-k\">Balance of system<small>Cabling, DC/AC boxes, earthing, protection</small></div><div class=\"cb-v\">"
+ },
+ {
+  "id": "35e9ae085e",
+  "kind": "js",
+  "en": "<div class=\"cb-row\"><div class=\"cb-k\">Civil works<small>Levelling, fencing, foundations, access</small></div><div class=\"cb-v\">"
+ },
+ {
+  "id": "7fc999158b",
+  "kind": "js",
+  "en": "<div class=\"cb-row\"><div class=\"cb-k\">Installation &amp; commissioning<small>Labour, testing, DISCOM liaison</small></div><div class=\"cb-v\">"
+ },
+ {
+  "id": "2585884394",
+  "kind": "js",
+  "en": "</div></div>\n  <div class=\"cb-row\"><div class=\"cb-k\">Net meter<small>"
+ },
+ {
+  "id": "0107d17e93",
+  "kind": "js",
+  "en": "Three-phase bi-directional"
+ },
+ {
+  "id": "e651c0cd30",
+  "kind": "js",
+  "en": "Single-phase bi-directional"
+ },
+ {
+  "id": "a572ca73eb",
+  "kind": "js",
+  "en": "</div></div>\n  <div class=\"cb-row\" style=\"border-top:1px solid var(--bd);margin-top:4px;padding-top:11px\"><div class=\"cb-k\"><strong>Gross cost</strong><small>₹"
+ },
+ {
+  "id": "e5ff923cfa",
+  "kind": "js",
+  "en": " — includes scale discount"
+ },
+ {
+  "id": "3bdc2870a3",
+  "kind": "js",
+  "en": "<div class=\"cb-row sub\"><div class=\"cb-k\">Less: PM Surya Ghar subsidy<small>Hard cap ₹78,000 — same for any system 3 kWp+</small></div><div class=\"cb-v\">− "
+ },
+ {
+  "id": "d56f50daf5",
+  "kind": "js",
+  "en": "<div class=\"cb-row sub\"><div class=\"cb-k\">Less: Accelerated depreciation<small>40% of asset written off in year 1 @ 30% tax — only if you have business income</small></div><div class=\"cb-v\">− "
+ },
+ {
+  "id": "79d8e324b9",
+  "kind": "js",
+  "en": "<div class=\"info i-a\" style=\"margin-top:14px\">No subsidy applies at this scale or connection type.</div>"
+ },
+ {
+  "id": "b0c818b741",
+  "kind": "js",
+  "en": "\n  <div style=\"display:flex;justify-content:space-between;font-size:11.5px;color:var(--tx3);margin-bottom:4px\">\n    <span>Self-consumed ("
+ },
+ {
+  "id": "6e7069d151",
+  "kind": "js",
+  "en": " kWh @ ₹"
+ },
+ {
+  "id": "2ed777e60a",
+  "kind": "js",
+  "en": "%;background:var(--green)\"></div></div>\n  <div style=\"display:flex;justify-content:space-between;font-size:11.5px;color:var(--tx3);margin:7px 0 4px\">\n    <span>Exported ("
+ },
+ {
+  "id": "b584e21c65",
+  "kind": "js",
+  "en": "From bill savings"
+ },
+ {
+  "id": "2e6e5c2dd4",
+  "kind": "js",
+  "en": "% of earnings"
+ },
+ {
+  "id": "680b9bd079",
+  "kind": "js",
+  "en": "From export"
+ },
+ {
+  "id": "da49cd8a3e",
+  "kind": "js",
+  "en": "Blended rate"
+ },
+ {
+  "id": "35332dc23c",
+  "kind": "js",
+  "en": "per kWh generated"
+ },
+ {
+  "id": "c5fa073623",
+  "kind": "js",
+  "en": "<strong>The self-consumption gap:</strong> You export "
+ },
+ {
+  "id": "fb49506d62",
+  "kind": "js",
+  "en": " kWh at ₹"
+ },
+ {
+  "id": "f9afe87315",
+  "kind": "js",
+  "en": " that would be worth ₹"
+ },
+ {
+  "id": "c31069aab5",
+  "kind": "js",
+  "en": " if you used them. That gap costs you <strong>₹"
+ },
+ {
+  "id": "b00af93150",
+  "kind": "js",
+  "en": "/year</strong>. Every 10 percentage points of self-consumption you can shift adds roughly <strong>₹"
+ },
+ {
+  "id": "1dd6142b4e",
+  "kind": "js",
+  "en": "/year</strong>. Practical moves: charge an EV during daylight, run the washing machine and dishwasher at noon, pre-cool the house before evening, heat water electrically instead of with gas."
+ },
+ {
+  "id": "b30b9f28bc",
+  "kind": "js",
+  "en": "on ₹"
+ },
+ {
+  "id": "89a10961b9",
+  "kind": "js",
+  "en": "Payback"
+ },
+ {
+  "id": "513dc6a99b",
+  "kind": "js",
+  "en": "Break-even year"
+ },
+ {
+  "id": "e205532cc1",
+  "kind": "js",
+  "en": "Yr "
+ },
+ {
+  "id": "2b65b5f845",
+  "kind": "js",
+  "en": "incl. O&M + escalation"
+ },
+ {
+  "id": "aee6e3b09b",
+  "kind": "js",
+  "en": "25-yr net"
+ },
+ {
+  "id": "0c2f4511b3",
+  "kind": "js",
+  "en": "after all costs"
+ },
+ {
+  "id": "6331c6357b",
+  "kind": "js",
+  "en": "<strong>Reading this:</strong> Your "
+ },
+ {
+  "id": "4f80fb4f1b",
+  "kind": "js",
+  "en": "% annual yield is the return on the ₹"
+ },
+ {
+  "id": "417c249f6e",
+  "kind": "js",
+  "en": " you actually spend. "
+ },
+ {
+  "id": "2d90ba92c4",
+  "kind": "js",
+  "en": "That comfortably beats a fixed deposit and most debt funds, and it is effectively tax-free since avoided electricity bills are not income."
+ },
+ {
+  "id": "e49b03cc5b",
+  "kind": "js",
+  "en": "That is competitive with debt mutual funds, and it is effectively tax-free since avoided bills are not taxable income."
+ },
+ {
+  "id": "74639ca56a",
+  "kind": "js",
+  "en": "That is modest — check whether your self-consumption assumption is realistic, or whether a smaller system sized closer to your own load would pay back faster."
+ },
+ {
+  "id": "018c404e84",
+  "kind": "js",
+  "en": " The yield improves every year as grid tariffs rise ~3% annually while your cost is fixed. "
+ },
+ {
+  "id": "2d63d40354",
+  "kind": "js",
+  "en": "<br><br><strong>Note:</strong> Your system is capped by sanctioned load, not by space. Upgrading your connection could unlock "
+ },
+ {
+  "id": "29635998d4",
+  "kind": "js",
+  "en": " kWp of additional capacity."
+ },
+ {
+  "id": "6b43d5be42",
+  "kind": "js",
+  "en": "25-yr cumulative"
+ },
+ {
+  "id": "4ce4b2f88b",
+  "kind": "js",
+  "en": "net of O&M"
+ },
+ {
+  "id": "23cff176a7",
+  "kind": "js",
+  "en": "Lifetime generation"
+ },
+ {
+  "id": "bba65b3bf3",
+  "kind": "js",
+  "en": "kWh over 25 yrs"
+ },
+ {
+  "id": "769bbfe4ec",
+  "kind": "js",
+  "en": "Effective cost"
+ },
+ {
+  "id": "74882c46a8",
+  "kind": "js",
+  "en": "₹/kWh over life"
+ },
+ {
+  "id": "39020c319f",
+  "kind": "js",
+  "en": "Space"
+ },
+ {
+  "id": "df1ad7347c",
+  "kind": "js",
+  "en": "Before anything else, <strong>call your DISCOM</strong> and confirm your sanctioned load and export cap. That single number determines your maximum legal system size — and it kills more projects than cost does."
+ },
+ {
+  "id": "ad5677f07d",
+  "kind": "js",
+  "en": "Type"
+ },
+ {
+  "id": "d60782e564",
+  "kind": "js",
+  "en": "Off-grid"
+ },
+ {
+  "id": "fe434f5891",
+  "kind": "js",
+  "en": "Hybrid"
+ },
+ {
+  "id": "b3589ab478",
+  "kind": "js",
+  "en": "On-grid"
+ },
+ {
+  "id": "0970e42a99",
+  "kind": "js",
+  "en": " years"
+ },
+ {
+  "id": "23592548a8",
+  "kind": "js",
+  "en": "Off-grid lives or dies on <strong>battery sizing</strong>, not panels. These are the kinds of vendors to shortlist — prioritise a strong local service network, since you'll need them when the bank misbehaves."
+ },
+ {
+  "id": "0f2dab9c36",
+  "kind": "js",
+  "en": "These are the categories of vendor to shortlist — all should handle PM Surya Ghar paperwork and net-metering registration with <strong>"
+ },
+ {
+  "id": "f5ab7fd558",
+  "kind": "js",
+  "en": "your DISCOM"
+ },
+ {
+  "id": "d5f1a01b18",
+  "kind": "js",
+  "en": "</strong>. Specific company names are deliberately left out; use this to know what to look for, then compare local options."
+ },
+ {
+  "id": "406402148b",
+  "kind": "js",
+  "en": "Please enter your name."
+ },
+ {
+  "id": "3d14daa879",
+  "kind": "js",
+  "en": "Please enter a valid 10-digit Indian mobile number."
+ },
+ {
+  "id": "eea8aa8953",
+  "kind": "js",
+  "en": "Please enter a valid 6-digit pincode."
+ },
+ {
+  "id": "de3fcb8438",
+  "kind": "js",
+  "en": "Please tick the consent box so installers can contact you."
+ },
+ {
+  "id": "28415ea7bd",
+  "kind": "js",
+  "en": "Submitting…"
+ },
+ {
+  "id": "afa41b521f",
+  "kind": "js",
+  "en": "bad status"
+ }
+]

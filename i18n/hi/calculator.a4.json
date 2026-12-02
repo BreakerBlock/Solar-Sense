@@ -1,0 +1,302 @@
+[
+ {
+  "id": "80c02b504d",
+  "en": "🏠 Spare rooftop",
+  "t": "🏠 खाली छत"
+ },
+ {
+  "id": "da4fba0a15",
+  "en": "500 – 1,500 sq ft · 5–15 kWp",
+  "t": "500 – 1,500 sq ft · 5–15 kWp"
+ },
+ {
+  "id": "69da9691c9",
+  "en": "Large terrace on a home. Residential tariff. PM Surya Ghar subsidy: max ₹78,000.",
+  "t": "घर का बड़ा टैरेस। घरेलू टैरिफ। पीएम सूर्य घर सब्सिडी: अधिकतम ₹78,000।"
+ },
+ {
+  "id": "3c7bb1cc3f",
+  "en": "🏢 Commercial roof",
+  "t": "🏢 कमर्शियल छत"
+ },
+ {
+  "id": "d4200f2510",
+  "en": "2,000 – 10,000 sq ft · 20–100 kWp",
+  "t": "2,000 – 10,000 sq ft · 20–100 kWp"
+ },
+ {
+  "id": "9a7429860b",
+  "en": "Warehouse, shop, factory shed. No subsidy, but accelerated depreciation.",
+  "t": "गोदाम, दुकान, फैक्ट्री शेड। सब्सिडी नहीं, लेकिन एक्सेलेरेटेड डेप्रिसिएशन।"
+ },
+ {
+  "id": "7b1a286c3e",
+  "en": "🌾 Small ground mount",
+  "t": "🌾 छोटा ग्राउंड माउंट"
+ },
+ {
+  "id": "05a456e2d4",
+  "en": "0.25 – 2 acres · 50–400 kWp",
+  "t": "0.25 – 2 एकड़ · 50–400 kWp"
+ },
+ {
+  "id": "f348cda038",
+  "en": "Idle plot. Needs land conversion + full DISCOM application.",
+  "t": "खाली प्लॉट। लैंड कन्वर्ज़न + DISCOM में पूरा आवेदन चाहिए।"
+ },
+ {
+  "id": "35aecc35be",
+  "en": "Your space",
+  "t": "आपकी जगह"
+ },
+ {
+  "id": "eb9dcd67b6",
+  "en": "Available shadow-free area (sq ft)",
+  "t": "उपलब्ध छाया-रहित जगह (sq ft)"
+ },
+ {
+  "id": "aa3b9f8fbc",
+  "en": "Your own daily consumption (kWh)",
+  "t": "आपकी अपनी रोज़ की खपत (kWh)"
+ },
+ {
+  "id": "f9df96be60",
+  "en": "Monthly bill ÷ tariff ÷ 30. Units you consume are worth more than units you sell.",
+  "t": "मासिक बिल ÷ टैरिफ ÷ 30। खुद इस्तेमाल की गई यूनिट बेची गई यूनिट से ज़्यादा कीमती हैं।"
+ },
+ {
+  "id": "630eb0a44e",
+  "en": "Grid connection",
+  "t": "ग्रिड कनेक्शन"
+ },
+ {
+  "id": "ca75b8c9ea",
+  "en": "Sanctioned load (kW) <span style=\"font-weight:400;color:var(--tx3)\">check your bill</span>",
+  "t": "स्वीकृत लोड (kW) <span style=\"font-weight:400;color:var(--tx3)\">अपना बिल देखें</span>"
+ },
+ {
+  "id": "4f2e418ab6",
+  "en": "State export cap (% of sanctioned load)",
+  "t": "राज्य की एक्सपोर्ट सीमा (स्वीकृत लोड का %)"
+ },
+ {
+  "id": "ebb90f5530",
+  "en": "100% — conservative (most states)",
+  "t": "100% — सावधान अनुमान (ज़्यादातर राज्य)"
+ },
+ {
+  "id": "0095347d49",
+  "en": "150% — common allowance",
+  "t": "150% — आम छूट"
+ },
+ {
+  "id": "faa50085c8",
+  "en": "200% — liberal (select DISCOMs)",
+  "t": "200% — उदार (कुछ DISCOM)"
+ },
+ {
+  "id": "f7e2fba2ba",
+  "en": "No cap — ground mount / open access",
+  "t": "कोई सीमा नहीं — ग्राउंड माउंट / ओपन एक्सेस"
+ },
+ {
+  "id": "7f2c69a9bc",
+  "en": "Self-consumption",
+  "t": "खुद की खपत"
+ },
+ {
+  "id": "44940a62e6",
+  "en": "How much of your generation will you use yourself? <strong id=\"selfLbl\">—</strong>",
+  "t": "अपनी बनाई बिजली का कितना हिस्सा आप खुद इस्तेमाल करेंगे? <strong id=\"selfLbl\">—</strong>"
+ },
+ {
+  "id": "394129dc81",
+  "en": "Continue to panels →",
+  "t": "पैनल चुनने के लिए आगे बढ़ें →"
+ },
+ {
+  "id": "967c59bc1e",
+  "en": "← Back to purchase type",
+  "t": "← खरीद के प्रकार पर वापस"
+ },
+ {
+  "id": "1203d7cfa7",
+  "en": "Step Three",
+  "t": "तीसरा स्टेप"
+ },
+ {
+  "id": "f37b083a6e",
+  "en": "Choose your panel technology",
+  "t": "अपनी पैनल टेक्नोलॉजी चुनें"
+ },
+ {
+  "id": "f736818885",
+  "en": "Panel type",
+  "t": "पैनल का प्रकार"
+ },
+ {
+  "id": "5afe171c97",
+  "en": "Higher efficiency means less area for the same output — matters most when space is tight.",
+  "t": "ज़्यादा एफिशिएंसी का मतलब उतनी ही बिजली के लिए कम जगह — जगह कम हो तो यह सबसे ज़्यादा मायने रखता है।"
+ },
+ {
+  "id": "770c671376",
+  "en": "Does it fit your roof?",
+  "t": "क्या यह आपकी छत पर फिट होगा?"
+ },
+ {
+  "id": "bea65c438c",
+  "en": "See results →",
+  "t": "नतीजे देखें →"
+ },
+ {
+  "id": "428d0d2bfe",
+  "en": "← Back to configure",
+  "t": "← सेटिंग पर वापस"
+ },
+ {
+  "id": "03f8c075ba",
+  "en": "Step Four",
+  "t": "चौथा स्टेप"
+ },
+ {
+  "id": "744c6ac1b3",
+  "en": "Your system",
+  "t": "आपका सिस्टम"
+ },
+ {
+  "id": "5b30f7fcb8",
+  "en": "Cost breakdown",
+  "t": "लागत का ब्योरा"
+ },
+ {
+  "id": "95b4e8b0dc",
+  "en": "Itemised — every component and what it costs.",
+  "t": "हर हिस्से का अलग हिसाब — हर कंपोनेंट और उसकी कीमत।"
+ },
+ {
+  "id": "b3463ea226",
+  "en": "Savings &amp; payback",
+  "t": "बचत और पेबैक"
+ },
+ {
+  "id": "51f66f8dcb",
+  "en": "Energy split",
+  "t": "बिजली का बँटवारा"
+ },
+ {
+  "id": "8d57296ca4",
+  "en": "Generation pattern",
+  "t": "जनरेशन पैटर्न"
+ },
+ {
+  "id": "3d8f5a2015",
+  "en": "Monthly output based on your location's irradiance profile.",
+  "t": "आपकी जगह की धूप (इरेडिएंस) प्रोफ़ाइल के आधार पर हर महीने का उत्पादन।"
+ },
+ {
+  "id": "8e79470533",
+  "en": "Environmental impact",
+  "t": "पर्यावरण पर असर"
+ },
+ {
+  "id": "b45de92a7b",
+  "en": "CO₂ emissions mitigated (25 yrs)",
+  "t": "CO₂ उत्सर्जन में कमी (25 साल)"
+ },
+ {
+  "id": "ed0b22a283",
+  "en": "Trees planted equivalent",
+  "t": "लगाए गए पेड़ों के बराबर"
+ },
+ {
+  "id": "5b7cefbcad",
+  "en": "Where your money comes from",
+  "t": "आपका पैसा कहाँ से आता है"
+ },
+ {
+  "id": "8edfef58c3",
+  "en": "Self-consumed units avoid your tariff. Exported units earn the buyback rate — always lower.",
+  "t": "खुद इस्तेमाल की गई यूनिट पर आपका टैरिफ बचता है। एक्सपोर्ट की गई यूनिट पर बायबैक रेट मिलता है — जो हमेशा कम होता है।"
+ },
+ {
+  "id": "b91dfcc695",
+  "en": "Returns",
+  "t": "रिटर्न"
+ },
+ {
+  "id": "690a4e61f2",
+  "en": "25-year cumulative earnings",
+  "t": "25 साल की कुल कमाई"
+ },
+ {
+  "id": "b757e2736a",
+  "en": "Assumes panel degradation and 3% annual tariff escalation. Bar height = cumulative net position.",
+  "t": "पैनल की क्षमता में गिरावट और हर साल 3% टैरिफ बढ़ोतरी मानी गई है। बार की ऊँचाई = कुल शुद्ध स्थिति।"
+ },
+ {
+  "id": "adc69cce50",
+  "en": "<span>Yr 1</span><span>Yr 13</span><span>Yr 25</span>",
+  "t": "<span>साल 1</span><span>साल 13</span><span>साल 25</span>"
+ },
+ {
+  "id": "dcc1c13da9",
+  "en": "CO₂ mitigated (25 yrs)",
+  "t": "CO₂ में कमी (25 साल)"
+ },
+ {
+  "id": "512fce944b",
+  "en": "The computation is indicative in nature. Generation and financial savings may vary based on actual solar irradiation, panel efficiency, shading, and local grid conditions. Subsidy amounts are as per PM Surya Ghar Muft Bijli Yojana guidelines for residential consumers and are subject to change. Export caps and buyback rates vary by DISCOM. Consult a certified solar advisor for a precise assessment.",
+  "t": "यह गणना सिर्फ संकेत के लिए है। बिजली उत्पादन और आर्थिक बचत असल धूप, पैनल की दक्षता, छाया और स्थानीय ग्रिड की स्थिति के हिसाब से अलग हो सकती है। सब्सिडी की रकम घरेलू उपभोक्ताओं के लिए पीएम सूर्य घर मुफ़्त बिजली योजना के दिशानिर्देशों के अनुसार है और बदल सकती है। एक्सपोर्ट सीमा और बायबैक रेट हर DISCOM में अलग होते हैं। सटीक आकलन के लिए किसी प्रमाणित सोलर सलाहकार से बात करें।"
+ },
+ {
+  "id": "cfc3da3b65",
+  "en": "Optional",
+  "t": "वैकल्पिक"
+ },
+ {
+  "id": "c92191a841",
+  "en": "Want 3 free quotes from verified installers?",
+  "t": "वेरिफ़ाइड इंस्टॉलरों से 3 मुफ़्त कोटेशन चाहिए?"
+ },
+ {
+  "id": "6e4870296e",
+  "en": "We'll share your estimate with MNRE-empanelled installers in your area. They'll contact you with no-obligation quotes. Free, and entirely up to you.",
+  "t": "हम आपका अनुमान आपके इलाके के MNRE-पैनल वाले (एम्पैनल्ड) इंस्टॉलरों के साथ साझा करेंगे। वे बिना किसी बाध्यता वाले कोटेशन के साथ आपसे संपर्क करेंगे। मुफ़्त, और पूरी तरह आपकी मर्ज़ी।"
+ },
+ {
+  "id": "bebf99b878",
+  "en": "Your name",
+  "t": "आपका नाम"
+ },
+ {
+  "id": "ac3a6c9b9c",
+  "en": "Full name",
+  "t": "पूरा नाम"
+ },
+ {
+  "id": "e49aa1d883",
+  "en": "Phone (WhatsApp)",
+  "t": "फ़ोन (WhatsApp)"
+ },
+ {
+  "id": "752ade8aac",
+  "en": "10-digit mobile",
+  "t": "10 अंकों का मोबाइल नंबर"
+ },
+ {
+  "id": "8b83f06ba3",
+  "en": "Pincode",
+  "t": "पिनकोड"
+ },
+ {
+  "id": "abf6df0bb8",
+  "en": "6-digit pincode",
+  "t": "6 अंकों का पिनकोड"
+ },
+ {
+  "id": "420d07db93",
+  "en": "<input type=\"checkbox\" id=\"ldConsent\">\n        <span>I agree to be contacted by solar installers about my estimate. I understand SolarSense will share my details with its installer partners. <a href=\"privacy.html\" target=\"_blank\" style=\"color:var(--green-dk)\">Privacy policy</a>.</span>",
+  "t": "<input type=\"checkbox\" id=\"ldConsent\">\n        <span>मैं सहमत हूँ कि सोलर इंस्टॉलर मेरे अनुमान के बारे में मुझसे संपर्क करें। मैं समझता/समझती हूँ कि SolarSense मेरी जानकारी अपने इंस्टॉलर पार्टनर्स के साथ साझा करेगा। <a href=\"privacy.html\" target=\"_blank\" style=\"color:var(--green-dk)\">प्राइवेसी पॉलिसी</a>.</span>"
+ }
+]

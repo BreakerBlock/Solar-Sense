@@ -1,0 +1,252 @@
+[
+ {
+  "id": "b584e21c65",
+  "en": "From bill savings",
+  "t": "बिल बचतीतून"
+ },
+ {
+  "id": "2e6e5c2dd4",
+  "en": "% of earnings",
+  "t": "% वाटा"
+ },
+ {
+  "id": "680b9bd079",
+  "en": "From export",
+  "t": "एक्सपोर्टमधून"
+ },
+ {
+  "id": "da49cd8a3e",
+  "en": "Blended rate",
+  "t": "सरासरी दर"
+ },
+ {
+  "id": "35332dc23c",
+  "en": "per kWh generated",
+  "t": "प्रति kWh उत्पादन"
+ },
+ {
+  "id": "c5fa073623",
+  "en": "<strong>The self-consumption gap:</strong> You export ",
+  "t": "<strong>स्वतःच्या वापरातील तफावत:</strong> तुम्ही "
+ },
+ {
+  "id": "fb49506d62",
+  "en": " kWh at ₹",
+  "t": " kWh वीज ₹"
+ },
+ {
+  "id": "f9afe87315",
+  "en": " that would be worth ₹",
+  "t": " दराने एक्सपोर्ट करता; तीच वीज स्वतः वापरली असती तर तिची किंमत ₹"
+ },
+ {
+  "id": "c31069aab5",
+  "en": " if you used them. That gap costs you <strong>₹",
+  "t": " झाली असती. या तफावतीमुळे तुमचे <strong>₹"
+ },
+ {
+  "id": "b00af93150",
+  "en": "/year</strong>. Every 10 percentage points of self-consumption you can shift adds roughly <strong>₹",
+  "t": "/वर्ष</strong> नुकसान होते. स्वतःचा वापर प्रत्येकी 10 टक्के-पॉइंटने वाढवल्यास सुमारे <strong>₹"
+ },
+ {
+  "id": "1dd6142b4e",
+  "en": "/year</strong>. Practical moves: charge an EV during daylight, run the washing machine and dishwasher at noon, pre-cool the house before evening, heat water electrically instead of with gas.",
+  "t": "/वर्ष</strong> जास्त मिळतात. व्यावहारिक उपाय: EV दिवसा चार्ज करा, वॉशिंग मशीन आणि डिशवॉशर दुपारी चालवा, संध्याकाळपूर्वी घर थंड करून घ्या, पाणी गॅसऐवजी विजेने गरम करा."
+ },
+ {
+  "id": "b30b9f28bc",
+  "en": "on ₹",
+  "t": "गुंतवणूक ₹"
+ },
+ {
+  "id": "89a10961b9",
+  "en": "Payback",
+  "t": "परतफेड"
+ },
+ {
+  "id": "513dc6a99b",
+  "en": "Break-even year",
+  "t": "ब्रेक-ईव्हन वर्ष"
+ },
+ {
+  "id": "e205532cc1",
+  "en": "Yr ",
+  "t": "वर्ष "
+ },
+ {
+  "id": "2b65b5f845",
+  "en": "incl. O&M + escalation",
+  "t": "O&M + दरवाढ धरून"
+ },
+ {
+  "id": "aee6e3b09b",
+  "en": "25-yr net",
+  "t": "25 वर्षांतील निव्वळ"
+ },
+ {
+  "id": "0c2f4511b3",
+  "en": "after all costs",
+  "t": "सर्व खर्चानंतर"
+ },
+ {
+  "id": "6331c6357b",
+  "en": "<strong>Reading this:</strong> Your ",
+  "t": "<strong>याचा अर्थ:</strong> तुमचा "
+ },
+ {
+  "id": "4f80fb4f1b",
+  "en": "% annual yield is the return on the ₹",
+  "t": "% वार्षिक परतावा म्हणजे तुम्ही प्रत्यक्ष खर्च केलेल्या ₹"
+ },
+ {
+  "id": "417c249f6e",
+  "en": " you actually spend. ",
+  "t": " वरचा परतावा. "
+ },
+ {
+  "id": "2d90ba92c4",
+  "en": "That comfortably beats a fixed deposit and most debt funds, and it is effectively tax-free since avoided electricity bills are not income.",
+  "t": "हे फिक्स्ड डिपॉझिट आणि बहुतेक डेट फंडांपेक्षा सहज जास्त आहे, आणि टाळलेली वीज बिले उत्पन्न नसल्याने हा परतावा प्रत्यक्षात करमुक्त आहे."
+ },
+ {
+  "id": "e49b03cc5b",
+  "en": "That is competitive with debt mutual funds, and it is effectively tax-free since avoided bills are not taxable income.",
+  "t": "हे डेट म्युच्युअल फंडांच्या तोडीचे आहे, आणि टाळलेली बिले करपात्र उत्पन्न नसल्याने हा परतावा प्रत्यक्षात करमुक्त आहे."
+ },
+ {
+  "id": "74639ca56a",
+  "en": "That is modest — check whether your self-consumption assumption is realistic, or whether a smaller system sized closer to your own load would pay back faster.",
+  "t": "हा परतावा माफक आहे — तुमचा स्वतःच्या वापराचा अंदाज वास्तववादी आहे का ते तपासा, किंवा तुमच्या स्वतःच्या लोडच्या जवळपास आकाराची लहान सिस्टम लवकर परतफेड करेल का ते पाहा."
+ },
+ {
+  "id": "018c404e84",
+  "en": " The yield improves every year as grid tariffs rise ~3% annually while your cost is fixed. ",
+  "t": " ग्रिडचे दर दरवर्षी ~3% वाढतात आणि तुमचा खर्च स्थिर राहतो, त्यामुळे परतावा दरवर्षी सुधारत जातो. "
+ },
+ {
+  "id": "2d63d40354",
+  "en": "<br><br><strong>Note:</strong> Your system is capped by sanctioned load, not by space. Upgrading your connection could unlock ",
+  "t": "<br><br><strong>टीप:</strong> तुमची सिस्टम जागेमुळे नव्हे, तर मंजूर लोडमुळे मर्यादित आहे. कनेक्शन अपग्रेड केल्यास आणखी "
+ },
+ {
+  "id": "29635998d4",
+  "en": " kWp of additional capacity.",
+  "t": " kWp अतिरिक्त क्षमता वापरता येईल."
+ },
+ {
+  "id": "6b43d5be42",
+  "en": "25-yr cumulative",
+  "t": "25 वर्षांतील एकूण"
+ },
+ {
+  "id": "4ce4b2f88b",
+  "en": "net of O&M",
+  "t": "O&M वजा करून"
+ },
+ {
+  "id": "23cff176a7",
+  "en": "Lifetime generation",
+  "t": "आयुष्यभराचे उत्पादन"
+ },
+ {
+  "id": "bba65b3bf3",
+  "en": "kWh over 25 yrs",
+  "t": "kWh, 25 वर्षांत"
+ },
+ {
+  "id": "769bbfe4ec",
+  "en": "Effective cost",
+  "t": "प्रभावी खर्च"
+ },
+ {
+  "id": "74882c46a8",
+  "en": "₹/kWh over life",
+  "t": "₹/kWh, आयुष्यभरात"
+ },
+ {
+  "id": "39020c319f",
+  "en": "Space",
+  "t": "जागा"
+ },
+ {
+  "id": "df1ad7347c",
+  "en": "Before anything else, <strong>call your DISCOM</strong> and confirm your sanctioned load and export cap. That single number determines your maximum legal system size — and it kills more projects than cost does.",
+  "t": "इतर काहीही करण्यापूर्वी <strong>तुमच्या DISCOM ला फोन करा</strong> आणि तुमचा मंजूर लोड व एक्सपोर्ट मर्यादा निश्चित करा. याच एका आकड्यावरून तुमच्या सिस्टमचा कायदेशीर कमाल आकार ठरतो — आणि खर्चापेक्षाही जास्त प्रकल्प याच कारणाने बारगळतात."
+ },
+ {
+  "id": "ad5677f07d",
+  "en": "Type",
+  "t": "प्रकार"
+ },
+ {
+  "id": "d60782e564",
+  "en": "Off-grid",
+  "t": "ऑफ-ग्रिड"
+ },
+ {
+  "id": "fe434f5891",
+  "en": "Hybrid",
+  "t": "हायब्रिड"
+ },
+ {
+  "id": "b3589ab478",
+  "en": "On-grid",
+  "t": "ऑन-ग्रिड"
+ },
+ {
+  "id": "0970e42a99",
+  "en": " years",
+  "t": " वर्षे"
+ },
+ {
+  "id": "23592548a8",
+  "en": "Off-grid lives or dies on <strong>battery sizing</strong>, not panels. These are the kinds of vendors to shortlist — prioritise a strong local service network, since you'll need them when the bank misbehaves.",
+  "t": "ऑफ-ग्रिडचे यश पॅनलवर नव्हे, तर <strong>बॅटरीच्या योग्य आकारावर</strong> अवलंबून असते. शॉर्टलिस्ट करण्यासाठी हे व्हेंडरचे प्रकार आहेत — मजबूत स्थानिक सर्व्हिस नेटवर्कला प्राधान्य द्या, कारण बॅटरी बँक बिघडल्यावर तुम्हाला त्यांचीच गरज लागेल."
+ },
+ {
+  "id": "0f2dab9c36",
+  "en": "These are the categories of vendor to shortlist — all should handle PM Surya Ghar paperwork and net-metering registration with <strong>",
+  "t": "शॉर्टलिस्ट करण्यासाठी हे व्हेंडरचे प्रकार आहेत — सर्वांनी PM सूर्य घरची कागदपत्रे आणि <strong>"
+ },
+ {
+  "id": "f5ab7fd558",
+  "en": "your DISCOM",
+  "t": "तुमच्या DISCOM"
+ },
+ {
+  "id": "d5f1a01b18",
+  "en": "</strong>. Specific company names are deliberately left out; use this to know what to look for, then compare local options.",
+  "t": "</strong> कडे नेट-मीटरिंग नोंदणी हाताळायला हवी. ठरावीक कंपन्यांची नावे मुद्दाम दिलेली नाहीत; काय शोधायचे हे समजण्यासाठी याचा वापर करा, आणि मग स्थानिक पर्यायांची तुलना करा."
+ },
+ {
+  "id": "406402148b",
+  "en": "Please enter your name.",
+  "t": "कृपया तुमचे नाव लिहा."
+ },
+ {
+  "id": "3d14daa879",
+  "en": "Please enter a valid 10-digit Indian mobile number.",
+  "t": "कृपया वैध 10 अंकी भारतीय मोबाइल नंबर लिहा."
+ },
+ {
+  "id": "eea8aa8953",
+  "en": "Please enter a valid 6-digit pincode.",
+  "t": "कृपया वैध 6 अंकी पिनकोड लिहा."
+ },
+ {
+  "id": "de3fcb8438",
+  "en": "Please tick the consent box so installers can contact you.",
+  "t": "इन्स्टॉलर तुमच्याशी संपर्क साधू शकतील यासाठी कृपया संमतीच्या बॉक्सवर टिक करा."
+ },
+ {
+  "id": "28415ea7bd",
+  "en": "Submitting…",
+  "t": "पाठवत आहे…"
+ },
+ {
+  "id": "afa41b521f",
+  "en": "bad status",
+  "t": "चुकीचा स्टेटस"
+ }
+]
