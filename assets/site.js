@@ -90,6 +90,7 @@
         <a href="${BASE}guides/solar-payback-roi.html">Solar Payback &amp; ROI</a>
         <a href="${BASE}guides/solar-panel-maintenance.html">Panel Cleaning &amp; Maintenance</a>
         <a href="${BASE}guides/how-many-solar-panels.html">How Many Panels Do I Need?</a>
+        <a href="${BASE}guides/solar-panel-direction-tilt.html">Panel Direction &amp; Tilt</a>
         <a href="${BASE}guides/solar-for-ac.html">Solar for AC</a>
         <a href="${BASE}guides/solar-for-units-per-month.html">Solar by Monthly Units</a>
         <a href="${BASE}guides/electricity-bill-for-solar.html">Reading Your Bill for Solar</a>

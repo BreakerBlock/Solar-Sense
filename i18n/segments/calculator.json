@@ -1580,6 +1580,11 @@
   "en": "<a href=\"guides/how-many-solar-panels.html\">How many solar panels do I need?</a>: units to kW, panel count and roof space"
  },
  {
+  "id": "67413feca6",
+  "kind": "html",
+  "en": "<a href=\"guides/solar-panel-direction-tilt.html\">Solar panel direction and tilt angle</a>: which way to face the panels, the tilt for your state, roof space and shading"
+ },
+ {
   "id": "5e913f353c",
   "kind": "html",
   "en": "<a href=\"guides/solar-for-units-per-month.html\">Solar for 200, 300 or 500 units a month</a>: size, cost after subsidy, saving and payback by monthly units"
