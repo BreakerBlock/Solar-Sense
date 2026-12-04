@@ -70,7 +70,7 @@
   "description": "PM Surya Ghar solar loan terms in 2026 (collateral-free up to ₹2 lakh, repo-linked rate, 10-year tenure), a solar EMI calculator, EMI per ₹1 lakh, and EMI vs monthly savings for 2–5 kW rooftop systems.",
   "inLanguage": "en-IN",
   "datePublished": "2026-10-24",
-  "dateModified": "2026-11-28",
+  "dateModified": "2026-12-05",
   "author": {
     "@type": "Organization",
     "@id": "https://solarsense.dev/#organization",
@@ -103,7 +103,7 @@
       "name": "What is the interest rate on a PM Surya Ghar solar loan?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "For loans up to ₹2 lakh (systems up to 3 kW), the rate is linked to the RBI repo rate at repo + 0.5%. That was 6.75% when the repo rate was 6.25%, and works out to about 6% at the 5.50% repo rate set on 7 October 2026. Larger loans for systems above 3 kW are charged at higher rates linked to the bank's home-loan rate, roughly 8–10%. Check the rate on your sanction letter, as banks reset floating rates on their own schedule."
+        "text": "For loans up to ₹2 lakh (systems up to 3 kW), the rate is linked to the RBI repo rate at repo + 0.5%. That was 6.75% when the repo rate was 6.25%, and works out to about 6.5% at the 6.00% repo rate set on 4 December 2026. Larger loans for systems above 3 kW are charged at higher rates linked to the bank's home-loan rate, roughly 8–10%. Check the rate on your sanction letter, as banks reset floating rates on their own schedule."
       }
     },
     {
@@ -111,7 +111,7 @@
       "name": "What is the EMI for a 3 kW solar system?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "A 3 kW grid-connected system costing about ₹2.1 lakh needs a loan of about ₹1.89 lakh with a 10% down payment. Over 10 years that is about ₹2,094 a month at 6% or ₹2,190 at 7%. If you prepay the ₹78,000 subsidy when it arrives and keep the same EMI, the loan closes in about 5 years."
+        "text": "A 3 kW grid-connected system costing about ₹2.1 lakh needs a loan of about ₹1.89 lakh with a 10% down payment. Over 10 years that is about ₹2,141 a month at 6.5% or ₹2,190 at 7%. If you prepay the ₹78,000 subsidy when it arrives and keep the same EMI, the loan closes in about 5 years."
       }
     },
     {
@@ -127,7 +127,7 @@
       "name": "Can I use the PM Surya Ghar subsidy to repay my solar loan?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. The subsidy is credited to your own bank account after commissioning, and scheme loans have no prepayment penalty, so you can pay it into the loan. Keeping the same EMI closes a 3 kW loan in about 63 months instead of 120 and cuts the interest from about ₹62,700 to about ₹19,700; keeping the same tenure lowers the EMI from ₹2,094 to about ₹1,212."
+        "text": "Yes. The subsidy is credited to your own bank account after commissioning, and scheme loans have no prepayment penalty, so you can pay it into the loan. Keeping the same EMI closes a 3 kW loan at 6.5% in about 62 months instead of 120 and cuts the interest from about ₹68,400 to about ₹21,200; keeping the same tenure lowers the EMI from ₹2,141 to about ₹1,240."
       }
     }
   ]
@@ -171,18 +171,18 @@
       </tbody>
     </table>
   </div>
-  <p><strong>Why "about 6–7%".</strong> The rate for loans up to ₹2 lakh moves with the RBI repo rate. When the government described the scheme in early 2025 the repo rate was 6.25% and the loan rate 6.75% ("around 7%"). The RBI cut the repo rate to 5.25% during 2025 and raised it to 5.50% on 7 October 2026, so the same formula now gives about 6%. Banks reset floating rates on their own schedules, and the rate can change again over a 10-year loan, so check the rate on your sanction letter. A credit score of around 680 or more helps, though first-time borrowers with no credit history can also apply, and PAN is optional for loans up to 3 kW.</p>
+  <p><strong>Why "about 6–7%".</strong> The rate for loans up to ₹2 lakh moves with the RBI repo rate. When the government described the scheme in early 2025 the repo rate was 6.25% and the loan rate 6.75% ("around 7%"). The RBI cut the repo rate to 5.25% during 2025, raised it to 5.50% on 7 October 2026 and to 6.00% on 4 December 2026 (a 50 basis point hike), so the same formula now gives about 6.5%. Banks reset floating rates on their own schedules, and the rate can change again over a 10-year loan, so check the rate on your sanction letter. A credit score of around 680 or more helps, though first-time borrowers with no credit history can also apply, and PAN is optional for loans up to 3 kW.</p>
 
   <h2>Solar EMI calculator</h2>
   <p>Enter the amount you will borrow, the rate and the tenure. If you plan to put the subsidy towards the loan when it arrives, enter it as a prepayment; the calculator assumes it is paid in month 3 and that you keep paying the same EMI, so the loan simply ends sooner. The defaults are a 3 kW system in Delhi: ₹2,09,552 before subsidy, 90% borrowed, ₹78,000 subsidy.</p>
   <div class="card">
     <div class="emi-calc">
       <div><label for="emiP">Loan amount (₹)</label><input type="number" id="emiP" value="188597" min="0" step="1000" inputmode="numeric"></div>
-      <div><label for="emiR">Interest rate (% a year)</label><input type="number" id="emiR" value="6" min="0" max="30" step="0.05" inputmode="decimal"></div>
+      <div><label for="emiR">Interest rate (% a year)</label><input type="number" id="emiR" value="6.5" min="0" max="30" step="0.05" inputmode="decimal"></div>
       <div><label for="emiN">Tenure (years)</label><input type="number" id="emiN" value="10" min="1" max="20" step="1" inputmode="numeric"></div>
       <div><label for="emiS">Subsidy used as prepayment (₹, optional)</label><input type="number" id="emiS" value="78000" min="0" step="1000" inputmode="numeric"></div>
     </div>
-    <div class="emi-out" id="emiOut" aria-live="polite">Monthly EMI: <span class="big">₹2,094</span></div>
+    <div class="emi-out" id="emiOut" aria-live="polite">Monthly EMI: <span class="big">₹2,141</span></div>
   </div>
   <p>The EMI uses the standard reducing-balance formula: EMI = P × r × (1 + r)<sup>n</sup> ÷ ((1 + r)<sup>n</sup> − 1), where P is the loan, r the monthly rate (annual rate ÷ 12 ÷ 100) and n the number of months. It assumes repayment starts in the first month; if you take a moratorium, interest still builds up during it, so the EMI afterwards is a little higher. For your system's cost and subsidy, use the <a href="../calculator.html">rooftop solar calculator</a> first.</p>
 
@@ -193,6 +193,7 @@
       <thead><tr><th>Interest rate</th><th>5 years</th><th>7 years</th><th>10 years</th></tr></thead>
       <tbody>
         <tr><td>6%</td><td>₹1,933</td><td>₹1,461</td><td>₹1,110</td></tr>
+        <tr><td>6.5%</td><td>₹1,957</td><td>₹1,485</td><td>₹1,135</td></tr>
         <tr><td>7%</td><td>₹1,980</td><td>₹1,509</td><td>₹1,161</td></tr>
         <tr><td>8%</td><td>₹2,028</td><td>₹1,559</td><td>₹1,213</td></tr>
         <tr><td>9%</td><td>₹2,076</td><td>₹1,609</td><td>₹1,267</td></tr>
@@ -200,7 +201,7 @@
       </tbody>
     </table>
   </div>
-  <p>Example: ₹1.89 lakh at 6% for 10 years is 1.89 × ₹1,110 ≈ ₹2,094 a month.</p>
+  <p>Example: ₹1.89 lakh at 6.5% for 10 years is 1.89 × ₹1,135 ≈ ₹2,141 a month.</p>
 
   <h2>EMI vs monthly savings: worked examples</h2>
   <p>The useful question is not just what the EMI is, but whether the panels save more than it each month. These are the calculator's estimates for a Delhi home on grid-connected solar, with the loan taken on the maximum share the scheme allows (90% up to 3 kW, 80% above):</p>
@@ -208,33 +209,33 @@
     <table class="data">
       <thead><tr><th>System</th><th>Cost before subsidy</th><th>Loan (you pay upfront)</th><th>Rate</th><th>EMI (10 yrs)</th><th>Average saving per month</th><th>Subsidy</th></tr></thead>
       <tbody>
-        <tr><td>2 kW</td><td>₹1,42,368</td><td>₹1,28,131 (₹14,237)</td><td>6%</td><td>₹1,423</td><td>₹1,511</td><td>₹60,000</td></tr>
-        <tr><td>3 kW</td><td>₹2,09,552</td><td>₹1,88,597 (₹20,955)</td><td>6%</td><td>₹2,094</td><td>₹2,266</td><td>₹78,000</td></tr>
+        <tr><td>2 kW</td><td>₹1,42,368</td><td>₹1,28,131 (₹14,237)</td><td>6.5%</td><td>₹1,455</td><td>₹1,511</td><td>₹60,000</td></tr>
+        <tr><td>3 kW</td><td>₹2,09,552</td><td>₹1,88,597 (₹20,955)</td><td>6.5%</td><td>₹2,141</td><td>₹2,266</td><td>₹78,000</td></tr>
         <tr><td>4 kW</td><td>₹2,76,736</td><td>₹2,21,389 (₹55,347)</td><td>9%</td><td>₹2,804</td><td>₹3,021</td><td>₹78,000</td></tr>
         <tr><td>5 kW</td><td>₹3,43,920</td><td>₹2,75,136 (₹68,784)</td><td>9%</td><td>₹3,485</td><td>₹3,759</td><td>₹78,000</td></tr>
       </tbody>
     </table>
   </div>
-  <p>Inputs: <a href="../tariffs/delhi.html">Delhi</a>, on-grid, Mono PERC panels, ₹7/kWh tariff and ₹3.50/kWh buyback (the calculator's Delhi defaults), monthly use of 330, 495, 660 and 825 units. The average saving is the calculator's first-year benefit (bill savings plus export credit) divided by 12. The 6% rate is the repo + 0.5% formula at today's repo rate; 9% is a mid-range figure for the larger loans.</p>
+  <p>Inputs: <a href="../tariffs/delhi.html">Delhi</a>, on-grid, Mono PERC panels, ₹7/kWh tariff and ₹3.50/kWh buyback (the calculator's Delhi defaults), monthly use of 330, 495, 660 and 825 units. The average saving is the calculator's first-year benefit (bill savings plus export credit) divided by 12. The 6.5% rate is the repo + 0.5% formula at the 6.00% repo rate set on 4 December 2026; 9% is a mid-range figure for the larger loans.</p>
   <p>In every case the EMI is a little below the average monthly saving <em>even before the subsidy arrives</em>, so the system roughly pays its own instalments from the start. Two honest caveats: savings are seasonal (higher in sunny, high-use months, lower in the monsoon and winter) while the EMI is fixed, so some months you will be slightly out of pocket; and in states with lower tariffs or less sun the saving is smaller, so the EMI can exceed it. Check your own state's figure in the <a href="../calculator.html">solar EMI and payback calculator</a> before you borrow.</p>
 
   <h2>Use the subsidy to prepay the loan</h2>
-  <p>The central subsidy is credited to your bank account after the system is commissioned and inspected (see <a href="../subsidy.html">how the PM Surya Ghar subsidy is paid</a>). In the North-East and hill states (the <a href="../subsidy.html#special-category">special category states</a>) it is 10% higher, up to ₹85,800 at 3 kW, so the same prepayment closes the loan a little sooner. Since there is no prepayment penalty, putting it straight into the loan is usually the best use of it. For the 3 kW example (₹1,88,597 at 6%, ₹78,000 prepaid in month 3), there are two ways to do it:</p>
+  <p>The central subsidy is credited to your bank account after the system is commissioned and inspected (see <a href="../subsidy.html">how the PM Surya Ghar subsidy is paid</a>). In the North-East and hill states (the <a href="../subsidy.html#special-category">special category states</a>) it is 10% higher, up to ₹85,800 at 3 kW, so the same prepayment closes the loan a little sooner. Since there is no prepayment penalty, putting it straight into the loan is usually the best use of it. For the 3 kW example (₹1,88,597 at 6.5%, ₹78,000 prepaid in month 3), there are two ways to do it:</p>
   <div class="tbl-wrap">
     <table class="data">
       <thead><tr><th>Option</th><th>Monthly EMI</th><th>Loan closes in</th><th>Total interest</th></tr></thead>
       <tbody>
-        <tr><td>No prepayment</td><td>₹2,094</td><td>120 months</td><td>₹62,661</td></tr>
-        <tr><td>Prepay subsidy, keep the EMI</td><td>₹2,094</td><td>63 months (about 5¼ years)</td><td>₹19,726</td></tr>
-        <tr><td>Prepay subsidy, keep the tenure</td><td>₹1,212 from month 4</td><td>120 months</td><td>₹37,444</td></tr>
+        <tr><td>No prepayment</td><td>₹2,141</td><td>120 months</td><td>₹68,381</td></tr>
+        <tr><td>Prepay subsidy, keep the EMI</td><td>₹2,141</td><td>62 months (about 5 years)</td><td>₹21,239</td></tr>
+        <tr><td>Prepay subsidy, keep the tenure</td><td>₹1,240 from month 4</td><td>120 months</td><td>₹40,867</td></tr>
       </tbody>
     </table>
   </div>
   <p>Keeping the EMI saves the most interest. Keeping the tenure gives you an instalment well below the monthly saving, so the system puts money in your pocket from month 4. For the 2 kW example, prepaying its ₹60,000 subsidy closes the loan in 56 months; for 5 kW at 9%, the ₹78,000 subsidy closes it in 75 months.</p>
 
   <h2>Loan or cash?</h2>
-  <p>Paying cash, the 3 kW Delhi system pays for itself in about <strong>4.8 years</strong> (₹1,31,552 net cost ÷ ₹27,195 first-year benefit). (How payback and the yearly return change with your units and state: <a href="solar-payback-roi.html">solar payback and ROI</a>.) On the loan, with the subsidy prepaid and the EMI kept, you also pay about ₹19,700 in interest, which adds roughly 0.7 of a year, so the break-even moves to about <strong>5.6 years</strong>. Over a panel life of 25 years or more, that difference is small, and the loan means you need only about ₹21,000 upfront instead of ₹2.1 lakh.</p>
-  <p>If you have the cash, compare the loan rate with what that money earns elsewhere: borrowing at about 6% while your savings earn more can make sense; borrowing at 9–10% for a larger system usually costs more than it earns. The calculator itself does not include loan interest in its payback figure, so add it yourself using the table above.</p>
+  <p>Paying cash, the 3 kW Delhi system pays for itself in about <strong>4.8 years</strong> (₹1,31,552 net cost ÷ ₹27,195 first-year benefit). (How payback and the yearly return change with your units and state: <a href="solar-payback-roi.html">solar payback and ROI</a>.) On the loan, with the subsidy prepaid and the EMI kept, you also pay about ₹21,200 in interest at 6.5%, which adds roughly 0.8 of a year, so the break-even moves to about <strong>5.6 years</strong>. Over a panel life of 25 years or more, that difference is small, and the loan means you need only about ₹21,000 upfront instead of ₹2.1 lakh.</p>
+  <p>If you have the cash, compare the loan rate with what that money earns elsewhere: borrowing at about 6.5% while your savings earn more can make sense; borrowing at 9–10% for a larger system usually costs more than it earns. The calculator itself does not include loan interest in its payback figure, so add it yourself using the table above.</p>
 
   <h2>How to get a PM Surya Ghar solar loan</h2>
   <ol>
@@ -259,10 +260,10 @@
   <p>The scheme's subsidy and its low-rate loan are for residential, grid-connected rooftop systems. An off-grid system with batteries gets no subsidy, so it has no subsidy to prepay with, and any loan for it is at the bank's normal rates for personal or home-improvement lending. Businesses finance rooftop solar with business loans instead and claim accelerated depreciation; see the <a href="commercial-rooftop-solar.html">commercial rooftop solar guide</a>.</p>
 
   <h2>Frequently asked questions</h2>
-  <details class="faq"><summary>What is the interest rate on a PM Surya Ghar solar loan?</summary><div class="faq-body">For loans up to ₹2 lakh (systems up to 3 kW), the rate is linked to the RBI repo rate at repo + 0.5%. That was 6.75% when the repo rate was 6.25%, and works out to about 6% at the 5.50% repo rate set on 7 October 2026. Larger loans for systems above 3 kW are charged at higher rates linked to the bank's home-loan rate, roughly 8–10%. Check the rate on your sanction letter, as banks reset floating rates on their own schedule.</div></details>
-  <details class="faq"><summary>What is the EMI for a 3 kW solar system?</summary><div class="faq-body">A 3 kW grid-connected system costing about ₹2.1 lakh needs a loan of about ₹1.89 lakh with a 10% down payment. Over 10 years that is about ₹2,094 a month at 6% or ₹2,190 at 7%. If you prepay the ₹78,000 subsidy when it arrives and keep the same EMI, the loan closes in about 5 years.</div></details>
+  <details class="faq"><summary>What is the interest rate on a PM Surya Ghar solar loan?</summary><div class="faq-body">For loans up to ₹2 lakh (systems up to 3 kW), the rate is linked to the RBI repo rate at repo + 0.5%. That was 6.75% when the repo rate was 6.25%, and works out to about 6.5% at the 6.00% repo rate set on 4 December 2026. Larger loans for systems above 3 kW are charged at higher rates linked to the bank's home-loan rate, roughly 8–10%. Check the rate on your sanction letter, as banks reset floating rates on their own schedule.</div></details>
+  <details class="faq"><summary>What is the EMI for a 3 kW solar system?</summary><div class="faq-body">A 3 kW grid-connected system costing about ₹2.1 lakh needs a loan of about ₹1.89 lakh with a 10% down payment. Over 10 years that is about ₹2,141 a month at 6.5% or ₹2,190 at 7%. If you prepay the ₹78,000 subsidy when it arrives and keep the same EMI, the loan closes in about 5 years.</div></details>
   <details class="faq"><summary>Do I need collateral for a solar loan?</summary><div class="faq-body">Not for scheme loans up to ₹2 lakh, which cover systems up to 3 kW. For larger loans banks usually take the solar system itself as security (hypothecation) rather than your house or other property.</div></details>
-  <details class="faq"><summary>Can I use the PM Surya Ghar subsidy to repay my solar loan?</summary><div class="faq-body">Yes. The subsidy is credited to your own bank account after commissioning, and scheme loans have no prepayment penalty, so you can pay it into the loan. Keeping the same EMI closes a 3 kW loan in about 63 months instead of 120 and cuts the interest from about ₹62,700 to about ₹19,700; keeping the same tenure lowers the EMI from ₹2,094 to about ₹1,212.</div></details>
+  <details class="faq"><summary>Can I use the PM Surya Ghar subsidy to repay my solar loan?</summary><div class="faq-body">Yes. The subsidy is credited to your own bank account after commissioning, and scheme loans have no prepayment penalty, so you can pay it into the loan. Keeping the same EMI closes a 3 kW loan at 6.5% in about 62 months instead of 120 and cuts the interest from about ₹68,400 to about ₹21,200; keeping the same tenure lowers the EMI from ₹2,141 to about ₹1,240.</div></details>
 
   <h2>Related guides</h2>
   <ul>
@@ -296,7 +297,7 @@
     <a class="btn btn-p btn-lg" href="../calculator.html">Calculate my solar cost and savings →</a>
   </div>
 
-  <div class="notice"><span class="ni">ℹ️</span><span>Loan terms are the scheme's published headline terms as of October 2026 and vary by bank; interest rates are floating and change with the RBI repo rate. System costs, savings and subsidies are the calculator's estimates for the inputs stated, and EMI figures are standard reducing-balance calculations. This is general information, not financial advice; confirm the terms with your bank before you sign.</span></div>
+  <div class="notice"><span class="ni">ℹ️</span><span>Loan terms are the scheme's published headline terms as of December 2026 and vary by bank; interest rates are floating and change with the RBI repo rate. System costs, savings and subsidies are the calculator's estimates for the inputs stated, and EMI figures are standard reducing-balance calculations. This is general information, not financial advice; confirm the terms with your bank before you sign.</span></div>
 </div>
 
 <div id="site-footer"></div>
