@@ -1645,6 +1645,11 @@
   "en": "<a href=\"guides/solar-panel-maintenance.html\">Solar panel cleaning and maintenance</a>: how often to clean, what dust costs in units and rupees, and PM Surya Ghar's 5-year O&amp;M"
  },
  {
+  "id": "1ddc50af1c",
+  "kind": "html",
+  "en": "<a href=\"guides/solar-panel-lifespan-warranty.html\">How long solar panels last</a>: output lost over 25 years, panel and inverter warranties, and when to replace the inverter"
+ },
+ {
   "id": "9a65dc57bd",
   "kind": "html",
   "en": "<a href=\"guides/solar-for-ac.html\">Solar for AC and appliances</a>: how many kW a 1.5 ton AC needs"
