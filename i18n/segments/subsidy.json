@@ -120,9 +120,9 @@
   "en": "Are there state top-up subsidies?"
  },
  {
-  "id": "0515307201",
+  "id": "3f4cbefe43",
   "kind": "ld",
-  "en": "Yes, a few states add their own subsidy on top of the central amount. As of November 2026: Delhi gives up to ₹26,000 per kW (capped at ₹78,000), Uttar Pradesh ₹15,000 per kW (capped at ₹30,000), Gujarat covers the cost above a 10% household share (5% for SC/ST) for systems up to 2.18 kW, Maharashtra's SMART scheme gives ₹10,000–17,500 for 1 kW systems in homes using under 100 units a month, and Rajasthan pays ₹17,000 to households in its 150-unit free electricity scheme. The calculator includes only the central subsidy. See state solar subsidy top-ups for the conditions."
+  "en": "Yes, a few states add their own subsidy on top of the central amount. As of December 2026: Delhi gives up to ₹26,000 per kW (capped at ₹78,000), Uttar Pradesh ₹15,000 per kW (capped at ₹30,000), Gujarat covers the cost above a 10% household share (5% for SC/ST) for systems up to 2.18 kW, Maharashtra's SMART scheme gives ₹10,000–17,500 for 1 kW systems in homes using under 100 units a month, and Rajasthan pays ₹17,000 to households in its 150-unit free electricity scheme. The calculator includes only the central subsidy. See state solar subsidy top-ups for the conditions."
  },
  {
   "id": "82db1a6ff4",
@@ -410,9 +410,9 @@
   "en": "Remember the subsidy is paid after commissioning, so you (or your loan) cover the full cost first; our <a href=\"guides/solar-loan-emi.html\">solar loan and EMI guide</a> shows how to put the subsidy towards the loan when it arrives. State top-ups, where they exist, are added separately and are not included in the calculator's figure."
  },
  {
-  "id": "c30fcf6acc",
+  "id": "5101badde7",
   "kind": "html",
-  "en": "State solar subsidy top-ups (November 2026)"
+  "en": "State solar subsidy top-ups (December 2026)"
  },
  {
   "id": "cc90f2f2b6",
@@ -455,9 +455,9 @@
   "en": "Residential consumers. Homes averaging up to 400 units a month can get a system of up to 3 kW at no cost through the government's utility-led route"
  },
  {
-  "id": "5486cb4dc6",
+  "id": "01ec1809a2",
   "kind": "html",
-  "en": "Second amendment to the Delhi Solar Energy Policy, approved by the Cabinet in September 2026 and notified on 17 September 2026 (replaced the earlier ₹10,000 per kW, ₹30,000 cap)"
+  "en": "Second amendment to the Delhi Solar Energy Policy, approved by the Cabinet in September 2026 and notified on 17 September 2026 (replaced the earlier ₹10,000 per kW, ₹30,000 cap). Registration opened on 22 September 2026 and passed 1.2 lakh applications by mid-November, but vendors for the utility-led route had not yet been selected"
  },
  {
   "id": "1d7633a9e9",
@@ -490,9 +490,9 @@
   "en": "The balance of the benchmark cost after the central subsidy, so the household pays only 10% (5% for SC/ST households)"
  },
  {
-  "id": "6f4488e4e3",
+  "id": "051686a28d",
   "kind": "html",
-  "en": "Residential systems up to 2.18 kW commissioned on or after 22 October 2026; no further capacity can be added for 3 years"
+  "en": "Residential systems up to 2.18 kW installed on or after 22 October 2026; no further capacity can be added for 3 years"
  },
  {
   "id": "012d87a562",
@@ -725,9 +725,9 @@
   "en": "Are there state top-up subsidies?"
  },
  {
-  "id": "2654837990",
+  "id": "c46f7aa054",
   "kind": "html",
-  "en": "Yes, a few states add their own subsidy on top of the central amount. As of November 2026: Delhi gives up to ₹26,000 per kW (capped at ₹78,000), Uttar Pradesh ₹15,000 per kW (capped at ₹30,000), Gujarat covers the cost above a 10% household share (5% for SC/ST) for systems up to 2.18 kW, Maharashtra's SMART scheme gives ₹10,000–17,500 for 1 kW systems in homes using under 100 units a month, and Rajasthan pays ₹17,000 to households in its 150-unit free electricity scheme. The calculator includes only the central subsidy. See <a href=\"#state-top-ups\">state solar subsidy top-ups</a> for the conditions."
+  "en": "Yes, a few states add their own subsidy on top of the central amount. As of December 2026: Delhi gives up to ₹26,000 per kW (capped at ₹78,000), Uttar Pradesh ₹15,000 per kW (capped at ₹30,000), Gujarat covers the cost above a 10% household share (5% for SC/ST) for systems up to 2.18 kW, Maharashtra's SMART scheme gives ₹10,000–17,500 for 1 kW systems in homes using under 100 units a month, and Rajasthan pays ₹17,000 to households in its 150-unit free electricity scheme. The calculator includes only the central subsidy. See <a href=\"#state-top-ups\">state solar subsidy top-ups</a> for the conditions."
  },
  {
   "id": "80bb2c0abf",
