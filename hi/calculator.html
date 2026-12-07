@@ -135,7 +135,7 @@
           "name": "सोलर पैनल के लिए छत पर कितनी जगह चाहिए?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Mono PERC के साथ पैनल खुद लगभग 55 sq ft प्रति kW जगह लेते हैं (TOPCon के साथ लगभग 50 sq ft, पॉलीक्रिस्टलाइन के साथ 67 sq ft)। चलने के रास्ते और छाया से बचने के लिए दूरी मिलाकर, प्रति kW लगभग 80–100 sq ft छाया-रहित छत मानकर चलें। इसलिए एक आम 3 kW घरेलू सिस्टम को लगभग 240–300 sq ft चाहिए।"
+            "text": "Mono PERC के साथ पैनल खुद लगभग 55 sq ft प्रति kW जगह लेते हैं (TOPCon के साथ लगभग 50 sq ft, पॉलीक्रिस्टलाइन के साथ 67 sq ft)। चलने के रास्ते और छाया से बचने के लिए दूरी मिलाकर, प्रति kW लगभग 80–100 sq ft छाया-रहित छत मानकर चलें। इसलिए एक आम 3 kW घरेलू सिस्टम को लगभग 240–300 sq ft चाहिए। पानी की टंकी, सीढ़ी वाले कमरे या मुंडेर (पैरापेट) की छाया वाली छत को न गिनें। सोलर पैनल की दिशा और झुकाव गाइड में 1–10 kW के लिए छत की जगह, पैनल किस दिशा में लगाएँ और आपके राज्य के लिए झुकाव दिया गया है।"
           }
         },
         {
@@ -397,6 +397,7 @@ input[type=range]{width:100%;accent-color:var(--green);cursor:pointer}
 .calc-explain h3{font-size:15.5px;font-weight:700;margin:20px 0 6px}
 .calc-explain p{font-size:14px;color:var(--tx2);line-height:1.7;margin-bottom:8px}
 .calc-explain a{color:var(--green-dk)}
+.area-tip a{color:var(--green-dk)}
 .calc-explain strong{color:var(--tx)}
 .calc-explain ul{margin:6px 0 10px 18px;font-size:14px;color:var(--tx2);line-height:1.8}
 .calc-explain .state-links{font-size:13.5px;color:var(--tx2);line-height:1.9}
@@ -731,6 +732,7 @@ input[type=range]{width:100%;accent-color:var(--green);cursor:pointer}
           <label id="spaceLbl">उपलब्ध छाया-रहित जगह (sq ft)</label>
           <input type="number" id="space" value="1000" min="100" max="200000" oninput="calcAll()">
           <div id="spaceHint" style="font-size:11px;color:var(--tx3);margin-top:4px"></div>
+          <div class="area-tip" style="font-size:11px;color:var(--tx3);margin-top:4px">सिर्फ़ वही जगह गिनें जिस पर सुबह लगभग 9 बजे से दोपहर 3 बजे तक छाया न पड़े: देखें <a href="../guides/solar-panel-direction-tilt.html#shading">छत की जगह और छाया</a>।</div>
         </div>
         <div>
           <label>आपकी अपनी रोज़ की खपत (kWh)</label>
@@ -797,6 +799,7 @@ input[type=range]{width:100%;accent-color:var(--green);cursor:pointer}
       <div id="fitInputWrap" style="margin-top:12px">
         <label>उपलब्ध छाया-रहित जगह (sq ft)</label>
         <input type="number" id="roofArea" value="600" min="50" max="200000" oninput="calcAll()">
+        <div class="area-tip" style="font-size:11px;color:var(--tx3);margin-top:4px">सिर्फ़ वही जगह गिनें जिस पर सुबह लगभग 9 बजे से दोपहर 3 बजे तक छाया न पड़े: देखें <a href="../guides/solar-panel-direction-tilt.html#shading">छत की जगह और छाया</a>।</div>
       </div>
     </div>
   </div>
@@ -1010,7 +1013,7 @@ input[type=range]{width:100%;accent-color:var(--green);cursor:pointer}
   <p>नेट मीटरिंग में आपकी DISCOM एक्सपोर्ट की गई यूनिट को बायबैक रेट पर क्रेडिट करती है, जो आम तौर पर ₹2–3.5 प्रति यूनिट होता है, यानी ग्रिड बिजली के लिए आप जो ₹4–7.5 देते हैं उससे काफी कम। खुद इस्तेमाल की गई हर यूनिट की कीमत आपके पूरे टैरिफ के बराबर होती है। इसीलिए कपड़े धोना, पानी गरम करना या EV चार्ज करने जैसे काम दिन में करने से अक्सर ज़्यादा पैनल लगाने से भी ज़्यादा रिटर्न बढ़ता है।</p>
 
   <h3>सोलर पैनल के लिए छत पर कितनी जगह चाहिए?</h3>
-  <p>Mono PERC के साथ पैनल खुद लगभग 55 sq ft प्रति kW जगह लेते हैं (TOPCon के साथ लगभग 50 sq ft, पॉलीक्रिस्टलाइन के साथ 67 sq ft)। चलने के रास्ते और छाया से बचने के लिए दूरी मिलाकर, प्रति kW लगभग 80–100 sq ft छाया-रहित छत मानकर चलें। इसलिए एक आम 3 kW घरेलू सिस्टम को लगभग 240–300 sq ft चाहिए।</p>
+  <p>Mono PERC के साथ पैनल खुद लगभग 55 sq ft प्रति kW जगह लेते हैं (TOPCon के साथ लगभग 50 sq ft, पॉलीक्रिस्टलाइन के साथ 67 sq ft)। चलने के रास्ते और छाया से बचने के लिए दूरी मिलाकर, प्रति kW लगभग 80–100 sq ft छाया-रहित छत मानकर चलें। इसलिए एक आम 3 kW घरेलू सिस्टम को लगभग 240–300 sq ft चाहिए। पानी की टंकी, सीढ़ी वाले कमरे या मुंडेर (पैरापेट) की छाया वाली छत को न गिनें। <a href="../guides/solar-panel-direction-tilt.html#roof-space">सोलर पैनल की दिशा और झुकाव गाइड</a> में 1–10 kW के लिए छत की जगह, पैनल किस दिशा में लगाएँ और आपके राज्य के लिए झुकाव दिया गया है।</p>
 
   <h3>यह सोलर पैनल कॉस्ट कैलकुलेटर कितना सटीक है?</h3>
   <p>यह एक व्यावहारिक शुरुआती अनुमान के लिए बना है, पक्के कोटेशन के लिए नहीं। साइज़ और जनरेशन के लिए राज्य स्तर का धूप का डेटा और एक मानक लॉस फैक्टर इस्तेमाल होता है, जबकि लागत राष्ट्रीय बेंचमार्क रेट से निकाली जाती है। आपका असली कोटेशन छत के प्रकार, केबल की लंबाई, पैनल और इन्वर्टर के ब्रांड और स्थानीय DISCOM शुल्क पर निर्भर करता है। अनुमान का इस्तेमाल यह परखने के लिए करें कि कोटेशन सही दायरे में हैं या नहीं।</p>

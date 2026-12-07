@@ -135,7 +135,7 @@
           "name": "સોલર પેનલ માટે મારે છત પર કેટલી જગ્યા જોઈએ?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Mono PERC સાથે પેનલ પોતે પ્રતિ kW લગભગ 55 sq ft જગ્યા લે છે (TOPCon સાથે લગભગ 50 sq ft, પોલિક્રિસ્ટલાઇન સાથે 67 sq ft). ચાલવાની જગ્યા અને છાંયો ટાળવા માટેનું અંતર ગણતાં, પ્રતિ kW આશરે 80–100 sq ft છાંયા વગરની છતનું આયોજન કરો. તેથી ઘરની સામાન્ય 3 kW સિસ્ટમને લગભગ 240–300 sq ft જોઈએ."
+            "text": "Mono PERC સાથે પેનલ પોતે પ્રતિ kW લગભગ 55 sq ft જગ્યા લે છે (TOPCon સાથે લગભગ 50 sq ft, પોલિક્રિસ્ટલાઇન સાથે 67 sq ft). ચાલવાની જગ્યા અને છાંયો ટાળવા માટેનું અંતર ગણતાં, પ્રતિ kW આશરે 80–100 sq ft છાંયા વગરની છતનું આયોજન કરો. તેથી ઘરની સામાન્ય 3 kW સિસ્ટમને લગભગ 240–300 sq ft જોઈએ. પાણીની ટાંકી, દાદરની ઓરડી કે પેરાપેટના છાંયાવાળી છત ગણશો નહીં. સોલર પેનલની દિશા અને ઝુકાવ માર્ગદર્શિકામાં 1–10 kW માટે છતની જગ્યા, પેનલ કઈ દિશામાં લગાવવી અને તમારા રાજ્ય માટે ઝુકાવ આપેલ છે."
           }
         },
         {
@@ -397,6 +397,7 @@ input[type=range]{width:100%;accent-color:var(--green);cursor:pointer}
 .calc-explain h3{font-size:15.5px;font-weight:700;margin:20px 0 6px}
 .calc-explain p{font-size:14px;color:var(--tx2);line-height:1.7;margin-bottom:8px}
 .calc-explain a{color:var(--green-dk)}
+.area-tip a{color:var(--green-dk)}
 .calc-explain strong{color:var(--tx)}
 .calc-explain ul{margin:6px 0 10px 18px;font-size:14px;color:var(--tx2);line-height:1.8}
 .calc-explain .state-links{font-size:13.5px;color:var(--tx2);line-height:1.9}
@@ -731,6 +732,7 @@ input[type=range]{width:100%;accent-color:var(--green);cursor:pointer}
           <label id="spaceLbl">છાંયા વગરની ઉપલબ્ધ જગ્યા (sq ft)</label>
           <input type="number" id="space" value="1000" min="100" max="200000" oninput="calcAll()">
           <div id="spaceHint" style="font-size:11px;color:var(--tx3);margin-top:4px"></div>
+          <div class="area-tip" style="font-size:11px;color:var(--tx3);margin-top:4px">સવારે લગભગ 9 થી બપોરે 3 વાગ્યા સુધી છાંયો ન પડે તેટલી જ જગ્યા ગણો: જુઓ <a href="../guides/solar-panel-direction-tilt.html#shading">છતની જગ્યા અને છાંયો</a>.</div>
         </div>
         <div>
           <label>તમારો પોતાનો રોજનો વપરાશ (kWh)</label>
@@ -797,6 +799,7 @@ input[type=range]{width:100%;accent-color:var(--green);cursor:pointer}
       <div id="fitInputWrap" style="margin-top:12px">
         <label>છાંયા વગરની ઉપલબ્ધ જગ્યા (sq ft)</label>
         <input type="number" id="roofArea" value="600" min="50" max="200000" oninput="calcAll()">
+        <div class="area-tip" style="font-size:11px;color:var(--tx3);margin-top:4px">સવારે લગભગ 9 થી બપોરે 3 વાગ્યા સુધી છાંયો ન પડે તેટલી જ જગ્યા ગણો: જુઓ <a href="../guides/solar-panel-direction-tilt.html#shading">છતની જગ્યા અને છાંયો</a>.</div>
       </div>
     </div>
   </div>
@@ -1010,7 +1013,7 @@ input[type=range]{width:100%;accent-color:var(--green);cursor:pointer}
   <p>નેટ મીટરિંગ હેઠળ, તમારી DISCOM એક્સપોર્ટ કરેલા યુનિટ માટે બાયબેક રેટ પર ક્રેડિટ આપે છે, જે સામાન્ય રીતે પ્રતિ યુનિટ ₹2–3.5 હોય છે — ગ્રિડની વીજળી માટે તમે ચૂકવો છો તે ₹4–7.5 કરતાં ઘણું ઓછું. તમે જાતે વાપરો તે દરેક યુનિટની કિંમત તમારા પૂરા ટેરિફ જેટલી છે. એટલે જ કપડાં ધોવા, પાણી ગરમ કરવું કે EV ચાર્જિંગ જેવો વપરાશ દિવસના સમયમાં ખસેડવાથી ઘણી વાર વધુ પેનલ લગાવવા કરતાં વધુ વળતર મળે છે.</p>
 
   <h3>સોલર પેનલ માટે મારે છત પર કેટલી જગ્યા જોઈએ?</h3>
-  <p>Mono PERC સાથે પેનલ પોતે પ્રતિ kW લગભગ 55 sq ft જગ્યા લે છે (TOPCon સાથે લગભગ 50 sq ft, પોલિક્રિસ્ટલાઇન સાથે 67 sq ft). ચાલવાની જગ્યા અને છાંયો ટાળવા માટેનું અંતર ગણતાં, પ્રતિ kW આશરે 80–100 sq ft છાંયા વગરની છતનું આયોજન કરો. તેથી ઘરની સામાન્ય 3 kW સિસ્ટમને લગભગ 240–300 sq ft જોઈએ.</p>
+  <p>Mono PERC સાથે પેનલ પોતે પ્રતિ kW લગભગ 55 sq ft જગ્યા લે છે (TOPCon સાથે લગભગ 50 sq ft, પોલિક્રિસ્ટલાઇન સાથે 67 sq ft). ચાલવાની જગ્યા અને છાંયો ટાળવા માટેનું અંતર ગણતાં, પ્રતિ kW આશરે 80–100 sq ft છાંયા વગરની છતનું આયોજન કરો. તેથી ઘરની સામાન્ય 3 kW સિસ્ટમને લગભગ 240–300 sq ft જોઈએ. પાણીની ટાંકી, દાદરની ઓરડી કે પેરાપેટના છાંયાવાળી છત ગણશો નહીં. <a href="../guides/solar-panel-direction-tilt.html#roof-space">સોલર પેનલની દિશા અને ઝુકાવ માર્ગદર્શિકા</a>માં 1–10 kW માટે છતની જગ્યા, પેનલ કઈ દિશામાં લગાવવી અને તમારા રાજ્ય માટે ઝુકાવ આપેલ છે.</p>
 
   <h3>આ સોલર પેનલ ખર્ચ કેલ્ક્યુલેટર કેટલું સચોટ છે?</h3>
   <p>તે વાસ્તવિક પ્રારંભિક અંદાજ માટે બનાવાયું છે, બંધનકર્તા ક્વોટ માટે નહીં. સાઇઝ અને ઉત્પાદનની ગણતરી રાજ્ય સ્તરના સૂર્યપ્રકાશના ડેટા અને પ્રમાણભૂત લોસ ફેક્ટર પર આધારિત છે, જ્યારે ખર્ચ રાષ્ટ્રીય બેન્ચમાર્ક દરો પર. તમારો ખરો ક્વોટ છતના પ્રકાર, કેબલની લંબાઈ, પેનલ અને ઇન્વર્ટરની બ્રાન્ડ અને સ્થાનિક DISCOM ચાર્જ પર આધાર રાખે છે. ક્વોટ યોગ્ય રેન્જમાં છે કે નહીં તે નક્કી કરવા આ અંદાજનો ઉપયોગ કરો.</p>

@@ -130,9 +130,9 @@
   "en": "How much roof space do I need for solar panels?"
  },
  {
-  "id": "f9943650c9",
+  "id": "fe25459473",
   "kind": "ld",
-  "en": "The panels themselves take about 55 sq ft per kW with Mono PERC (about 50 sq ft with TOPCon, 67 sq ft with polycrystalline). Including walkways and spacing to avoid shading, plan for roughly 80–100 sq ft of shadow-free roof per kW. A typical 3 kW home system therefore needs about 240–300 sq ft."
+  "en": "The panels themselves take about 55 sq ft per kW with Mono PERC (about 50 sq ft with TOPCon, 67 sq ft with polycrystalline). Including walkways and spacing to avoid shading, plan for roughly 80–100 sq ft of shadow-free roof per kW. A typical 3 kW home system therefore needs about 240–300 sq ft. Leave out roof shaded by water tanks, stair rooms or the parapet. The solar panel direction and tilt guide has the roof space for 1–10 kW, which way to face and the tilt for your state."
  },
  {
   "id": "f23040ebd7",
@@ -980,6 +980,11 @@
   "en": "Available shadow-free area (sq ft)"
  },
  {
+  "id": "7f08ede2cb",
+  "kind": "html",
+  "en": "Count only area that stays unshaded from about 9 am to 3 pm: see <a href=\"guides/solar-panel-direction-tilt.html#shading\">roof space and shading</a>."
+ },
+ {
   "id": "aa3b9f8fbc",
   "kind": "html",
   "en": "Your own daily consumption (kWh)"
@@ -1550,9 +1555,9 @@
   "en": "How much roof space do I need for solar panels?"
  },
  {
-  "id": "faf41d75ff",
+  "id": "aa7b9b096c",
   "kind": "html",
-  "en": "The panels themselves take about 55 sq ft per kW with Mono PERC (about 50 sq ft with TOPCon, 67 sq ft with polycrystalline). Including walkways and spacing to avoid shading, plan for roughly 80–100 sq ft of shadow-free roof per kW. A typical 3 kW home system therefore needs about 240–300 sq ft."
+  "en": "The panels themselves take about 55 sq ft per kW with Mono PERC (about 50 sq ft with TOPCon, 67 sq ft with polycrystalline). Including walkways and spacing to avoid shading, plan for roughly 80–100 sq ft of shadow-free roof per kW. A typical 3 kW home system therefore needs about 240–300 sq ft. Leave out roof shaded by water tanks, stair rooms or the parapet. The <a href=\"guides/solar-panel-direction-tilt.html#roof-space\">solar panel direction and tilt guide</a> has the roof space for 1–10 kW, which way to face and the tilt for your state."
  },
  {
   "id": "d60afe7e43",

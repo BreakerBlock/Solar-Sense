@@ -135,7 +135,7 @@
           "name": "సోలార్ ప్యానెల్స్ కోసం నాకు ఎంత రూఫ్ స్థలం కావాలి?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "ప్యానెల్స్ మాత్రమే Mono PERC తో kW కు సుమారు 55 sq ft తీసుకుంటాయి (TOPCon తో సుమారు 50 sq ft, పాలీక్రిస్టలైన్‌తో 67 sq ft). నడిచే దారులు, నీడ పడకుండా ఉండే ఖాళీతో కలిపి, kW కు సుమారు 80–100 sq ft నీడ లేని రూఫ్ ప్లాన్ చేయండి. కాబట్టి సాధారణ 3 kW ఇంటి సిస్టమ్‌కు సుమారు 240–300 sq ft అవసరం."
+            "text": "ప్యానెల్స్ మాత్రమే Mono PERC తో kW కు సుమారు 55 sq ft తీసుకుంటాయి (TOPCon తో సుమారు 50 sq ft, పాలీక్రిస్టలైన్‌తో 67 sq ft). నడిచే దారులు, నీడ పడకుండా ఉండే ఖాళీతో కలిపి, kW కు సుమారు 80–100 sq ft నీడ లేని రూఫ్ ప్లాన్ చేయండి. కాబట్టి సాధారణ 3 kW ఇంటి సిస్టమ్‌కు సుమారు 240–300 sq ft అవసరం. నీటి ట్యాంక్, మెట్ల గది లేదా పారాపెట్ గోడ నీడ పడే రూఫ్‌ను లెక్కలోకి తీసుకోకండి. సోలార్ ప్యానెల్ దిశ, వంపు గైడ్‌లో 1–10 kW కు కావలసిన రూఫ్ స్థలం, ప్యానెల్స్ ఏ దిశకు ఉండాలి, మీ రాష్ట్రానికి తగిన వంపు ఉన్నాయి."
           }
         },
         {
@@ -397,6 +397,7 @@ input[type=range]{width:100%;accent-color:var(--green);cursor:pointer}
 .calc-explain h3{font-size:15.5px;font-weight:700;margin:20px 0 6px}
 .calc-explain p{font-size:14px;color:var(--tx2);line-height:1.7;margin-bottom:8px}
 .calc-explain a{color:var(--green-dk)}
+.area-tip a{color:var(--green-dk)}
 .calc-explain strong{color:var(--tx)}
 .calc-explain ul{margin:6px 0 10px 18px;font-size:14px;color:var(--tx2);line-height:1.8}
 .calc-explain .state-links{font-size:13.5px;color:var(--tx2);line-height:1.9}
@@ -731,6 +732,7 @@ input[type=range]{width:100%;accent-color:var(--green);cursor:pointer}
           <label id="spaceLbl">అందుబాటులో ఉన్న నీడ లేని స్థలం (sq ft)</label>
           <input type="number" id="space" value="1000" min="100" max="200000" oninput="calcAll()">
           <div id="spaceHint" style="font-size:11px;color:var(--tx3);margin-top:4px"></div>
+          <div class="area-tip" style="font-size:11px;color:var(--tx3);margin-top:4px">ఉదయం సుమారు 9 నుంచి మధ్యాహ్నం 3 గంటల వరకు నీడ పడని స్థలాన్ని మాత్రమే లెక్కించండి: చూడండి <a href="../guides/solar-panel-direction-tilt.html#shading">రూఫ్ స్థలం, నీడ</a>.</div>
         </div>
         <div>
           <label>మీ సొంత రోజువారీ వినియోగం (kWh)</label>
@@ -797,6 +799,7 @@ input[type=range]{width:100%;accent-color:var(--green);cursor:pointer}
       <div id="fitInputWrap" style="margin-top:12px">
         <label>అందుబాటులో ఉన్న నీడ లేని స్థలం (sq ft)</label>
         <input type="number" id="roofArea" value="600" min="50" max="200000" oninput="calcAll()">
+        <div class="area-tip" style="font-size:11px;color:var(--tx3);margin-top:4px">ఉదయం సుమారు 9 నుంచి మధ్యాహ్నం 3 గంటల వరకు నీడ పడని స్థలాన్ని మాత్రమే లెక్కించండి: చూడండి <a href="../guides/solar-panel-direction-tilt.html#shading">రూఫ్ స్థలం, నీడ</a>.</div>
       </div>
     </div>
   </div>
@@ -1010,7 +1013,7 @@ input[type=range]{width:100%;accent-color:var(--green);cursor:pointer}
   <p>నెట్ మీటరింగ్‌లో, మీ DISCOM ఎక్స్‌పోర్ట్ చేసిన యూనిట్లకు సాధారణంగా యూనిట్‌కు ₹2–3.5 బైబ్యాక్ రేట్‌తో క్రెడిట్ ఇస్తుంది, ఇది గ్రిడ్ కరెంట్‌కు మీరు చెల్లించే ₹4–7.5 కంటే చాలా తక్కువ. మీరు సొంతంగా వాడుకునే ప్రతి యూనిట్ విలువ మీ పూర్తి టారిఫ్‌కు సమానం. అందుకే బట్టలు ఉతకడం, నీళ్లు వేడి చేయడం లేదా EV ఛార్జింగ్ వంటి లోడ్‌లను పగటిపూటకు మార్చడం తరచుగా ఎక్కువ ప్యానెల్స్ పెట్టడం కంటే రాబడిని ఎక్కువగా పెంచుతుంది.</p>
 
   <h3>సోలార్ ప్యానెల్స్ కోసం నాకు ఎంత రూఫ్ స్థలం కావాలి?</h3>
-  <p>ప్యానెల్స్ మాత్రమే Mono PERC తో kW కు సుమారు 55 sq ft తీసుకుంటాయి (TOPCon తో సుమారు 50 sq ft, పాలీక్రిస్టలైన్‌తో 67 sq ft). నడిచే దారులు, నీడ పడకుండా ఉండే ఖాళీతో కలిపి, kW కు సుమారు 80–100 sq ft నీడ లేని రూఫ్ ప్లాన్ చేయండి. కాబట్టి సాధారణ 3 kW ఇంటి సిస్టమ్‌కు సుమారు 240–300 sq ft అవసరం.</p>
+  <p>ప్యానెల్స్ మాత్రమే Mono PERC తో kW కు సుమారు 55 sq ft తీసుకుంటాయి (TOPCon తో సుమారు 50 sq ft, పాలీక్రిస్టలైన్‌తో 67 sq ft). నడిచే దారులు, నీడ పడకుండా ఉండే ఖాళీతో కలిపి, kW కు సుమారు 80–100 sq ft నీడ లేని రూఫ్ ప్లాన్ చేయండి. కాబట్టి సాధారణ 3 kW ఇంటి సిస్టమ్‌కు సుమారు 240–300 sq ft అవసరం. నీటి ట్యాంక్, మెట్ల గది లేదా పారాపెట్ గోడ నీడ పడే రూఫ్‌ను లెక్కలోకి తీసుకోకండి. <a href="../guides/solar-panel-direction-tilt.html#roof-space">సోలార్ ప్యానెల్ దిశ, వంపు గైడ్‌లో</a> 1–10 kW కు కావలసిన రూఫ్ స్థలం, ప్యానెల్స్ ఏ దిశకు ఉండాలి, మీ రాష్ట్రానికి తగిన వంపు ఉన్నాయి.</p>
 
   <h3>ఈ సోలార్ ప్యానెల్ ఖర్చు కాలిక్యులేటర్ ఎంత ఖచ్చితమైనది?</h3>
   <p>ఇది వాస్తవికమైన తొలి అంచనా కోసం రూపొందించబడింది, కట్టుబడి ఉండే కోట్ కాదు. సైజు, ఉత్పత్తి లెక్కలు రాష్ట్ర స్థాయి ఎండ డేటా, ప్రామాణిక లాస్ ఫ్యాక్టర్‌ను ఉపయోగిస్తాయి; ఖర్చులు జాతీయ బెంచ్‌మార్క్ రేట్లను ఉపయోగిస్తాయి. మీ అసలు కోట్ రూఫ్ రకం, కేబుల్ పొడవు, ప్యానెల్ మరియు ఇన్వర్టర్ బ్రాండ్, స్థానిక DISCOM ఛార్జీలపై ఆధారపడి ఉంటుంది. కోట్‌లు సరైన పరిధిలో ఉన్నాయో లేదో అంచనా వేయడానికి ఈ అంచనాను ఉపయోగించండి.</p>

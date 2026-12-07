@@ -135,7 +135,7 @@
           "name": "सोलर पॅनलसाठी मला छतावर किती जागा लागेल?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Mono PERC पॅनल स्वतः प्रति kW सुमारे 55 sq ft जागा घेतात (TOPCon सह सुमारे 50 sq ft, पॉलीक्रिस्टलाइनसह 67 sq ft). चालण्याची वाट आणि सावली टाळण्यासाठी लागणारे अंतर धरून, प्रति kW साधारण 80–100 sq ft सावलीविरहित छताचे नियोजन करा. त्यामुळे घरासाठीच्या सामान्य 3 kW सिस्टमला सुमारे 240–300 sq ft जागा लागते."
+            "text": "Mono PERC पॅनल स्वतः प्रति kW सुमारे 55 sq ft जागा घेतात (TOPCon सह सुमारे 50 sq ft, पॉलीक्रिस्टलाइनसह 67 sq ft). चालण्याची वाट आणि सावली टाळण्यासाठी लागणारे अंतर धरून, प्रति kW साधारण 80–100 sq ft सावलीविरहित छताचे नियोजन करा. त्यामुळे घरासाठीच्या सामान्य 3 kW सिस्टमला सुमारे 240–300 sq ft जागा लागते. पाण्याची टाकी, जिन्याची खोली किंवा पॅरापेटची सावली पडणारे छत धरू नका. सोलर पॅनलची दिशा आणि झुकाव मार्गदर्शक मध्ये 1–10 kW साठी लागणारी छताची जागा, पॅनल कोणत्या दिशेला लावावेत आणि तुमच्या राज्यासाठी झुकाव दिला आहे."
           }
         },
         {
@@ -397,6 +397,7 @@ input[type=range]{width:100%;accent-color:var(--green);cursor:pointer}
 .calc-explain h3{font-size:15.5px;font-weight:700;margin:20px 0 6px}
 .calc-explain p{font-size:14px;color:var(--tx2);line-height:1.7;margin-bottom:8px}
 .calc-explain a{color:var(--green-dk)}
+.area-tip a{color:var(--green-dk)}
 .calc-explain strong{color:var(--tx)}
 .calc-explain ul{margin:6px 0 10px 18px;font-size:14px;color:var(--tx2);line-height:1.8}
 .calc-explain .state-links{font-size:13.5px;color:var(--tx2);line-height:1.9}
@@ -731,6 +732,7 @@ input[type=range]{width:100%;accent-color:var(--green);cursor:pointer}
           <label id="spaceLbl">उपलब्ध सावलीविरहित क्षेत्र (sq ft)</label>
           <input type="number" id="space" value="1000" min="100" max="200000" oninput="calcAll()">
           <div id="spaceHint" style="font-size:11px;color:var(--tx3);margin-top:4px"></div>
+          <div class="area-tip" style="font-size:11px;color:var(--tx3);margin-top:4px">सकाळी सुमारे 9 ते दुपारी 3 पर्यंत सावली न पडणारी जागाच मोजा: पाहा <a href="../guides/solar-panel-direction-tilt.html#shading">छताची जागा आणि सावली</a>.</div>
         </div>
         <div>
           <label>तुमचा स्वतःचा रोजचा वापर (kWh)</label>
@@ -797,6 +799,7 @@ input[type=range]{width:100%;accent-color:var(--green);cursor:pointer}
       <div id="fitInputWrap" style="margin-top:12px">
         <label>उपलब्ध सावलीविरहित क्षेत्र (sq ft)</label>
         <input type="number" id="roofArea" value="600" min="50" max="200000" oninput="calcAll()">
+        <div class="area-tip" style="font-size:11px;color:var(--tx3);margin-top:4px">सकाळी सुमारे 9 ते दुपारी 3 पर्यंत सावली न पडणारी जागाच मोजा: पाहा <a href="../guides/solar-panel-direction-tilt.html#shading">छताची जागा आणि सावली</a>.</div>
       </div>
     </div>
   </div>
@@ -1010,7 +1013,7 @@ input[type=range]{width:100%;accent-color:var(--green);cursor:pointer}
   <p>नेट मीटरिंगमध्ये तुमची DISCOM एक्सपोर्ट केलेल्या युनिटना बायबॅक दराने क्रेडिट देते, जो साधारणपणे प्रति युनिट ₹2–3.5 असतो, म्हणजे ग्रिडच्या विजेसाठी तुम्ही भरत असलेल्या ₹4–7.5 पेक्षा बराच कमी. तुम्ही स्वतः वापरलेल्या प्रत्येक युनिटची किंमत तुमच्या पूर्ण वीज दराइतकी असते. म्हणूनच कपडे धुणे, पाणी गरम करणे किंवा EV चार्जिंगसारखे लोड दिवसा हलवल्याने अनेकदा जास्त पॅनल लावण्यापेक्षा परतावा जास्त सुधारतो.</p>
 
   <h3>सोलर पॅनलसाठी मला छतावर किती जागा लागेल?</h3>
-  <p>Mono PERC पॅनल स्वतः प्रति kW सुमारे 55 sq ft जागा घेतात (TOPCon सह सुमारे 50 sq ft, पॉलीक्रिस्टलाइनसह 67 sq ft). चालण्याची वाट आणि सावली टाळण्यासाठी लागणारे अंतर धरून, प्रति kW साधारण 80–100 sq ft सावलीविरहित छताचे नियोजन करा. त्यामुळे घरासाठीच्या सामान्य 3 kW सिस्टमला सुमारे 240–300 sq ft जागा लागते.</p>
+  <p>Mono PERC पॅनल स्वतः प्रति kW सुमारे 55 sq ft जागा घेतात (TOPCon सह सुमारे 50 sq ft, पॉलीक्रिस्टलाइनसह 67 sq ft). चालण्याची वाट आणि सावली टाळण्यासाठी लागणारे अंतर धरून, प्रति kW साधारण 80–100 sq ft सावलीविरहित छताचे नियोजन करा. त्यामुळे घरासाठीच्या सामान्य 3 kW सिस्टमला सुमारे 240–300 sq ft जागा लागते. पाण्याची टाकी, जिन्याची खोली किंवा पॅरापेटची सावली पडणारे छत धरू नका. <a href="../guides/solar-panel-direction-tilt.html#roof-space">सोलर पॅनलची दिशा आणि झुकाव मार्गदर्शक</a> मध्ये 1–10 kW साठी लागणारी छताची जागा, पॅनल कोणत्या दिशेला लावावेत आणि तुमच्या राज्यासाठी झुकाव दिला आहे.</p>
 
   <h3>हा सोलर पॅनल खर्च कॅल्क्युलेटर किती अचूक आहे?</h3>
   <p>तो वास्तववादी प्राथमिक अंदाजासाठी बनवला आहे, बंधनकारक कोटेशन म्हणून नाही. आकार आणि वीजनिर्मितीसाठी राज्यस्तरीय सूर्यप्रकाशाची माहिती आणि एक प्रमाणित लॉस फॅक्टर वापरला जातो, तर खर्चासाठी राष्ट्रीय बेंचमार्क दर वापरले जातात. तुमचे प्रत्यक्ष कोटेशन छताचा प्रकार, केबलची लांबी, पॅनल आणि इन्व्हर्टरचा ब्रँड आणि स्थानिक DISCOM शुल्कांवर अवलंबून असते. कोटेशन योग्य मर्यादेत आहेत का हे ठरवण्यासाठी हा अंदाज वापरा.</p>

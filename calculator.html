@@ -135,7 +135,7 @@
           "name": "How much roof space do I need for solar panels?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The panels themselves take about 55 sq ft per kW with Mono PERC (about 50 sq ft with TOPCon, 67 sq ft with polycrystalline). Including walkways and spacing to avoid shading, plan for roughly 80–100 sq ft of shadow-free roof per kW. A typical 3 kW home system therefore needs about 240–300 sq ft."
+            "text": "The panels themselves take about 55 sq ft per kW with Mono PERC (about 50 sq ft with TOPCon, 67 sq ft with polycrystalline). Including walkways and spacing to avoid shading, plan for roughly 80–100 sq ft of shadow-free roof per kW. A typical 3 kW home system therefore needs about 240–300 sq ft. Leave out roof shaded by water tanks, stair rooms or the parapet. The solar panel direction and tilt guide has the roof space for 1–10 kW, which way to face and the tilt for your state."
           }
         },
         {
@@ -397,6 +397,7 @@ input[type=range]{width:100%;accent-color:var(--green);cursor:pointer}
 .calc-explain h3{font-size:15.5px;font-weight:700;margin:20px 0 6px}
 .calc-explain p{font-size:14px;color:var(--tx2);line-height:1.7;margin-bottom:8px}
 .calc-explain a{color:var(--green-dk)}
+.area-tip a{color:var(--green-dk)}
 .calc-explain strong{color:var(--tx)}
 .calc-explain ul{margin:6px 0 10px 18px;font-size:14px;color:var(--tx2);line-height:1.8}
 .calc-explain .state-links{font-size:13.5px;color:var(--tx2);line-height:1.9}
@@ -731,6 +732,7 @@ input[type=range]{width:100%;accent-color:var(--green);cursor:pointer}
           <label id="spaceLbl">Available shadow-free area (sq ft)</label>
           <input type="number" id="space" value="1000" min="100" max="200000" oninput="calcAll()">
           <div id="spaceHint" style="font-size:11px;color:var(--tx3);margin-top:4px"></div>
+          <div class="area-tip" style="font-size:11px;color:var(--tx3);margin-top:4px">Count only area that stays unshaded from about 9 am to 3 pm: see <a href="guides/solar-panel-direction-tilt.html#shading">roof space and shading</a>.</div>
         </div>
         <div>
           <label>Your own daily consumption (kWh)</label>
@@ -797,6 +799,7 @@ input[type=range]{width:100%;accent-color:var(--green);cursor:pointer}
       <div id="fitInputWrap" style="margin-top:12px">
         <label>Available shadow-free area (sq ft)</label>
         <input type="number" id="roofArea" value="600" min="50" max="200000" oninput="calcAll()">
+        <div class="area-tip" style="font-size:11px;color:var(--tx3);margin-top:4px">Count only area that stays unshaded from about 9 am to 3 pm: see <a href="guides/solar-panel-direction-tilt.html#shading">roof space and shading</a>.</div>
       </div>
     </div>
   </div>
@@ -1010,7 +1013,7 @@ input[type=range]{width:100%;accent-color:var(--green);cursor:pointer}
   <p>Under net metering, your DISCOM credits exported units at a buyback rate that is usually ₹2–3.5 per unit, well below the ₹4–7.5 you pay for grid power. Every unit you use yourself is worth your full tariff. That is why shifting loads such as washing, water heating or EV charging to daytime often improves returns more than adding panels.</p>
 
   <h3>How much roof space do I need for solar panels?</h3>
-  <p>The panels themselves take about 55 sq ft per kW with Mono PERC (about 50 sq ft with TOPCon, 67 sq ft with polycrystalline). Including walkways and spacing to avoid shading, plan for roughly 80–100 sq ft of shadow-free roof per kW. A typical 3 kW home system therefore needs about 240–300 sq ft.</p>
+  <p>The panels themselves take about 55 sq ft per kW with Mono PERC (about 50 sq ft with TOPCon, 67 sq ft with polycrystalline). Including walkways and spacing to avoid shading, plan for roughly 80–100 sq ft of shadow-free roof per kW. A typical 3 kW home system therefore needs about 240–300 sq ft. Leave out roof shaded by water tanks, stair rooms or the parapet. The <a href="guides/solar-panel-direction-tilt.html#roof-space">solar panel direction and tilt guide</a> has the roof space for 1–10 kW, which way to face and the tilt for your state.</p>
 
   <h3>How accurate is this solar panel cost calculator?</h3>
   <p>It is designed for a realistic first estimate, not a binding quote. Sizing and generation use state-level sunshine data and a standard loss factor, while costs use national benchmark rates. Your actual quote depends on roof type, cable runs, panel and inverter brand, and local DISCOM charges. Use the estimate to judge whether quotes are in the right range.</p>

@@ -505,6 +505,11 @@
   "en": "<a href=\"guides/solar-panel-maintenance.html\">Solar panel cleaning and maintenance</a><span>How often to clean, and what dust and AMC cost</span>"
  },
  {
+  "id": "f366d4c02a",
+  "kind": "html",
+  "en": "<a href=\"guides/solar-panel-lifespan-warranty.html\">How long solar panels last</a><span>Output lost over 25 years, and panel and inverter warranties</span>"
+ },
+ {
   "id": "758623b803",
   "kind": "html",
   "en": "<a href=\"guides/net-metering.html\">Net metering and buyback rates by state</a><span>What your exported units earn, state by state</span>"
