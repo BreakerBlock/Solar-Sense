@@ -90,6 +90,7 @@
         <a href="${BASE}guides/solar-payback-roi.html">Solar Payback &amp; ROI</a>
         <a href="${BASE}guides/solar-panel-maintenance.html">Panel Cleaning &amp; Maintenance</a>
         <a href="${BASE}guides/solar-panel-lifespan-warranty.html">Panel Lifespan &amp; Warranty</a>
+        <a href="${BASE}guides/pm-surya-ghar-apply.html">How to Apply for PM Surya Ghar</a>
         <a href="${BASE}guides/how-many-solar-panels.html">How Many Panels Do I Need?</a>
         <a href="${BASE}guides/solar-panel-direction-tilt.html">Panel Direction &amp; Tilt</a>
         <a href="${BASE}guides/solar-for-ac.html">Solar for AC</a>

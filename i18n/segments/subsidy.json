@@ -60,9 +60,9 @@
   "en": "Does the subsidy come before or after I pay?"
  },
  {
-  "id": "1ee37d9f51",
+  "id": "090293e808",
   "kind": "ld",
-  "en": "After. You pay the full system cost upfront (or finance it), and the subsidy lands in your bank account after commissioning and inspection — typically within 30–45 days. Budget for the gross cost and treat the subsidy as a reimbursement."
+  "en": "After. You pay the full system cost upfront (or finance it). The subsidy is paid only after the DISCOM has inspected and commissioned the system and you have redeemed it on the portal; MNRE says it is credited in about 15 days on average after that request. Budget for the gross cost and treat the subsidy as a reimbursement. How to apply for PM Surya Ghar shows how long each stage takes."
  },
  {
   "id": "685415b631",
@@ -635,14 +635,14 @@
   "en": "<strong>Commissioning and inspection</strong>DISCOM inspects and commissions the system. They generate a commissioning certificate."
  },
  {
-  "id": "e2eb291edd",
+  "id": "a2ca73fb61",
   "kind": "html",
-  "en": "<strong>Submit bank details, receive subsidy</strong>Enter your bank account on the portal. The central subsidy is credited via Direct Benefit Transfer — typically within 30–45 days of commissioning."
+  "en": "<strong>Submit bank details, receive subsidy</strong>Once the DISCOM has inspected the system, enter your bank account on the portal and redeem the subsidy. MNRE says the central subsidy is credited in about 15 days on average after that request."
  },
  {
-  "id": "c1dbe931da",
+  "id": "737343f23c",
   "kind": "html",
-  "en": "<strong>Tip:</strong> A good installer files steps 3–5 on your behalf. Ask any prospective vendor: \"Who files the subsidy application and net-metering paperwork — you or me?\" If they say you, factor in the time cost."
+  "en": "<strong>Tip:</strong> A good installer files steps 3–5 on your behalf. Ask any prospective vendor: \"Who files the subsidy application and net-metering paperwork — you or me?\" If they say you, factor in the time cost. For the documents, how long each stage takes and how to check your application status, see <a href=\"guides/pm-surya-ghar-apply.html\">how to apply for PM Surya Ghar</a>."
  },
  {
   "id": "4db2d9e475",
@@ -665,9 +665,9 @@
   "en": "Does the subsidy come before or after I pay?"
  },
  {
-  "id": "defb39dadf",
+  "id": "016c73aef2",
   "kind": "html",
-  "en": "After. You pay the full system cost upfront (or finance it), and the subsidy lands in your bank account after commissioning and inspection — typically within 30–45 days. Budget for the gross cost and treat the subsidy as a reimbursement."
+  "en": "After. You pay the full system cost upfront (or finance it). The subsidy is paid only after the DISCOM has inspected and commissioned the system and you have redeemed it on the portal; MNRE says it is credited in about 15 days on average after that request. Budget for the gross cost and treat the subsidy as a reimbursement. <a href=\"guides/pm-surya-ghar-apply.html#timeline\">How to apply for PM Surya Ghar</a> shows how long each stage takes."
  },
  {
   "id": "9d46621fc6",
