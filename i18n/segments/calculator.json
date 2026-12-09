@@ -1360,9 +1360,9 @@
   "en": "5. Subsidy (PM Surya Ghar)"
  },
  {
-  "id": "4827ddb32a",
+  "id": "75c04a9e95",
   "kind": "html",
-  "en": "For residential on-grid systems, the solar subsidy calculator applies the central PM Surya Ghar Muft Bijli Yojana support: <strong>₹30,000 per kW for the first 2 kW, ₹18,000 for the third kW, capped at ₹78,000</strong> for any system of 3 kW or more. In the North-East and hill states (PM Surya Ghar's <a href=\"subsidy.html#special-category\">special category states</a>) the scheme pays 10% more, up to ₹85,800, but the calculator applies the general rates everywhere, so in Assam, Himachal Pradesh and Uttarakhand its subsidy can be up to ₹7,800 low. Off-grid systems and commercial connections receive no residential subsidy. Commercial roofs and ground mounts instead show the year-one tax benefit of 40% accelerated depreciation, assuming a 30% tax rate (our <a href=\"guides/commercial-rooftop-solar.html\">commercial rooftop solar guide</a> covers sizing, ToD tariffs and payback for businesses). See the <a href=\"subsidy.html\">PM Surya Ghar subsidy guide</a> for slab-by-slab examples, a <a href=\"subsidy.html#quick-subsidy-calculator\">quick subsidy calculator</a> (homes and housing societies, general and special category rates) and how to claim it."
+  "en": "For residential on-grid systems, the solar subsidy calculator applies the central PM Surya Ghar Muft Bijli Yojana support: <strong>₹30,000 per kW for the first 2 kW, ₹18,000 for the third kW, capped at ₹78,000</strong> for any system of 3 kW or more. In the North-East and hill states (PM Surya Ghar's <a href=\"subsidy.html#special-category\">special category states</a>) the scheme pays 10% more, up to ₹85,800, but the calculator applies the general rates everywhere, so in Assam, Himachal Pradesh and Uttarakhand its subsidy can be up to ₹7,800 low. Off-grid systems and commercial connections receive no residential subsidy. Commercial roofs and ground mounts instead show the year-one tax benefit of 40% accelerated depreciation, assuming a 30% tax rate (our <a href=\"guides/commercial-rooftop-solar.html\">commercial rooftop solar guide</a> covers sizing, ToD tariffs and payback for businesses). See the <a href=\"subsidy.html\">PM Surya Ghar subsidy guide</a> for slab-by-slab examples, a <a href=\"subsidy.html#quick-subsidy-calculator\">quick subsidy calculator</a> (homes and housing societies, general and special category rates) and how to claim it. Our <a href=\"guides/pm-surya-ghar-apply.html\">PM Surya Ghar application guide</a> walks through each step on the national portal, the documents you need and how long the subsidy takes to reach your bank account."
  },
  {
   "id": "ab8527a924",
@@ -1638,6 +1638,11 @@
   "id": "ef2f5a14e6",
   "kind": "html",
   "en": "<a href=\"guides/solar-loan-emi.html\">Solar loan and EMI</a>: PM Surya Ghar loan terms and EMI vs monthly savings"
+ },
+ {
+  "id": "9a6e46610d",
+  "kind": "html",
+  "en": "<a href=\"guides/pm-surya-ghar-apply.html\">How to apply for PM Surya Ghar</a>: step-by-step application, documents, timeline and how to check your subsidy status"
  },
  {
   "id": "302e853287",
