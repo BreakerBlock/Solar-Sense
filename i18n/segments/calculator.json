@@ -2730,14 +2730,29 @@
   "en": "Daily usage (hours):"
  },
  {
+  "id": "bb24363dda",
+  "kind": "js",
+  "en": "</div>\n      <div class=\"pt-stats\"><span>Cost: <b>"
+ },
+ {
   "id": "9648dfe8d7",
   "kind": "js",
   "en": "Base"
  },
  {
+  "id": "71c11938c3",
+  "kind": "js",
+  "en": "</b></span><span>Warranty: <b>"
+ },
+ {
   "id": "419f55e3d2",
   "kind": "js",
   "en": "y</b></span><span>Degr: <b>"
+ },
+ {
+  "id": "32c3e04e5b",
+  "kind": "js",
+  "en": "%/y</b></span></div>\n    </div>"
  },
  {
   "id": "1f976dbcd1",
@@ -3205,6 +3220,11 @@
   "en": "yr warranty</small></div><div class=\"cb-v\">"
  },
  {
+  "id": "df04076739",
+  "kind": "js",
+  "en": "</div></div>\n  <div class=\"cb-row\"><div class=\"cb-k\">Inverter<small>"
+ },
+ {
   "id": "e365338b7c",
   "kind": "js",
   "en": "Off-grid inverter with charge controller"
@@ -3325,6 +3345,11 @@
   "en": "Payback period"
  },
  {
+  "id": "7264996c83",
+  "kind": "js",
+  "en": "years"
+ },
+ {
   "id": "03860c4dfb",
   "kind": "js",
   "en": "25-yr net benefit"
@@ -3338,6 +3363,11 @@
   "id": "260b46d038",
   "kind": "js",
   "en": "\n    <div style=\"display:flex;justify-content:space-between;font-size:11.5px;color:var(--tx3);margin-bottom:4px\"><span>Grid bill avoided</span><span style=\"font-weight:700;color:var(--green-dk)\">₹"
+ },
+ {
+  "id": "9dcc20a658",
+  "kind": "js",
+  "en": "/yr</span></div>\n    <div class=\"bar-t\"><div class=\"bar-f\" style=\"width:"
  },
  {
   "id": "24123d787c",
@@ -3575,6 +3605,11 @@
   "en": " kWh @ ₹"
  },
  {
+  "id": "c8c152eeed",
+  "kind": "js",
+  "en": "/yr</span></div>\n  <div class=\"bar-t\"><div class=\"bar-f\" style=\"width:"
+ },
+ {
   "id": "2ed777e60a",
   "kind": "js",
   "en": "%;background:var(--green)\"></div></div>\n  <div style=\"display:flex;justify-content:space-between;font-size:11.5px;color:var(--tx3);margin:7px 0 4px\">\n    <span>Exported ("
@@ -3713,6 +3748,16 @@
   "id": "29635998d4",
   "kind": "js",
   "en": " kWp of additional capacity."
+ },
+ {
+  "id": "20bc52d2f1",
+  "kind": "js",
+  "en": "<div class=\"mc-c\" title=\"Yr "
+ },
+ {
+  "id": "976c6a34d5",
+  "kind": "js",
+  "en": " cumulative\"><div class=\"mc-b\" style=\"height:"
  },
  {
   "id": "6b43d5be42",

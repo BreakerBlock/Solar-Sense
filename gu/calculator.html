@@ -1279,7 +1279,7 @@ function renderPanels(){
     <div class="pt-card${panel===k?' sel':''}" onclick="pickPanel('${k}')">
       <div class="pt-top"><div class="pt-n">${p.n}</div><div class="pt-eff">${p.eff}%</div></div>
       <div class="pt-d">${p.desc}</div>
-      <div class="pt-stats"><span>Cost: <b>${p.cost===1?'મૂળ':'+'+Math.round((p.cost-1)*100)+'%'}</b></span><span>Warranty: <b>${p.warranty} વર્ષ</b></span><span>ઘસારો: <b>${p.degr}%/y</b></span></div>
+      <div class="pt-stats"><span>ખર્ચ: <b>${p.cost===1?'મૂળ':'+'+Math.round((p.cost-1)*100)+'%'}</b></span><span>વોરંટી: <b>${p.warranty} વર્ષ</b></span><span>ઘસારો: <b>${p.degr}%/વર્ષ</b></span></div>
     </div>`).join('');
 }
 function pickPanel(k){panel=k;renderPanels();calcAll();}
@@ -1537,7 +1537,7 @@ function renderResiResults(){
   document.getElementById('rm2').innerHTML=mkM('કુલ ખર્ચ',fK(r.gross),'બધું હાર્ડવેર')+(isOff?mkM('સબસિડી','₹0','ઓફ-ગ્રિડ માટે પાત્ર નથી','amb'):mkM('PM સૂર્ય ઘર સબસિડી',fK(r.sub),'સરકારી લાભ','acc'))+mkM('ચોખ્ખો ખર્ચ',fK(r.net),'તમે ચૂકવો');
 
   let rows=`<div class="cb-row"><div class="cb-k">સોલર પેનલ<small>${r.p.n} · ${r.p.eff}% · ${r.p.warranty} વર્ષ વોરંટી</small></div><div class="cb-v">${fK(r.panelCost)}</div></div>
-  <div class="cb-row"><div class="cb-k">Inverter<small>${isOff?'ચાર્જ કંટ્રોલર સાથેનું ઓફ-ગ્રિડ ઇન્વર્ટર':'ગ્રિડ-ટાઇડ સ્ટ્રિંગ ઇન્વર્ટર, એન્ટિ-આઇલેન્ડિંગ'}</small></div><div class="cb-v">${fK(r.inverterCost)}</div></div>`;
+  <div class="cb-row"><div class="cb-k">ઇન્વર્ટર<small>${isOff?'ચાર્જ કંટ્રોલર સાથેનું ઓફ-ગ્રિડ ઇન્વર્ટર':'ગ્રિડ-ટાઇડ સ્ટ્રિંગ ઇન્વર્ટર, એન્ટિ-આઇલેન્ડિંગ'}</small></div><div class="cb-v">${fK(r.inverterCost)}</div></div>`;
   if(r.battCost>0)rows+=`<div class="cb-row"><div class="cb-k">બેટરી બેન્ક<small>${r.battKwh} kWh · ${r.battChem.n} · ${r.battChem.life} વર્ષ આયુષ્ય · ${r.battChem.dod*100}% DoD</small></div><div class="cb-v">${fK(r.battCost)}</div></div>`;
   rows+=`<div class="cb-row"><div class="cb-k">માઉન્ટિંગ સ્ટ્રક્ચર<small>ગેલ્વેનાઇઝ્ડ સ્ટીલ, પવન સામે મજબૂત</small></div><div class="cb-v">${fK(r.structCost)}</div></div>
   <div class="cb-row"><div class="cb-k">બેલેન્સ ઓફ સિસ્ટમ<small>કેબલ, DC/AC બોક્સ, અર્થિંગ, લાઇટનિંગ એરેસ્ટર</small></div><div class="cb-v">${fK(r.bosCost)}</div></div>
@@ -1549,19 +1549,19 @@ function renderResiResults(){
   if(r.battRepl>0)rows+=`<div class="info i-a" style="margin-top:14px"><strong>આખા આયુષ્યનો બેટરી ખર્ચ:</strong> તમારી ${r.battChem.n} બેટરી બેન્ક ~${r.battChem.life} વર્ષ ચાલે છે. 25 વર્ષમાં તમારે તેને <strong>${r.battRepl}${r.battRepl>1?' વાર':' વાર'}</strong> બદલવી પડશે, જેનો વધારાનો ખર્ચ આજના હિસાબે આશરે <strong>${fK(r.lifetimeBatt)}</strong> થશે.</div>`;
   document.getElementById('costRows').innerHTML=rows;
 
-  document.getElementById('saveMetrics').innerHTML=mkM('વાર્ષિક ફાયદો','₹'+fN(r.annBenefit),isOff?'બિલ + ડીઝલની બચત':'બિલની બચત + એક્સપોર્ટ','acc')+mkM('પેબેક સમયગાળો',r.payback,'years')+mkM('25 વર્ષનો ચોખ્ખો ફાયદો',fK(r.annBenefit*25-r.lifetimeBatt),'બેટરી બદલવાના ખર્ચ પછી');
+  document.getElementById('saveMetrics').innerHTML=mkM('વાર્ષિક ફાયદો','₹'+fN(r.annBenefit),isOff?'બિલ + ડીઝલની બચત':'બિલની બચત + એક્સપોર્ટ','acc')+mkM('પેબેક સમયગાળો',r.payback,'વર્ષ')+mkM('25 વર્ષનો ચોખ્ખો ફાયદો',fK(r.annBenefit*25-r.lifetimeBatt),'બેટરી બદલવાના ખર્ચ પછી');
 
   const sb=document.getElementById('sellBackBox');sb.classList.remove('hidden');
   if(isOff){
     document.getElementById('splitBars').innerHTML=`
-    <div style="display:flex;justify-content:space-between;font-size:11.5px;color:var(--tx3);margin-bottom:4px"><span>ગ્રિડના બિલની બચત</span><span style="font-weight:700;color:var(--green-dk)">₹${fN(r.selfSave)}/yr</span></div>
+    <div style="display:flex;justify-content:space-between;font-size:11.5px;color:var(--tx3);margin-bottom:4px"><span>ગ્રિડના બિલની બચત</span><span style="font-weight:700;color:var(--green-dk)">₹${fN(r.selfSave)}/વર્ષ</span></div>
     <div class="bar-t"><div class="bar-f" style="width:${Math.round(r.selfSave/r.annBenefit*100)}%;background:var(--green)"></div></div>
-    <div style="display:flex;justify-content:space-between;font-size:11.5px;color:var(--tx3);margin:7px 0 4px"><span>ડીઝલ જનરેટરના ઈંધણની બચત</span><span style="font-weight:700;color:var(--amber)">₹${fN(r.dgSave)}/yr</span></div>
+    <div style="display:flex;justify-content:space-between;font-size:11.5px;color:var(--tx3);margin:7px 0 4px"><span>ડીઝલ જનરેટરના ઈંધણની બચત</span><span style="font-weight:700;color:var(--amber)">₹${fN(r.dgSave)}/વર્ષ</span></div>
     <div class="bar-t"><div class="bar-f" style="width:${Math.round(r.dgSave/r.annBenefit*100)}%;background:var(--amber)"></div></div>`;
   } else {
     const sp=Math.round(r.selfUse/r.annGen*100);
     document.getElementById('splitBars').innerHTML=`
-    <div style="display:flex;justify-content:space-between;font-size:11.5px;color:var(--tx3);margin-bottom:4px"><span>જાતે વાપર્યું (${sp}%) — ${fN(r.selfUse)} kWh</span><span style="font-weight:700;color:var(--green-dk)">₹${fN(r.selfSave)}/yr</span></div>
+    <div style="display:flex;justify-content:space-between;font-size:11.5px;color:var(--tx3);margin-bottom:4px"><span>જાતે વાપર્યું (${sp}%) — ${fN(r.selfUse)} kWh</span><span style="font-weight:700;color:var(--green-dk)">₹${fN(r.selfSave)}/વર્ષ</span></div>
     <div class="bar-t"><div class="bar-f" style="width:${sp}%;background:var(--green)"></div></div>
     <div style="display:flex;justify-content:space-between;font-size:11.5px;color:var(--tx3);margin:7px 0 4px"><span>એક્સપોર્ટ કર્યું (${100-sp}%) — ${fN(r.exported)} kWh</span><span style="font-weight:700;color:var(--amber)">₹${fN(r.exportRev)}/વર્ષ @ ₹${r.buyback}</span></div>
     <div class="bar-t"><div class="bar-f" style="width:${100-sp}%;background:var(--amber)"></div></div>`;
@@ -1589,11 +1589,11 @@ function renderInvestResults(){
 
   document.getElementById('im2').innerHTML=
     mkM('વાર્ષિક કમાણી','₹'+fN(i.annEarn),'બચત + વેચાણ','acc')+
-    mkM('સાદું પેબેક',i.payback,'years')+
+    mkM('સાદું પેબેક',i.payback,'વર્ષ')+
     mkM('વાર્ષિક વળતર',i.yieldPct+'%','ચોખ્ખા ખર્ચ પર');
 
   let rows=`<div class="cb-row"><div class="cb-k">સોલર પેનલ<small>${i.p.n} · ${i.p.eff}% · ${Math.ceil(i.kw*1000/i.p.wpp)} પેનલ</small></div><div class="cb-v">${fK(i.panelCost)}</div></div>
-  <div class="cb-row"><div class="cb-k">Inverter<small>${i.kw>15?'થ્રી-ફેઝ સ્ટ્રિંગ ઇન્વર્ટર':'સિંગલ-ફેઝ ગ્રિડ-ટાઇડ ઇન્વર્ટર'}</small></div><div class="cb-v">${fK(i.inverterCost)}</div></div>
+  <div class="cb-row"><div class="cb-k">ઇન્વર્ટર<small>${i.kw>15?'થ્રી-ફેઝ સ્ટ્રિંગ ઇન્વર્ટર':'સિંગલ-ફેઝ ગ્રિડ-ટાઇડ ઇન્વર્ટર'}</small></div><div class="cb-v">${fK(i.inverterCost)}</div></div>
   <div class="cb-row"><div class="cb-k">માઉન્ટિંગ સ્ટ્રક્ચર<small>${i.isLand?'ગ્રાઉન્ડ-માઉન્ટ ગેલ્વેનાઇઝ્ડ ફ્રેમ, કોંક્રિટ ફૂટિંગ':'ઊંચું છત સ્ટ્રક્ચર, પવન સામે મજબૂત'}</small></div><div class="cb-v">${fK(i.structCost)}</div></div>
   <div class="cb-row"><div class="cb-k">બેલેન્સ ઓફ સિસ્ટમ<small>કેબલિંગ, DC/AC બોક્સ, અર્થિંગ, પ્રોટેક્શન</small></div><div class="cb-v">${fK(i.bosCost)}</div></div>`;
   if(i.civilCost>0)rows+=`<div class="cb-row"><div class="cb-k">સિવિલ કામ<small>સમતળ કરવું, વાડ, પાયા, આવવા-જવાનો રસ્તો</small></div><div class="cb-v">${fK(i.civilCost)}</div></div>`;
@@ -1611,11 +1611,11 @@ function renderInvestResults(){
   document.getElementById('invSplit').innerHTML=`
   <div style="display:flex;justify-content:space-between;font-size:11.5px;color:var(--tx3);margin-bottom:4px">
     <span>જાતે વાપર્યું (${i.effSelfPct}%) — ${fN(i.selfKwh)} kWh @ ₹${i.tariff}</span>
-    <span style="font-weight:700;color:var(--green-dk)">₹${fN(i.selfSave)}/yr</span></div>
+    <span style="font-weight:700;color:var(--green-dk)">₹${fN(i.selfSave)}/વર્ષ</span></div>
   <div class="bar-t"><div class="bar-f" style="width:${i.effSelfPct}%;background:var(--green)"></div></div>
   <div style="display:flex;justify-content:space-between;font-size:11.5px;color:var(--tx3);margin:7px 0 4px">
     <span>એક્સપોર્ટ કર્યું (${100-i.effSelfPct}%) — ${fN(i.exportKwh)} kWh @ ₹${i.buyback}</span>
-    <span style="font-weight:700;color:var(--amber)">₹${fN(i.exportRev)}/yr</span></div>
+    <span style="font-weight:700;color:var(--amber)">₹${fN(i.exportRev)}/વર્ષ</span></div>
   <div class="bar-t"><div class="bar-f" style="width:${100-i.effSelfPct}%;background:var(--amber)"></div></div>`;
 
   document.getElementById('invEarnings').innerHTML=
@@ -1629,7 +1629,7 @@ function renderInvestResults(){
 
   document.getElementById('invReturns').innerHTML=
     mkM('વાર્ષિક વળતર',i.yieldPct+'%','રોકાણ ₹'+fN(i.net),'acc')+
-    mkM('પેબેક',i.payback,'years')+
+    mkM('પેબેક',i.payback,'વર્ષ')+
     mkM('બ્રેક-ઇવન વર્ષ','વર્ષ '+(i.breakEvenYr||'—'),'O&M + ભાવવધારા સહિત')+
     mkM('25 વર્ષનો ચોખ્ખો',fK(i.total25),'બધા ખર્ચ પછી');
 
@@ -1640,7 +1640,7 @@ function renderInvestResults(){
   const cfMax=Math.max(...i.cf.map(x=>Math.abs(x.cum)));
   document.getElementById('cfChart').innerHTML=i.cf.map(x=>{
     const h=Math.max(4,Math.round(Math.abs(x.cum)/cfMax*72));
-    return `<div class="mc-c" title="Yr ${x.y}: ${fK(x.cum)} cumulative"><div class="mc-b" style="height:${h}px;background:${x.cum>=0?'var(--green)':'var(--red)'}"></div></div>`;
+    return `<div class="mc-c" title="વર્ષ ${x.y}: ${fK(x.cum)} કુલ"><div class="mc-b" style="height:${h}px;background:${x.cum>=0?'var(--green)':'var(--red)'}"></div></div>`;
   }).join('');
 
   document.getElementById('cfMetrics').innerHTML=

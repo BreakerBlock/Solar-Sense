@@ -1,0 +1,47 @@
+[
+ {
+  "id": "bb24363dda",
+  "en": "</div>\n      <div class=\"pt-stats\"><span>Cost: <b>",
+  "t": "</div>\n      <div class=\"pt-stats\"><span>खर्च: <b>"
+ },
+ {
+  "id": "71c11938c3",
+  "en": "</b></span><span>Warranty: <b>",
+  "t": "</b></span><span>वॉरंटी: <b>"
+ },
+ {
+  "id": "df04076739",
+  "en": "</div></div>\n  <div class=\"cb-row\"><div class=\"cb-k\">Inverter<small>",
+  "t": "</div></div>\n  <div class=\"cb-row\"><div class=\"cb-k\">इन्व्हर्टर<small>"
+ },
+ {
+  "id": "7264996c83",
+  "en": "years",
+  "t": "वर्षे"
+ },
+ {
+  "id": "9dcc20a658",
+  "en": "/yr</span></div>\n    <div class=\"bar-t\"><div class=\"bar-f\" style=\"width:",
+  "t": "/वर्ष</span></div>\n    <div class=\"bar-t\"><div class=\"bar-f\" style=\"width:"
+ },
+ {
+  "id": "c8c152eeed",
+  "en": "/yr</span></div>\n  <div class=\"bar-t\"><div class=\"bar-f\" style=\"width:",
+  "t": "/वर्ष</span></div>\n  <div class=\"bar-t\"><div class=\"bar-f\" style=\"width:"
+ },
+ {
+  "id": "20bc52d2f1",
+  "en": "<div class=\"mc-c\" title=\"Yr ",
+  "t": "<div class=\"mc-c\" title=\"वर्ष "
+ },
+ {
+  "id": "976c6a34d5",
+  "en": " cumulative\"><div class=\"mc-b\" style=\"height:",
+  "t": " एकूण\"><div class=\"mc-b\" style=\"height:"
+ },
+ {
+  "id": "32c3e04e5b",
+  "en": "%/y</b></span></div>\n    </div>",
+  "t": "%/वर्ष</b></span></div>\n    </div>"
+ }
+]

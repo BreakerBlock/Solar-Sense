@@ -1279,7 +1279,7 @@ function renderPanels(){
     <div class="pt-card${panel===k?' sel':''}" onclick="pickPanel('${k}')">
       <div class="pt-top"><div class="pt-n">${p.n}</div><div class="pt-eff">${p.eff}%</div></div>
       <div class="pt-d">${p.desc}</div>
-      <div class="pt-stats"><span>Cost: <b>${p.cost===1?'मूळ':'+'+Math.round((p.cost-1)*100)+'%'}</b></span><span>Warranty: <b>${p.warranty} वर्षे</b></span><span>घट: <b>${p.degr}%/y</b></span></div>
+      <div class="pt-stats"><span>खर्च: <b>${p.cost===1?'मूळ':'+'+Math.round((p.cost-1)*100)+'%'}</b></span><span>वॉरंटी: <b>${p.warranty} वर्षे</b></span><span>घट: <b>${p.degr}%/वर्ष</b></span></div>
     </div>`).join('');
 }
 function pickPanel(k){panel=k;renderPanels();calcAll();}
@@ -1537,7 +1537,7 @@ function renderResiResults(){
   document.getElementById('rm2').innerHTML=mkM('एकूण खर्च',fK(r.gross),'सर्व हार्डवेअर')+(isOff?mkM('सबसिडी','₹0','ऑफ-ग्रिडसाठी पात्र नाही','amb'):mkM('PM सूर्य घर सबसिडी',fK(r.sub),'सरकारी लाभ','acc'))+mkM('निव्वळ खर्च',fK(r.net),'तुम्ही भरता');
 
   let rows=`<div class="cb-row"><div class="cb-k">सोलर पॅनल<small>${r.p.n} · ${r.p.eff}% · ${r.p.warranty} वर्षे वॉरंटी</small></div><div class="cb-v">${fK(r.panelCost)}</div></div>
-  <div class="cb-row"><div class="cb-k">Inverter<small>${isOff?'चार्ज कंट्रोलरसह ऑफ-ग्रिड इन्व्हर्टर':'ग्रिड-टाइड स्ट्रिंग इन्व्हर्टर, अँटी-आयलंडिंग'}</small></div><div class="cb-v">${fK(r.inverterCost)}</div></div>`;
+  <div class="cb-row"><div class="cb-k">इन्व्हर्टर<small>${isOff?'चार्ज कंट्रोलरसह ऑफ-ग्रिड इन्व्हर्टर':'ग्रिड-टाइड स्ट्रिंग इन्व्हर्टर, अँटी-आयलंडिंग'}</small></div><div class="cb-v">${fK(r.inverterCost)}</div></div>`;
   if(r.battCost>0)rows+=`<div class="cb-row"><div class="cb-k">बॅटरी बँक<small>${r.battKwh} kWh · ${r.battChem.n} · ${r.battChem.life} वर्षे आयुष्य · ${r.battChem.dod*100}% DoD</small></div><div class="cb-v">${fK(r.battCost)}</div></div>`;
   rows+=`<div class="cb-row"><div class="cb-k">माउंटिंग स्ट्रक्चर<small>गॅल्व्हनाइज्ड स्टील, जोराचा वारा सहन करणारे</small></div><div class="cb-v">${fK(r.structCost)}</div></div>
   <div class="cb-row"><div class="cb-k">बॅलन्स ऑफ सिस्टम<small>केबल, DC/AC बॉक्स, अर्थिंग, लाइटनिंग अरेस्टर</small></div><div class="cb-v">${fK(r.bosCost)}</div></div>
@@ -1549,19 +1549,19 @@ function renderResiResults(){
   if(r.battRepl>0)rows+=`<div class="info i-a" style="margin-top:14px"><strong>बॅटरीचा आयुष्यभराचा खर्च:</strong> तुमची ${r.battChem.n} बॅटरी बँक ~${r.battChem.life} वर्षे टिकते. 25 वर्षांत तुम्हाला ती <strong>${r.battRepl}${r.battRepl>1?' वेळा':' वेळ'}</strong> बदलावी लागेल, ज्यामुळे सुमारे <strong>${fK(r.lifetimeBatt)}</strong> इतका जादा खर्च येईल, आजच्या किमतीनुसार.</div>`;
   document.getElementById('costRows').innerHTML=rows;
 
-  document.getElementById('saveMetrics').innerHTML=mkM('वार्षिक फायदा','₹'+fN(r.annBenefit),isOff?'बिल + डिझेल बचत':'बिल बचत + एक्सपोर्ट','acc')+mkM('परतफेड कालावधी',r.payback,'years')+mkM('25 वर्षांतील निव्वळ फायदा',fK(r.annBenefit*25-r.lifetimeBatt),'बॅटरी बदलण्याचा खर्च वजा करून');
+  document.getElementById('saveMetrics').innerHTML=mkM('वार्षिक फायदा','₹'+fN(r.annBenefit),isOff?'बिल + डिझेल बचत':'बिल बचत + एक्सपोर्ट','acc')+mkM('परतफेड कालावधी',r.payback,'वर्षे')+mkM('25 वर्षांतील निव्वळ फायदा',fK(r.annBenefit*25-r.lifetimeBatt),'बॅटरी बदलण्याचा खर्च वजा करून');
 
   const sb=document.getElementById('sellBackBox');sb.classList.remove('hidden');
   if(isOff){
     document.getElementById('splitBars').innerHTML=`
-    <div style="display:flex;justify-content:space-between;font-size:11.5px;color:var(--tx3);margin-bottom:4px"><span>वाचलेले ग्रिड बिल</span><span style="font-weight:700;color:var(--green-dk)">₹${fN(r.selfSave)}/yr</span></div>
+    <div style="display:flex;justify-content:space-between;font-size:11.5px;color:var(--tx3);margin-bottom:4px"><span>वाचलेले ग्रिड बिल</span><span style="font-weight:700;color:var(--green-dk)">₹${fN(r.selfSave)}/वर्ष</span></div>
     <div class="bar-t"><div class="bar-f" style="width:${Math.round(r.selfSave/r.annBenefit*100)}%;background:var(--green)"></div></div>
-    <div style="display:flex;justify-content:space-between;font-size:11.5px;color:var(--tx3);margin:7px 0 4px"><span>वाचलेले डिझेल जनरेटर इंधन</span><span style="font-weight:700;color:var(--amber)">₹${fN(r.dgSave)}/yr</span></div>
+    <div style="display:flex;justify-content:space-between;font-size:11.5px;color:var(--tx3);margin:7px 0 4px"><span>वाचलेले डिझेल जनरेटर इंधन</span><span style="font-weight:700;color:var(--amber)">₹${fN(r.dgSave)}/वर्ष</span></div>
     <div class="bar-t"><div class="bar-f" style="width:${Math.round(r.dgSave/r.annBenefit*100)}%;background:var(--amber)"></div></div>`;
   } else {
     const sp=Math.round(r.selfUse/r.annGen*100);
     document.getElementById('splitBars').innerHTML=`
-    <div style="display:flex;justify-content:space-between;font-size:11.5px;color:var(--tx3);margin-bottom:4px"><span>स्वतः वापरलेली (${sp}%) — ${fN(r.selfUse)} kWh</span><span style="font-weight:700;color:var(--green-dk)">₹${fN(r.selfSave)}/yr</span></div>
+    <div style="display:flex;justify-content:space-between;font-size:11.5px;color:var(--tx3);margin-bottom:4px"><span>स्वतः वापरलेली (${sp}%) — ${fN(r.selfUse)} kWh</span><span style="font-weight:700;color:var(--green-dk)">₹${fN(r.selfSave)}/वर्ष</span></div>
     <div class="bar-t"><div class="bar-f" style="width:${sp}%;background:var(--green)"></div></div>
     <div style="display:flex;justify-content:space-between;font-size:11.5px;color:var(--tx3);margin:7px 0 4px"><span>एक्सपोर्ट केलेली (${100-sp}%) — ${fN(r.exported)} kWh</span><span style="font-weight:700;color:var(--amber)">₹${fN(r.exportRev)}/वर्ष @ ₹${r.buyback}</span></div>
     <div class="bar-t"><div class="bar-f" style="width:${100-sp}%;background:var(--amber)"></div></div>`;
@@ -1589,11 +1589,11 @@ function renderInvestResults(){
 
   document.getElementById('im2').innerHTML=
     mkM('वार्षिक कमाई','₹'+fN(i.annEarn),'बचत + विक्री','acc')+
-    mkM('साधा परतफेड कालावधी',i.payback,'years')+
+    mkM('साधा परतफेड कालावधी',i.payback,'वर्षे')+
     mkM('वार्षिक परतावा',i.yieldPct+'%','निव्वळ खर्चावर');
 
   let rows=`<div class="cb-row"><div class="cb-k">सोलर पॅनल<small>${i.p.n} · ${i.p.eff}% · ${Math.ceil(i.kw*1000/i.p.wpp)} पॅनल</small></div><div class="cb-v">${fK(i.panelCost)}</div></div>
-  <div class="cb-row"><div class="cb-k">Inverter<small>${i.kw>15?'थ्री-फेज स्ट्रिंग इन्व्हर्टर':'सिंगल-फेज ग्रिड-टाइड इन्व्हर्टर'}</small></div><div class="cb-v">${fK(i.inverterCost)}</div></div>
+  <div class="cb-row"><div class="cb-k">इन्व्हर्टर<small>${i.kw>15?'थ्री-फेज स्ट्रिंग इन्व्हर्टर':'सिंगल-फेज ग्रिड-टाइड इन्व्हर्टर'}</small></div><div class="cb-v">${fK(i.inverterCost)}</div></div>
   <div class="cb-row"><div class="cb-k">माउंटिंग स्ट्रक्चर<small>${i.isLand?'ग्राउंड-माउंटसाठी गॅल्व्हनाइज्ड फ्रेम, काँक्रीट फाउंडेशन':'उंच रूफ स्ट्रक्चर, जोराचा वारा सहन करणारे'}</small></div><div class="cb-v">${fK(i.structCost)}</div></div>
   <div class="cb-row"><div class="cb-k">बॅलन्स ऑफ सिस्टम<small>केबलिंग, DC/AC बॉक्स, अर्थिंग, संरक्षण</small></div><div class="cb-v">${fK(i.bosCost)}</div></div>`;
   if(i.civilCost>0)rows+=`<div class="cb-row"><div class="cb-k">सिव्हिल काम<small>सपाटीकरण, कुंपण, पाया, ये-जा करण्याचा मार्ग</small></div><div class="cb-v">${fK(i.civilCost)}</div></div>`;
@@ -1611,11 +1611,11 @@ function renderInvestResults(){
   document.getElementById('invSplit').innerHTML=`
   <div style="display:flex;justify-content:space-between;font-size:11.5px;color:var(--tx3);margin-bottom:4px">
     <span>स्वतः वापरलेली (${i.effSelfPct}%) — ${fN(i.selfKwh)} kWh @ ₹${i.tariff}</span>
-    <span style="font-weight:700;color:var(--green-dk)">₹${fN(i.selfSave)}/yr</span></div>
+    <span style="font-weight:700;color:var(--green-dk)">₹${fN(i.selfSave)}/वर्ष</span></div>
   <div class="bar-t"><div class="bar-f" style="width:${i.effSelfPct}%;background:var(--green)"></div></div>
   <div style="display:flex;justify-content:space-between;font-size:11.5px;color:var(--tx3);margin:7px 0 4px">
     <span>एक्सपोर्ट केलेली (${100-i.effSelfPct}%) — ${fN(i.exportKwh)} kWh @ ₹${i.buyback}</span>
-    <span style="font-weight:700;color:var(--amber)">₹${fN(i.exportRev)}/yr</span></div>
+    <span style="font-weight:700;color:var(--amber)">₹${fN(i.exportRev)}/वर्ष</span></div>
   <div class="bar-t"><div class="bar-f" style="width:${100-i.effSelfPct}%;background:var(--amber)"></div></div>`;
 
   document.getElementById('invEarnings').innerHTML=
@@ -1629,7 +1629,7 @@ function renderInvestResults(){
 
   document.getElementById('invReturns').innerHTML=
     mkM('वार्षिक परतावा',i.yieldPct+'%','गुंतवणूक ₹'+fN(i.net),'acc')+
-    mkM('परतफेड',i.payback,'years')+
+    mkM('परतफेड',i.payback,'वर्षे')+
     mkM('ब्रेक-ईव्हन वर्ष','वर्ष '+(i.breakEvenYr||'—'),'O&M + दरवाढ धरून')+
     mkM('25 वर्षांतील निव्वळ',fK(i.total25),'सर्व खर्चानंतर');
 
@@ -1640,7 +1640,7 @@ function renderInvestResults(){
   const cfMax=Math.max(...i.cf.map(x=>Math.abs(x.cum)));
   document.getElementById('cfChart').innerHTML=i.cf.map(x=>{
     const h=Math.max(4,Math.round(Math.abs(x.cum)/cfMax*72));
-    return `<div class="mc-c" title="Yr ${x.y}: ${fK(x.cum)} cumulative"><div class="mc-b" style="height:${h}px;background:${x.cum>=0?'var(--green)':'var(--red)'}"></div></div>`;
+    return `<div class="mc-c" title="वर्ष ${x.y}: ${fK(x.cum)} एकूण"><div class="mc-b" style="height:${h}px;background:${x.cum>=0?'var(--green)':'var(--red)'}"></div></div>`;
   }).join('');
 
   document.getElementById('cfMetrics').innerHTML=

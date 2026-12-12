@@ -1279,7 +1279,7 @@ function renderPanels(){
     <div class="pt-card${panel===k?' sel':''}" onclick="pickPanel('${k}')">
       <div class="pt-top"><div class="pt-n">${p.n}</div><div class="pt-eff">${p.eff}%</div></div>
       <div class="pt-d">${p.desc}</div>
-      <div class="pt-stats"><span>Cost: <b>${p.cost===1?'அடிப்படை':'+'+Math.round((p.cost-1)*100)+'%'}</b></span><span>Warranty: <b>${p.warranty}ஆண்டு</b></span><span>தேய்மானம்: <b>${p.degr}%/y</b></span></div>
+      <div class="pt-stats"><span>செலவு: <b>${p.cost===1?'அடிப்படை':'+'+Math.round((p.cost-1)*100)+'%'}</b></span><span>வாரண்டி: <b>${p.warranty}ஆண்டு</b></span><span>தேய்மானம்: <b>${p.degr}%/ஆண்டு</b></span></div>
     </div>`).join('');
 }
 function pickPanel(k){panel=k;renderPanels();calcAll();}
@@ -1537,7 +1537,7 @@ function renderResiResults(){
   document.getElementById('rm2').innerHTML=mkM('மொத்தச் செலவு',fK(r.gross),'அனைத்து ஹார்டுவேரும்')+(isOff?mkM('சப்சிடி','₹0','ஆஃப்-கிரிட்டுக்குத் தகுதி இல்லை','amb'):mkM('PM Surya Ghar சப்சிடி',fK(r.sub),'அரசு உதவி','acc'))+mkM('நிகரச் செலவு',fK(r.net),'நீங்கள் செலுத்துவது');
 
   let rows=`<div class="cb-row"><div class="cb-k">சோலார் பேனல்கள்<small>${r.p.n} · ${r.p.eff}% · ${r.p.warranty}ஆண்டு வாரண்டி</small></div><div class="cb-v">${fK(r.panelCost)}</div></div>
-  <div class="cb-row"><div class="cb-k">Inverter<small>${isOff?'சார்ஜ் கண்ட்ரோலருடன் ஆஃப்-கிரிட் இன்வெர்ட்டர்':'கிரிட்-டைடு ஸ்ட்ரிங் இன்வெர்ட்டர், ஆன்டி-ஐலண்டிங்'}</small></div><div class="cb-v">${fK(r.inverterCost)}</div></div>`;
+  <div class="cb-row"><div class="cb-k">இன்வர்ட்டர்<small>${isOff?'சார்ஜ் கண்ட்ரோலருடன் ஆஃப்-கிரிட் இன்வெர்ட்டர்':'கிரிட்-டைடு ஸ்ட்ரிங் இன்வெர்ட்டர், ஆன்டி-ஐலண்டிங்'}</small></div><div class="cb-v">${fK(r.inverterCost)}</div></div>`;
   if(r.battCost>0)rows+=`<div class="cb-row"><div class="cb-k">பேட்டரி பேங்க்<small>${r.battKwh} kWh · ${r.battChem.n} · ${r.battChem.life}ஆண்டு ஆயுள் · ${r.battChem.dod*100}% DoD</small></div><div class="cb-v">${fK(r.battCost)}</div></div>`;
   rows+=`<div class="cb-row"><div class="cb-k">மவுண்டிங் ஸ்ட்ரக்சர்<small>கால்வனைஸ்டு ஸ்டீல், காற்றைத் தாங்கும் தரம்</small></div><div class="cb-v">${fK(r.structCost)}</div></div>
   <div class="cb-row"><div class="cb-k">பேலன்ஸ் ஆஃப் சிஸ்டம்<small>கேபிள்கள், DC/AC பெட்டிகள், எர்த்திங், மின்னல் தடுப்பான்</small></div><div class="cb-v">${fK(r.bosCost)}</div></div>
@@ -1549,19 +1549,19 @@ function renderResiResults(){
   if(r.battRepl>0)rows+=`<div class="info i-a" style="margin-top:14px"><strong>வாழ்நாள் பேட்டரி செலவு:</strong> உங்கள் ${r.battChem.n} பேங்க் சுமார் ~${r.battChem.life} ஆண்டுகள் நீடிக்கும். 25 ஆண்டுகளில் அதை <strong>${r.battRepl}${r.battRepl>1?' முறை':' முறை'}</strong> மாற்ற வேண்டியிருக்கும். இதனால் இன்றைய பண மதிப்பில் சுமார் <strong>${fK(r.lifetimeBatt)}</strong> கூடுதல் செலவாகும்.</div>`;
   document.getElementById('costRows').innerHTML=rows;
 
-  document.getElementById('saveMetrics').innerHTML=mkM('ஆண்டு நன்மை','₹'+fN(r.annBenefit),isOff?'பில் + டீசல் சேமிப்பு':'பில் சேமிப்பு + ஏற்றுமதி','acc')+mkM('முதலீடு திரும்பும் காலம்',r.payback,'years')+mkM('25 ஆண்டு நிகர நன்மை',fK(r.annBenefit*25-r.lifetimeBatt),'பேட்டரி மாற்றங்களுக்குப் பின்');
+  document.getElementById('saveMetrics').innerHTML=mkM('ஆண்டு நன்மை','₹'+fN(r.annBenefit),isOff?'பில் + டீசல் சேமிப்பு':'பில் சேமிப்பு + ஏற்றுமதி','acc')+mkM('முதலீடு திரும்பும் காலம்',r.payback,'ஆண்டுகள்')+mkM('25 ஆண்டு நிகர நன்மை',fK(r.annBenefit*25-r.lifetimeBatt),'பேட்டரி மாற்றங்களுக்குப் பின்');
 
   const sb=document.getElementById('sellBackBox');sb.classList.remove('hidden');
   if(isOff){
     document.getElementById('splitBars').innerHTML=`
-    <div style="display:flex;justify-content:space-between;font-size:11.5px;color:var(--tx3);margin-bottom:4px"><span>தவிர்க்கப்பட்ட கிரிட் பில்</span><span style="font-weight:700;color:var(--green-dk)">₹${fN(r.selfSave)}/yr</span></div>
+    <div style="display:flex;justify-content:space-between;font-size:11.5px;color:var(--tx3);margin-bottom:4px"><span>தவிர்க்கப்பட்ட கிரிட் பில்</span><span style="font-weight:700;color:var(--green-dk)">₹${fN(r.selfSave)}/ஆண்டு</span></div>
     <div class="bar-t"><div class="bar-f" style="width:${Math.round(r.selfSave/r.annBenefit*100)}%;background:var(--green)"></div></div>
-    <div style="display:flex;justify-content:space-between;font-size:11.5px;color:var(--tx3);margin:7px 0 4px"><span>தவிர்க்கப்பட்ட டீசல் ஜெனரேட்டர் எரிபொருள்</span><span style="font-weight:700;color:var(--amber)">₹${fN(r.dgSave)}/yr</span></div>
+    <div style="display:flex;justify-content:space-between;font-size:11.5px;color:var(--tx3);margin:7px 0 4px"><span>தவிர்க்கப்பட்ட டீசல் ஜெனரேட்டர் எரிபொருள்</span><span style="font-weight:700;color:var(--amber)">₹${fN(r.dgSave)}/ஆண்டு</span></div>
     <div class="bar-t"><div class="bar-f" style="width:${Math.round(r.dgSave/r.annBenefit*100)}%;background:var(--amber)"></div></div>`;
   } else {
     const sp=Math.round(r.selfUse/r.annGen*100);
     document.getElementById('splitBars').innerHTML=`
-    <div style="display:flex;justify-content:space-between;font-size:11.5px;color:var(--tx3);margin-bottom:4px"><span>சுய பயன்பாடு (${sp}%) — ${fN(r.selfUse)} kWh</span><span style="font-weight:700;color:var(--green-dk)">₹${fN(r.selfSave)}/yr</span></div>
+    <div style="display:flex;justify-content:space-between;font-size:11.5px;color:var(--tx3);margin-bottom:4px"><span>சுய பயன்பாடு (${sp}%) — ${fN(r.selfUse)} kWh</span><span style="font-weight:700;color:var(--green-dk)">₹${fN(r.selfSave)}/ஆண்டு</span></div>
     <div class="bar-t"><div class="bar-f" style="width:${sp}%;background:var(--green)"></div></div>
     <div style="display:flex;justify-content:space-between;font-size:11.5px;color:var(--tx3);margin:7px 0 4px"><span>ஏற்றுமதி (${100-sp}%) — ${fN(r.exported)} kWh</span><span style="font-weight:700;color:var(--amber)">₹${fN(r.exportRev)}/ஆண்டு @ ₹${r.buyback}</span></div>
     <div class="bar-t"><div class="bar-f" style="width:${100-sp}%;background:var(--amber)"></div></div>`;
@@ -1589,11 +1589,11 @@ function renderInvestResults(){
 
   document.getElementById('im2').innerHTML=
     mkM('ஆண்டு வருமானம்','₹'+fN(i.annEarn),'சேமிப்பு + விற்பனை','acc')+
-    mkM('எளிய முதலீடு திரும்பும் காலம்',i.payback,'years')+
+    mkM('எளிய முதலீடு திரும்பும் காலம்',i.payback,'ஆண்டுகள்')+
     mkM('ஆண்டு வருவாய் விகிதம்',i.yieldPct+'%','நிகரச் செலவின் மீது');
 
   let rows=`<div class="cb-row"><div class="cb-k">சோலார் பேனல்கள்<small>${i.p.n} · ${i.p.eff}% · ${Math.ceil(i.kw*1000/i.p.wpp)} பேனல்கள்</small></div><div class="cb-v">${fK(i.panelCost)}</div></div>
-  <div class="cb-row"><div class="cb-k">Inverter<small>${i.kw>15?'த்ரீ-ஃபேஸ் ஸ்ட்ரிங் இன்வெர்ட்டர்':'சிங்கிள்-ஃபேஸ் கிரிட்-டைடு இன்வெர்ட்டர்'}</small></div><div class="cb-v">${fK(i.inverterCost)}</div></div>
+  <div class="cb-row"><div class="cb-k">இன்வர்ட்டர்<small>${i.kw>15?'த்ரீ-ஃபேஸ் ஸ்ட்ரிங் இன்வெர்ட்டர்':'சிங்கிள்-ஃபேஸ் கிரிட்-டைடு இன்வெர்ட்டர்'}</small></div><div class="cb-v">${fK(i.inverterCost)}</div></div>
   <div class="cb-row"><div class="cb-k">மவுண்டிங் ஸ்ட்ரக்சர்<small>${i.isLand?'தரை மவுண்ட் கால்வனைஸ்டு ஃப்ரேம்கள், கான்கிரீட் அடித்தளங்கள்':'உயர்த்தப்பட்ட கூரை ஸ்ட்ரக்சர், காற்றைத் தாங்கும் தரம்'}</small></div><div class="cb-v">${fK(i.structCost)}</div></div>
   <div class="cb-row"><div class="cb-k">பேலன்ஸ் ஆஃப் சிஸ்டம்<small>கேபிளிங், DC/AC பெட்டிகள், எர்த்திங், பாதுகாப்பு</small></div><div class="cb-v">${fK(i.bosCost)}</div></div>`;
   if(i.civilCost>0)rows+=`<div class="cb-row"><div class="cb-k">சிவில் பணிகள்<small>சமன் செய்தல், வேலி, அடித்தளம், வழிப்பாதை</small></div><div class="cb-v">${fK(i.civilCost)}</div></div>`;
@@ -1611,11 +1611,11 @@ function renderInvestResults(){
   document.getElementById('invSplit').innerHTML=`
   <div style="display:flex;justify-content:space-between;font-size:11.5px;color:var(--tx3);margin-bottom:4px">
     <span>சுய பயன்பாடு (${i.effSelfPct}%) — ${fN(i.selfKwh)} kWh @ ₹${i.tariff}</span>
-    <span style="font-weight:700;color:var(--green-dk)">₹${fN(i.selfSave)}/yr</span></div>
+    <span style="font-weight:700;color:var(--green-dk)">₹${fN(i.selfSave)}/ஆண்டு</span></div>
   <div class="bar-t"><div class="bar-f" style="width:${i.effSelfPct}%;background:var(--green)"></div></div>
   <div style="display:flex;justify-content:space-between;font-size:11.5px;color:var(--tx3);margin:7px 0 4px">
     <span>ஏற்றுமதி (${100-i.effSelfPct}%) — ${fN(i.exportKwh)} kWh @ ₹${i.buyback}</span>
-    <span style="font-weight:700;color:var(--amber)">₹${fN(i.exportRev)}/yr</span></div>
+    <span style="font-weight:700;color:var(--amber)">₹${fN(i.exportRev)}/ஆண்டு</span></div>
   <div class="bar-t"><div class="bar-f" style="width:${100-i.effSelfPct}%;background:var(--amber)"></div></div>`;
 
   document.getElementById('invEarnings').innerHTML=
@@ -1629,7 +1629,7 @@ function renderInvestResults(){
 
   document.getElementById('invReturns').innerHTML=
     mkM('ஆண்டு வருவாய் விகிதம்',i.yieldPct+'%','முதலீடு ₹'+fN(i.net),'acc')+
-    mkM('திரும்பும் காலம்',i.payback,'years')+
+    mkM('திரும்பும் காலம்',i.payback,'ஆண்டுகள்')+
     mkM('செலவு ஈடாகும் ஆண்டு','ஆண்டு '+(i.breakEvenYr||'—'),'O&M + விலை உயர்வு உட்பட')+
     mkM('25 ஆண்டு நிகரம்',fK(i.total25),'அனைத்துச் செலவுகளுக்கும் பின்');
 
@@ -1640,7 +1640,7 @@ function renderInvestResults(){
   const cfMax=Math.max(...i.cf.map(x=>Math.abs(x.cum)));
   document.getElementById('cfChart').innerHTML=i.cf.map(x=>{
     const h=Math.max(4,Math.round(Math.abs(x.cum)/cfMax*72));
-    return `<div class="mc-c" title="Yr ${x.y}: ${fK(x.cum)} cumulative"><div class="mc-b" style="height:${h}px;background:${x.cum>=0?'var(--green)':'var(--red)'}"></div></div>`;
+    return `<div class="mc-c" title="ஆண்டு ${x.y}: ${fK(x.cum)} மொத்தம்"><div class="mc-b" style="height:${h}px;background:${x.cum>=0?'var(--green)':'var(--red)'}"></div></div>`;
   }).join('');
 
   document.getElementById('cfMetrics').innerHTML=

@@ -34,5 +34,7 @@ What `build` does to each page:
 Guides and state pages stay English-only. The switcher on those pages links to each language's
 homepage.
 
-Known gap: a few one-word JS labels that are glued to values (e.g. "Warranty:", "Cost:", "/yr")
-are not extracted, so they appear in English inside translated calculator results.
+One-word JS labels glued to values ("Cost:", "Warranty:", "Inverter", "/yr", "%/y", "years",
+the "Yr … cumulative" chart tooltip) are extracted through the `LABELS` list in `jsstrings.mjs`.
+If a new one appears in English inside a translated calculator, add it there, then extract,
+check, translate and build.

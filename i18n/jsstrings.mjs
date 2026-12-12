@@ -21,9 +21,15 @@ walk.full(ast, (n) => {
 });
 const inExcluded = (p) => excluded.some(([a, b]) => p >= a && p < b);
 
+// One-word labels glued to values that the rules below can't tell from code
+// ("Cost: <b>", "Inverter<small>", "/yr</span>", a "Yr …" tooltip, the "years"
+// metric unit). Listed by name so code values such as class names are never caught.
+const LABELS = new Set(["Cost:", "Warranty:", "Inverter", "/yr", "years", "Yr", "cumulative", "%/y"]);
+
 // A string is user-visible text if, after removing tags, ${…} and entities,
 // it has a word of 2+ letters and either a space or a non-ASCII letter.
 function isText(s) {
+  if (s.split(/[<>"]/).some((p) => LABELS.has(p.trim()))) return true;
   // drop whole tags, then a tag cut off at either end of a template piece
   const t = s.replace(/<[^>]*>/g, " ").replace(/^[^<]*?>/, " ").replace(/<[^>]*$/, " ")
     .replace(/[\w-]+=("[^"]*"?|'[^']*'?)/g, " ").replace(/&[a-z#0-9]+;/gi, " ");

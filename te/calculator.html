@@ -1279,7 +1279,7 @@ function renderPanels(){
     <div class="pt-card${panel===k?' sel':''}" onclick="pickPanel('${k}')">
       <div class="pt-top"><div class="pt-n">${p.n}</div><div class="pt-eff">${p.eff}%</div></div>
       <div class="pt-d">${p.desc}</div>
-      <div class="pt-stats"><span>Cost: <b>${p.cost===1?'బేస్':'+'+Math.round((p.cost-1)*100)+'%'}</b></span><span>Warranty: <b>${p.warranty} ఏళ్లు</b></span><span>డీగ్రేడేషన్: <b>${p.degr}%/y</b></span></div>
+      <div class="pt-stats"><span>ఖర్చు: <b>${p.cost===1?'బేస్':'+'+Math.round((p.cost-1)*100)+'%'}</b></span><span>వారంటీ: <b>${p.warranty} ఏళ్లు</b></span><span>డీగ్రేడేషన్: <b>${p.degr}%/సంవత్సరం</b></span></div>
     </div>`).join('');
 }
 function pickPanel(k){panel=k;renderPanels();calcAll();}
@@ -1537,7 +1537,7 @@ function renderResiResults(){
   document.getElementById('rm2').innerHTML=mkM('మొత్తం ఖర్చు',fK(r.gross),'అన్ని హార్డ్‌వేర్')+(isOff?mkM('సబ్సిడీ','₹0','ఆఫ్-గ్రిడ్‌కు అర్హత లేదు','amb'):mkM('పీఎం సూర్య ఘర్ సబ్సిడీ',fK(r.sub),'ప్రభుత్వ ప్రయోజనం','acc'))+mkM('నికర ఖర్చు',fK(r.net),'మీరు చెల్లించేది');
 
   let rows=`<div class="cb-row"><div class="cb-k">సోలార్ ప్యానెల్స్<small>${r.p.n} · ${r.p.eff}% · ${r.p.warranty} ఏళ్ల వారంటీ</small></div><div class="cb-v">${fK(r.panelCost)}</div></div>
-  <div class="cb-row"><div class="cb-k">Inverter<small>${isOff?'ఛార్జ్ కంట్రోలర్‌తో ఆఫ్-గ్రిడ్ ఇన్వర్టర్':'గ్రిడ్-టైడ్ స్ట్రింగ్ ఇన్వర్టర్, యాంటీ-ఐలాండింగ్'}</small></div><div class="cb-v">${fK(r.inverterCost)}</div></div>`;
+  <div class="cb-row"><div class="cb-k">ఇన్వర్టర్<small>${isOff?'ఛార్జ్ కంట్రోలర్‌తో ఆఫ్-గ్రిడ్ ఇన్వర్టర్':'గ్రిడ్-టైడ్ స్ట్రింగ్ ఇన్వర్టర్, యాంటీ-ఐలాండింగ్'}</small></div><div class="cb-v">${fK(r.inverterCost)}</div></div>`;
   if(r.battCost>0)rows+=`<div class="cb-row"><div class="cb-k">బ్యాటరీ బ్యాంక్<small>${r.battKwh} kWh · ${r.battChem.n} · ${r.battChem.life} ఏళ్ల జీవితకాలం · ${r.battChem.dod*100}% DoD</small></div><div class="cb-v">${fK(r.battCost)}</div></div>`;
   rows+=`<div class="cb-row"><div class="cb-k">మౌంటింగ్ స్ట్రక్చర్<small>గాల్వనైజ్డ్ స్టీల్, గాలిని తట్టుకునే రేటింగ్</small></div><div class="cb-v">${fK(r.structCost)}</div></div>
   <div class="cb-row"><div class="cb-k">బ్యాలెన్స్ ఆఫ్ సిస్టమ్<small>కేబుల్స్, DC/AC బాక్స్‌లు, ఎర్తింగ్, లైట్నింగ్ అరెస్టర్</small></div><div class="cb-v">${fK(r.bosCost)}</div></div>
@@ -1549,19 +1549,19 @@ function renderResiResults(){
   if(r.battRepl>0)rows+=`<div class="info i-a" style="margin-top:14px"><strong>జీవితకాల బ్యాటరీ ఖర్చు:</strong> మీ ${r.battChem.n} బ్యాంక్ ~${r.battChem.life} సంవత్సరాలు ఉంటుంది. 25 సంవత్సరాల్లో మీరు దాన్ని <strong>${r.battRepl}${r.battRepl>1?' సార్లు':' సారి'}</strong> మార్చాలి, దీని వల్ల సుమారు <strong>${fK(r.lifetimeBatt)}</strong> అదనంగా ఖర్చవుతుంది, నేటి డబ్బు విలువలో.</div>`;
   document.getElementById('costRows').innerHTML=rows;
 
-  document.getElementById('saveMetrics').innerHTML=mkM('వార్షిక ప్రయోజనం','₹'+fN(r.annBenefit),isOff?'బిల్లు + డీజిల్ ఆదా':'బిల్లు ఆదా + ఎక్స్‌పోర్ట్','acc')+mkM('పేబ్యాక్ వ్యవధి',r.payback,'years')+mkM('25 ఏళ్ల నికర ప్రయోజనం',fK(r.annBenefit*25-r.lifetimeBatt),'బ్యాటరీ మార్పుల తర్వాత');
+  document.getElementById('saveMetrics').innerHTML=mkM('వార్షిక ప్రయోజనం','₹'+fN(r.annBenefit),isOff?'బిల్లు + డీజిల్ ఆదా':'బిల్లు ఆదా + ఎక్స్‌పోర్ట్','acc')+mkM('పేబ్యాక్ వ్యవధి',r.payback,'సంవత్సరాలు')+mkM('25 ఏళ్ల నికర ప్రయోజనం',fK(r.annBenefit*25-r.lifetimeBatt),'బ్యాటరీ మార్పుల తర్వాత');
 
   const sb=document.getElementById('sellBackBox');sb.classList.remove('hidden');
   if(isOff){
     document.getElementById('splitBars').innerHTML=`
-    <div style="display:flex;justify-content:space-between;font-size:11.5px;color:var(--tx3);margin-bottom:4px"><span>తప్పిన గ్రిడ్ బిల్లు</span><span style="font-weight:700;color:var(--green-dk)">₹${fN(r.selfSave)}/yr</span></div>
+    <div style="display:flex;justify-content:space-between;font-size:11.5px;color:var(--tx3);margin-bottom:4px"><span>తప్పిన గ్రిడ్ బిల్లు</span><span style="font-weight:700;color:var(--green-dk)">₹${fN(r.selfSave)}/సంవత్సరం</span></div>
     <div class="bar-t"><div class="bar-f" style="width:${Math.round(r.selfSave/r.annBenefit*100)}%;background:var(--green)"></div></div>
-    <div style="display:flex;justify-content:space-between;font-size:11.5px;color:var(--tx3);margin:7px 0 4px"><span>తప్పిన డీజిల్ జనరేటర్ ఇంధనం</span><span style="font-weight:700;color:var(--amber)">₹${fN(r.dgSave)}/yr</span></div>
+    <div style="display:flex;justify-content:space-between;font-size:11.5px;color:var(--tx3);margin:7px 0 4px"><span>తప్పిన డీజిల్ జనరేటర్ ఇంధనం</span><span style="font-weight:700;color:var(--amber)">₹${fN(r.dgSave)}/సంవత్సరం</span></div>
     <div class="bar-t"><div class="bar-f" style="width:${Math.round(r.dgSave/r.annBenefit*100)}%;background:var(--amber)"></div></div>`;
   } else {
     const sp=Math.round(r.selfUse/r.annGen*100);
     document.getElementById('splitBars').innerHTML=`
-    <div style="display:flex;justify-content:space-between;font-size:11.5px;color:var(--tx3);margin-bottom:4px"><span>సొంత వినియోగం (${sp}%) — ${fN(r.selfUse)} kWh</span><span style="font-weight:700;color:var(--green-dk)">₹${fN(r.selfSave)}/yr</span></div>
+    <div style="display:flex;justify-content:space-between;font-size:11.5px;color:var(--tx3);margin-bottom:4px"><span>సొంత వినియోగం (${sp}%) — ${fN(r.selfUse)} kWh</span><span style="font-weight:700;color:var(--green-dk)">₹${fN(r.selfSave)}/సంవత్సరం</span></div>
     <div class="bar-t"><div class="bar-f" style="width:${sp}%;background:var(--green)"></div></div>
     <div style="display:flex;justify-content:space-between;font-size:11.5px;color:var(--tx3);margin:7px 0 4px"><span>ఎక్స్‌పోర్ట్ (${100-sp}%) — ${fN(r.exported)} kWh</span><span style="font-weight:700;color:var(--amber)">₹${fN(r.exportRev)}/సం. @ ₹${r.buyback}</span></div>
     <div class="bar-t"><div class="bar-f" style="width:${100-sp}%;background:var(--amber)"></div></div>`;
@@ -1589,11 +1589,11 @@ function renderInvestResults(){
 
   document.getElementById('im2').innerHTML=
     mkM('వార్షిక ఆదాయం','₹'+fN(i.annEarn),'ఆదా + అమ్మకం','acc')+
-    mkM('సింపుల్ పేబ్యాక్',i.payback,'years')+
+    mkM('సింపుల్ పేబ్యాక్',i.payback,'సంవత్సరాలు')+
     mkM('వార్షిక యీల్డ్',i.yieldPct+'%','నికర ఖర్చుపై');
 
   let rows=`<div class="cb-row"><div class="cb-k">సోలార్ ప్యానెల్స్<small>${i.p.n} · ${i.p.eff}% · ${Math.ceil(i.kw*1000/i.p.wpp)} ప్యానెల్స్</small></div><div class="cb-v">${fK(i.panelCost)}</div></div>
-  <div class="cb-row"><div class="cb-k">Inverter<small>${i.kw>15?'త్రీ-ఫేజ్ స్ట్రింగ్ ఇన్వర్టర్':'సింగిల్-ఫేజ్ గ్రిడ్-టైడ్ ఇన్వర్టర్'}</small></div><div class="cb-v">${fK(i.inverterCost)}</div></div>
+  <div class="cb-row"><div class="cb-k">ఇన్వర్టర్<small>${i.kw>15?'త్రీ-ఫేజ్ స్ట్రింగ్ ఇన్వర్టర్':'సింగిల్-ఫేజ్ గ్రిడ్-టైడ్ ఇన్వర్టర్'}</small></div><div class="cb-v">${fK(i.inverterCost)}</div></div>
   <div class="cb-row"><div class="cb-k">మౌంటింగ్ స్ట్రక్చర్<small>${i.isLand?'గ్రౌండ్-మౌంట్ గాల్వనైజ్డ్ ఫ్రేమ్‌లు, కాంక్రీట్ పునాదులు':'ఎత్తైన రూఫ్ స్ట్రక్చర్, గాలిని తట్టుకునే రేటింగ్'}</small></div><div class="cb-v">${fK(i.structCost)}</div></div>
   <div class="cb-row"><div class="cb-k">బ్యాలెన్స్ ఆఫ్ సిస్టమ్<small>కేబులింగ్, DC/AC బాక్స్‌లు, ఎర్తింగ్, ప్రొటెక్షన్</small></div><div class="cb-v">${fK(i.bosCost)}</div></div>`;
   if(i.civilCost>0)rows+=`<div class="cb-row"><div class="cb-k">సివిల్ పనులు<small>నేల చదును, ఫెన్సింగ్, పునాదులు, దారి</small></div><div class="cb-v">${fK(i.civilCost)}</div></div>`;
@@ -1611,11 +1611,11 @@ function renderInvestResults(){
   document.getElementById('invSplit').innerHTML=`
   <div style="display:flex;justify-content:space-between;font-size:11.5px;color:var(--tx3);margin-bottom:4px">
     <span>సొంత వినియోగం (${i.effSelfPct}%) — ${fN(i.selfKwh)} kWh @ ₹${i.tariff}</span>
-    <span style="font-weight:700;color:var(--green-dk)">₹${fN(i.selfSave)}/yr</span></div>
+    <span style="font-weight:700;color:var(--green-dk)">₹${fN(i.selfSave)}/సంవత్సరం</span></div>
   <div class="bar-t"><div class="bar-f" style="width:${i.effSelfPct}%;background:var(--green)"></div></div>
   <div style="display:flex;justify-content:space-between;font-size:11.5px;color:var(--tx3);margin:7px 0 4px">
     <span>ఎక్స్‌పోర్ట్ (${100-i.effSelfPct}%) — ${fN(i.exportKwh)} kWh @ ₹${i.buyback}</span>
-    <span style="font-weight:700;color:var(--amber)">₹${fN(i.exportRev)}/yr</span></div>
+    <span style="font-weight:700;color:var(--amber)">₹${fN(i.exportRev)}/సంవత్సరం</span></div>
   <div class="bar-t"><div class="bar-f" style="width:${100-i.effSelfPct}%;background:var(--amber)"></div></div>`;
 
   document.getElementById('invEarnings').innerHTML=
@@ -1629,7 +1629,7 @@ function renderInvestResults(){
 
   document.getElementById('invReturns').innerHTML=
     mkM('వార్షిక యీల్డ్',i.yieldPct+'%','పెట్టుబడి ₹'+fN(i.net),'acc')+
-    mkM('పేబ్యాక్',i.payback,'years')+
+    mkM('పేబ్యాక్',i.payback,'సంవత్సరాలు')+
     mkM('బ్రేక్-ఈవెన్ సంవత్సరం','సం. '+(i.breakEvenYr||'—'),'O&M + పెరుగుదలతో కలిపి')+
     mkM('25 ఏళ్ల నికరం',fK(i.total25),'అన్ని ఖర్చుల తర్వాత');
 
@@ -1640,7 +1640,7 @@ function renderInvestResults(){
   const cfMax=Math.max(...i.cf.map(x=>Math.abs(x.cum)));
   document.getElementById('cfChart').innerHTML=i.cf.map(x=>{
     const h=Math.max(4,Math.round(Math.abs(x.cum)/cfMax*72));
-    return `<div class="mc-c" title="Yr ${x.y}: ${fK(x.cum)} cumulative"><div class="mc-b" style="height:${h}px;background:${x.cum>=0?'var(--green)':'var(--red)'}"></div></div>`;
+    return `<div class="mc-c" title="సం. ${x.y}: ${fK(x.cum)} మొత్తం"><div class="mc-b" style="height:${h}px;background:${x.cum>=0?'var(--green)':'var(--red)'}"></div></div>`;
   }).join('');
 
   document.getElementById('cfMetrics').innerHTML=
