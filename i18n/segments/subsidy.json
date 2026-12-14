@@ -105,6 +105,16 @@
   "en": "You still get ₹78,000 — the same as a 3 kW system. No additional central subsidy is available above 3 kW. Larger systems fully qualify for net metering and you can sell surplus to the grid, but the extra capacity is self-funded."
  },
  {
+  "id": "431540dd8d",
+  "kind": "ld",
+  "en": "Does the solar subsidy cover GST?"
+ },
+ {
+  "id": "029bcb981e",
+  "kind": "ld",
+  "en": "Not separately. The central subsidy is a fixed amount per kW of panels, not a share of the price: ₹30,000 a kW for the first 2 kW and ₹18,000 for the third, up to ₹78,000 (10% more in special category states). So it is the same whether or not your quote includes GST. Since 22 September 2025 a complete rooftop system carries about 8.9% GST (70% of the price taxed at 5%, 30% at 18%), which you pay as part of the system price. Our solar panel cost guide works through the GST on an example."
+ },
+ {
   "id": "e0949f3737",
   "kind": "ld",
   "en": "Is the solar subsidy higher in the North-East and hill states?"
@@ -708,6 +718,16 @@
   "id": "d05916b4b1",
   "kind": "html",
   "en": "You still get ₹78,000 — the same as a 3 kW system. No additional central subsidy is available above 3 kW. Larger systems fully qualify for net metering and you can <a href=\"guides/surplus-space.html\">sell surplus to the grid</a>, but the extra capacity is self-funded."
+ },
+ {
+  "id": "0c3f8a427d",
+  "kind": "html",
+  "en": "Does the solar subsidy cover GST?"
+ },
+ {
+  "id": "cdcf7c02d1",
+  "kind": "html",
+  "en": "Not separately. The central subsidy is a fixed amount per kW of panels, not a share of the price: ₹30,000 a kW for the first 2 kW and ₹18,000 for the third, up to ₹78,000 (10% more in special category states). So it is the same whether or not your quote includes GST. Since 22 September 2025 a complete rooftop system carries about 8.9% GST (70% of the price taxed at 5%, 30% at 18%), which you pay as part of the system price. Our <a href=\"guides/solar-panel-cost.html#gst\">solar panel cost guide</a> works through the GST on an example."
  },
  {
   "id": "f917eccd48",
