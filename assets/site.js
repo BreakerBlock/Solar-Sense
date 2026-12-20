@@ -102,6 +102,7 @@
         <a href="${BASE}guides/1kw-2kw-solar-system.html">1 kW &amp; 2 kW Solar</a>
         <a href="${BASE}guides/3kw-vs-5kw-solar.html">3 kW vs 5 kW Solar</a>
         <a href="${BASE}guides/5kw-solar-system.html">5 kW Solar System</a>
+        <a href="${BASE}guides/4kw-6kw-8kw-solar-system.html">4 kW, 6 kW, 7 kW &amp; 8 kW Solar</a>
         <a href="${BASE}guides/10kw-solar-system.html">10 kW Solar System</a>
         <a href="${BASE}guides/housing-society-solar.html">Housing Society Solar</a>
         <a href="${BASE}guides/solar-inverter-size.html">Solar Inverter Size</a>
