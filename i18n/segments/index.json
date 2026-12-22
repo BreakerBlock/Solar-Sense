@@ -480,6 +480,11 @@
   "en": "<a href=\"guides/5kw-solar-system.html\">5 kW solar system</a> and <a href=\"guides/10kw-solar-system.html\">10 kW solar system</a><span>Price, units, subsidy and payback by state</span>"
  },
  {
+  "id": "31fadc4aa8",
+  "kind": "html",
+  "en": "<a href=\"guides/4kw-6kw-8kw-solar-system.html\">4, 6, 7 and 8 kW solar system</a><span>The sizes between 3 kW and 10 kW, with payback by state</span>"
+ },
+ {
   "id": "df021084df",
   "kind": "html",
   "en": "<a href=\"guides/solar-inverter-size.html\">Solar inverter size</a><span>Which inverter kW to pair with your panels</span>"

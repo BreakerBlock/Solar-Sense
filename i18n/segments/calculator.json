@@ -1455,6 +1455,16 @@
   "en": "4.8 yrs"
  },
  {
+  "id": "deef6335cb",
+  "kind": "html",
+  "en": "4 kW"
+ },
+ {
+  "id": "3b581565ce",
+  "kind": "html",
+  "en": "5.5 yrs"
+ },
+ {
   "id": "ac41c67525",
   "kind": "html",
   "en": "5 kW"
@@ -1463,6 +1473,36 @@
   "id": "b11450333c",
   "kind": "html",
   "en": "5.9 yrs"
+ },
+ {
+  "id": "b243b2abcb",
+  "kind": "html",
+  "en": "6 kW"
+ },
+ {
+  "id": "c6f96231fa",
+  "kind": "html",
+  "en": "6.1 yrs"
+ },
+ {
+  "id": "656aec5591",
+  "kind": "html",
+  "en": "7 kW"
+ },
+ {
+  "id": "23a54af1b1",
+  "kind": "html",
+  "en": "6.3 yrs"
+ },
+ {
+  "id": "521a2bded0",
+  "kind": "html",
+  "en": "8 kW"
+ },
+ {
+  "id": "45908b1c2c",
+  "kind": "html",
+  "en": "6.5 yrs"
  },
  {
   "id": "459bfc648a",
@@ -1478,6 +1518,11 @@
   "id": "04be7bb547",
   "kind": "html",
   "en": "Each 1 kW makes about 1,570 units a year here (about 131 a month) and needs roughly 55 sq ft of Mono PERC panels, so a 3 kW system covers about 166 sq ft and a 5 kW system about 276 sq ft before walkways. Payback is shortest at 2–3 kW because the subsidy stops growing at 3 kW; above that, every extra kW is paid for in full. In a state with cheaper power or fewer sun hours the cost is the same but payback is longer: a 3 kW system pays back in about 4.5 years in Rajasthan and 9.3 years in Goa (see the <a href=\"tariffs/index.html#payback-by-state\">payback table for all 22 states</a>). Delhi homes can pay less than shown, because Delhi adds its own <a href=\"subsidy.html#state-top-ups\">state top-up</a> that the calculator leaves out. Typical 2026 market quotes for 1–10 kW are compared with these estimates in the <a href=\"guides/solar-panel-cost.html\">solar panel cost guide</a>, and the <a href=\"guides/solar-payback-roi.html\">payback and ROI guide</a> shows how the return changes with your bill."
+ },
+ {
+  "id": "5e465be0f6",
+  "kind": "html",
+  "en": "For the sizes between 3 kW and 10 kW in your own state, the <a href=\"guides/4kw-6kw-8kw-solar-system.html#payback-by-state\">4, 6, 7 and 8 kW solar system guide</a> gives the monthly units each size suits and its payback in all 22 states."
  },
  {
   "id": "a53b9ab985",
@@ -1628,6 +1673,11 @@
   "id": "d7152f54d9",
   "kind": "html",
   "en": "<a href=\"guides/5kw-solar-system.html\">5 kW solar system</a>: price, units per day and payback in every state for homes using 675–975 units a month"
+ },
+ {
+  "id": "2add8c50dc",
+  "kind": "html",
+  "en": "<a href=\"guides/4kw-6kw-8kw-solar-system.html\">4, 6, 7 and 8 kW solar system</a>: price, roof space and payback in every state for homes using about 540–1,560 units a month"
  },
  {
   "id": "bd86c7ed03",

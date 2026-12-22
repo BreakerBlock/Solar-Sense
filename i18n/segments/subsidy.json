@@ -380,6 +380,11 @@
   "en": "The last column is the useful one. Support per kilowatt is highest up to 2 kW and falls quickly beyond 3 kW, so the subsidy covers a large share of a small system and only a small share of a big one. That doesn't mean you should stop at 3 kW: size the system to your electricity use, because unused capacity only earns your DISCOM's lower buyback rate. The <a href=\"calculator.html\">rooftop solar calculator</a> sizes the system from your bill or appliances, applies the subsidy above, and shows your net cost and payback using your <a href=\"tariffs/index.html\">state's electricity tariff</a>. Because of these slabs, payback is shortest for homes using about 300–400 units a month; the <a href=\"guides/solar-payback-roi.html#payback-by-units\">solar payback and ROI guide</a> shows it by monthly units and by state."
  },
  {
+  "id": "b40cd0bf92",
+  "kind": "html",
+  "en": "Above 3 kW the subsidy stays at ₹78,000, so it works out to ₹19,500 per kW on a 4 kW system and ₹9,750 per kW on an 8 kW system. The <a href=\"guides/4kw-6kw-8kw-solar-system.html#subsidy\">4, 6, 7 and 8 kW solar system guide</a> shows what those sizes cost after the subsidy and how long they take to pay back in each state."
+ },
+ {
   "id": "51f38b852f",
   "kind": "html",
   "en": "Higher subsidy in special category states (North-East and hill states)"
