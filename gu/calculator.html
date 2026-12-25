@@ -1474,7 +1474,7 @@ function calcInvest(){
 
   const cw=document.getElementById('capWarn');
   if(limited){
-    cw.innerHTML=`<div class="info i-a"><strong>તમારો સેંક્શન્ડ લોડ જ ખરી મર્યાદા છે.</strong> તમારી જગ્યામાં ${kwSpace.toFixed(1)} kWp સમાય છે, પણ ${sanction} kW સેંક્શન્ડ લોડ અને ${capPct}% મર્યાદા સાથે, તમારી DISCOM ફક્ત <strong>${kwCap.toFixed(1)} kWp</strong>ની મંજૂરી આપશે. આખી છત વાપરવા તમારે લોડ વધારવાની અરજી કરવી પડશે — સામાન્ય રીતે ₹5,000–25,000 ફી ઉપરાંત સુધારેલો કનેક્શન કરાર. <em>પેનલ ખરીદતાં પહેલાં તમારી DISCOM સાથે આ ચકાસો.</em></div>`;
+    cw.innerHTML=`<div class="info i-a"><strong>તમારો સેંક્શન્ડ લોડ જ ખરી મર્યાદા છે.</strong> તમારી જગ્યામાં ${kwSpace.toFixed(1)} kWp સમાય છે, પણ ${sanction} kW સેંક્શન્ડ લોડ અને ${capPct}% મર્યાદા સાથે, તમારી DISCOM ફક્ત <strong>${kwCap.toFixed(1)} kWp</strong>ની મંજૂરી આપશે. આખી છત વાપરવા તમારે વધુ મંજૂર લોડ જોઈએ. 10 kW સુધીની રૂફટોપ સિસ્ટમ માટે Electricity (Rights of Consumers) Amendment Rules, 2024 હેઠળ તમારી DISCOM સોલર અરજી સાથે જ લોડ વધારી આપે છે, જોકે લોડ વધારાનો ચાર્જ તો ભરવો પડે છે; 10 kWથી વધુ માટે પહેલાં લોડ વધારાની અરજી કરવી પડશે — સામાન્ય રીતે ₹5,000–25,000 ફી ઉપરાંત સુધારેલો કનેક્શન કરાર. <em>પેનલ ખરીદતાં પહેલાં તમારી DISCOM સાથે આ ચકાસો.</em></div>`;
   } else if(capPct<1000){
     cw.innerHTML=`<div class="info i-g"><strong>મર્યાદામાં.</strong> તમારી ${kw.toFixed(1)} kWp સિસ્ટમ ${kwCap.toFixed(1)} kWpની મર્યાદાની અંદર છે, જેની મંજૂરી તમારું ${sanction} kW કનેક્શન ${capPct}% મર્યાદાએ આપે છે. લોડ વધારવાની જરૂર નથી.</div>`;
   } else cw.innerHTML='';

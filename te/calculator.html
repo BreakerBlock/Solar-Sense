@@ -1474,7 +1474,7 @@ function calcInvest(){
 
   const cw=document.getElementById('capWarn');
   if(limited){
-    cw.innerHTML=`<div class="info i-a"><strong>మీ సాంక్షన్డ్ లోడే అసలు పరిమితి.</strong> మీ స్థలంలో ${kwSpace.toFixed(1)} kWp సరిపోతుంది, కానీ ${sanction} kW సాంక్షన్డ్ లోడ్, ${capPct}% పరిమితితో మీ DISCOM కేవలం <strong>${kwCap.toFixed(1)} kWp</strong> మాత్రమే అనుమతిస్తుంది. పూర్తి రూఫ్ వాడాలంటే లోడ్ పెంపు కోసం దరఖాస్తు చేయాలి — సాధారణంగా ₹5,000–25,000 ఫీజు, దానితో పాటు సవరించిన కనెక్షన్ ఒప్పందం. <em>ప్యానెల్స్ కొనే ముందు దీన్ని మీ DISCOM తో నిర్ధారించుకోండి.</em></div>`;
+    cw.innerHTML=`<div class="info i-a"><strong>మీ సాంక్షన్డ్ లోడే అసలు పరిమితి.</strong> మీ స్థలంలో ${kwSpace.toFixed(1)} kWp సరిపోతుంది, కానీ ${sanction} kW సాంక్షన్డ్ లోడ్, ${capPct}% పరిమితితో మీ DISCOM కేవలం <strong>${kwCap.toFixed(1)} kWp</strong> మాత్రమే అనుమతిస్తుంది. పూర్తి రూఫ్ వాడాలంటే ఎక్కువ శాంక్షన్డ్ లోడ్ కావాలి. 10 kW వరకు ఉన్న రూఫ్‌టాప్ సిస్టమ్‌లకు Electricity (Rights of Consumers) Amendment Rules, 2024 ప్రకారం మీ DISCOM సోలార్ దరఖాస్తుతో పాటే లోడ్ పెంచుతుంది, అయితే లోడ్ పెంపు ఛార్జీ మాత్రం చెల్లించాలి; 10 kW కంటే ఎక్కువైతే ముందుగా లోడ్ పెంపు కోసం దరఖాస్తు చేయాలి — సాధారణంగా ₹5,000–25,000 ఫీజు, దానితో పాటు సవరించిన కనెక్షన్ ఒప్పందం. <em>ప్యానెల్స్ కొనే ముందు దీన్ని మీ DISCOM తో నిర్ధారించుకోండి.</em></div>`;
   } else if(capPct<1000){
     cw.innerHTML=`<div class="info i-g"><strong>పరిమితిలోనే ఉంది.</strong> మీ ${kw.toFixed(1)} kWp సిస్టమ్ ${kwCap.toFixed(1)} kWp పరిమితి లోపలే ఉంది — మీ ${sanction} kW కనెక్షన్‌కు ${capPct}% పరిమితి వద్ద అనుమతించేది అంతే. లోడ్ పెంపు అవసరం లేదు.</div>`;
   } else cw.innerHTML='';

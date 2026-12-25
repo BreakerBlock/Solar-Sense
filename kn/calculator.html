@@ -1474,7 +1474,7 @@ function calcInvest(){
 
   const cw=document.getElementById('capWarn');
   if(limited){
-    cw.innerHTML=`<div class="info i-a"><strong>ನಿಮ್ಮ ಮಂಜೂರಾದ ಲೋಡ್ ಇಲ್ಲಿ ನಿಜವಾದ ನಿರ್ಬಂಧ.</strong> ನಿಮ್ಮ ಜಾಗದಲ್ಲಿ ${kwSpace.toFixed(1)} kWp ಹಿಡಿಸುತ್ತದೆ, ಆದರೆ ${sanction} kW ಮಂಜೂರಾದ ಲೋಡ್ ಮತ್ತು ${capPct}% ಮಿತಿಯಲ್ಲಿ ನಿಮ್ಮ DISCOM <strong>${kwCap.toFixed(1)} kWp</strong> ಗೆ ಮಾತ್ರ ಅನುಮತಿ ನೀಡುತ್ತದೆ. ಪೂರ್ಣ ಛಾವಣಿ ಬಳಸಲು ನೀವು ಲೋಡ್ ಹೆಚ್ಚಳಕ್ಕೆ ಅರ್ಜಿ ಸಲ್ಲಿಸಬೇಕು — ಸಾಮಾನ್ಯವಾಗಿ ₹5,000–25,000 ಶುಲ್ಕ ಮತ್ತು ಪರಿಷ್ಕೃತ ಸಂಪರ್ಕ ಒಪ್ಪಂದ. <em>ಪ್ಯಾನೆಲ್ ಖರೀದಿಸುವ ಮೊದಲು ಇದನ್ನು ನಿಮ್ಮ DISCOM ಜೊತೆ ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ.</em></div>`;
+    cw.innerHTML=`<div class="info i-a"><strong>ನಿಮ್ಮ ಮಂಜೂರಾದ ಲೋಡ್ ಇಲ್ಲಿ ನಿಜವಾದ ನಿರ್ಬಂಧ.</strong> ನಿಮ್ಮ ಜಾಗದಲ್ಲಿ ${kwSpace.toFixed(1)} kWp ಹಿಡಿಸುತ್ತದೆ, ಆದರೆ ${sanction} kW ಮಂಜೂರಾದ ಲೋಡ್ ಮತ್ತು ${capPct}% ಮಿತಿಯಲ್ಲಿ ನಿಮ್ಮ DISCOM <strong>${kwCap.toFixed(1)} kWp</strong> ಗೆ ಮಾತ್ರ ಅನುಮತಿ ನೀಡುತ್ತದೆ. ಪೂರ್ಣ ಛಾವಣಿ ಬಳಸಲು ನಿಮಗೆ ಹೆಚ್ಚಿನ ಮಂಜೂರಾದ ಲೋಡ್ ಬೇಕು. 10 kW ವರೆಗಿನ ರೂಫ್‌ಟಾಪ್ ವ್ಯವಸ್ಥೆಗಳಿಗೆ Electricity (Rights of Consumers) Amendment Rules, 2024 ಪ್ರಕಾರ ನಿಮ್ಮ DISCOM ಸೋಲಾರ್ ಅರ್ಜಿಯೊಂದಿಗೇ ಲೋಡ್ ಹೆಚ್ಚಿಸುತ್ತದೆ, ಆದರೆ ಲೋಡ್ ಹೆಚ್ಚಳ ಶುಲ್ಕವನ್ನು ಪಾವತಿಸಬೇಕು; 10 kW ಮೀರಿದರೆ ಮೊದಲು ಲೋಡ್ ಹೆಚ್ಚಳಕ್ಕೆ ಅರ್ಜಿ ಸಲ್ಲಿಸಬೇಕು — ಸಾಮಾನ್ಯವಾಗಿ ₹5,000–25,000 ಶುಲ್ಕ ಮತ್ತು ಪರಿಷ್ಕೃತ ಸಂಪರ್ಕ ಒಪ್ಪಂದ. <em>ಪ್ಯಾನೆಲ್ ಖರೀದಿಸುವ ಮೊದಲು ಇದನ್ನು ನಿಮ್ಮ DISCOM ಜೊತೆ ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ.</em></div>`;
   } else if(capPct<1000){
     cw.innerHTML=`<div class="info i-g"><strong>ಮಿತಿಯೊಳಗಿದೆ.</strong> ನಿಮ್ಮ ${kw.toFixed(1)} kWp ಸಿಸ್ಟಮ್, ${kwCap.toFixed(1)} kWp ಮಿತಿಗಿಂತ ಕಡಿಮೆ ಇದೆ — ಈ ಮಿತಿಯನ್ನು ನಿಮ್ಮ ${sanction} kW ಸಂಪರ್ಕಕ್ಕೆ ${capPct}% ಮಿತಿಯಲ್ಲಿ ಅನುಮತಿಸಲಾಗಿದೆ. ಲೋಡ್ ಹೆಚ್ಚಳದ ಅಗತ್ಯವಿಲ್ಲ.</div>`;
   } else cw.innerHTML='';

@@ -1474,7 +1474,7 @@ function calcInvest(){
 
   const cw=document.getElementById('capWarn');
   if(limited){
-    cw.innerHTML=`<div class="info i-a"><strong>Your sanctioned load is the binding constraint.</strong> Your space fits ${kwSpace.toFixed(1)} kWp, but at ${sanction} kW sanctioned load and a ${capPct}% cap, your DISCOM will only permit <strong>${kwCap.toFixed(1)} kWp</strong>. To use the full roof you would need to apply for a load enhancement — usually a ₹5,000–25,000 fee plus a revised connection agreement. <em>Verify this with your DISCOM before buying panels.</em></div>`;
+    cw.innerHTML=`<div class="info i-a"><strong>Your sanctioned load is the binding constraint.</strong> Your space fits ${kwSpace.toFixed(1)} kWp, but at ${sanction} kW sanctioned load and a ${capPct}% cap, your DISCOM will only permit <strong>${kwCap.toFixed(1)} kWp</strong>. To use the full roof you would need a higher sanctioned load. For rooftop systems up to 10 kW, the Electricity (Rights of Consumers) Amendment Rules, 2024 have your DISCOM raise it along with the solar application, though the load-enhancement charge still applies; above 10 kW you apply for a load enhancement first — usually a ₹5,000–25,000 fee plus a revised connection agreement. <em>Verify this with your DISCOM before buying panels.</em></div>`;
   } else if(capPct<1000){
     cw.innerHTML=`<div class="info i-g"><strong>Within limits.</strong> Your ${kw.toFixed(1)} kWp system sits under the ${kwCap.toFixed(1)} kWp your ${sanction} kW connection permits at a ${capPct}% cap. No load enhancement needed.</div>`;
   } else cw.innerHTML='';

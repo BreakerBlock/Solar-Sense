@@ -1474,7 +1474,7 @@ function calcInvest(){
 
   const cw=document.getElementById('capWarn');
   if(limited){
-    cw.innerHTML=`<div class="info i-a"><strong>असली सीमा आपका स्वीकृत लोड है।</strong> आपकी जगह में ${kwSpace.toFixed(1)} kWp आ सकता है, लेकिन ${sanction} kW स्वीकृत लोड और ${capPct}% की सीमा पर आपका DISCOM सिर्फ़ <strong>${kwCap.toFixed(1)} kWp</strong> की अनुमति देगा। पूरी छत इस्तेमाल करने के लिए आपको लोड बढ़वाने का आवेदन करना होगा — आमतौर पर ₹5,000–25,000 फ़ीस और नया कनेक्शन एग्रीमेंट। <em>पैनल खरीदने से पहले अपने DISCOM से इसकी पुष्टि करें।</em></div>`;
+    cw.innerHTML=`<div class="info i-a"><strong>असली सीमा आपका स्वीकृत लोड है।</strong> आपकी जगह में ${kwSpace.toFixed(1)} kWp आ सकता है, लेकिन ${sanction} kW स्वीकृत लोड और ${capPct}% की सीमा पर आपका DISCOM सिर्फ़ <strong>${kwCap.toFixed(1)} kWp</strong> की अनुमति देगा। पूरी छत इस्तेमाल करने के लिए आपको ज़्यादा सैंक्शन्ड लोड चाहिए। 10 kW तक के रूफ़टॉप सिस्टम के लिए Electricity (Rights of Consumers) Amendment Rules, 2024 के तहत आपका DISCOM सोलर आवेदन के साथ ही लोड बढ़ा देता है, हालाँकि लोड बढ़ाने का शुल्क फिर भी देना होता है; 10 kW से ऊपर आपको पहले लोड बढ़वाने का आवेदन करना होगा — आमतौर पर ₹5,000–25,000 फ़ीस और नया कनेक्शन एग्रीमेंट। <em>पैनल खरीदने से पहले अपने DISCOM से इसकी पुष्टि करें।</em></div>`;
   } else if(capPct<1000){
     cw.innerHTML=`<div class="info i-g"><strong>सीमा के भीतर।</strong> आपका ${kw.toFixed(1)} kWp सिस्टम उस ${kwCap.toFixed(1)} kWp की सीमा से कम है, जिसकी अनुमति आपका ${sanction} kW कनेक्शन ${capPct}% कैप पर देता है। लोड बढ़वाने की ज़रूरत नहीं।</div>`;
   } else cw.innerHTML='';
