@@ -110,9 +110,9 @@
   "en": "Does the solar subsidy cover GST?"
  },
  {
-  "id": "029bcb981e",
+  "id": "4f2d93ddae",
   "kind": "ld",
-  "en": "Not separately. The central subsidy is a fixed amount per kW of panels, not a share of the price: ₹30,000 a kW for the first 2 kW and ₹18,000 for the third, up to ₹78,000 (10% more in special category states). So it is the same whether or not your quote includes GST. Since 22 September 2025 a complete rooftop system carries about 8.9% GST (70% of the price taxed at 5%, 30% at 18%), which you pay as part of the system price. Our solar panel cost guide works through the GST on an example."
+  "en": "Not separately. The central subsidy is a fixed amount per kW of panels, not a share of the price: ₹30,000 a kW for the first 2 kW and ₹18,000 for the third, up to ₹78,000 (10% more in special category states). So it is the same whether or not your quote includes GST. Since 22 September 2025 a complete rooftop system carries about 8.9% GST (70% of the price taxed at 5%, 30% at 18%), which you pay as part of the system price. From the same date a battery bought on its own, such as a replacement battery bank, carries 18% GST whatever its type (lead-acid was at 28% before). Our solar panel cost guide works through the GST on an example."
  },
  {
   "id": "e0949f3737",
@@ -730,9 +730,9 @@
   "en": "Does the solar subsidy cover GST?"
  },
  {
-  "id": "cdcf7c02d1",
+  "id": "55e7da2795",
   "kind": "html",
-  "en": "Not separately. The central subsidy is a fixed amount per kW of panels, not a share of the price: ₹30,000 a kW for the first 2 kW and ₹18,000 for the third, up to ₹78,000 (10% more in special category states). So it is the same whether or not your quote includes GST. Since 22 September 2025 a complete rooftop system carries about 8.9% GST (70% of the price taxed at 5%, 30% at 18%), which you pay as part of the system price. Our <a href=\"guides/solar-panel-cost.html#gst\">solar panel cost guide</a> works through the GST on an example."
+  "en": "Not separately. The central subsidy is a fixed amount per kW of panels, not a share of the price: ₹30,000 a kW for the first 2 kW and ₹18,000 for the third, up to ₹78,000 (10% more in special category states). So it is the same whether or not your quote includes GST. Since 22 September 2025 a complete rooftop system carries about 8.9% GST (70% of the price taxed at 5%, 30% at 18%), which you pay as part of the system price. From the same date a battery bought on its own, such as a replacement battery bank, carries 18% GST whatever its type (lead-acid was at 28% before). Our <a href=\"guides/solar-panel-cost.html#gst\">solar panel cost guide</a> works through the GST on an example."
  },
  {
   "id": "f917eccd48",
